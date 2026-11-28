@@ -5721,7 +5721,7 @@
   "slug": "standard-schnauzer",
   "breedGroup": "Working",
   "originCountry": "Germany",
-  "yearRecognized": null,
+  "yearRecognized": 1904,
   "sizeCategory": "Medium",
   "weightRange": "30-50 lbs",
   "heightRange": "17.5-19.5 in",
@@ -5739,61 +5739,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Hand-stripping or clipping regularly",
-  "commonHealthIssues": "Hip dysplasia, eye conditions, skin problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Standard Schnauzer's life stage and medium size. Active Standard Schnauzers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Standard Schnauzers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Standard Schnauzer learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Standard Schnauzer's lineage traces back to Germany, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Standard Schnauzer carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Standard Schnauzer sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Standard Schnauzers are the original Schnauzer breed from which the miniature and giant were developed.",
-  "personalityDeepDive": "Owners who live with the Standard Schnauzer consistently describe them as fearless, smart and spirited, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Standard Schnauzer thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Standard Schnauzer is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Standard Schnauzer has an average lifespan of 13-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, skin problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About an hour of exercise and mental stimulation daily",
+  "groomingFrequency": "Brush weekly; hand-strip or clip every 6 to 8 weeks",
+  "commonHealthIssues": "Hip dysplasia, eye problems (cataracts, PRA), hypothyroidism, dilated cardiomyopathy",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Standard Schnauzer lean and fit.",
+  "trainingNotes": "Standard Schnauzers are intelligent and learn quickly but can be stubborn. Use consistent, positive, reward-based training and keep sessions varied. Socialize your puppy with people, dogs, and new places. Agility, obedience, rally, herding, and barn hunt are good outlets.",
+  "history": "The Standard Schnauzer is the original Schnauzer, the breed from which the Miniature and Giant Schnauzers were developed. It originated in Germany in the Middle Ages, where it was an all-purpose farm dog that hunted rats, guarded the farm, and accompanied farmers to market. Its name comes from the German word 'Schnauze', meaning snout or muzzle, for its distinctive whiskered face.\n\nStandard Schnauzers appear in paintings by Rembrandt and Albrecht Dürer, and a statue of a hunter with a Schnauzer stands in Stuttgart. They served as messenger and Red Cross dogs during World War I. The AKC recognized the breed in 1904, initially in the Terrier Group; it moved to the Working Group in 1945.",
+  "personalityDeepDive": "Standard Schnauzers are fearless, smart, and spirited. They are devoted to their families and protective of their home, making them excellent watchdogs. Many are good with children they know, though their energy may be too much for toddlers.\n\nThey are intelligent and quick learners, but they can be stubborn and willful. Standard Schnauzers need consistent leadership and mental stimulation; a bored Schnauzer may be destructive or barky.\n\nThey are reserved with strangers and may be assertive with unfamiliar dogs. Some have a prey drive toward small animals.",
+  "livingWith": "Standard Schnauzers adapt to apartments or houses if they get daily exercise and mental stimulation. A securely fenced yard is helpful. They are alert and will bark to announce visitors, so teach a 'quiet' cue early.\n\nTheir wiry coat sheds little but needs regular grooming. Standard Schnauzers thrive on companionship and do best in homes where someone is around much of the day. They are versatile and enjoy hiking, running, and dog sports.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, thyroid testing, and cardiac screening. Hip dysplasia is the most common orthopedic concern. Eye problems include cataracts and progressive retinal atrophy.\n\nOther conditions seen in the breed include hypothyroidism and dilated cardiomyopathy (DCM), for which a DNA test exists. Standard Schnauzers are generally healthy and typically live 13 to 16 years.",
   "funFact": "Standard Schnauzers are the original Schnauzer breed from which the miniature and giant were developed.",
-  "famousQuote": "\"Every Standard Schnauzer owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The original Schnauzer: a fearless, spirited German farm dog with a wiry coat, bushy eyebrows, and a whiskered muzzle.",
   "popularity": 93,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:57:36.689",
   "funFacts": [
-   "Standard Schnauzers are the original Schnauzer breed from which the miniature and giant were developed.",
-   "The Standard Schnauzer originated in Germany, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Standard Schnauzer shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Standard Schnauzer is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Standard Schnauzer lifespan is 13-16 years, meaning families should plan for that full commitment when bringing one home."
+   "The Standard Schnauzer is the original Schnauzer breed.",
+   "Rembrandt and Albrecht Dürer painted Standard Schnauzers.",
+   "Schnauzer comes from the German word for snout or muzzle.",
+   "Standard Schnauzers served as Red Cross dogs in World War I."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. A daily walk around the block is not \"exercise\" for a high-energy breed like the Standard Schnauzer. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Standard Schnauzer: their Germany origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Standard Schnauzer owner understands the breed's working-group heritage from Germany and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Standard Schnauzer (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping or clipping regularly. Coat care is centered on hand-stripping or clipping regularly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Standard Schnauzers are just bigger Miniature Schnauzers. They're the original breed, with a more serious, working temperament. Another misconception is that their low-shedding coat is low-maintenance.",
+  "idealOwnerProfile": "Active, experienced owners who want a smart, protective, versatile medium-sized dog and enjoy training and outdoor activities.",
+  "notGoodFor": "Sedentary households, owners who want a quiet dog, homes with small pets, and people away for long hours.",
+  "groomingGuide": "The harsh, wiry outer coat and soft undercoat need weekly brushing and hand-stripping or clipping every six to eight weeks. Hand-stripping maintains the coat's texture and color; clipping softens it. Comb the beard and eyebrows regularly and wipe the beard after meals. Trim nails, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Standard Schnauzer is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Standard Schnauzer a good family dog?"
+    "question": "Are Standard Schnauzers good family dogs?",
+    "answer": "Yes, for active families. They're devoted and protective but energetic."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Standard Schnauzers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Standard Schnauzer need?"
+    "question": "Do Standard Schnauzers shed?",
+    "answer": "Very little. Their wiry coat needs regular grooming."
    },
    {
-    "answer": "Standard Schnauzers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Standard Schnauzers easy to train?"
+    "question": "Are Standard Schnauzers good guard dogs?",
+    "answer": "Yes. They're alert, protective watchdogs."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Standard Schnauzer is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Standard Schnauzers shed?"
+    "question": "How much exercise does a Standard Schnauzer need?",
+    "answer": "About an hour of exercise and mental stimulation daily."
    },
    {
-    "answer": "The typical Standard Schnauzer lifespan is 13-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, skin problems.",
-    "question": "What is the lifespan of a Standard Schnauzer?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Standard Schnauzers live in an apartment?"
-   },
-   {
-    "answer": "The Standard Schnauzer is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Standard Schnauzer good with other dogs?"
+    "question": "How long do Standard Schnauzers live?",
+    "answer": "Typically 13 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "English Setter",
@@ -7990,8 +7982,8 @@
   "name": "Basenji",
   "slug": "basenji",
   "breedGroup": "Hound",
-  "originCountry": "Central Africa",
-  "yearRecognized": null,
+  "originCountry": "Central Africa (Congo Basin)",
+  "yearRecognized": 1944,
   "sizeCategory": "Small",
   "weightRange": "22-24 lbs",
   "heightRange": "16-17 in",
@@ -8009,60 +8001,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Occasional brushing",
-  "commonHealthIssues": "Fanconi syndrome, progressive retinal atrophy, hip dysplasia",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Basenji's life stage and small size. Active Basenjis burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Basenjis are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Basenji learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Basenji's lineage traces back to Central Africa, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Basenji carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Basenji is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Basenjis are known as the 'barkless dog', they yodel instead of bark.",
-  "personalityDeepDive": "Owners who live with the Basenji consistently describe them as independent, smart and poised, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they rarely bark, a quiet companion in most households. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Basenji thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Basenji is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Basenji has an average lifespan of 13-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: fanconi syndrome, progressive retinal atrophy, hip dysplasia. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of exercise daily, including secure off-leash running",
+  "groomingFrequency": "Brush weekly; Basenjis groom themselves like cats",
+  "commonHealthIssues": "Fanconi syndrome, progressive retinal atrophy, hypothyroidism, hip dysplasia, pyruvate kinase deficiency",
+  "dietNotes": "Feed a quality diet in measured portions. Basenjis are often lean and athletic. Secure food and trash, since Basenjis are clever counter-surfers.",
+  "trainingNotes": "Basenjis are intelligent but independent and stubborn. Use positive, reward-based training with high-value treats, and keep sessions short and varied. Don't expect off-leash reliability. Socialize your puppy with people, dogs, and new places. Lure coursing, agility, and barn hunt are excellent outlets.",
+  "history": "The Basenji is one of the oldest dog breeds. Dogs resembling it appear in ancient Egyptian art, and DNA studies place it among the most genetically ancient breeds. For thousands of years, Basenjis have hunted with people in the forests of Central Africa, especially the Congo Basin, where they flush game into nets and alert hunters with their keen eyesight and sense of smell. Hunters often hung wooden or gourd bells around their necks, since the dogs make little noise.\n\nEuropean explorers encountered Basenjis in the 1800s, and early attempts to bring them to England failed when the dogs died of distemper. In the 1930s, breeders successfully established the breed in England and the United States. The AKC recognized the Basenji in 1944. The breed's popularity rose after the 1954 novel and 1956 film Good-bye, My Lady.",
+  "personalityDeepDive": "Basenjis are independent, smart, and poised. They are affectionate with their families but often aloof with strangers. Many have a cat-like personality: clean, curious, and selective about when they want attention.\n\nThey are energetic and playful, with a strong prey drive and a love of chasing. Basenjis are clever problem-solvers, which can make them mischievous; they may open doors, climb fences, and get into cupboards. They don't bark but make a range of sounds, including yodels, howls, and screams.\n\nBasenjis can be good with older children and other dogs if raised with them, but they may not be safe with cats or small pets.",
+  "livingWith": "Basenjis can live in apartments if they get daily exercise and mental stimulation. A securely fenced yard is helpful, but they are skilled escape artists who can climb fences. Keep them leashed in unfenced areas, because their prey drive will override recall.\n\nThey dislike cold and wet weather and may need a coat in winter. Basenjis can be destructive if bored or left alone for long periods, and many chew. They are very clean and groom themselves, with little doggy odor. Their quiet nature suits apartment living, though they are not silent.",
+  "healthCareGuide": "Ask breeders for DNA tests for Fanconi syndrome, a kidney disorder; progressive retinal atrophy (PRA); and pyruvate kinase deficiency, an inherited anemia. Also ask for OFA hip results, an eye exam, and thyroid testing.\n\nFanconi syndrome causes excessive drinking and urination and can be managed if detected early, so regular urine glucose testing is recommended for adult Basenjis. Other conditions include hypothyroidism, hip dysplasia, and immunoproliferative small intestinal disease (IPSID). Basenjis typically live 13 to 14 years.",
   "funFact": "Basenjis are known as the 'barkless dog', they yodel instead of bark.",
-  "famousQuote": "\"Every Basenji owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Africa's 'barkless' hunting dog: a poised, cat-like, independent hound that yodels instead of barking.",
   "popularity": 92,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 18:57:36.689",
   "funFacts": [
-   "Basenjis are known as the 'barkless dog', they yodel instead of bark.",
-   "The Basenji originated in Central Africa, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Basenji shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Basenji lifespan is 13-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Basenjis don't bark but make a yodel-like sound called a 'barroo'.",
+   "Basenjis groom themselves like cats.",
+   "Female Basenjis typically come into heat only once a year, like wolves.",
+   "Basenjis appear in ancient Egyptian art."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Basenji. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Basenji: their Central Africa origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to fanconi syndrome risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Basenji owner understands the breed's hound-group heritage from Central Africa and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Anyone unwilling to research the specific health risks common in the Basenji (notably fanconi syndrome and  progressive retinal atrophy) and budget for the preventive care that follows.",
-  "groomingGuide": "Occasional brushing. Coat care is centered on occasional brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Basenjis are silent. They don't bark but yodel, howl, and scream. Another misconception is that they're easy to train; they're independent and stubborn.",
+  "idealOwnerProfile": "Experienced, active owners who want an intelligent, independent, clean, quiet dog and can provide secure fencing and mental stimulation.",
+  "notGoodFor": "First-time owners, homes with cats or small pets, owners who want an obedient or off-leash dog, and people away for long hours.",
+  "groomingGuide": "The short, fine coat sheds little and needs only weekly brushing with a soft brush or hound glove. Basenjis groom themselves like cats and have little odor. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Basenji can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Basenji a good family dog?"
+    "question": "Are Basenjis good family dogs?",
+    "answer": "They can be for experienced families with older children. They're affectionate but independent."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Basenjis commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Basenji need?"
+    "question": "Do Basenjis bark?",
+    "answer": "No, but they yodel, howl, and make other sounds."
    },
    {
-    "answer": "Basenjis are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Basenjis easy to train?"
+    "question": "Do Basenjis shed?",
+    "answer": "Very little. They groom themselves like cats."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Basenjis shed?"
+    "question": "Are Basenjis easy to train?",
+    "answer": "No. They're intelligent but independent and stubborn."
    },
    {
-    "answer": "The typical Basenji lifespan is 13-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: fanconi syndrome, progressive retinal atrophy, hip dysplasia.",
-    "question": "What is the lifespan of a Basenji?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Basenjis live in an apartment?"
-   },
-   {
-    "answer": "The Basenji is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Basenji good with other dogs?"
+    "question": "How long do Basenjis live?",
+    "answer": "Typically 13 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Spinone Italiano",
@@ -15548,7 +15533,7 @@
   "breedGroup": "Toy",
   "originCountry": "China",
   "yearRecognized": 1906,
-  "sizeCategory": "Toy",
+  "sizeCategory": "Small",
   "weightRange": "Up to 14 lbs",
   "heightRange": "6-9 in",
   "lifespan": "12-14 years",
