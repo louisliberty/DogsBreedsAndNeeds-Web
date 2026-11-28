@@ -1582,7 +1582,7 @@
   "slug": "bernese-mountain-dog",
   "breedGroup": "Working",
   "originCountry": "Switzerland",
-  "yearRecognized": null,
+  "yearRecognized": 1937,
   "sizeCategory": "Giant",
   "weightRange": "70-115 lbs",
   "heightRange": "23-27.5 in",
@@ -1600,67 +1600,60 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "30-60 minutes daily moderate exercise",
-  "groomingFrequency": "Brushing 2-3 times weekly",
+  "exerciseNeeds": "About an hour a day of walks, hiking, or carting; avoid heat",
+  "groomingFrequency": "Brush two to three times a week, daily during sheds",
   "commonHealthIssues": "Cancer, hip dysplasia, bloat",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Bernese Mountain Dog's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Bernese Mountain Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Bernese Mountain Dog's lineage traces back to Switzerland, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Bernese Mountain Dog carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the Bernese Mountain Dog ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: Bernese Mountain Dogs were used to pull carts of cheese and milk to market in Switzerland.",
-  "personalityDeepDive": "Owners who live with the Bernese Mountain Dog consistently describe them as good-natured, calm and strong, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Bernese Mountain Dog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Bernese Mountain Dog is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.",
-  "healthCareGuide": "The Bernese Mountain Dog has an average lifespan of 7-10 years, which is their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.\n\nBreed-specific concerns to discuss with your vet include: cancer, hip dysplasia, bloat. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a large- or giant-breed puppy formula to support slow, steady growth, then a quality large-breed adult food. Keep them lean to protect their joints. Divide food into two meals a day and avoid hard exercise right before and after eating to lower bloat risk.",
+  "trainingNotes": "Berners are eager to please and learn readily with gentle, reward-based training. Start leash manners and impulse control while they are small. They mature slowly, so expect puppy behavior until two or three years old. Carting, drafting, and obedience are rewarding outlets, and they enjoy learning household jobs like carrying items.",
+  "history": "The Bernese Mountain Dog comes from the canton of Bern in central Switzerland, where farmers used it as an all-around farm dog: pulling carts of milk and cheese to market, driving cattle, and guarding the farmstead. It is one of four Swiss mountain dog breeds, the Sennenhunde, along with the Greater Swiss Mountain Dog, Appenzeller, and Entlebucher, all of which share the black, rust, and white coat pattern.\n\nBy the late 1800s, industrialization had made the dogs less necessary and the breed was declining. Swiss enthusiasts, led by Professor Albert Heim and breeder Franz Schertenleib, gathered the remaining dogs around Dürrbach and founded a breed club in 1907. The breed reached the United States in the 1920s and the AKC recognized it in 1937.",
+  "personalityDeepDive": "Berners are known for their calm, affectionate, easygoing nature. They are devoted to their families and tend to choose one favorite person while still loving everyone. Most are gentle with children and polite with strangers, though some are a little reserved at first.\n\nThey are sensitive dogs that respond poorly to harsh handling and do not like being left out of family life. Puppies and adolescents are boisterous and clumsy, but adults are usually mellow companions who enjoy a good hike followed by a long nap.\n\nBerners like having a job. Many enjoy carting, drafting, and tracking, which echo their farm roots.",
+  "livingWith": "A Bernese needs space, a cool climate or air conditioning, and a family that is home much of the time. Their thick black coat makes them uncomfortable in hot weather, so exercise early and late in summer. Expect a lot of hair and some drool, especially after drinking.\n\nPuppies grow very fast. Avoid long runs, repeated jumping, and lots of stairs until growth plates close at around 18 months. Because they are big and strong, leash manners and polite greetings should be taught early.",
+  "healthCareGuide": "Cancer is the biggest health concern in Bernese Mountain Dogs. Histiocytic sarcoma and other cancers are much more common than in most breeds, and the breed's average lifespan is only about 7 to 10 years. Have any new lump, limping, or sudden lethargy checked promptly.\n\nAsk breeders for OFA hip and elbow results, eye and heart exams, and DNA testing for degenerative myelopathy and von Willebrand disease. Bloat is a risk for this deep-chested breed. Some breeders take part in health databases such as the Berner-Garde database, which helps track longevity and disease in pedigrees.",
   "funFact": "Bernese Mountain Dogs were used to pull carts of cheese and milk to market in Switzerland.",
-  "famousQuote": "\"Every Bernese Mountain Dog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A big, gentle Swiss farm dog with a striking tricolor coat, a soft heart, and a sadly short lifespan.",
   "popularity": 20,
-  "lastUpdated": "2026-05-03 01:07:05.487",
+  "lastUpdated": "2026-11-28 18:13:09.422",
   "funFacts": [
-   "Bernese Mountain Dogs were used to pull carts of cheese and milk to market in Switzerland.",
-   "The Bernese Mountain Dog originated in Switzerland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Bernese Mountain Dog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Bernese Mountain Dog lifespan is 7-10 years, meaning families should plan for that full commitment when bringing one home."
+   "In Switzerland the breed is called the Berner Sennenhund, roughly 'Bernese Alpine herdsman's dog'.",
+   "Bernese Mountain Dogs were once nicknamed 'cheese dogs' because they pulled carts of cheese and milk to market.",
+   "The breed's revival was helped by Professor Albert Heim, a Swiss geologist who also championed several Swiss dog breeds.",
+   "Many Berners compete in drafting trials, pulling loaded carts through obstacle courses."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Don't assume a \"moderate energy\" label like the Bernese Mountain Dog's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Bernese Mountain Dog: their Switzerland origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to cancer risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Bernese Mountain Dog owner understands the breed's working-group heritage from Switzerland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Bernese Mountain Dog (notably cancer and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times weekly. Coat care is centered on brushing 2-3 times weekly. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a big dog needs endless exercise. Adult Berners need daily activity but are often happy to relax at home. Another misconception is that all Berners are calm from day one; puppies and adolescents are exuberant and clumsy.",
+  "idealOwnerProfile": "Families with space and time who want a gentle, affectionate giant dog, live in a cool climate or have air conditioning, and are prepared for heavy shedding and a short lifespan.",
+  "notGoodFor": "Hot climates, small apartments, owners who are away for long hours, people who dislike dog hair, and anyone not ready for the cost and heartbreak of a breed with high cancer rates.",
+  "groomingGuide": "The long double coat sheds heavily all year and more during seasonal blowouts. Brush two to three times a week with a slicker brush and undercoat rake, and daily during sheds. Trim hair around the feet and check ears weekly. Do not shave the coat.",
   "faqs": [
    {
-    "answer": "Yes, the Bernese Mountain Dog is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Bernese Mountain Dog a good family dog?"
+    "question": "How long do Bernese Mountain Dogs live?",
+    "answer": "Most live about 7 to 10 years. Cancer is the leading cause of early death in the breed."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Bernese Mountain Dogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Bernese Mountain Dog need?"
+    "question": "Are Bernese Mountain Dogs good with kids?",
+    "answer": "Yes, they are usually gentle and patient with children. Their size means young kids should be supervised so they don't get knocked over."
    },
    {
-    "answer": "Bernese Mountain Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Bernese Mountain Dogs easy to train?"
+    "question": "Do Bernese Mountain Dogs shed a lot?",
+    "answer": "Yes. Their thick double coat sheds year-round and heavily in spring and fall. Frequent brushing helps keep it under control."
    },
    {
-    "answer": "Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Bernese Mountain Dogs shed?"
+    "question": "Can Bernese Mountain Dogs live in hot climates?",
+    "answer": "It's difficult. Their heavy black coat makes them prone to overheating. They need air conditioning, shade, and exercise in cooler parts of the day."
    },
    {
-    "answer": "The typical Bernese Mountain Dog lifespan is 7-10 years. Their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring. Common breed-specific health concerns to discuss with your vet include: cancer, hip dysplasia, bloat.",
-    "question": "What is the lifespan of a Bernese Mountain Dog?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Bernese Mountain Dogs live in an apartment?"
-   },
-   {
-    "answer": "The Bernese Mountain Dog is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Bernese Mountain Dog good with other dogs?"
+    "question": "How big do Bernese Mountain Dogs get?",
+    "answer": "Males are about 25 to 27.5 inches tall and 80 to 115 pounds; females about 23 to 26 inches and 70 to 95 pounds."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Pomeranian",
   "slug": "pomeranian",
   "breedGroup": "Toy",
   "originCountry": "Germany/Poland",
-  "yearRecognized": null,
+  "yearRecognized": 1888,
   "sizeCategory": "Small",
   "weightRange": "3-7 lbs",
   "heightRange": "6-7 in",
@@ -1678,67 +1671,60 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "Short walks and play sessions",
-  "groomingFrequency": "Brushing several times per week",
+  "exerciseNeeds": "Two short walks a day plus indoor play; about 30 minutes total",
+  "groomingFrequency": "Brush two to three times a week, daily during sheds",
   "commonHealthIssues": "Patellar luxation, tracheal collapse, dental issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Pomeranian's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Pomeranians are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Pomeranian's lineage traces back to Germany/Poland, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Pomeranian carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the Pomeranian ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: Pomeranians descend from large sled dogs and were bred down to toy size.",
-  "personalityDeepDive": "Owners who live with the Pomeranian consistently describe them as inquisitive, bold and lively, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Pomeranian thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Pomeranian is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Pomeranian has an average lifespan of 12-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, tracheal collapse, dental issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a small-breed food with small kibble in measured portions. Puppies need three or four small meals a day to keep blood sugar steady. Treats should be tiny; a few extra calories are a lot for a 5-pound dog. Dental chews sized for toy breeds help, but they do not replace brushing.",
+  "trainingNotes": "Poms are bright and food-motivated, and they learn tricks quickly. Training is mostly about manners: a reliable 'come', a 'quiet' cue, polite greetings, and not guarding toys or laps. Treat them like a real dog rather than an accessory, and they respond well. House training takes patience; use a crate or pen, take them out often, and reward every success.",
+  "history": "The Pomeranian is the smallest member of the spitz family, the northern dogs that include the Samoyed, Keeshond, and Norwegian Elkhound. Its ancestors were much larger spitz dogs from Pomerania, a region on the Baltic coast that is now split between Germany and Poland, where they herded sheep and guarded farms. Early 'Pomeranians' in Britain often weighed 20 to 30 pounds.\n\nThe breed's shrinking began with British royalty. Queen Charlotte brought large white spitz dogs to England in the 1760s, but it was her granddaughter Queen Victoria who made the small Pomeranian fashionable. She imported a little red dog named Marco from Florence in 1888, bred and showed Poms, and favored the smaller ones. Within a few decades the breed had dropped to its modern size of 3 to 7 pounds. The AKC recognized it in 1888.",
+  "personalityDeepDive": "Pomeranians do not know they are small. They are bold, curious, and quick to take charge of a room, and they will happily challenge a dog twenty times their size. That confidence is part of their charm and part of the work of owning one: without boundaries, a Pom can become bossy and noisy.\n\nWith their people they are affectionate and playful, and many are surprisingly good at tricks. They tend to be alert and suspicious of unusual noises, which makes them effective but sometimes exhausting little watchdogs.\n\nPoms are adaptable and happy in apartments, but they are not decorative. They want attention, games, and a daily walk, and they do best with owners who enjoy a lively, opinionated companion.",
+  "livingWith": "A Pomeranian fits easily into small homes and city life. Expect barking at the door, at sounds in the hallway, and at anything new; teaching a 'quiet' cue early pays off. Their small size makes them vulnerable to falls, rough play, and larger dogs, so they suit adults and families with older, gentle children better than homes with toddlers.\n\nThey can be hard to house-train, especially in cold or wet weather, and many do best with a consistent schedule and an indoor potty option for bad days. Poms handle cold better than most toys thanks to their thick coat, but they overheat in hot weather.",
+  "healthCareGuide": "Common issues in Pomeranians include luxating kneecaps, tracheal collapse (a goose-honk cough, so walk them on a harness rather than a collar), and severe dental disease, since tiny mouths crowd teeth together. Daily tooth brushing and regular professional cleanings make a real difference.\n\nAlopecia X, also called 'black skin disease', causes symmetrical coat loss and darkened skin, usually in young adults; it is mostly cosmetic but should be diagnosed by a vet. Ask breeders for patella and eye evaluations on the parents. Very small puppies can develop low blood sugar if they skip meals.",
   "funFact": "Pomeranians descend from large sled dogs and were bred down to toy size.",
-  "famousQuote": "\"Every Pomeranian owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A fox-faced puff of a toy dog with a sled dog's ancestry, a big bark, and a lot of confidence.",
   "popularity": 19,
-  "lastUpdated": "2026-05-03 01:07:05.487",
+  "lastUpdated": "2026-11-28 18:13:09.422",
   "funFacts": [
-   "Pomeranians descend from large sled dogs and were bred down to toy size.",
-   "The Pomeranian originated in Germany/Poland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Pomeranian shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Pomeranian lifespan is 12-16 years, meaning families should plan for that full commitment when bringing one home."
+   "Queen Victoria's favorite Pomeranian, Marco, helped start the trend toward smaller Poms in the 1890s.",
+   "Two Pomeranians survived the sinking of the Titanic in 1912, carried aboard lifeboats by their owners.",
+   "Early Pomeranians often weighed 20 to 30 pounds before breeders shrank them to toy size.",
+   "Pomeranians come in more than 20 recognized colors and patterns, though orange and red are the classics."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Pomeranian's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Pomeranian: their Germany/Poland origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Pomeranian owner understands the breed's toy-group heritage from Germany/Poland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Pomeranian (notably patellar luxation and  tracheal collapse) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing several times per week. Coat care is centered on brushing several times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Poms are fragile lap ornaments. They descend from working spitz dogs and are tough, curious, and active for their size. Another misconception is that a 'teacup' Pomeranian is a special type; extra-small dogs are simply undersized and more prone to health problems.",
+  "idealOwnerProfile": "Adults, seniors, and families with older children who want a small, lively, affectionate dog for apartment or house life, and who will keep up with dental care and brushing.",
+  "notGoodFor": "Homes with toddlers, owners who want a quiet dog, people away all day, and households with large dogs that play roughly.",
+  "groomingGuide": "The double coat has a soft, dense undercoat and a long outer coat. Brush two to three times a week with a pin brush and slicker, working down to the skin, and daily during seasonal sheds. Many owners keep a neat trim around the feet and rear. Avoid shaving the coat, which can cause it to grow back poorly. Brush teeth daily if you can.",
   "faqs": [
    {
-    "answer": "The Pomeranian can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Pomeranian a good family dog?"
+    "question": "Are Pomeranians good with children?",
+    "answer": "They are best with older, gentle children. Poms are small and can be injured by rough handling, and some will snap if they feel cornered or hurt."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Pomeranians commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Pomeranian need?"
+    "question": "Do Pomeranians bark a lot?",
+    "answer": "Yes, many do. They are alert watchdogs and react to noises. Early training, enough exercise, and attention help keep barking under control."
    },
    {
-    "answer": "Pomeranians are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Pomeranians easy to train?"
+    "question": "How much do Pomeranians shed?",
+    "answer": "Moderately all year and heavily once or twice a year. Regular brushing keeps loose hair from matting and spreading around the house."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Pomeranians shed?"
+    "question": "Are Pomeranians hard to house-train?",
+    "answer": "They can be slower than larger breeds. A consistent schedule, frequent trips outside, a crate or pen, and lots of praise usually work."
    },
    {
-    "answer": "The typical Pomeranian lifespan is 12-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, tracheal collapse, dental issues.",
-    "question": "What is the lifespan of a Pomeranian?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Pomeranians live in an apartment?"
-   },
-   {
-    "answer": "The Pomeranian is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Pomeranian good with other dogs?"
+    "question": "How long do Pomeranians live?",
+    "answer": "Pomeranians typically live 12 to 16 years. Good dental care and a healthy weight help them reach the upper end of that range."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Boston Terrier",
   "slug": "boston-terrier",
   "breedGroup": "Non-Sporting",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 1893,
   "sizeCategory": "Small",
   "weightRange": "12-25 lbs",
   "heightRange": "15-17 in",
@@ -1756,67 +1742,60 @@
   "goodWithCats": 4,
   "strangerFriendliness": 5,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "30 to 45 minutes of walks and play a day; avoid heat",
+  "groomingFrequency": "Brush weekly; wipe face and eyes regularly",
   "commonHealthIssues": "Brachycephalic syndrome, patellar luxation, eye issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Boston Terrier's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Boston Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Boston Terrier's lineage traces back to United States, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Boston Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the Boston Terrier ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: Boston Terriers are known as the 'American Gentleman' for their tuxedo-like markings.",
-  "personalityDeepDive": "Owners who live with the Boston Terrier consistently describe them as friendly, bright and amusing, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and excellent with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Boston Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Boston Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Boston Terrier has an average lifespan of 11-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: brachycephalic syndrome, patellar luxation, eye issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality small-breed diet in measured portions; Bostons can become overweight, which makes breathing harder. Use a slow-feeder bowl for fast eaters. Some are prone to food sensitivities that show up as itchy skin or upset stomach.",
+  "trainingNotes": "Bostons are smart and eager to please, and they learn quickly with positive, food-based training. Keep sessions short and upbeat. Focus on polite greetings, loose-leash walking, and calm behavior at home. They can be sensitive, so avoid harsh corrections. Many enjoy agility, rally, and trick training.",
+  "history": "The Boston Terrier was created in Boston, Massachusetts, in the years after the Civil War. Its foundation dog was Hooper's Judge, a cross between an English Bulldog and the now-extinct white English Terrier, bought by Robert C. Hooper of Boston around 1870. Judge weighed about 32 pounds, and his descendants were bred down in size over the following decades.\n\nThe breed was first called the 'round head' or 'Boston bull terrier'. A breed club formed in 1889, and the AKC recognized the Boston Terrier in 1893, making it one of the first American-developed breeds to be recognized. It became the official state dog of Massachusetts in 1979 and is the mascot of Boston University.",
+  "personalityDeepDive": "Bostons are cheerful, friendly, and people-oriented. Most love everyone they meet, including children, strangers, and other dogs. They are playful and clownish but also sensitive to tone of voice, which makes them responsive to gentle training.\n\nThey have a spirited side and can be stubborn or excitable, especially when young. Many Bostons are attention seekers and will follow you from room to room.\n\nThey are adaptable little dogs: happy in apartments, good travelers, and generally polite enough to take almost anywhere. Their nickname, the 'American Gentleman', reflects both their tuxedo markings and their good manners.",
+  "livingWith": "Boston Terriers adapt well to apartments and city life. They need daily walks and play but are not overly demanding. Their short muzzle makes them sensitive to heat, so keep summer exercise short and cool. They also feel the cold and may need a coat in winter.\n\nThey are usually quiet compared with many small breeds, though some snort, snore, and pass gas. Their large, prominent eyes are easily injured, so watch them during rough play and around thorny plants.",
+  "healthCareGuide": "As a brachycephalic breed, Bostons can have breathing problems and heat intolerance; choose a puppy from parents with open nostrils and quiet breathing. Their prominent eyes are prone to corneal ulcers, cataracts, and other eye problems, so see a vet promptly for squinting or redness.\n\nOther issues include luxating kneecaps, deafness, and allergies. Ask breeders for eye exams, patella evaluations, and BAER hearing tests on the parents. Many Boston litters are delivered by C-section.",
   "funFact": "Boston Terriers are known as the 'American Gentleman' for their tuxedo-like markings.",
-  "famousQuote": "\"Every Boston Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'American Gentleman': a compact, tuxedo-marked companion that is friendly, funny, and easy to live with.",
   "popularity": 23,
-  "lastUpdated": "2026-05-03 01:07:05.487",
+  "lastUpdated": "2026-11-28 18:13:09.422",
   "funFacts": [
-   "Boston Terriers are known as the 'American Gentleman' for their tuxedo-like markings.",
-   "The Boston Terrier originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Boston Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Boston Terrier lifespan is 11-13 years, meaning families should plan for that full commitment when bringing one home."
+   "The Boston Terrier is the official state dog of Massachusetts.",
+   "It was one of the first breeds developed in the United States to be recognized by the AKC, in 1893.",
+   "Bostons are nicknamed the 'American Gentleman' for their tuxedo markings and polite manners.",
+   "A Boston Terrier named Sergeant Stubby served with US troops in World War I and was honored for his service."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. Don't assume a \"moderate energy\" label like the Boston Terrier's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Boston Terrier: their United States origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to brachycephalic syndrome risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Boston Terrier owner understands the breed's non-sporting-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Boston Terrier (notably brachycephalic syndrome and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That they are terriers in temperament. Despite the name, Bostons are generally gentle and sociable rather than scrappy. Another misconception is that they are low-maintenance health-wise; their eyes and breathing need attention.",
+  "idealOwnerProfile": "Apartment dwellers, families, seniors, and first-time owners who want a friendly, adaptable small dog that is easy to care for.",
+  "notGoodFor": "Hot climates without air conditioning, owners wanting a jogging or hiking partner in warm weather, and people who are away all day.",
+  "groomingGuide": "The short, fine coat needs only a weekly brush. Wipe the face and around the eyes regularly. Trim nails, clean ears, and brush teeth several times a week. Bathe occasionally.",
   "faqs": [
    {
-    "answer": "Yes, the Boston Terrier is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Boston Terrier a good family dog?"
+    "question": "Are Boston Terriers good family dogs?",
+    "answer": "Yes. They are friendly, playful, and usually great with children and other pets."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Boston Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Boston Terrier need?"
+    "question": "Do Boston Terriers bark a lot?",
+    "answer": "Not usually. Most are fairly quiet, though they will alert you to visitors."
    },
    {
-    "answer": "Boston Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Boston Terriers easy to train?"
+    "question": "Are Boston Terriers good for apartments?",
+    "answer": "Yes. Their small size, moderate exercise needs, and quiet nature make them great apartment dogs."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Boston Terriers shed?"
+    "question": "Do Boston Terriers have breathing problems?",
+    "answer": "Their short muzzles can cause breathing difficulties and heat sensitivity. Keep them cool and lean, and talk to your vet about noisy breathing."
    },
    {
-    "answer": "The typical Boston Terrier lifespan is 11-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: brachycephalic syndrome, patellar luxation, eye issues.",
-    "question": "What is the lifespan of a Boston Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Boston Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Boston Terrier is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Boston Terrier good with other dogs?"
+    "question": "How long do Boston Terriers live?",
+    "answer": "Typically 11 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Havanese",
   "slug": "havanese",
   "breedGroup": "Toy",
   "originCountry": "Cuba",
-  "yearRecognized": null,
+  "yearRecognized": 1996,
   "sizeCategory": "Small",
   "weightRange": "7-13 lbs",
   "heightRange": "8.5-11.5 in",
@@ -1834,61 +1813,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 5,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Daily brushing for full coat",
+  "exerciseNeeds": "Daily walks and play; about 30 minutes",
+  "groomingFrequency": "Brush several times a week; trim every 6 to 8 weeks",
   "commonHealthIssues": "Patellar luxation, eye problems, deafness",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Havanese's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Havaneses are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Havanese's lineage traces back to Cuba, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Havanese carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the Havanese ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: Havanese are the national dog of Cuba and the only breed native to the island.",
-  "personalityDeepDive": "Owners who live with the Havanese consistently describe them as intelligent, outgoing and funny, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and excellent with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Havanese thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Havanese is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Havanese has an average lifespan of 14-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, eye problems, deafness. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Avoid overfeeding treats; Havanese can gain weight easily.",
+  "trainingNotes": "Havanese learn quickly with positive, reward-based training. They enjoy tricks, agility, and therapy work. House training can be slow, so use a consistent routine. Practice short periods alone from puppyhood to reduce separation anxiety.",
+  "history": "The Havanese is Cuba's national dog and its only native breed. It descends from small Bichon-type dogs brought to Cuba by Spanish settlers and traders, probably from the Canary Islands or the Mediterranean, in the 1500s and 1600s. Over centuries, these dogs became companions of Cuban aristocrats and wealthy families, who called them 'Blanquito de la Habana', the little white dog of Havana.\n\nAfter the Cuban Revolution of 1959, a few families left for the United States with their dogs. Breeders in the US worked from a small number of these dogs to rebuild the breed in the 1970s. The AKC recognized the Havanese in 1996, and it has grown rapidly in popularity since.",
+  "personalityDeepDive": "Havanese are affectionate, cheerful, and playful. They love people and want to be with their family at all times, which is why they are sometimes called 'velcro dogs'. Most are friendly with strangers, children, and other pets.\n\nThey are smart and eager to please, and many enjoy learning tricks. Their sense of fun makes them entertaining companions, and they often seem to clown for attention.\n\nThe flip side of their sociability is a dislike of being alone. Havanese can become anxious or noisy if left for long hours. They are best suited to homes where someone is around most of the day.",
+  "livingWith": "Havanese adapt well to apartments, houses, city, or country. They need moderate daily exercise and lots of companionship. They are generally quiet, though some will bark at visitors.\n\nTheir silky coat is low-shedding but needs regular care. They are sturdy enough for families with gentle children. They do not handle heat well with a full coat, so many owners keep them in a shorter trim.",
+  "healthCareGuide": "The Havanese is generally healthy, but common concerns include luxating kneecaps, hip dysplasia, Legg-Calvé-Perthes disease, eye problems such as cataracts and progressive retinal atrophy, and deafness. Ask breeders for eye exams, patella and hip evaluations, and BAER hearing tests on the parents.\n\nChondrodysplasia, a form of dwarfism that can cause bowed front legs, is seen in some lines. Dental disease is common, so regular brushing is important.",
   "funFact": "Havanese are the national dog of Cuba and the only breed native to the island.",
-  "famousQuote": "\"Every Havanese owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Cuba's national dog: a cheerful, social toy breed with a silky, low-shedding coat and a love of people.",
   "popularity": 25,
-  "lastUpdated": "2026-05-03 01:07:05.487",
+  "lastUpdated": "2026-11-28 18:13:09.422",
   "funFacts": [
-   "Havanese are the national dog of Cuba and the only breed native to the island.",
-   "The Havanese originated in Cuba, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Havanese shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Havanese is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Havanese lifespan is 14-16 years, meaning families should plan for that full commitment when bringing one home."
+   "The Havanese is Cuba's national dog.",
+   "The breed was rebuilt in the US from a small number of dogs brought by Cuban families after 1959.",
+   "Havanese are known for a springy, lively gait that sets them apart from other toy breeds.",
+   "Their coat comes in nearly every color, including white, cream, gold, black, and chocolate."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Havanese's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Havanese: their Cuba origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Havanese owner understands the breed's toy-group heritage from Cuba and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Havanese (notably patellar luxation and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing for full coat. Coat care is centered on daily brushing for full coat. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a low-shedding coat means low maintenance. The coat mats easily and needs regular brushing or trimming. Another misconception is that Havanese are delicate; they are sturdy, playful little dogs.",
+  "idealOwnerProfile": "Families, seniors, and singles who are home much of the day and want a cheerful, affectionate, low-shedding small dog.",
+  "notGoodFor": "People away all day, owners who don't want to commit to grooming, and anyone who wants an independent dog.",
+  "groomingGuide": "The long, silky double coat sheds very little but mats easily. Brush several times a week down to the skin. Many pet owners choose a short puppy cut every six to eight weeks. Clean around the eyes, trim nails, check ears, and brush teeth regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Havanese is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Havanese a good family dog?"
+    "question": "Do Havanese shed?",
+    "answer": "Very little. Their silky coat sheds minimally but needs regular brushing to prevent mats."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Havaneses commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Havanese need?"
+    "question": "Are Havanese good with kids?",
+    "answer": "Yes. They are playful, sturdy for their size, and usually gentle with children."
    },
    {
-    "answer": "Havaneses are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Havaneses easy to train?"
+    "question": "Can Havanese be left alone?",
+    "answer": "They prefer company and can develop separation anxiety. Train short absences gradually and avoid long periods alone."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Havanese is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Havaneses shed?"
+    "question": "Do Havanese bark a lot?",
+    "answer": "They are usually not excessive barkers but will alert you to visitors."
    },
    {
-    "answer": "The typical Havanese lifespan is 14-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, eye problems, deafness.",
-    "question": "What is the lifespan of a Havanese?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Havaneses live in an apartment?"
-   },
-   {
-    "answer": "The Havanese is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Havanese good with other dogs?"
+    "question": "How long do Havanese live?",
+    "answer": "Havanese typically live 14 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "English Springer Spaniel",
@@ -2675,7 +2646,7 @@
   "slug": "chihuahua",
   "breedGroup": "Toy",
   "originCountry": "Mexico",
-  "yearRecognized": null,
+  "yearRecognized": 1904,
   "sizeCategory": "Small",
   "weightRange": "2-6 lbs",
   "heightRange": "5-8 in",
@@ -2693,60 +2664,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "Short daily walks and indoor play",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "Short walks and indoor play; 20 to 30 minutes a day",
+  "groomingFrequency": "Smooth coats weekly; long coats two to three times a week",
   "commonHealthIssues": "Patellar luxation, heart disease, hydrocephalus",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Chihuahua's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Chihuahuas are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Chihuahua's lineage traces back to Mexico, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Chihuahua carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Chihuahua sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Chihuahuas are the smallest recognized dog breed in the world.",
-  "personalityDeepDive": "Owners who live with the Chihuahua consistently describe them as charming, graceful and sassy, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are cautious around children and benefits from careful introductions, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Chihuahua thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Chihuahua is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is cautious around kids and benefits from careful introductions and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Chihuahua has an average lifespan of 14-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, heart disease, hydrocephalus. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality toy-breed food in small, measured meals. Puppies need several meals a day to prevent low blood sugar. Avoid overfeeding treats; obesity is common and harmful in such a small dog.",
+  "trainingNotes": "Use short, positive training sessions with tiny food rewards. Socialize Chihuahuas early with people, dogs, and new places to prevent fearfulness. Teach a reliable recall, polite greetings, and a quiet cue. Be patient and consistent with house training; a pen or indoor potty area helps.",
+  "history": "The Chihuahua is named for the Mexican state of Chihuahua, where Americans first encountered the tiny dogs in the mid-1800s. Its ancestors are thought to include the Techichi, a small dog kept by the Toltec people and later the Aztecs, which appears in ancient art and was associated with religious and burial practices. Remains of small dogs have been found in Mexican archaeological sites going back many centuries.\n\nAmerican travelers began bringing Chihuahuas home from Mexico in the late 1800s. The first Chihuahua registered by the AKC, a dog named Midget, was recorded in 1904. The breed's popularity grew through the 20th century, helped by celebrities and later by pop culture appearances.",
+  "personalityDeepDive": "Chihuahuas are confident, alert, and fiercely loyal. Many bond closely with one person and can be wary of strangers. They are often described as having a big-dog personality in a tiny body.\n\nThey love warmth and comfort and are known for burrowing under blankets. With their people they are affectionate and playful. With strangers, children, or other dogs, some are nervous or defensive, especially if not socialized well as puppies.\n\nChihuahuas are smart and can learn quickly, but they may be stubborn. Treated as real dogs with structure and training, they make devoted, entertaining companions.",
+  "livingWith": "Chihuahuas are ideal for small spaces and need little exercise. They feel the cold and often need a sweater in winter. Their tiny size makes them vulnerable to falls, being stepped on, and attacks by birds of prey or larger dogs, so supervise them outdoors.\n\nThey are often vocal and can be protective of their person. They do best with adults or families with older, careful children. House training can take time.",
+  "healthCareGuide": "Common issues include luxating kneecaps, dental disease (often severe, due to small, crowded mouths), heart disease such as mitral valve disease and patent ductus arteriosus, and tracheal collapse. Many Chihuahuas have a soft spot on the skull (a molera), which is normal for the breed; some also have hydrocephalus.\n\nVery small puppies can develop low blood sugar. Ask breeders for patella, heart, and eye evaluations. Daily tooth brushing and regular vet dental care are especially important.",
   "funFact": "Chihuahuas are the smallest recognized dog breed in the world.",
-  "famousQuote": "\"Every Chihuahua owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The world's smallest breed: a bold, devoted, sassy companion that often bonds deeply with one person.",
   "popularity": 24,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:13:09.422",
   "funFacts": [
-   "Chihuahuas are the smallest recognized dog breed in the world.",
-   "The Chihuahua originated in Mexico, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Chihuahua shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Chihuahua lifespan is 14-16 years, meaning families should plan for that full commitment when bringing one home."
+   "The Chihuahua is the smallest dog breed recognized by the AKC.",
+   "Chihuahuas come in two coat types: smooth and long.",
+   "The breed is named after the Mexican state of Chihuahua.",
+   "A Chihuahua named Miracle Milly was recognized by Guinness World Records as the smallest living dog by height, at about 3.8 inches tall."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Chihuahua's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Chihuahua: their Mexico origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Chihuahua owner understands the breed's toy-group heritage from Mexico and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Households with very young or unsupervised children. Anyone unwilling to research the specific health risks common in the Chihuahua (notably patellar luxation and  heart disease) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That their small size means they need no training. Untrained Chihuahuas often become anxious, snappy, or noisy. Another misconception is that they are naturally aggressive; much of their defensiveness comes from fear and lack of socialization.",
+  "idealOwnerProfile": "Adults and seniors in apartments or small homes who want a devoted, portable companion and can keep the dog safe and warm.",
+  "notGoodFor": "Families with toddlers, homes with large boisterous dogs, people who want a quiet dog, and anyone who wants a hiking companion.",
+  "groomingGuide": "Smooth-coated Chihuahuas need only weekly brushing. Long-coated Chihuahuas need brushing two to three times a week to prevent tangles, especially behind the ears. Trim nails regularly, clean ears, and brush teeth daily if possible.",
   "faqs": [
    {
-    "answer": "The Chihuahua can work in the right family, but they are cautious around children and benefits from careful introductions. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Chihuahua a good family dog?"
+    "question": "Are Chihuahuas good with children?",
+    "answer": "They are better with older, gentle children. Toddlers can easily injure a Chihuahua, and a frightened dog may snap."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Chihuahuas commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Chihuahua need?"
+    "question": "Do Chihuahuas bark a lot?",
+    "answer": "Many do. They are alert and protective and will bark at strangers and noises. Training helps."
    },
    {
-    "answer": "Chihuahuas are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Chihuahuas easy to train?"
+    "question": "How long do Chihuahuas live?",
+    "answer": "Chihuahuas often live 14 to 16 years or longer, making them one of the longest-lived breeds."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Chihuahuas shed?"
+    "question": "Do Chihuahuas get cold easily?",
+    "answer": "Yes. Their tiny size and thin coat mean they lose body heat quickly. Many need a sweater in cool weather."
    },
    {
-    "answer": "The typical Chihuahua lifespan is 14-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, heart disease, hydrocephalus.",
-    "question": "What is the lifespan of a Chihuahua?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Chihuahuas live in an apartment?"
-   },
-   {
-    "answer": "The Chihuahua is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Chihuahua good with other dogs?"
+    "question": "Are Chihuahuas easy to train?",
+    "answer": "They are smart but can be stubborn. Short, positive sessions with small treats work best."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Maltese",
