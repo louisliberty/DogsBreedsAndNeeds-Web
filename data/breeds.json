@@ -5169,10 +5169,10 @@
   "slug": "irish-wolfhound",
   "breedGroup": "Hound",
   "originCountry": "Ireland",
-  "yearRecognized": null,
+  "yearRecognized": 1897,
   "sizeCategory": "Giant",
-  "weightRange": "105-120 lbs",
-  "heightRange": "30-32+ in",
+  "weightRange": "105-180 lbs",
+  "heightRange": "30-35 in",
   "lifespan": "6-8 years",
   "coatType": "Wiry",
   "coatColors": "Gray, Brindle, Red, Black, White, Fawn",
@@ -5187,60 +5187,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "30-60 minutes daily",
-  "groomingFrequency": "Weekly brushing and hand-stripping",
-  "commonHealthIssues": "Bloat, heart disease, bone cancer",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Irish Wolfhound's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Irish Wolfhounds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Irish Wolfhound's lineage traces back to Ireland, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Irish Wolfhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Irish Wolfhound sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Irish Wolfhounds are the tallest of all AKC breeds and were once used to hunt wolves.",
-  "personalityDeepDive": "Owners who live with the Irish Wolfhound consistently describe them as courageous, dignified and calm, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they rarely bark, a quiet companion in most households. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Irish Wolfhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Irish Wolfhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.",
-  "healthCareGuide": "The Irish Wolfhound has an average lifespan of 6-8 years, which is their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.\n\nBreed-specific concerns to discuss with your vet include: bloat, heart disease, bone cancer. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus a chance to stretch out and run in a safe, fenced area",
+  "groomingFrequency": "Brush weekly; hand-strip loose hair a few times a year",
+  "commonHealthIssues": "Dilated cardiomyopathy, bloat, osteosarcoma, liver shunt in puppies",
+  "dietNotes": "Feed a giant-breed puppy food to support slow, steady growth and avoid excess calcium and calories. As adults, feed measured portions split into two or three meals, avoid exercise around mealtimes to reduce bloat risk, and keep your wolfhound lean to protect joints. Ask your vet about diet and heart health.",
+  "trainingNotes": "Irish Wolfhounds are intelligent and sensitive, and they respond to gentle, positive training. Start leash manners early, while your puppy is still a manageable size. Socialize widely with people, dogs, and situations. Expect a slow-maturing dog; patience pays. Lure coursing and rally are good outlets once the dog is fully grown.",
+  "history": "The Irish Wolfhound is an ancient breed. Huge hounds were prized in Ireland for more than 2,000 years, used in war and for hunting wolves, deer, and the giant Irish elk, and they were often given as gifts to kings and nobles. The Roman consul Quintus Aurelius Symmachus wrote of seven Irish dogs given to him in 391 AD that 'all Rome viewed with wonder'.\n\nAs wolves disappeared from Ireland in the 18th century, so did the need for the hounds, and the breed nearly vanished. In the 1860s, Captain George Augustus Graham, a Scottish army officer, set out to revive it, using the few remaining dogs and crossing in Scottish Deerhound, Great Dane, Borzoi, and mastiff blood. The AKC recognized the Irish Wolfhound in 1897, and the breed remains a symbol of Ireland today.",
+  "personalityDeepDive": "Irish Wolfhounds are gentle, calm, and dignified. The breed motto, 'gentle when stroked, fierce when provoked', describes them well: they are easygoing and patient with people, including children, but were bred to be brave in the hunt.\n\nThey are friendly with strangers and make poor guard dogs, although their size alone is a deterrent. Most get along well with other dogs. As sighthounds, they have a strong chase instinct, and small animals running away can trigger it.\n\nWolfhounds are sensitive and affectionate, and they like to lean against their people. Puppies are clumsy and boisterous but generally mature into quiet, gentle companions.",
+  "livingWith": "An Irish Wolfhound needs room. They can be calm indoors, but they take up a lot of space, can clear a table with one wag, and need large beds, crates, and vehicles. A securely fenced yard is essential, because they chase moving animals and won't reliably come when called. Invisible fencing is not suitable for sighthounds.\n\nPuppies grow very quickly and need controlled exercise to protect developing joints: no forced running or long hikes until they are fully grown at around 18 months to two years. Everything costs more with a dog this size, from food to medication to vet care. Their lifespan is short, typically 6 to 10 years, which is hard for families to face.",
+  "healthCareGuide": "Heart disease, especially dilated cardiomyopathy (DCM) and atrial fibrillation, is a major concern; ask breeders for annual cardiac screening results, and have your dog's heart checked regularly. Bloat is a serious risk, so learn the warning signs and discuss preventive gastropexy with your vet.\n\nOther concerns include osteosarcoma (bone cancer), hip and elbow dysplasia, portosystemic liver shunt (puppies should be bile-acid tested), and pneumonia. Wolfhounds can be sensitive to anesthesia, as other sighthounds are, so choose a vet familiar with giant breeds. The breed's average lifespan is 6 to 10 years.",
   "funFact": "Irish Wolfhounds are the tallest of all AKC breeds and were once used to hunt wolves.",
-  "famousQuote": "\"Every Irish Wolfhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The tallest of all dog breeds: an ancient Irish war hound, gentle when stroked and fierce when provoked.",
   "popularity": 75,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:50:56.682",
   "funFacts": [
-   "Irish Wolfhounds are the tallest of all AKC breeds and were once used to hunt wolves.",
-   "The Irish Wolfhound originated in Ireland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Irish Wolfhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Irish Wolfhound lifespan is 6-8 years, meaning families should plan for that full commitment when bringing one home."
+   "The Irish Wolfhound is the tallest dog breed recognized by the AKC.",
+   "The breed's motto is 'gentle when stroked, fierce when provoked'.",
+   "An Irish Wolfhound has been the mascot of the Irish Guards regiment of the British Army since 1902.",
+   "Wolfhounds were once so prized that only nobility were allowed to own them in medieval Ireland."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. Don't assume a \"moderate energy\" label like the Irish Wolfhound's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Irish Wolfhound: their Ireland origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to bloat risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Irish Wolfhound owner understands the breed's hound-group heritage from Ireland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Irish Wolfhound (notably bloat and  heart disease) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing and hand-stripping. Coat care is centered on weekly brushing and hand-stripping. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a dog this big must be aggressive or need huge amounts of exercise. Adult Wolfhounds are gentle and fairly calm, needing daily walks and room to run. Another misconception is that they make good guard dogs; most greet strangers warmly.",
+  "idealOwnerProfile": "Experienced owners with space, a fenced yard, and the budget for a giant breed who want a gentle, dignified companion.",
+  "notGoodFor": "Apartments or small homes, owners who want a guard dog or an off-leash hiking partner, and households with cats unless the dog is raised with them.",
+  "groomingGuide": "The rough, wiry coat sheds moderately and needs weekly brushing with a slicker or pin brush and a comb. Hand-strip loose, dead hair a few times a year to keep a neat outline, and trim around the eyes and ears. Bathe occasionally. Trim nails regularly, since long nails affect the gait of a giant dog, and check ears and teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Irish Wolfhound is generally an excellent family dog. With children they are excellent with children, and they rarely bark, a quiet companion in most households. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Irish Wolfhound a good family dog?"
+    "question": "Are Irish Wolfhounds good family dogs?",
+    "answer": "Yes. They're gentle, patient, and affectionate, though their size means supervision around small children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Irish Wolfhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Irish Wolfhound need?"
+    "question": "How big do Irish Wolfhounds get?",
+    "answer": "Males stand at least 32 inches and weigh around 120 pounds or more; many are larger."
    },
    {
-    "answer": "Irish Wolfhounds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Irish Wolfhounds easy to train?"
+    "question": "Do Irish Wolfhounds shed?",
+    "answer": "Moderately. Weekly brushing keeps the wiry coat in good condition."
    },
    {
-    "answer": "Their wiry coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Irish Wolfhounds shed?"
+    "question": "Why do Irish Wolfhounds have short lives?",
+    "answer": "Like other giant breeds, they're prone to heart disease, bone cancer, and bloat."
    },
    {
-    "answer": "The typical Irish Wolfhound lifespan is 6-8 years. Their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring. Common breed-specific health concerns to discuss with your vet include: bloat, heart disease, bone cancer.",
-    "question": "What is the lifespan of a Irish Wolfhound?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Irish Wolfhounds live in an apartment?"
-   },
-   {
-    "answer": "The Irish Wolfhound is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Irish Wolfhound good with other dogs?"
+    "question": "How long do Irish Wolfhounds live?",
+    "answer": "Typically 6 to 10 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "English Cocker Spaniel",
@@ -14428,13 +14421,13 @@
   "slug": "biewer-terrier",
   "breedGroup": "Toy",
   "originCountry": "Germany",
-  "yearRecognized": null,
+  "yearRecognized": 2021,
   "sizeCategory": "Small",
   "weightRange": "4-8 lbs",
   "heightRange": "7-11 in",
-  "lifespan": "16 years",
+  "lifespan": "12-15 years",
   "coatType": "Long",
-  "coatColors": "White, Blue, Black, Gold, Tan",
+  "coatColors": "Tricolor: White, Black or Blue, and Gold/Tan",
   "sheddingLevel": "Low",
   "hypoallergenic": true,
   "temperamentSummary": "Intelligent, Devoted, Amusing",
@@ -14446,61 +14439,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Daily brushing",
-  "commonHealthIssues": "Patellar luxation, GI issues, dental problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Biewer Terrier's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Biewer Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Biewer Terrier's lineage traces back to Germany, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Biewer Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Biewer Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Biewer Terriers are the first breed accepted by the AKC using DNA analysis rather than pedigree records.",
-  "personalityDeepDive": "Owners who live with the Biewer Terrier consistently describe them as intelligent, devoted and amusing, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Biewer Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Biewer Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Biewer Terrier has an average lifespan of 16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, gi issues, dental problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Two short walks a day plus indoor play, about 30 minutes in total",
+  "groomingFrequency": "Brush daily if kept long; a short trim every 6 to 8 weeks makes it easier",
+  "commonHealthIssues": "Patellar luxation, dental problems, digestive sensitivity, liver shunt",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured meals. Young puppies should eat several times a day to prevent low blood sugar. Some Biewers are prone to digestive upset, so change foods gradually and avoid rich table scraps.",
+  "trainingNotes": "Biewers are intelligent and eager to please but can be stubborn. Keep training positive, short, and fun, with tiny treats. Start house-training early and stick to a consistent schedule. Socialize your puppy gently with people, other dogs, and new places. Many Biewers enjoy trick training, rally, and therapy work.",
+  "history": "The Biewer Terrier (pronounced 'beaver') began in Germany in 1984, when Werner and Gertrud Biewer, longtime Yorkshire Terrier breeders, had a puppy with striking white, black, and gold markings born to two of their Yorkies. The color came from a rare recessive piebald gene. The Biewers bred selectively for the tricolor pattern, and the dogs became known as Biewer Yorkshire Terriers.\n\nThe dogs arrived in the United States in the early 2000s. In 2007, a DNA study commissioned by breed enthusiasts found that the Biewer was genetically distinct enough to be considered its own breed rather than a color variant of the Yorkie. The Biewer entered the AKC Foundation Stock Service in 2014 and was fully recognized in the Toy Group in January 2021, making it one of the AKC's newer breeds.",
+  "personalityDeepDive": "Biewer Terriers are cheerful, affectionate, and playful. They are more laid-back than many terriers, with a whimsical, childlike sense of fun, and they love being with their people. Many are confident and friendly with visitors and get along with other pets.\n\nDespite their size, they have some terrier spirit: alert, curious, and occasionally bossy. They will bark to announce visitors but are generally less yappy than many toy breeds when properly trained.\n\nBiewers are adaptable, happy to play, snuggle, or follow their owners around the house. They do not like being left alone for long periods and thrive in homes where someone is around for much of the day.",
+  "livingWith": "Biewer Terriers are excellent apartment dogs and need only modest exercise. Their tiny size means they can be injured by falls, rough handling, or larger dogs, so supervise young children and teach them to sit on the floor to hold the dog. Many Biewers are fragile at the age when puppies go home, so careful handling matters.\n\nThey feel the cold and may need a sweater in winter. House-training can take patience, as with most toy breeds. Owners must commit to coat care, either daily brushing of a long coat or regular trims for a shorter 'puppy cut'.",
+  "healthCareGuide": "Ask breeders about patella evaluations and screening for portosystemic liver shunt, which is seen in Biewers and Yorkies; a bile acid test can check for it. Dental disease is common in small breeds, so brush teeth daily and plan for regular cleanings.\n\nBiewers can have sensitive stomachs and are prone to loose stools, so some owners find that a consistent, easily digested diet helps. Other conditions seen in the breed include Legg-Calvé-Perthes disease, hypoglycemia in small puppies, and retained baby teeth. Biewers typically live 12 to 15 years or longer.",
   "funFact": "Biewer Terriers are the first breed accepted by the AKC using DNA analysis rather than pedigree records.",
-  "famousQuote": "\"Every Biewer Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A tricolor toy terrier from Germany with a flowing coat, a cheerful spirit, and a wagging, plumed tail.",
   "popularity": 74,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-28 18:50:56.682",
   "funFacts": [
-   "Biewer Terriers are the first breed accepted by the AKC using DNA analysis rather than pedigree records.",
-   "The Biewer Terrier originated in Germany, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Biewer Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Biewer Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Biewer Terrier lifespan is 16 years, meaning families should plan for that full commitment when bringing one home."
+   "The name Biewer is pronounced 'beaver'.",
+   "The breed began with a single tricolor puppy born to two Yorkshire Terriers in 1984.",
+   "A 2007 DNA study helped establish the Biewer as a separate breed.",
+   "The Biewer became the AKC's 197th recognized breed in 2021."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Biewer Terrier's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Biewer Terrier: their Germany origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Biewer Terrier owner understands the breed's toy-group heritage from Germany and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Biewer Terrier (notably patellar luxation and  gi issues) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing. Coat care is centered on daily brushing. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a Biewer is just a parti-colored Yorkie. DNA testing showed it's a distinct breed, and the AKC recognizes it separately. Another misconception is that low-shedding means low-maintenance; the coat needs daily brushing or regular trims.",
+  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older, gentle children who want an affectionate, playful toy dog and enjoy grooming.",
+  "notGoodFor": "Homes with rough toddlers, owners who are away for long hours, and people unwilling to commit to coat care.",
+  "groomingGuide": "The long, silky single coat is human-hair-like and does not shed much, but it tangles easily. If kept long, brush daily and tie up the topknot to keep hair out of the eyes. Many owners prefer a short puppy cut every six to eight weeks. Bathe every couple of weeks, keep the area around the eyes and rear clean, brush teeth daily, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Biewer Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Biewer Terrier a good family dog?"
+    "question": "Are Biewer Terriers good family dogs?",
+    "answer": "Yes, for families with gentle, older children. They're affectionate and playful but very small."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Biewer Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Biewer Terrier need?"
+    "question": "Do Biewer Terriers shed?",
+    "answer": "Very little, though their long coat needs daily brushing or regular trims."
    },
    {
-    "answer": "Biewer Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Biewer Terriers easy to train?"
+    "question": "How is a Biewer different from a Yorkie?",
+    "answer": "Biewers are tricolor with white, are generally more laid-back, and are recognized by the AKC as a separate breed."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Biewer Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Biewer Terriers shed?"
+    "question": "How much exercise do Biewers need?",
+    "answer": "About 30 minutes a day of walks and play."
    },
    {
-    "answer": "The typical Biewer Terrier lifespan is 16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, gi issues, dental problems.",
-    "question": "What is the lifespan of a Biewer Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Biewer Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Biewer Terrier is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Biewer Terrier good with other dogs?"
+    "question": "How long do Biewer Terriers live?",
+    "answer": "Typically 12 to 15 years or more."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Teddy Roosevelt Terrier",
