@@ -3207,8 +3207,8 @@
   "name": "Bloodhound",
   "slug": "bloodhound",
   "breedGroup": "Hound",
-  "originCountry": "Belgium/France",
-  "yearRecognized": null,
+  "originCountry": "Belgium/France/England",
+  "yearRecognized": 1885,
   "sizeCategory": "Large",
   "weightRange": "80-110 lbs",
   "heightRange": "23-27 in",
@@ -3226,60 +3226,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily with sniff walks",
-  "groomingFrequency": "Weekly brushing, regular ear cleaning",
+  "exerciseNeeds": "Daily walks of an hour or more, ideally with time to track scents",
+  "groomingFrequency": "Brush weekly; wipe face and ears often",
   "commonHealthIssues": "Bloat, hip dysplasia, ear infections",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Bloodhound's life stage and large size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Bloodhounds are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Bloodhound's lineage traces back to Belgium/France, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Bloodhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Bloodhound sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: A Bloodhound's tracking evidence is admissible in a court of law.",
-  "personalityDeepDive": "Owners who live with the Bloodhound consistently describe them as friendly, independent and inquisitive, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they are highly vocal, expect baying, howling, or talkative chatter. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Bloodhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Bloodhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Bloodhound has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: bloat, hip dysplasia, ear infections. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a quality large-breed diet in measured portions. Split food into two or three meals a day, use a slow-feeder bowl if needed, and avoid vigorous exercise around mealtimes to lower bloat risk.",
+  "trainingNotes": "Bloodhounds are intelligent but independent, and they respond best to patient, reward-based training. Short sessions with food rewards work well. Recall is unreliable once they're on a scent, so use a long line. Mantrailing, tracking, and scent work are the perfect outlets for their abilities.",
+  "history": "The Bloodhound's ancestors are often traced to the St. Hubert Hound, bred by monks at the Abbey of Saint-Hubert in the Ardennes region of present-day Belgium from around the 8th century. These large black-and-tan scenthounds were prized by medieval nobles for hunting deer and boar, and they were brought to England, possibly after the Norman Conquest, where the breed developed further.\n\nThe name likely refers to 'blooded' dogs, meaning hounds of pure breeding kept by the aristocracy, rather than any link to bloodthirstiness. Bloodhounds became famous for trailing people, and in the US they have helped track lost children, escaped prisoners, and suspects for well over a century. The AKC recognized the breed in 1885.",
+  "personalityDeepDive": "Bloodhounds are gentle, affectionate, and even-tempered. They are usually friendly with people of all ages, including strangers, and they get along well with other dogs, a legacy of working in packs. They are rarely aggressive.\n\nOnce on a scent, though, they become single-minded. A Bloodhound will follow a trail for miles and ignore calls, food, or traffic. They are independent and can be stubborn, which makes obedience training slow.\n\nThey are also vocal, with a deep, booming bay that carries a long way. Young Bloodhounds are clumsy, energetic, and destructive chewers, and the breed matures slowly.",
+  "livingWith": "A Bloodhound needs space, a securely fenced yard, and daily long walks where it can use its nose. They should always be leashed outside fenced areas. Apartment living is difficult because of their size, voice, and energy.\n\nBe ready for drool, which they fling when they shake their heads, and for a distinctive hound smell. Their long ears drag through food and water. Puppies chew everything and steal food from counters. They are wonderful with respectful children, though their size and bounce can knock over toddlers.",
+  "healthCareGuide": "Bloat is a leading cause of death in Bloodhounds. Learn the warning signs, including a swollen belly, unproductive retching, and restlessness, and discuss a preventive gastropexy with your vet. Ask breeders for OFA hip and elbow results and eye exams.\n\nEar infections and skin fold infections are common because of their long ears and loose skin. Eyelid problems such as entropion and ectropion are also frequent. Bloodhounds have a relatively short lifespan of about 10 to 12 years.",
   "funFact": "A Bloodhound's tracking evidence is admissible in a court of law.",
-  "famousQuote": "\"Every Bloodhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The nose of the dog world: a gentle, droopy-faced scenthound whose tracking evidence has held up in court.",
   "popularity": 59,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:27:39.826",
   "funFacts": [
-   "A Bloodhound's tracking evidence is admissible in a court of law.",
-   "The Bloodhound originated in Belgium/France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Bloodhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Bloodhound lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "A Bloodhound's sense of smell is so reliable that evidence from its tracking has been accepted in some US courts.",
+   "Their long ears and loose skin help sweep and trap scent near the nose.",
+   "A Bloodhound named Nick Carter was credited with helping find hundreds of people in the early 1900s.",
+   "Bloodhounds can follow trails that are several days old."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. Don't assume a \"moderate energy\" label like the Bloodhound's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Bloodhound: their Belgium/France origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to bloat risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Families with respectful children are usually a great fit. Above all, the ideal Bloodhound owner understands the breed's hound-group heritage from Belgium/France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Bloodhound (notably bloat and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing, regular ear cleaning. Coat care is centered on weekly brushing, regular ear cleaning. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Bloodhounds are aggressive police dogs. They're gentle trackers that find people but don't attack. Another misconception is that their droopy look means they're lazy; young Bloodhounds have plenty of energy and stamina.",
+  "idealOwnerProfile": "Patient, active owners with space and a fenced yard who want a gentle, friendly companion and enjoy tracking or long walks.",
+  "notGoodFor": "Apartment dwellers, very tidy households, people who want an obedient off-leash dog, and anyone bothered by drool, noise, or hound smell.",
+  "groomingGuide": "The short coat needs weekly brushing with a hound mitt or rubber curry. Clean the ears weekly and wipe the face and wrinkles daily to prevent infections and odor. Keep towels handy for drool. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Bloodhound is generally an excellent family dog. With children they are generally great with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Bloodhound a good family dog?"
+    "question": "Are Bloodhounds good family dogs?",
+    "answer": "Yes. They're gentle and affectionate, though their size, drool, and energy suit families with space and patience."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Bloodhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Bloodhound need?"
+    "question": "Do Bloodhounds drool a lot?",
+    "answer": "Yes. Most Bloodhounds drool heavily."
    },
    {
-    "answer": "Bloodhounds are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Bloodhounds easy to train?"
+    "question": "Can Bloodhounds be off leash?",
+    "answer": "Rarely safely. Once they catch a scent, they may follow it for miles and ignore commands."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Bloodhounds shed?"
+    "question": "Do Bloodhounds bark a lot?",
+    "answer": "They're vocal hounds with a loud, deep bay."
    },
    {
-    "answer": "The typical Bloodhound lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: bloat, hip dysplasia, ear infections.",
-    "question": "What is the lifespan of a Bloodhound?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Bloodhounds live in an apartment?"
-   },
-   {
-    "answer": "The Bloodhound is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Bloodhound good with other dogs?"
+    "question": "How long do Bloodhounds live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Saint Bernard",
@@ -13435,8 +13428,8 @@
   "name": "Russell Terrier",
   "slug": "russell-terrier",
   "breedGroup": "Terrier",
-  "originCountry": "England",
-  "yearRecognized": null,
+  "originCountry": "England/Australia",
+  "yearRecognized": 2012,
   "sizeCategory": "Small",
   "weightRange": "9-15 lbs",
   "heightRange": "10-12 in",
@@ -13454,60 +13447,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "At least an hour of active play and walks daily",
+  "groomingFrequency": "Brush weekly; strip rough coats occasionally",
   "commonHealthIssues": "Patellar luxation, eye problems, Legg-Calve-Perthes",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Russell Terrier's life stage and small size. Active Russell Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Russell Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Russell Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Russell Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Russell Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Russell Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Russell Terriers were bred by Reverend John Russell to be small enough to follow foxes underground.",
-  "personalityDeepDive": "Owners who live with the Russell Terrier consistently describe them as alert, inquisitive and lively, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and generally great with new people; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Russell Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Russell Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Russell Terrier has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, eye problems, legg-calve-perthes. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality small-breed diet matched to their high activity, in measured portions. Active Russells burn a lot of energy, but they gain weight quickly if exercise drops off, and extra pounds strain their knees. Use part of the daily ration in puzzle toys and training to give them a mental workout too.",
+  "trainingNotes": "Russells are smart and learn quickly but can be independent and stubborn. Use positive, consistent training with lots of variety. Recall is challenging because of their prey drive. Agility, earthdog trials, barn hunt, flyball, and trick training are excellent outlets.",
+  "history": "The Russell Terrier traces back to the fox-working terriers bred by the Reverend John 'Jack' Russell in Devon, England, in the early 1800s. He wanted a small, mostly white terrier that could run with foxhounds and go to ground after foxes, and his dogs became the basis for several breeds.\n\nThe short-legged type was further developed in Australia in the 20th century, where breeders standardized a compact, rectangular dog. The Fédération Cynologique Internationale recognized it in 2001, and the AKC recognized the Russell Terrier in 2012. Its longer-legged relative is the Parson Russell Terrier, and the broader 'Jack Russell' type remains popular.",
+  "personalityDeepDive": "Russell Terriers are alert, inquisitive, and lively. They are fearless and confident, often taking on dogs much larger than themselves. They love their families and are playful and affectionate.\n\nThey have high energy and strong hunting instincts: digging, chasing, and barking come naturally. They're clever and can be mischievous, finding ways to escape yards or get into trouble when bored.\n\nWith enough exercise, training, and mental stimulation, they're fun, entertaining companions for active households.",
+  "livingWith": "Russells need lots of exercise and mental stimulation every day. They're small enough for apartments but have big energy, so they do best with active owners and access to safe outdoor space. A secure fence is essential, because they dig and climb.\n\nThey may not get along with small pets such as rodents or cats, and some are scrappy with other dogs. Many are vocal watchdogs. They're sturdy enough for families with older children who play respectfully.",
+  "healthCareGuide": "Russell Terriers are generally healthy. Ask breeders for patella evaluations, eye exams, and BAER hearing tests. Luxating kneecaps, lens luxation, and deafness occur in the breed.\n\nLegg-Calvé-Perthes disease, a hip condition in young small dogs, and ataxia, an inherited neurological disease with a DNA test, are also seen. Their fearlessness leads to injuries from fights or falls.",
   "funFact": "Russell Terriers were bred by Reverend John Russell to be small enough to follow foxes underground.",
-  "famousQuote": "\"Every Russell Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A compact, fearless little hunting terrier with endless energy, a sharp mind, and a big personality.",
   "popularity": 60,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-28 18:27:39.826",
   "funFacts": [
-   "Russell Terriers were bred by Reverend John Russell to be small enough to follow foxes underground.",
-   "The Russell Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Russell Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Russell Terrier lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The breed traces back to Reverend John 'Jack' Russell's fox-working terriers.",
+   "The AKC recognized the Russell Terrier in 2012.",
+   "Russells come in smooth, broken, and rough coats.",
+   "The short-legged Russell was refined in Australia."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Russell Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Russell Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Russell Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Russell Terrier (notably patellar luxation and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a small dog needs little exercise. Russells need lots of activity. Another misconception is that they're the same as Jack Russell or Parson Russell Terriers; the AKC recognizes Russell and Parson as separate breeds.",
+  "idealOwnerProfile": "Active, experienced owners who want a bold, clever, energetic small dog and enjoy training and dog sports.",
+  "notGoodFor": "Sedentary households, homes with small pets, people wanting a quiet lapdog, and owners who can't provide daily exercise.",
+  "groomingGuide": "Russells come in smooth, broken, and rough coats, all with a dense undercoat. Brush weekly with a bristle brush or hound mitt; they shed more than people expect. Broken and rough coats benefit from hand-stripping a few times a year to remove dead hair. Trim nails, check ears, and brush teeth regularly. Bathe only when needed.",
   "faqs": [
    {
-    "answer": "Yes, the Russell Terrier is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Russell Terrier a good family dog?"
+    "question": "Are Russell Terriers good family dogs?",
+    "answer": "They can be for active families with older children. They need lots of exercise."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Russell Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Russell Terrier need?"
+    "question": "Do Russell Terriers bark a lot?",
+    "answer": "Many do. They're alert watchdogs."
    },
    {
-    "answer": "Russell Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Russell Terriers easy to train?"
+    "question": "What's the difference between a Russell Terrier and a Parson Russell Terrier?",
+    "answer": "Russells are shorter-legged and rectangular; Parsons are taller and more square."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Russell Terriers shed?"
+    "question": "Do Russell Terriers get along with cats?",
+    "answer": "Some do if raised together, but their prey drive can make it difficult."
    },
    {
-    "answer": "The typical Russell Terrier lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, eye problems, legg-calve-perthes.",
-    "question": "What is the lifespan of a Russell Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Russell Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Russell Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Russell Terrier good with other dogs?"
+    "question": "How long do Russell Terriers live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Norwegian Buhund",
