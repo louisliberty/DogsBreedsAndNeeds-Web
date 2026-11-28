@@ -8338,7 +8338,7 @@
   "slug": "japanese-chin",
   "breedGroup": "Toy",
   "originCountry": "Japan",
-  "yearRecognized": null,
+  "yearRecognized": 1888,
   "sizeCategory": "Small",
   "weightRange": "7-11 lbs",
   "heightRange": "8-11 in",
@@ -8356,60 +8356,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "Short daily walks",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Heart murmurs, patellar luxation, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Japanese Chin's life stage and small size. Because their energy level is low, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Japanese Chins are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their low energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Japanese Chin's lineage traces back to Japan, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Japanese Chin carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Japanese Chin is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Japanese Chins are said to have a cat-like personality and even wash their faces with their paws.",
-  "personalityDeepDive": "Owners who live with the Japanese Chin consistently describe them as charming, noble and loving, a personality shaped by generations of purposeful breeding. In daily life this shows up as laid-back energy and a love of comfortable downtime, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, generally great with other dogs, and friendly with new people when properly socialized; they rarely bark, a quiet companion in most households. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Japanese Chin thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Japanese Chin is genuinely one of the best companions you can ask for.",
-  "livingWith": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and generally great with cats. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Japanese Chin has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: heart murmurs, patellar luxation, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Short daily walks and indoor play, about 20 to 30 minutes a day",
+  "groomingFrequency": "Brush 2 to 3 times a week",
+  "commonHealthIssues": "Heart murmurs (mitral valve disease), patellar luxation, brachycephalic airway problems, eye problems, GM2 gangliosidosis",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured portions. Chins gain weight easily, which strains their breathing and joints, so count treats. Smaller kibble may suit their short jaws.",
+  "trainingNotes": "Japanese Chins are intelligent but sensitive and can be stubborn. Use gentle, positive, reward-based training in short sessions. House-training may take patience. Socialize your puppy with people, dogs, and new places to reduce shyness. Many Chins enjoy trick training and therapy work.",
+  "history": "The Japanese Chin originated in China or Korea and was brought to Japan, possibly as a gift to the Japanese imperial court, more than a thousand years ago. In Japan, the Chin was a treasured companion of the nobility, kept in palaces and often given as gifts to visiting dignitaries. It was considered a separate being from ordinary dogs ('inu').\n\nWhen Commodore Matthew Perry opened trade with Japan in 1853, he was given several Chins, and he presented a pair to Queen Victoria. The breed became popular with Western royalty and wealthy families. The AKC recognized the breed in 1888 as the Japanese Spaniel; the name was changed to Japanese Chin in 1977.",
+  "personalityDeepDive": "Japanese Chins are charming, noble, and loving. They are devoted to their families and enjoy quiet companionship. Many have cat-like habits, such as washing their faces with their paws, perching on high furniture, and being fastidiously clean.\n\nChins are sensitive and often reserved with strangers. They are playful with their families and some perform a 'Chin spin', twirling in circles when excited.\n\nThey are generally quiet and rarely bark. Chins do best in calm households and may be overwhelmed by rough play or loud homes.",
+  "livingWith": "Japanese Chins are excellent apartment dogs and need only modest exercise. Their short muzzle makes them sensitive to heat; exercise them in cool hours and keep them indoors on hot days. Use a harness rather than a collar to protect the airway.\n\nTheir long, silky coat sheds moderately but is relatively easy to care for. Chins are best with adults or families with older, gentle children. They thrive on companionship and don't like being left alone for long periods. Their prominent eyes can be injured during rough play.",
+  "healthCareGuide": "Ask breeders for patella evaluations, cardiac screening, an eye exam, and a DNA test for GM2 gangliosidosis, a fatal neurological disease. Heart disease, especially mitral valve disease, is common in older Chins.\n\nOther conditions include brachycephalic airway problems, cataracts, progressive retinal atrophy, and dental disease. Chins are prone to heatstroke. They typically live 10 to 12 years.",
   "funFact": "Japanese Chins are said to have a cat-like personality and even wash their faces with their paws.",
-  "famousQuote": "\"Every Japanese Chin owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An aristocratic toy companion of Japanese nobility: charming, noble, loving, and famously cat-like.",
   "popularity": 103,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 19:01:05.336",
   "funFacts": [
-   "Japanese Chins are said to have a cat-like personality and even wash their faces with their paws.",
-   "The Japanese Chin originated in Japan, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Japanese Chin shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Japanese Chin lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "Japanese Chins are known for their cat-like habits, such as washing their faces with their paws.",
+   "Commodore Perry presented Japanese Chins to Queen Victoria.",
+   "Chins perform a 'Chin spin' when excited.",
+   "The AKC called the breed the Japanese Spaniel until 1977."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Low energy doesn't mean zero exercise. Even calm breeds need consistent walks and mental stimulation to stay healthy and balanced. One specific point worth correcting about the Japanese Chin: their Japan origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to heart murmurs risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Japanese Chin owner understands the breed's toy-group heritage from Japan and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Marathon trainers or anyone looking for a long-distance running partner. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Japanese Chin (notably heart murmurs and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Japanese Chins are just Pekingese or Shih Tzus. They're a distinct breed with a lighter build and cat-like personality. Another misconception is that small dogs don't need socialization.",
+  "idealOwnerProfile": "Adults, seniors, and calm families who want an affectionate, quiet, low-exercise companion.",
+  "notGoodFor": "Families with young children, hot climates without air conditioning, and owners away for long hours.",
+  "groomingGuide": "The long, silky single coat needs brushing two or three times a week, especially behind the ears, on the 'pants', and on the tail. Bathe every few weeks. Clean facial folds and eyes gently. Trim nails and the hair between the paw pads regularly, and brush teeth often.",
   "faqs": [
    {
-    "answer": "The Japanese Chin can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Japanese Chin a good family dog?"
+    "question": "Are Japanese Chins good family dogs?",
+    "answer": "Yes, for calm families with older, gentle children."
    },
    {
-    "answer": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Japanese Chins commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Japanese Chin need?"
+    "question": "Do Japanese Chins shed?",
+    "answer": "Yes, moderately. Regular brushing helps."
    },
    {
-    "answer": "Japanese Chins are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Japanese Chins easy to train?"
+    "question": "Do Japanese Chins bark a lot?",
+    "answer": "No, they're generally quiet."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Japanese Chins shed?"
+    "question": "Are Japanese Chins easy to train?",
+    "answer": "They're intelligent but sensitive and can be stubborn."
    },
    {
-    "answer": "The typical Japanese Chin lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: heart murmurs, patellar luxation, eye problems.",
-    "question": "What is the lifespan of a Japanese Chin?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Japanese Chins live in an apartment?"
-   },
-   {
-    "answer": "The Japanese Chin is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Japanese Chin good with other dogs?"
+    "question": "How long do Japanese Chins live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Smooth Fox Terrier",
@@ -9575,7 +9568,7 @@
   "slug": "beauceron",
   "breedGroup": "Herding",
   "originCountry": "France",
-  "yearRecognized": null,
+  "yearRecognized": 2007,
   "sizeCategory": "Large",
   "weightRange": "70-110 lbs",
   "heightRange": "24-27.5 in",
@@ -9593,60 +9586,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, bloat, dilated cardiomyopathy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Beauceron's life stage and large size. Active Beaucerons burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Beaucerons are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Beauceron learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Beauceron's lineage traces back to France, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Beauceron carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Beauceron is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Beaucerons have unique double dewclaws on their hind legs.",
-  "personalityDeepDive": "Owners who live with the Beauceron consistently describe them as faithful, gentle and obedient, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Beauceron thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Beauceron is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Beauceron has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, dilated cardiomyopathy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Brush weekly; more during seasonal sheds",
+  "commonHealthIssues": "Hip dysplasia, bloat, dilated cardiomyopathy, eye problems",
+  "dietNotes": "Feed a large-breed puppy food to support steady growth, then a quality adult diet in measured portions. Split food into two meals and avoid exercise around mealtimes to reduce bloat risk. Keep your Beauceron lean and fit.",
+  "trainingNotes": "Beaucerons are intelligent and learn quickly but can be strong-willed. Use consistent, positive, reward-based training and start early. Socialize your puppy extensively with people, dogs, and new places. Herding, obedience, agility, tracking, and protection sports are excellent outlets. Be patient through a long adolescence.",
+  "history": "The Beauceron is an old French herding breed from the plains of the Beauce region around Paris, where it has herded sheep and guarded farms since at least the 16th century. A 1578 French manuscript describes dogs of this type. Unlike many herding breeds, Beaucerons could move large flocks over long distances, up to 50 miles a day, and protect them from predators.\n\nThe breed was formally named the Berger de Beauce (shepherd of the Beauce) in the 19th century and was nicknamed 'Bas Rouge', meaning red stockings, for the tan markings on its legs. Beaucerons served the French army as messenger, mine-detection, and sentry dogs in both World Wars. The AKC recognized the Beauceron in the Herding Group in 2007.",
+  "personalityDeepDive": "Beaucerons are faithful, gentle, and obedient with their families, though 'obedient' comes with a strong mind of their own. They are devoted, protective, and calm when well exercised. Many are good with children in their family, though their herding instinct may lead them to nudge or nip.\n\nThey are intelligent, confident, and capable, and they need consistent leadership. Beaucerons are reserved with strangers and protective of their home, making them excellent guardians.\n\nThey mature slowly, often not fully settled until three years old. Some are assertive with unfamiliar dogs, particularly of the same sex.",
+  "livingWith": "A Beauceron needs an active, experienced owner, space, and a securely fenced yard. They need daily vigorous exercise and mental stimulation, and they excel at herding, obedience, agility, tracking, and protection sports. A bored Beauceron can be destructive.\n\nTheir short double coat sheds moderately, more seasonally. Beaucerons are hardy in cold weather. They are not suited to apartments or homes where they would be left alone for long hours. Their herding instinct means they may try to herd children, pets, or cars, so supervision and training are important.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and cardiac screening. Hip dysplasia is the most common orthopedic concern. Bloat is a serious risk in this deep-chested breed, so learn the warning signs and discuss preventive gastropexy with your vet.\n\nOther conditions seen in the breed include dilated cardiomyopathy, osteochondritis dissecans, and allergies. Beaucerons have double dewclaws on their hind legs, which are required by the breed standard and should be kept trimmed. They typically live 10 to 12 years.",
   "funFact": "Beaucerons have unique double dewclaws on their hind legs.",
-  "famousQuote": "\"Every Beauceron owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "France's largest herding dog: a faithful, gentle, and capable working partner with double dewclaws and 'red stockings'.",
   "popularity": 102,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-28 19:01:05.336",
   "funFacts": [
-   "Beaucerons have unique double dewclaws on their hind legs.",
-   "The Beauceron originated in France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Beauceron shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Beauceron lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "Beaucerons have double dewclaws on their hind legs, required by the breed standard.",
+   "The breed was nicknamed 'Bas Rouge', or 'red stockings', for its tan leg markings.",
+   "Beaucerons could herd flocks up to 50 miles a day.",
+   "The Beauceron may have contributed to the development of the Doberman Pinscher."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Beauceron. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Beauceron: their France origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Beauceron owner understands the breed's herding-group heritage from France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Beauceron (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Their double coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Beaucerons are Doberman mixes. They're an older French breed and are thought to have contributed to the Doberman's development. Another misconception is that they're aggressive; they're protective but gentle with family.",
+  "idealOwnerProfile": "Experienced, active owners with space who want a loyal, protective, versatile working dog and enjoy training and dog sports.",
+  "notGoodFor": "First-time owners, apartment dwellers, sedentary households, and people away for long hours.",
+  "groomingGuide": "The short, dense double coat needs weekly brushing with a rubber curry or slicker brush, more often during seasonal sheds. Bathe occasionally. Trim nails regularly, including the double dewclaws on the hind legs, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Beauceron is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Beauceron a good family dog?"
+    "question": "Are Beaucerons good family dogs?",
+    "answer": "Yes, for experienced, active families. They're loyal and protective."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Beaucerons commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Beauceron need?"
+    "question": "Do Beaucerons shed?",
+    "answer": "Yes, moderately, more seasonally."
    },
    {
-    "answer": "Beaucerons are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Beaucerons easy to train?"
+    "question": "Why do Beaucerons have double dewclaws?",
+    "answer": "It's a breed trait required by the standard."
    },
    {
-    "answer": "Their double coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Beaucerons shed?"
+    "question": "How much exercise does a Beauceron need?",
+    "answer": "At least an hour of vigorous exercise daily, plus mental stimulation."
    },
    {
-    "answer": "The typical Beauceron lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, dilated cardiomyopathy.",
-    "question": "What is the lifespan of a Beauceron?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Beaucerons live in an apartment?"
-   },
-   {
-    "answer": "The Beauceron is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Beauceron good with other dogs?"
+    "question": "How long do Beaucerons live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Australian Terrier",
