@@ -5842,7 +5842,7 @@
   "slug": "afghan-hound",
   "breedGroup": "Hound",
   "originCountry": "Afghanistan",
-  "yearRecognized": null,
+  "yearRecognized": 1926,
   "sizeCategory": "Large",
   "weightRange": "50-60 lbs",
   "heightRange": "25-27 in",
@@ -5860,60 +5860,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily with space to run",
-  "groomingFrequency": "Daily brushing is essential",
-  "commonHealthIssues": "Hip dysplasia, cataracts, hypothyroidism",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Afghan Hound's life stage and large size. Active Afghan Hounds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Afghan Hounds are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Afghan Hound learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Afghan Hound's lineage traces back to Afghanistan, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Afghan Hound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Afghan Hound sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Afghan Hounds can run up to 40 mph and are one of the oldest dog breeds in existence.",
-  "personalityDeepDive": "Owners who live with the Afghan Hound consistently describe them as dignified, aloof and independent, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they rarely bark, a quiet companion in most households. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Afghan Hound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Afghan Hound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Afghan Hound has an average lifespan of 12-18 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, cataracts, hypothyroidism. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus regular chances to run in a safe, fenced area",
+  "groomingFrequency": "Brush thoroughly several times a week; bathe weekly or every other week",
+  "commonHealthIssues": "Hip dysplasia, cataracts, hypothyroidism, anesthesia sensitivity, chylothorax",
+  "dietNotes": "Feed a quality diet in measured portions. Afghans are naturally lean; ribs and hip bones may be slightly visible in a fit dog. Some can be picky eaters.",
+  "trainingNotes": "Afghan Hounds are intelligent but independent and not eager to please. Use gentle, patient, reward-based training with short sessions. Don't expect off-leash reliability. Socialize your puppy with people, dogs, and new places. Lure coursing and racing are excellent outlets.",
+  "history": "The Afghan Hound is one of the oldest dog breeds, developed in the mountains and deserts of Afghanistan and neighboring regions. DNA studies place it among the most genetically ancient breeds. Nomadic tribes used Afghan Hounds to hunt hare, gazelle, and even leopards, relying on their speed, agility, and keen eyesight in rough terrain. Their long coat protected them from the cold mountain climate.\n\nBritish officers brought Afghan Hounds to England in the late 1800s and early 1900s. A dog named Zardin, shown in 1907, became the model for the breed's early standard. The breed came to the United States in the 1920s, and the AKC recognized it in 1926. Afghans became popular in the 1970s, partly thanks to their glamorous appearance.",
+  "personalityDeepDive": "Afghan Hounds are dignified, aloof, and independent. They are affectionate with their families but often reserved with strangers. Many have a cat-like personality, choosing when they want attention.\n\nThey can be playful and clownish at home, and many have bursts of energy. As sighthounds, they have a powerful chase instinct and may pursue anything that runs. Afghans are sensitive and respond poorly to harsh handling.\n\nAfghans are not eager to please and are known for being challenging to train. They are generally gentle but may not enjoy rough play with young children.",
+  "livingWith": "An Afghan Hound needs space and a securely fenced yard where it can run. Fences should be tall, since Afghans can jump. They should not be trusted off-leash in unfenced areas, because their chase instinct will override recall. Invisible fencing is not suitable for sighthounds.\n\nTheir long, silky coat is a major commitment, requiring frequent brushing and bathing. Afghans are calm indoors and need soft bedding. They may not be safe with cats or small pets unless raised together. They are sensitive to cold when the coat is trimmed short.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and thyroid testing. Hip dysplasia, cataracts, and hypothyroidism are seen in the breed.\n\nAfghans, like other sighthounds, are sensitive to some anesthetics, so make sure your vet is aware. Other conditions include chylothorax (fluid buildup in the chest), allergies, and some cancers. Afghans are generally healthy and typically live 12 to 18 years.",
   "funFact": "Afghan Hounds can run up to 40 mph and are one of the oldest dog breeds in existence.",
-  "famousQuote": "\"Every Afghan Hound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An ancient sighthound from the mountains of Afghanistan, with a glamorous flowing coat and a dignified, aloof, independent spirit.",
   "popularity": 117,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 19:05:38.672",
   "funFacts": [
-   "Afghan Hounds can run up to 40 mph and are one of the oldest dog breeds in existence.",
-   "The Afghan Hound originated in Afghanistan, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Afghan Hound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Afghan Hound lifespan is 12-18 years, meaning families should plan for that full commitment when bringing one home."
+   "Barbie had a pet Afghan Hound named Beauty in the 1970s.",
+   "Pablo Picasso owned an Afghan Hound named Kabul.",
+   "Afghan Hounds have large paw pads that helped them run on rough terrain.",
+   "An Afghan Hound named Zardin was the model for the breed's early standard."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Afghan Hound. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Afghan Hound: their Afghanistan origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Above all, the ideal Afghan Hound owner understands the breed's hound-group heritage from Afghanistan and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Anyone unwilling to research the specific health risks common in the Afghan Hound (notably hip dysplasia and  cataracts) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing is essential. Coat care is centered on daily brushing is essential. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Afghan Hounds are unintelligent. They're independent thinkers who don't see the point of repetitive commands. Another misconception is that their coat is just for show; it protected them in harsh mountain climates.",
+  "idealOwnerProfile": "Experienced owners with space and secure fencing who want an elegant, independent companion and enjoy grooming.",
+  "notGoodFor": "First-time owners, homes with cats or small pets, owners who want an obedient or off-leash dog, and people unwilling to groom.",
+  "groomingGuide": "The long, fine, silky coat needs thorough brushing to the skin several times a week to prevent mats, and a bath weekly or every other week. Always brush before bathing and dry thoroughly. Many pet owners trim the coat shorter for easier care. Tie up or snood the ears at mealtimes. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Afghan Hound can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Afghan Hound a good family dog?"
+    "question": "Are Afghan Hounds good family dogs?",
+    "answer": "They can be for calm families with older children. They're affectionate but independent."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Afghan Hounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Afghan Hound need?"
+    "question": "Do Afghan Hounds shed?",
+    "answer": "Moderately, but their coat needs extensive grooming."
    },
    {
-    "answer": "Afghan Hounds are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Afghan Hounds easy to train?"
+    "question": "Are Afghan Hounds hard to train?",
+    "answer": "Yes. They're independent and not eager to please."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Afghan Hounds shed?"
+    "question": "Can Afghan Hounds be off-leash?",
+    "answer": "Only in securely fenced areas, because of their chase instinct."
    },
    {
-    "answer": "The typical Afghan Hound lifespan is 12-18 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, cataracts, hypothyroidism.",
-    "question": "What is the lifespan of a Afghan Hound?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Afghan Hounds live in an apartment?"
-   },
-   {
-    "answer": "The Afghan Hound is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Afghan Hound good with other dogs?"
+    "question": "How long do Afghan Hounds live?",
+    "answer": "Typically 12 to 18 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Leonberger",
@@ -8123,9 +8116,9 @@
   "slug": "silky-terrier",
   "breedGroup": "Toy",
   "originCountry": "Australia",
-  "yearRecognized": null,
+  "yearRecognized": 1959,
   "sizeCategory": "Small",
-  "weightRange": "10 lbs",
+  "weightRange": "About 10 lbs",
   "heightRange": "9-10 in",
   "lifespan": "13-15 years",
   "coatType": "Long",
@@ -8141,61 +8134,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Daily brushing",
-  "commonHealthIssues": "Patellar luxation, Legg-Calve-Perthes, tracheal collapse",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Silky Terrier's life stage and small size. Active Silky Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Silky Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Silky Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Silky Terrier's lineage traces back to Australia, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Silky Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Silky Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Silky Terriers were developed in Australia by crossing Yorkies with Australian Terriers.",
-  "personalityDeepDive": "Owners who live with the Silky Terrier consistently describe them as friendly, quick and keenly alert, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Silky Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Silky Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Silky Terrier has an average lifespan of 13-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, tracheal collapse. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Daily walks and play, about 30 to 45 minutes in total",
+  "groomingFrequency": "Brush every day or two; bathe every few weeks",
+  "commonHealthIssues": "Patellar luxation, Legg-Calvé-Perthes disease, tracheal collapse, allergies, dental problems",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured portions. Keep treats small and count them to avoid weight gain. Support dental health with daily brushing.",
+  "trainingNotes": "Silky Terriers are intelligent but can be stubborn. Use positive, reward-based training with short, varied sessions. Start house-training early with a consistent routine. Socialize your puppy with people, dogs, and new places. Agility, rally, earthdog, and barn hunt are good outlets.",
+  "history": "The Silky Terrier, known in its homeland as the Australian Silky Terrier, was developed in Australia in the late 1800s by crossing the Yorkshire Terrier with the Australian Terrier. Breeders around Sydney aimed for a small companion dog with a silky coat and terrier spirit, and the dogs were sometimes called Sydney Silky Terriers.\n\nThe breed's standard was settled in Australia in 1926. American servicemen stationed in Australia during World War II brought Silkies home, and the breed gained popularity in the United States in the 1950s. The AKC recognized the Silky Terrier in the Toy Group in 1959.",
+  "personalityDeepDive": "Silky Terriers are friendly, quick, and keenly alert. They are affectionate with their families and enjoy being involved in everything. Many are confident and outgoing, with a playful streak.\n\nDespite their toy size, Silkies have true terrier spirit: energetic, curious, and tenacious, with a strong prey drive toward rodents and small animals. They are alert watchdogs and will bark to announce visitors or unusual sounds.\n\nSilkies can be bossy or assertive with other dogs, including larger ones. They are intelligent but can be stubborn, so consistent training helps.",
+  "livingWith": "Silky Terriers adapt well to apartments and need moderate daily exercise. A securely fenced yard is helpful, but they dig, so check fences carefully. Keep them leashed in unfenced areas, because they will chase small animals.\n\nTheir long, silky coat sheds little but tangles easily and needs regular care. Silkies are sensitive to cold. They may not be safe with small pets like hamsters or birds. They can be vocal, so teach a 'quiet' cue early. They do best with older children who handle them gently.",
+  "healthCareGuide": "Ask breeders for patella evaluations and an eye exam. Patellar luxation and Legg-Calvé-Perthes disease are the most common orthopedic concerns. Tracheal collapse is seen in the breed, so use a harness rather than a collar.\n\nOther conditions include allergies, dental disease, diabetes, and epilepsy. Brush teeth often and plan for regular dental cleanings. Silky Terriers are generally healthy and typically live 13 to 15 years.",
   "funFact": "Silky Terriers were developed in Australia by crossing Yorkies with Australian Terriers.",
-  "famousQuote": "\"Every Silky Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Australia's silky-coated toy terrier: friendly, quick, and keenly alert, a real terrier in a small, glossy package.",
   "popularity": 116,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 19:05:38.672",
   "funFacts": [
-   "Silky Terriers were developed in Australia by crossing Yorkies with Australian Terriers.",
-   "The Silky Terrier originated in Australia, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Silky Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Silky Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Silky Terrier lifespan is 13-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Silky Terrier was developed by crossing Yorkshire Terriers and Australian Terriers.",
+   "American servicemen brought Silkies home from Australia after World War II.",
+   "Silky Terriers were once known as Sydney Silky Terriers.",
+   "A Silky's coat parts naturally down the middle of its back."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. A daily walk around the block is not \"exercise\" for a high-energy breed like the Silky Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Silky Terrier: their Australia origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Silky Terrier owner understands the breed's toy-group heritage from Australia and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Silky Terrier (notably patellar luxation and  legg-calve-perthes) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing. Coat care is centered on daily brushing. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Silky Terriers are Yorkshire Terriers. Silkies are larger, with a different coat texture and head shape, and are a separate breed. Another misconception is that toy dogs are lap dogs; Silkies are active terriers.",
+  "idealOwnerProfile": "Apartment dwellers and active singles or families with older children who want a lively, affectionate, low-shedding toy terrier.",
+  "notGoodFor": "Families with toddlers, homes with small pets, owners who want a quiet dog, and people unwilling to groom.",
+  "groomingGuide": "The long, fine, glossy single coat parts down the back and sheds little, but it tangles easily. Brush and comb every day or two. Bathe every few weeks. Trim the hair on the feet and around the ears, and tie up or trim the topknot to keep hair out of the eyes. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Silky Terrier can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Silky Terrier a good family dog?"
+    "question": "Are Silky Terriers good family dogs?",
+    "answer": "Yes, for families with older children. They're affectionate but small and spirited."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Silky Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Silky Terrier need?"
+    "question": "Do Silky Terriers shed?",
+    "answer": "Very little. Their coat needs regular brushing."
    },
    {
-    "answer": "Silky Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Silky Terriers easy to train?"
+    "question": "What's the difference between a Silky Terrier and a Yorkie?",
+    "answer": "Silkies are larger, with a different coat texture and head shape."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Silky Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Silky Terriers shed?"
+    "question": "Do Silky Terriers bark a lot?",
+    "answer": "They're alert watchdogs and can be vocal."
    },
    {
-    "answer": "The typical Silky Terrier lifespan is 13-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, tracheal collapse.",
-    "question": "What is the lifespan of a Silky Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Silky Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Silky Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Silky Terrier good with other dogs?"
+    "question": "How long do Silky Terriers live?",
+    "answer": "Typically 13 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "American Eskimo Dog",
