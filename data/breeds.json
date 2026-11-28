@@ -2718,7 +2718,7 @@
   "slug": "west-highland-white-terrier",
   "breedGroup": "Terrier",
   "originCountry": "Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1908,
   "sizeCategory": "Small",
   "weightRange": "15-20 lbs",
   "heightRange": "10-11 in",
@@ -2736,61 +2736,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Regular hand-stripping or clipping",
+  "exerciseNeeds": "About an hour of walks and play daily",
+  "groomingFrequency": "Brush a few times a week; hand-strip or clip every few months",
   "commonHealthIssues": "Skin allergies, patellar luxation, liver disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the West Highland White Terrier's life stage and small size. Active West Highland White Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "West Highland White Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired West Highland White Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The West Highland White Terrier's lineage traces back to Scotland, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the West Highland White Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The West Highland White Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Westies were bred white so hunters wouldn't confuse them with prey.",
-  "personalityDeepDive": "Owners who live with the West Highland White Terrier consistently describe them as loyal, happy and entertaining, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and generally great with new people; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the West Highland White Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged West Highland White Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The West Highland White Terrier has an average lifespan of 13-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: skin allergies, patellar luxation, liver disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality diet in measured portions and keep your Westie lean. Because skin allergies are so common in the breed, talk to your vet about a strict food trial if your dog is itchy, licks its paws, or gets frequent ear infections; some Westies improve on a hydrolyzed or novel-protein diet.",
+  "trainingNotes": "Westies are smart but independent. Use short, positive sessions with food rewards. Teach a 'quiet' cue, a solid recall in safe areas, and calm greetings. Earthdog trials, barn hunt, agility, and scent games channel their terrier instincts.",
+  "history": "The West Highland White Terrier was developed in the western Highlands of Scotland in the 1800s, from the same rough-coated working terriers that produced the Cairn, Scottish, and Skye Terriers. These small, tough dogs hunted rats, foxes, and badgers among rocks and cairns.\n\nWhite puppies were traditionally culled, but Colonel Edward Donald Malcolm of Poltalloch began breeding white terriers after reportedly mistaking his reddish terrier for a fox and shooting it. White dogs were easier to see in the field. The breed was first shown as the Poltalloch Terrier and renamed the West Highland White Terrier in the early 1900s. The AKC recognized it in 1908.",
+  "personalityDeepDive": "Westies are confident, cheerful, and full of self-esteem. They love their families and enjoy games, walks, and being involved in daily life, but they are not clingy. Many are friendly with visitors and announce them loudly.\n\nThey are true terriers: curious, busy, and quick to chase anything that moves. Digging and barking come naturally. They can be stubborn, but they are usually less scrappy with other dogs than some terriers.\n\nWesties are sturdy for their size and enjoy play, which makes them good companions for families with respectful children.",
+  "livingWith": "Westies adapt to apartments or houses if they get daily walks and play. They bark at noises and visitors, and many will dig holes in a yard. Their prey drive means squirrels and cats are tempting targets, so keep them leashed outside fenced areas.\n\nThe white coat shows dirt and can stain around the mouth and eyes. Westies are sturdy enough for active family life and usually handle cold weather well.",
+  "healthCareGuide": "Skin disease is the most common problem in Westies. Atopic dermatitis (environmental allergies), yeast infections, and ear infections are frequent, and many dogs need ongoing management. Craniomandibular osteopathy, a painful jaw bone condition in puppies, also occurs.\n\nOther concerns include luxating kneecaps, Legg-Calvé-Perthes disease, dry eye, and idiopathic pulmonary fibrosis, sometimes called 'Westie lung disease', which causes coughing and breathing difficulty in older dogs. Ask breeders about skin health in their lines and for eye and patella evaluations.",
   "funFact": "Westies were bred white so hunters wouldn't confuse them with prey.",
-  "famousQuote": "\"Every West Highland White Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A sturdy, cheerful Scottish terrier in a white coat, confident, curious, and always ready for an adventure.",
   "popularity": 45,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:21:20.463",
   "funFacts": [
-   "Westies were bred white so hunters wouldn't confuse them with prey.",
-   "The West Highland White Terrier originated in Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the West Highland White Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The West Highland White Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical West Highland White Terrier lifespan is 13-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Westies were bred white so hunters could distinguish them from foxes.",
+   "The breed was originally called the Poltalloch Terrier.",
+   "Cesar dog food features a Westie on its packaging.",
+   "Westies have a double coat with a harsh outer layer."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the West Highland White Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the West Highland White Terrier: their Scotland origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to skin allergies risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal West Highland White Terrier owner understands the breed's terrier-group heritage from Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the West Highland White Terrier (notably skin allergies and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Regular hand-stripping or clipping. Coat care is centered on regular hand-stripping or clipping. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Westies are low-maintenance because they are small. Their coat and skin need regular care. Another misconception is that all white dogs are delicate; Westies are tough, active terriers.",
+  "idealOwnerProfile": "Families and individuals who want a sturdy, cheerful small dog and can manage terrier traits.",
+  "notGoodFor": "People who want a quiet dog or a dog that never digs.",
+  "groomingGuide": "The double coat has a harsh outer layer and soft undercoat. Brush a few times a week. Show dogs are hand-stripped to keep the coat harsh, while many pets are clipped every two to three months. Keep the face and eyes clean, and bathe with gentle shampoos to protect sensitive skin.",
   "faqs": [
    {
-    "answer": "Yes, the West Highland White Terrier is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the West Highland White Terrier a good family dog?"
+    "question": "Are Westies good family dogs?",
+    "answer": "Yes. They're cheerful and sturdy, good with respectful children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised West Highland White Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a West Highland White Terrier need?"
+    "question": "Do Westies shed?",
+    "answer": "Lightly. Regular grooming helps."
    },
    {
-    "answer": "West Highland White Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are West Highland White Terriers easy to train?"
+    "question": "Do Westies bark a lot?",
+    "answer": "They can be vocal, especially at noises."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The West Highland White Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do West Highland White Terriers shed?"
+    "question": "What is Westie lung disease?",
+    "answer": "Pulmonary fibrosis, a progressive lung condition seen in older Westies."
    },
    {
-    "answer": "The typical West Highland White Terrier lifespan is 13-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: skin allergies, patellar luxation, liver disease.",
-    "question": "What is the lifespan of a West Highland White Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can West Highland White Terriers live in an apartment?"
-   },
-   {
-    "answer": "The West Highland White Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the West Highland White Terrier good with other dogs?"
+    "question": "How long do Westies live?",
+    "answer": "Typically 13 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Collie",
@@ -2868,7 +2860,7 @@
   "slug": "rhodesian-ridgeback",
   "breedGroup": "Hound",
   "originCountry": "South Africa",
-  "yearRecognized": null,
+  "yearRecognized": 1955,
   "sizeCategory": "Large",
   "weightRange": "70-85 lbs",
   "heightRange": "24-27 in",
@@ -2886,60 +2878,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "At least an hour of running or long walks daily",
+  "groomingFrequency": "Brush weekly with a hound mitt",
   "commonHealthIssues": "Hip dysplasia, elbow dysplasia, thyroid issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Rhodesian Ridgeback's life stage and large size. Active Rhodesian Ridgebacks burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Rhodesian Ridgebacks are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Rhodesian Ridgeback learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Rhodesian Ridgeback's lineage traces back to South Africa, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Rhodesian Ridgeback carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Rhodesian Ridgeback sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Rhodesian Ridgebacks were bred to track lions in Africa, earning them the name 'African Lion Dog.'",
-  "personalityDeepDive": "Owners who live with the Rhodesian Ridgeback consistently describe them as affectionate, dignified and even-tempered, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they rarely bark, a quiet companion in most households. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Rhodesian Ridgeback thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Rhodesian Ridgeback is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Rhodesian Ridgeback has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, elbow dysplasia, thyroid issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a quality large-breed diet and keep food secure; Ridgebacks are opportunistic eaters. Large-breed puppy formulas help support steady growth. Divide food into two meals to reduce bloat risk.",
+  "trainingNotes": "Ridgebacks are smart but independent, so training must be consistent, fair, and reward-based. Harsh corrections make them stubborn or shut down. Start early with leash manners and impulse control, since adults are strong. Socialize widely to balance their wariness of strangers. Lure coursing, tracking, and agility are good outlets.",
+  "history": "The Rhodesian Ridgeback was developed in southern Africa by European settlers who crossed their mastiffs, Great Danes, Greyhounds, and terriers with the half-wild ridged dogs kept by the Khoikhoi people. The result was a hardy, heat-tolerant dog that could guard farms, live on little water, and hunt.\n\nThe breed became famous in the late 1800s when big-game hunters, including the Reverend Charles Helm and Cornelius van Rooyen, used packs of them to track lions and hold them at bay until hunters arrived. A breed standard was written in Bulawayo, in what was then Rhodesia (now Zimbabwe), in 1922. The AKC recognized the Rhodesian Ridgeback in 1955.",
+  "personalityDeepDive": "Ridgebacks are dignified, intelligent, and affectionate with their families, but they are not pushovers. Many are aloof with strangers and naturally protective, though rarely noisy; they tend to watch rather than bark.\n\nThey are independent thinkers, bred to make decisions on the hunt, and can be strong-willed. Young Ridgebacks are boisterous and powerful, and the breed matures slowly, often not settling until two or three years old.\n\nWith consistent training and enough exercise, adults are calm, gentle housemates that enjoy lounging near their people. Their prey drive is strong, so small animals and cats may be seen as quarry unless the dog was raised with them.",
+  "livingWith": "A Ridgeback needs space, a tall and secure fence, and an owner who enjoys running, hiking, or long daily walks. They are agile jumpers and notorious counter-surfers who can reach food on high shelves.\n\nThey are generally quiet and clean, with little doggy odor, and their short coat sheds lightly. Ridgebacks handle heat well but feel the cold and appreciate warm bedding. Because of their size and strength, they do best with confident owners and older children, and supervision is wise with small pets.",
+  "healthCareGuide": "Dermoid sinus, a tube-like skin defect along the spine, is a congenital condition linked to the ridge gene; breeders should check every puppy and have affected puppies treated surgically. Ask breeders for OFA hip and elbow results, thyroid testing, and an eye exam on both parents.\n\nA DNA test is available for degenerative myelopathy, which also occurs in the breed. Bloat is a risk for this deep-chested hound. Ridgebacks without a ridge, which occur occasionally, are healthy but can't be shown.",
   "funFact": "Rhodesian Ridgebacks were bred to track lions in Africa, earning them the name 'African Lion Dog.'",
-  "famousQuote": "\"Every Rhodesian Ridgeback owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Africa's 'lion dog': a powerful, dignified hound with a signature ridge of backward-growing hair and an independent mind.",
   "popularity": 41,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:21:20.463",
   "funFacts": [
-   "Rhodesian Ridgebacks were bred to track lions in Africa, earning them the name 'African Lion Dog.'",
-   "The Rhodesian Ridgeback originated in South Africa, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Rhodesian Ridgeback shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Rhodesian Ridgeback lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "The ridge is a strip of hair along the spine that grows in the opposite direction from the rest of the coat.",
+   "Ridgebacks were nicknamed 'African lion hounds' for their role in lion hunting.",
+   "A correct ridge has two identical whorls, called crowns, at the front.",
+   "The first breed standard was written in Bulawayo in 1922."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Rhodesian Ridgeback. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Rhodesian Ridgeback: their South Africa origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Rhodesian Ridgeback owner understands the breed's hound-group heritage from South Africa and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Rhodesian Ridgeback (notably hip dysplasia and  elbow dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Ridgebacks were bred to kill lions. They were bred to track and hold lions at bay for hunters. Another misconception is that their calm adult demeanor means low energy; they need plenty of exercise.",
+  "idealOwnerProfile": "Active, experienced owners who want a loyal, athletic, quietly protective companion and can provide training, exercise, and secure fencing.",
+  "notGoodFor": "First-time owners unprepared for a strong-willed dog, apartment dwellers, homes with cats or small pets the dog wasn't raised with, and people who want an off-leash dog in open country.",
+  "groomingGuide": "The short, dense coat needs only a weekly rub with a hound mitt or rubber curry. Bathe occasionally. Trim nails regularly, since long nails are common in less active dogs, and check ears and teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Rhodesian Ridgeback is generally an excellent family dog. With children they are generally great with children, and they rarely bark, a quiet companion in most households. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Rhodesian Ridgeback a good family dog?"
+    "question": "Are Rhodesian Ridgebacks good family dogs?",
+    "answer": "Yes, with experienced owners. They're affectionate and loyal but strong and independent, so training is essential."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Rhodesian Ridgebacks commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Rhodesian Ridgeback need?"
+    "question": "Do Rhodesian Ridgebacks bark a lot?",
+    "answer": "No. They're usually quiet and bark mainly when something is truly unusual."
    },
    {
-    "answer": "Rhodesian Ridgebacks are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Rhodesian Ridgebacks easy to train?"
+    "question": "What is a dermoid sinus?",
+    "answer": "A congenital skin defect along the spine linked to the ridge. Breeders check puppies, and affected dogs can be treated surgically."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Rhodesian Ridgebacks shed?"
+    "question": "Do Ridgebacks get along with cats?",
+    "answer": "Some do if raised with them, but their prey drive makes small animals a risk."
    },
    {
-    "answer": "The typical Rhodesian Ridgeback lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, elbow dysplasia, thyroid issues.",
-    "question": "What is the lifespan of a Rhodesian Ridgeback?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Rhodesian Ridgebacks live in an apartment?"
-   },
-   {
-    "answer": "The Rhodesian Ridgeback is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Rhodesian Ridgeback good with other dogs?"
+    "question": "How long do Rhodesian Ridgebacks live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Bichon Frise",
@@ -3025,7 +3010,7 @@
   "slug": "shiba-inu",
   "breedGroup": "Non-Sporting",
   "originCountry": "Japan",
-  "yearRecognized": null,
+  "yearRecognized": 1992,
   "sizeCategory": "Small",
   "weightRange": "17-23 lbs",
   "heightRange": "13.5-16.5 in",
@@ -3043,60 +3028,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Weekly brushing, more during shedding",
+  "exerciseNeeds": "Brisk walks and play; about an hour a day",
+  "groomingFrequency": "Brush weekly, daily during heavy sheds",
   "commonHealthIssues": "Allergies, hip dysplasia, patellar luxation",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Shiba Inu's life stage and small size. Active Shiba Inus burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Shiba Inus are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Shiba Inu learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Shiba Inu's lineage traces back to Japan, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Shiba Inu carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Shiba Inu sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: The Shiba Inu is the most popular companion dog in Japan and became a viral internet meme.",
-  "personalityDeepDive": "Owners who live with the Shiba Inu consistently describe them as alert, active and attentive, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, cautious around other dogs and benefits from careful introductions, and cautious around new people and benefits from careful introductions; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Shiba Inu thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Shiba Inu is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Shiba Inu has an average lifespan of 13-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: allergies, hip dysplasia, patellar luxation. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality diet in measured portions. If your Shiba has itchy skin or ear problems, ask your vet about a food trial, since food allergies may play a part.",
+  "trainingNotes": "Use positive, reward-based training and keep sessions short. Shibas respond to motivation, not repetition. Start handling paws, ears, and mouth early so grooming and vet visits are easier. Socialize widely with people and dogs. Practice recall only in secure areas.",
+  "history": "The Shiba Inu is one of Japan's oldest and smallest native breeds, used for centuries to flush birds and small game in mountainous brushland. 'Shiba' is often translated as 'brushwood', referring to the terrain or the dog's red coat.\n\nThe breed nearly died out during World War II due to bombing, food shortages, and a distemper epidemic. Breeders combined the surviving bloodlines after the war to rebuild it. Japan declared the Shiba a natural monument in 1936. The AKC recognized it in 1992.",
+  "personalityDeepDive": "Shibas are bold, alert, and fiercely independent. They are loyal to their families but often reserved or aloof with strangers. Many value personal space and dislike being hugged, restrained, or handled for grooming, so patient conditioning from puppyhood helps.\n\nThey are famously clean and catlike: they groom themselves, avoid puddles, and are often easy to house-train. They also have strong opinions and a big voice. The 'Shiba scream', a loud, high-pitched protest, comes out when they are unhappy, excited, or being made to do something they don't want.\n\nShibas are intelligent but not people-pleasers. They learn readily when training is worth their while and ignore requests that aren't.",
+  "livingWith": "Shibas fit apartments if they get daily walks, but they need a secure fence and should almost always be leashed outdoors. Their prey drive and independence make recall unreliable, and many are skilled escape artists who can slip collars and squeeze through gaps.\n\nThey shed heavily, especially when they blow their coat twice a year. Some Shibas guard food, toys, or resting spots, and some are selective with other dogs, particularly of the same sex. They do best with adults or families with older children who respect their space.",
+  "healthCareGuide": "Allergies, which show up as itchy skin, paw licking, and ear infections, are common in Shibas. Ask breeders for OFA hip and patella results and an eye exam on both parents; glaucoma and cataracts occur in the breed.\n\nGM1 gangliosidosis, a fatal neurological disease, has a DNA test, and responsible breeders screen for it. Hypothyroidism is also seen. Overall, Shibas are a hardy, long-lived breed.",
   "funFact": "The Shiba Inu is the most popular companion dog in Japan and became a viral internet meme.",
-  "famousQuote": "\"Every Shiba Inu owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Japan's small, fox-like hunting dog: bold, clean, independent, and famous for its dramatic 'Shiba scream'.",
   "popularity": 44,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:21:20.463",
   "funFacts": [
-   "The Shiba Inu is the most popular companion dog in Japan and became a viral internet meme.",
-   "The Shiba Inu originated in Japan, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Shiba Inu shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Shiba Inu lifespan is 13-16 years, meaning families should plan for that full commitment when bringing one home."
+   "The 'Doge' internet meme features a Shiba Inu named Kabosu.",
+   "Shibas are known for the dramatic 'Shiba scream'.",
+   "Japan designated the Shiba a natural monument in 1936.",
+   "Shibas groom themselves like cats."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. A daily walk around the block is not \"exercise\" for a high-energy breed like the Shiba Inu. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Shiba Inu: their Japan origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to allergies risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Shiba Inu owner understands the breed's non-sporting-group heritage from Japan and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Shiba Inu (notably allergies and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing, more during shedding. Coat care is centered on weekly brushing, more during shedding. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Shibas are miniature Akitas. They are a separate, smaller Japanese breed. Another misconception is that their teddy-bear looks mean they're cuddly; many are independent and prefer space, though they are loyal to their people.",
+  "idealOwnerProfile": "Experienced owners who appreciate an independent, clean, loyal dog.",
+  "notGoodFor": "First-time owners, families with young children, and people wanting an off-leash dog.",
+  "groomingGuide": "The double coat needs weekly brushing with an undercoat rake and slicker, and daily brushing during the twice-yearly coat blow. Shibas stay fairly clean and need only occasional baths. Trim nails regularly, which many Shibas dislike, so start young. Never shave the coat.",
   "faqs": [
    {
-    "answer": "The Shiba Inu can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Shiba Inu a good family dog?"
+    "question": "Are Shiba Inus good family dogs?",
+    "answer": "They can be with older children and experienced owners. They're independent and may dislike rough handling."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Shiba Inus commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Shiba Inu need?"
+    "question": "Do Shiba Inus shed a lot?",
+    "answer": "Yes, especially during their twice-yearly coat blows."
    },
    {
-    "answer": "Shiba Inus are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Shiba Inus easy to train?"
+    "question": "Are Shiba Inus easy to train?",
+    "answer": "They're smart but independent. Training requires patience."
    },
    {
-    "answer": "Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Shiba Inus shed?"
+    "question": "What is the Shiba scream?",
+    "answer": "A loud, high-pitched vocalization Shibas make when upset or excited."
    },
    {
-    "answer": "The typical Shiba Inu lifespan is 13-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: allergies, hip dysplasia, patellar luxation.",
-    "question": "What is the lifespan of a Shiba Inu?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Shiba Inus live in an apartment?"
-   },
-   {
-    "answer": "The Shiba Inu is cautious around other dogs and benefits from careful introductions. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Shiba Inu good with other dogs?"
+    "question": "How long do Shiba Inus live?",
+    "answer": "Typically 13 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Basset Hound",
@@ -3956,7 +3934,7 @@
   "slug": "papillon",
   "breedGroup": "Toy",
   "originCountry": "France/Belgium",
-  "yearRecognized": null,
+  "yearRecognized": 1915,
   "sizeCategory": "Small",
   "weightRange": "5-10 lbs",
   "heightRange": "8-11 in",
@@ -3974,60 +3952,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
+  "exerciseNeeds": "About 30 to 45 minutes of walks and play daily",
+  "groomingFrequency": "Brush two to three times a week",
   "commonHealthIssues": "Patellar luxation, dental issues, progressive retinal atrophy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Papillon's life stage and small size. Active Papillons burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Papillons are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Papillon learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Papillon's lineage traces back to France/Belgium, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Papillon carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Papillon sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Papillon means 'butterfly' in French, referring to their wing-shaped ears.",
-  "personalityDeepDive": "Owners who live with the Papillon consistently describe them as happy, alert and friendly, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Papillon thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Papillon is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Papillon has an average lifespan of 14-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, dental issues, progressive retinal atrophy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a toy-breed diet in measured portions. Keep treats small to prevent weight gain.",
+  "trainingNotes": "Papillons are among the brightest toy breeds and love reward-based training. Keep sessions short, upbeat, and varied. They excel at agility, rally, obedience, and tricks, and many earn titles. House training can take time, so stick to a routine. Socialize them to new people and dogs to keep their confidence balanced, and teach a 'quiet' cue.",
+  "history": "The Papillon descends from the toy spaniels that appear in European paintings from the 1500s onward, including works by Titian, Rubens, and Watteau. These little dogs were favorites of royal courts in France, Spain, and Italy. Marie Antoinette is said to have owned one.\n\nEarly versions had drooping ears; the upright, fringed ears that resemble butterfly wings became popular later and gave the breed its name, papillon being French for butterfly. Dogs with dropped ears are still born in litters and are called Phalènes, French for moth. The AKC recognized the Papillon in 1915.",
+  "personalityDeepDive": "Papillons are happy, alert, and friendly. Despite their delicate looks, they are energetic, curious, and athletic, and many excel at agility and obedience. They are among the most trainable toy breeds.\n\nThey bond closely with their families and like to be involved in everything. Most are friendly with strangers, though some are reserved at first. They can be vocal watchdogs.\n\nPapillons are confident and sometimes bossy with larger dogs, which can put them in danger. With socialization, they get along well with other pets.",
+  "livingWith": "Papillons adapt happily to apartments or houses and need moderate daily exercise: a couple of brisk walks, games of fetch, and some training. They are quick, agile, and curious, so they enjoy dog sports and learning new tricks far more than sitting on a cushion all day.\n\nTheir fine bones make them vulnerable to falls from furniture, rough play, and larger dogs, so they suit adults and families with older, gentle children best. Many are confident enough to challenge big dogs, which owners need to manage. They have a single coat with no undercoat, so shedding is light, and they are generally excellent travelers.",
+  "healthCareGuide": "Luxating kneecaps and dental disease are the most common problems in Papillons; brush teeth daily and plan for regular cleanings. Ask breeders for patella evaluations, an eye exam, and DNA tests for progressive retinal atrophy (PRA1) and von Willebrand disease, a bleeding disorder.\n\nNeuroaxonal dystrophy (NAD), a rare inherited neurological disease, also has a DNA test, and responsible breeders screen for it. Collapsing trachea can occur, so use a harness. Toy breeds can be sensitive to anesthesia, and tiny puppies can develop low blood sugar if they miss meals.",
   "funFact": "Papillon means 'butterfly' in French, referring to their wing-shaped ears.",
-  "famousQuote": "\"Every Papillon owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A dainty-looking toy with butterfly ears and a surprisingly athletic, quick-witted personality.",
   "popularity": 42,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:21:20.463",
   "funFacts": [
-   "Papillon means 'butterfly' in French, referring to their wing-shaped ears.",
-   "The Papillon originated in France/Belgium, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Papillon shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Papillon lifespan is 14-16 years, meaning families should plan for that full commitment when bringing one home."
+   "'Papillon' means butterfly in French, after the breed's fringed ears.",
+   "Papillons with drop ears are called Phalènes, meaning moth.",
+   "Papillons appear in paintings by Titian and Rubens.",
+   "A Papillon named Kirby won Best in Show at Westminster in 1999."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. A daily walk around the block is not \"exercise\" for a high-energy breed like the Papillon. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Papillon: their France/Belgium origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Papillon owner understands the breed's toy-group heritage from France/Belgium and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Papillon (notably patellar luxation and  dental issues) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Papillons are fragile lapdogs. They are energetic, athletic, and smart. Another misconception is that their long coat needs heavy grooming; they have no undercoat and are relatively easy to maintain.",
+  "idealOwnerProfile": "Active singles, couples, and families with older children who want a small, smart, trainable companion.",
+  "notGoodFor": "Homes with toddlers or rough-playing large dogs, and owners who want a quiet lapdog.",
+  "groomingGuide": "The long, silky single coat is easier than it looks. Brush two to three times a week, paying attention to the ear fringes, chest, and feathering on the legs and tail, where tangles form. Trim the hair between paw pads, keep nails short, and brush teeth daily if you can. Bathe occasionally.",
   "faqs": [
    {
-    "answer": "Yes, the Papillon is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Papillon a good family dog?"
+    "question": "Are Papillons good with kids?",
+    "answer": "They're better with older, gentle children. They're small and can be hurt by rough play."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Papillons commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Papillon need?"
+    "question": "Do Papillons shed?",
+    "answer": "Lightly. They have no undercoat, so shedding is minimal."
    },
    {
-    "answer": "Papillons are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Papillons easy to train?"
+    "question": "Are Papillons easy to train?",
+    "answer": "Yes. They're among the most trainable toy breeds."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Papillons shed?"
+    "question": "Do Papillons bark a lot?",
+    "answer": "They can be vocal watchdogs. Training helps manage barking."
    },
    {
-    "answer": "The typical Papillon lifespan is 14-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, dental issues, progressive retinal atrophy.",
-    "question": "What is the lifespan of a Papillon?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Papillons live in an apartment?"
-   },
-   {
-    "answer": "The Papillon is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Papillon good with other dogs?"
+    "question": "How long do Papillons live?",
+    "answer": "Typically 14 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Italian Greyhound",
@@ -4418,7 +4389,7 @@
   "slug": "portuguese-water-dog",
   "breedGroup": "Working",
   "originCountry": "Portugal",
-  "yearRecognized": null,
+  "yearRecognized": 1984,
   "sizeCategory": "Medium",
   "weightRange": "35-60 lbs",
   "heightRange": "17-23 in",
@@ -4436,61 +4407,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily including swimming",
-  "groomingFrequency": "Regular brushing and professional grooming",
+  "exerciseNeeds": "At least an hour of swimming, retrieving, or vigorous play daily",
+  "groomingFrequency": "Brush several times a week; clip every 6 to 8 weeks",
   "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, GM1 storage disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Portuguese Water Dog's life stage and medium size. Active Portuguese Water Dogs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Portuguese Water Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Portuguese Water Dog learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Portuguese Water Dog's lineage traces back to Portugal, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Portuguese Water Dog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Portuguese Water Dog sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Bo and Sunny, Portuguese Water Dogs, were the Obama family's White House pets.",
-  "personalityDeepDive": "Owners who live with the Portuguese Water Dog consistently describe them as affectionate, adventurous and athletic, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Portuguese Water Dog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Portuguese Water Dog is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Portuguese Water Dog has an average lifespan of 11-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, gm1 storage disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet matched to activity in measured portions. Active swimmers burn a lot of calories, while less active pets gain weight easily. Keep counters and trash secure.",
+  "trainingNotes": "PWDs are smart and eager, and they learn quickly with positive, varied training. They need consistent rules, since they will test boundaries, and plenty of mental work. Teach a solid 'drop it' and 'leave it' early for these mouthy dogs. Water work, dock diving, agility, rally, and obedience are excellent outlets.",
+  "history": "Portuguese Water Dogs worked alongside fishermen on Portugal's Algarve coast for centuries. They herded fish into nets, retrieved lost tackle, and carried messages between boats and shore. Their webbed feet and waterproof coats made them excellent swimmers.\n\nAs fishing modernized in the 20th century, the breed nearly vanished. A wealthy Portuguese shipping magnate, Vasco Bensaude, gathered remaining dogs in the 1930s and started a breeding program. The breed came to the United States in the 1950s and 1960s, and the AKC recognized it in 1984.",
+  "personalityDeepDive": "Portuguese Water Dogs are affectionate, adventurous, and highly intelligent. They are deeply devoted to their families and like to be involved in every activity. Most are friendly with strangers and good with children.\n\nThey have a strong work ethic and need mental stimulation as well as exercise. A bored PWD may chew, dig, or invent mischief.\n\nThey are known for being mouthy and for carrying things around. With training, they make fun, energetic companions.",
+  "livingWith": "A PWD needs daily exercise and something to do. Swimming is ideal, and most love lakes, pools, and the beach, but retrieving games, long walks, and training sessions all help. A fenced yard is useful. Without enough activity they get into trouble: chewing furniture, raiding counters, and carrying off shoes.\n\nThey are people-focused and do best with families who are home much of the day. Their low-shedding coat is a big draw for allergy sufferers, but it needs regular brushing and clipping, and it holds water, so expect a damp dog after swims. PWDs are usually friendly with children and other dogs, though their enthusiasm can bowl over toddlers.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and DNA tests for GM1 storage disease (a fatal inherited neurological disorder), progressive retinal atrophy (prcd-PRA), and juvenile dilated cardiomyopathy. Responsible breeders test every breeding dog for these.\n\nAddison's disease, an adrenal disorder with vague signs like lethargy and vomiting, occurs in the breed. Some PWDs inherit an 'improper coat' that is short and sheds more, which is a coat-type gene rather than a health problem. Hair loss patterns (follicular dysplasia) are also seen.",
   "funFact": "Bo and Sunny, Portuguese Water Dogs, were the Obama family's White House pets.",
-  "famousQuote": "\"Every Portuguese Water Dog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A curly-coated fisherman's dog that loves water, work, and its family, with a low-shedding coat.",
   "popularity": 43,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:21:20.463",
   "funFacts": [
-   "Bo and Sunny, Portuguese Water Dogs, were the Obama family's White House pets.",
-   "The Portuguese Water Dog originated in Portugal, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Portuguese Water Dog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Portuguese Water Dog is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Portuguese Water Dog lifespan is 11-13 years, meaning families should plan for that full commitment when bringing one home."
+   "President Barack Obama's family had two Portuguese Water Dogs, Bo and Sunny.",
+   "PWDs have webbed feet for swimming.",
+   "The breed's lion clip is traditional for working in water.",
+   "In Portugal the breed is called Cão de Água, meaning water dog."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. A daily walk around the block is not \"exercise\" for a high-energy breed like the Portuguese Water Dog. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Portuguese Water Dog: their Portugal origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Portuguese Water Dog owner understands the breed's working-group heritage from Portugal and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Portuguese Water Dog (notably hip dysplasia and  progressive retinal atrophy) and budget for the preventive care that follows.",
-  "groomingGuide": "Regular brushing and professional grooming. Coat care is centered on regular brushing and professional grooming. Curly coats need regular professional grooming and detangling between sessions to stay healthy. Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a low-shedding coat guarantees no allergies. Many allergy sufferers tolerate PWDs well, but reactions vary, so spend time with the breed first. Another misconception is that they are calm companion dogs; they are energetic working dogs that need daily exercise and mental challenges.",
+  "idealOwnerProfile": "Active families who want a smart, affectionate, low-shedding dog and enjoy outdoor activities.",
+  "notGoodFor": "Sedentary owners, people away all day, and those unwilling to groom.",
+  "groomingGuide": "The single coat may be curly or wavy and grows continuously. Brush several times a week down to the skin and clip every six to eight weeks. The two traditional clips are the retriever clip, an even length all over, and the lion clip, with the hindquarters and muzzle clipped short. Rinse salt or chlorine out after swims, and clean ears regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Portuguese Water Dog is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Portuguese Water Dog a good family dog?"
+    "question": "Do Portuguese Water Dogs shed?",
+    "answer": "Very little. Their curly or wavy coat sheds minimally."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Portuguese Water Dogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Portuguese Water Dog need?"
+    "question": "Are Portuguese Water Dogs good family dogs?",
+    "answer": "Yes. They're affectionate and good with children."
    },
    {
-    "answer": "Portuguese Water Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Portuguese Water Dogs easy to train?"
+    "question": "How much exercise do PWDs need?",
+    "answer": "At least an hour a day, ideally including swimming or retrieving."
    },
    {
-    "answer": "Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Portuguese Water Dog is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Portuguese Water Dogs shed?"
+    "question": "Are Portuguese Water Dogs hypoallergenic?",
+    "answer": "They shed very little, which many allergy sufferers tolerate. No dog is completely allergen-free."
    },
    {
-    "answer": "The typical Portuguese Water Dog lifespan is 11-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, gm1 storage disease.",
-    "question": "What is the lifespan of a Portuguese Water Dog?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Portuguese Water Dogs live in an apartment?"
-   },
-   {
-    "answer": "The Portuguese Water Dog is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Portuguese Water Dog good with other dogs?"
+    "question": "How long do Portuguese Water Dogs live?",
+    "answer": "Typically 11 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Chinese Shar-Pei",
