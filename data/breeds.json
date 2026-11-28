@@ -5338,7 +5338,7 @@
   "slug": "flat-coated-retriever",
   "breedGroup": "Sporting",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1915,
   "sizeCategory": "Large",
   "weightRange": "60-70 lbs",
   "heightRange": "22-24.5 in",
@@ -5356,60 +5356,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 5,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Cancer, hip dysplasia, bloat",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Flat-Coated Retriever's life stage and large size. Active Flat-Coated Retrievers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Flat-Coated Retrievers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Flat-Coated Retriever learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Flat-Coated Retriever's lineage traces back to England, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Flat-Coated Retriever carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Flat-Coated Retriever sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Flat-Coated Retrievers are known as the 'Peter Pan' of dogs because they never seem to grow up.",
-  "personalityDeepDive": "Owners who live with the Flat-Coated Retriever consistently describe them as cheerful, optimistic and good-humored, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and excellent with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Flat-Coated Retriever thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Flat-Coated Retriever is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.",
-  "healthCareGuide": "The Flat-Coated Retriever has an average lifespan of 8-10 years, which is their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.\n\nBreed-specific concerns to discuss with your vet include: cancer, hip dysplasia, bloat. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, ideally retrieving or swimming",
+  "groomingFrequency": "Brush weekly; trim feathering and feet occasionally",
+  "commonHealthIssues": "Cancer (histiocytic sarcoma, hemangiosarcoma, osteosarcoma), hip dysplasia, patellar luxation, glaucoma, bloat",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Flat-Coats are food-motivated and can gain weight if overfed, so count treats.",
+  "trainingNotes": "Flat-Coats are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions fun and varied, as they can be easily distracted. Be patient through a long adolescence. Hunting, retrieving, dock diving, agility, and obedience suit them well.",
+  "history": "The Flat-Coated Retriever was developed in England in the mid-1800s, when gamekeepers needed a dog that could retrieve shot birds from both land and water. Its ancestors likely include the St. John's water dog of Newfoundland, setters, and other retrievers. Gamekeeper S. E. Shirley, founder of the Kennel Club, did much to establish the breed.\n\nThe Flat-Coat was the most popular retriever on English estates in the late 1800s and early 1900s, nicknamed 'the gamekeeper's dog'. After World War I, the Labrador and Golden Retriever overtook it, and the breed declined sharply, nearly disappearing after World War II. Dedicated breeders revived it. The AKC recognized the Flat-Coated Retriever in 1915. A Flat-Coat named Ch. Vbos The Kentuckian won Best in Show at Crufts in 2011.",
+  "personalityDeepDive": "Flat-Coated Retrievers are cheerful, optimistic, and good-humored. They love everyone, including strangers, children, and other dogs, and greet the world with a constantly wagging tail. Many keep a puppyish, playful attitude well into old age.\n\nThey are energetic, enthusiastic, and sometimes boisterous, and they need plenty of exercise and mental stimulation. Flat-Coats are intelligent and eager to please but can be easily distracted.\n\nFlat-Coats are social dogs that thrive on companionship and may become destructive if left alone for long periods. They make poor guard dogs, since they're friendly with everyone.",
+  "livingWith": "A Flat-Coated Retriever needs an active family and daily exercise, including retrieving, swimming, running, or hiking. A securely fenced yard is helpful. They love water and mud.\n\nTheir energy and exuberance mean they can knock over small children or furniture. Flat-Coats are slow to mature and may act like puppies until three or four years old. They shed moderately. They are not suited to apartments unless the owner is very active.",
+  "healthCareGuide": "Cancer is the leading health concern in Flat-Coats, especially histiocytic sarcoma, hemangiosarcoma, and osteosarcoma, and it often strikes at a young age. Learn the warning signs, such as lumps, lameness, or lethargy, and have your vet check any changes promptly.\n\nAsk breeders for OFA hip results, patella evaluations, an eye exam, and gonioscopy for glaucoma. Bloat can occur. Flat-Coats typically live 8 to 10 years.",
   "funFact": "Flat-Coated Retrievers are known as the 'Peter Pan' of dogs because they never seem to grow up.",
-  "famousQuote": "\"Every Flat-Coated Retriever owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'Peter Pan' of retrievers: a cheerful, optimistic, tail-wagging gundog that never quite grows up.",
   "popularity": 98,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:59:38.774",
   "funFacts": [
-   "Flat-Coated Retrievers are known as the 'Peter Pan' of dogs because they never seem to grow up.",
-   "The Flat-Coated Retriever originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Flat-Coated Retriever shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Flat-Coated Retriever lifespan is 8-10 years, meaning families should plan for that full commitment when bringing one home."
+   "Flat-Coats are nicknamed the 'Peter Pan' of retrievers because they never seem to grow up.",
+   "Flat-Coats come in black or liver; yellow occurs but isn't accepted in the breed standard.",
+   "A Flat-Coat won Best in Show at Crufts in 2011.",
+   "Flat-Coats were known as 'the gamekeeper's dog' in 19th-century England."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Flat-Coated Retriever. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Flat-Coated Retriever: their England origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to cancer risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Flat-Coated Retriever owner understands the breed's sporting-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Flat-Coated Retriever (notably cancer and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Flat-Coats are black Golden Retrievers. They're a distinct breed with a different history and coat. Another misconception is that they calm down quickly; they stay playful for years.",
+  "idealOwnerProfile": "Active families and outdoorsy owners who want a cheerful, playful, friendly dog and enjoy retrieving, swimming, or hunting.",
+  "notGoodFor": "Sedentary households, apartments, owners away for long hours, and anyone looking for a guard dog.",
+  "groomingGuide": "The dense, flat, glossy coat needs weekly brushing, more during seasonal sheds. Trim feathering on the ears, chest, legs, and tail, and the hair on the feet, occasionally. Bathe as needed, check ears weekly for infection, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Flat-Coated Retriever is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Flat-Coated Retriever a good family dog?"
+    "question": "Are Flat-Coated Retrievers good family dogs?",
+    "answer": "Yes. They're cheerful, friendly, and good with children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Flat-Coated Retrievers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Flat-Coated Retriever need?"
+    "question": "Do Flat-Coated Retrievers shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Flat-Coated Retrievers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Flat-Coated Retrievers easy to train?"
+    "question": "How much exercise does a Flat-Coat need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "Their medium coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Flat-Coated Retrievers shed?"
+    "question": "Are Flat-Coats prone to cancer?",
+    "answer": "Yes. Cancer is the breed's leading health concern."
    },
    {
-    "answer": "The typical Flat-Coated Retriever lifespan is 8-10 years. Their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring. Common breed-specific health concerns to discuss with your vet include: cancer, hip dysplasia, bloat.",
-    "question": "What is the lifespan of a Flat-Coated Retriever?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Flat-Coated Retrievers live in an apartment?"
-   },
-   {
-    "answer": "The Flat-Coated Retriever is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Flat-Coated Retriever good with other dogs?"
+    "question": "How long do Flat-Coated Retrievers live?",
+    "answer": "Typically 8 to 10 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Pointer",
@@ -8745,7 +8738,7 @@
   "slug": "borzoi",
   "breedGroup": "Hound",
   "originCountry": "Russia",
-  "yearRecognized": null,
+  "yearRecognized": 1891,
   "sizeCategory": "Large",
   "weightRange": "60-105 lbs",
   "heightRange": "26-28+ in",
@@ -8763,60 +8756,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "30-45 minutes daily with sprinting opportunities",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Bloat, heart problems, osteosarcoma",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Borzoi's life stage and large size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Borzois are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Borzoi's lineage traces back to Russia, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Borzoi carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Borzoi is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Borzois were bred by Russian aristocrats to hunt wolves in packs of over 100 dogs.",
-  "personalityDeepDive": "Owners who live with the Borzoi consistently describe them as affectionate, loyal and regally dignified, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, generally great with other dogs, and friendly with new people when properly socialized; they rarely bark, a quiet companion in most households. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Borzoi thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Borzoi is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Borzoi has an average lifespan of 9-14 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: bloat, heart problems, osteosarcoma. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus regular chances to run in a safe, fenced area",
+  "groomingFrequency": "Brush 2 to 3 times a week; daily during seasonal sheds",
+  "commonHealthIssues": "Bloat, heart problems (cardiomyopathy, arrhythmias), osteosarcoma, anesthesia sensitivity, hypothyroidism",
+  "dietNotes": "Feed a quality diet in measured portions, split into two meals. Avoid exercise around mealtimes to reduce bloat risk. Borzois are naturally lean; ribs and hip bones may be slightly visible in a fit dog.",
+  "trainingNotes": "Borzois are intelligent but independent and sensitive. Use gentle, positive, reward-based training with short sessions. Don't expect off-leash reliability. Socialize your puppy with people, dogs, and new places. Lure coursing and racing are excellent outlets.",
+  "history": "The Borzoi, also known as the Russian Wolfhound, was developed in Russia over several centuries, likely from sighthounds brought by Mongol invaders and from Russian herding and bear-hunting dogs. Russian aristocrats used Borzois in elaborate hunts, in which pairs or trios of dogs would chase down and hold wolves for the hunters. Some estates kept hundreds of Borzois.\n\nThe breed's fortunes changed with the Russian Revolution of 1917, when many aristocrats and their dogs were killed. Fortunately, Borzois had already been exported to England and the United States. The AKC recognized the breed in 1891 as the Russian Wolfhound, changing the name to Borzoi in 1936. 'Borzoi' comes from the Russian word for 'swift'.",
+  "personalityDeepDive": "Borzois are affectionate, loyal, and regally dignified. They are devoted to their families but often reserved with strangers. Many are quiet, calm, and cat-like indoors, content to lounge on a soft bed.\n\nAs sighthounds, they have a powerful chase instinct and may pursue anything that runs, including cats, squirrels, and small dogs. Borzois are independent and sensitive and respond poorly to harsh handling.\n\nThey are generally gentle with children in their family but may not enjoy rough play. Borzois rarely bark and make poor guard dogs.",
+  "livingWith": "A Borzoi needs space and a securely fenced yard where it can run. Fences should be tall, since Borzois can jump. They should not be trusted off-leash in unfenced areas, because their chase instinct will override recall. Invisible fencing is not suitable for sighthounds.\n\nBorzois are calm indoors and need soft bedding, since their bony frames can develop calluses. Their long coat sheds moderately and needs regular care. They may not be safe with cats or small pets unless raised together.",
+  "healthCareGuide": "Bloat is a serious risk in this deep-chested breed; learn the warning signs and discuss preventive gastropexy with your vet. Heart problems, including cardiomyopathy and arrhythmias, are seen; ask breeders for cardiac screening results.\n\nBorzois, like other sighthounds, are sensitive to some anesthetics, so make sure your vet is aware. Other conditions include osteosarcoma, hypothyroidism, and progressive retinal atrophy. Borzois typically live 9 to 14 years.",
   "funFact": "Borzois were bred by Russian aristocrats to hunt wolves in packs of over 100 dogs.",
-  "famousQuote": "\"Every Borzoi owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The Russian wolfhound: an elegant, silky sighthound bred by the aristocracy to chase wolves, gentle and dignified at home.",
   "popularity": 99,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 18:59:38.774",
   "funFacts": [
-   "Borzois were bred by Russian aristocrats to hunt wolves in packs of over 100 dogs.",
-   "The Borzoi originated in Russia, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Borzoi shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Borzoi lifespan is 9-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Borzoi means 'swift' in Russian.",
+   "The AKC registered the breed as the Russian Wolfhound until 1936.",
+   "Borzois can run up to 36 miles per hour.",
+   "Russian aristocrats' estates sometimes kept hundreds of Borzois for hunting."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. Don't assume a \"moderate energy\" label like the Borzoi's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Borzoi: their Russia origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to bloat risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Above all, the ideal Borzoi owner understands the breed's hound-group heritage from Russia and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Anyone unwilling to research the specific health risks common in the Borzoi (notably bloat and  heart problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Borzois are hyperactive because they're fast. They're calm and quiet indoors. Another misconception is that they're unintelligent; they're independent thinkers.",
+  "idealOwnerProfile": "Experienced owners with space and secure fencing who want an elegant, calm, affectionate companion.",
+  "notGoodFor": "Homes with cats or small pets, owners who want an off-leash or obedient dog, apartment dwellers, and people who want a guard dog.",
+  "groomingGuide": "The long, silky coat needs brushing two or three times a week with a pin brush and comb, and daily brushing during seasonal sheds. Trim the hair on the feet. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Borzoi can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Borzoi a good family dog?"
+    "question": "Are Borzois good family dogs?",
+    "answer": "Yes, for calm families with older children. They're affectionate but reserved."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Borzois commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Borzoi need?"
+    "question": "Do Borzois shed?",
+    "answer": "Yes, moderately, more seasonally."
    },
    {
-    "answer": "Borzois are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Borzois easy to train?"
+    "question": "Can Borzois be off-leash?",
+    "answer": "Only in securely fenced areas, because of their chase instinct."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Borzois shed?"
+    "question": "Do Borzois bark?",
+    "answer": "Rarely."
    },
    {
-    "answer": "The typical Borzoi lifespan is 9-14 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: bloat, heart problems, osteosarcoma.",
-    "question": "What is the lifespan of a Borzoi?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Borzois live in an apartment?"
-   },
-   {
-    "answer": "The Borzoi is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Borzoi good with other dogs?"
+    "question": "How long do Borzois live?",
+    "answer": "Typically 9 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Chow Chow",
