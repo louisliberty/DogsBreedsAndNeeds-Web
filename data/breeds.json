@@ -4949,7 +4949,7 @@
   "slug": "irish-setter",
   "breedGroup": "Sporting",
   "originCountry": "Ireland",
-  "yearRecognized": null,
+  "yearRecognized": 1878,
   "sizeCategory": "Large",
   "weightRange": "60-70 lbs",
   "heightRange": "25-27 in",
@@ -4967,60 +4967,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 5,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, bloat, progressive retinal atrophy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Irish Setter's life stage and large size. Active Irish Setters burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Irish Setters are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Irish Setter learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Irish Setter's lineage traces back to Ireland, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Irish Setter carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Irish Setter sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Irish Setters are so beautiful they have been called the most glamorous of all sporting breeds.",
-  "personalityDeepDive": "Owners who live with the Irish Setter consistently describe them as active, outgoing and sweet-natured, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and excellent with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Irish Setter thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Irish Setter is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Irish Setter has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, progressive retinal atrophy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, ideally off-leash running in safe areas",
+  "groomingFrequency": "Brush 2 to 3 times a week; trim feathering every few weeks",
+  "commonHealthIssues": "Hip dysplasia, bloat, hypothyroidism, PRA, epilepsy",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions split into two meals. Avoid vigorous exercise right before and after meals to reduce bloat risk. Some Irish Setters have gluten-sensitive enteropathy, an inherited intolerance of wheat gluten; talk to your vet if your dog has chronic digestive problems.",
+  "trainingNotes": "Irish Setters are intelligent and eager to please but easily distracted and slow to mature. Use upbeat, reward-based training in short sessions and be patient through a long adolescence. Recall needs constant practice from puppyhood. Field work, agility, rally, dock diving, and therapy work suit them well.",
+  "history": "The Irish Setter, or Irish Red Setter, was developed in 18th-century Ireland as a gundog that would find game birds and 'set', or crouch, to show hunters where they were. Early Irish setters were often red and white; breeders gradually favored solid red dogs, and the red-and-white type survives today as the separate Irish Red and White Setter.\n\nIrish Setters came to the United States in the 1800s and were popular hunting dogs. The AKC recognized the breed in 1878, one of the first breeds it registered. In the 20th century, show breeding emphasized the breed's flowing mahogany coat and elegance, while field lines, often called Red Setters, stayed smaller and lighter for hunting.\n\nThe breed's popularity soared after the 1962 Disney film Big Red, and Irish Setters were among the most popular breeds in America in the 1970s.",
+  "personalityDeepDive": "Irish Setters are outgoing, sweet-natured, and full of enthusiasm. They love people, including strangers, and usually get along well with children and other dogs. Many keep a playful, puppyish attitude until five or six years old, and some never really grow up.\n\nThey are high-energy, curious, and sometimes mischievous, and their bird-dog instincts mean they love to range, sniff, and chase. A bored or under-exercised Irish Setter can be destructive and hard to manage.\n\nThey are sensitive dogs who respond best to cheerful, patient handling. Their friendliness means they make poor guard dogs, but they are wonderful companions for active households.",
+  "livingWith": "An Irish Setter needs an active family and plenty of exercise: running, hiking, swimming, fetch, or field work. A securely fenced yard helps, but they also need regular outings beyond it. Their recall can be unreliable once they catch a scent or see a bird, so off-leash running should be in safe, enclosed areas.\n\nThey are social dogs that dislike being left alone for long hours. Their long, silky coat picks up burrs and mud on outdoor adventures. Counter-surfing is a common habit, as Irish Setters are tall and food-motivated. They are not suited to apartments unless the owner is very active.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, thyroid testing, and DNA tests for progressive retinal atrophy (rcd1), canine leukocyte adhesion deficiency (CLAD), and late-onset PRA (rcd4). Responsible breeders have largely removed CLAD and rcd1 from their lines through testing.\n\nBloat is a serious risk in this deep-chested breed, so learn the warning signs and discuss preventive gastropexy with your vet. Other conditions seen in the breed include hypothyroidism, epilepsy, megaesophagus, and some cancers such as osteosarcoma and hemangiosarcoma. Irish Setters typically live 12 to 15 years.",
   "funFact": "Irish Setters are so beautiful they have been called the most glamorous of all sporting breeds.",
-  "famousQuote": "\"Every Irish Setter owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A rollicking, outgoing bird dog with a glorious mahogany coat and a happy-go-lucky heart that stays young for years.",
   "popularity": 73,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:50:10.043",
   "funFacts": [
-   "Irish Setters are so beautiful they have been called the most glamorous of all sporting breeds.",
-   "The Irish Setter originated in Ireland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Irish Setter shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Irish Setter lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The AKC registered Irish Setters in 1878, the year it began recognizing breeds.",
+   "The 1962 Disney film Big Red made Irish Setters hugely popular in the US.",
+   "Presidents Harry Truman and Richard Nixon both had Irish Setters; Nixon's was named King Timahoe.",
+   "Field-bred 'Red Setters' are usually smaller and lighter in color than show Irish Setters."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Irish Setter. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Irish Setter: their Ireland origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Irish Setter owner understands the breed's sporting-group heritage from Ireland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Irish Setter (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Irish Setters are dim-witted. They're intelligent but independent and easily distracted, especially when young. Another misconception is that they calm down quickly; many stay energetic and puppyish for years.",
+  "idealOwnerProfile": "Active families and outdoorsy owners who want a friendly, playful, high-energy dog and enjoy running, hiking, or bird-dog sports.",
+  "notGoodFor": "Sedentary households, apartments, owners who are away for long hours, and anyone looking for a calm or protective dog.",
+  "groomingGuide": "Brush the long, silky coat two or three times a week to prevent tangles, especially behind the ears, on the chest, legs, and tail. Trim the hair on the feet and around the ears every few weeks for neatness and comfort. Bathe as needed, check ears weekly for infection, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Irish Setter is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Irish Setter a good family dog?"
+    "question": "Are Irish Setters good family dogs?",
+    "answer": "Yes. They're friendly, playful, and good with children, though their energy suits active families."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Irish Setters commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Irish Setter need?"
+    "question": "How much exercise does an Irish Setter need?",
+    "answer": "At least an hour of vigorous exercise daily, plus play and mental stimulation."
    },
    {
-    "answer": "Irish Setters are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Irish Setters easy to train?"
+    "question": "Do Irish Setters shed?",
+    "answer": "Moderately. Brushing a few times a week keeps their coat healthy and tangle-free."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Irish Setters shed?"
+    "question": "When do Irish Setters calm down?",
+    "answer": "Many don't settle until four to six years old, and they stay playful for life."
    },
    {
-    "answer": "The typical Irish Setter lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, progressive retinal atrophy.",
-    "question": "What is the lifespan of a Irish Setter?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Irish Setters live in an apartment?"
-   },
-   {
-    "answer": "The Irish Setter is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Irish Setter good with other dogs?"
+    "question": "How long do Irish Setters live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Old English Sheepdog",
@@ -5324,8 +5317,8 @@
   "name": "Chinese Crested",
   "slug": "chinese-crested",
   "breedGroup": "Toy",
-  "originCountry": "China/Africa",
-  "yearRecognized": null,
+  "originCountry": "China (developed in Europe and the US)",
+  "yearRecognized": 1991,
   "sizeCategory": "Small",
   "weightRange": "8-12 lbs",
   "heightRange": "11-13 in",
@@ -5343,61 +5336,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Skin care for hairless variety, brushing for powderpuff",
-  "commonHealthIssues": "Dental issues, patellar luxation, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Chinese Crested's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Chinese Cresteds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Chinese Crested's lineage traces back to China/Africa, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Chinese Crested carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Chinese Crested sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Chinese Cresteds come in two varieties, Hairless and Powderpuff, and both can be in the same litter.",
-  "personalityDeepDive": "Owners who live with the Chinese Crested consistently describe them as affectionate, alert and lively, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Chinese Crested thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Chinese Crested is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Chinese Crested has an average lifespan of 13-18 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: dental issues, patellar luxation, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Short daily walks and indoor play, about 30 minutes in total",
+  "groomingFrequency": "Hairless: skin care and sunscreen several times a week; Powderpuff: brush every 1 to 2 days",
+  "commonHealthIssues": "Dental problems, patellar luxation, eye disorders (PRA, lens luxation), skin problems in Hairless dogs",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Hairless dogs with missing teeth may prefer smaller kibble, softened food, or wet food. Keep treats small, and support dental health with daily brushing and vet-approved dental chews.",
+  "trainingNotes": "Chinese Cresteds are intelligent and eager to please their own person, but sensitive. Use gentle, reward-based training with short sessions and lots of praise. House-training needs patience, consistency, and frequent outings; some owners use indoor potty areas in bad weather. Early socialization prevents shyness. Many Cresteds excel at agility, rally, and trick training.",
+  "history": "The Chinese Crested's exact origin is uncertain. Hairless dogs existed in Africa, Central and South America, and Asia for centuries, and one popular story says Chinese sailors kept small hairless dogs aboard ships to catch rats, spreading them to ports around the world. DNA studies suggest the breed is closely related to the Mexican Xoloitzcuintli, so its roots may lie in the Americas rather than China.\n\nWhat is clear is that the modern breed was developed in Europe and the United States in the 20th century. American breeder Debra Wood and the famous burlesque performer Gypsy Rose Lee, who kept and bred Cresteds, helped popularize the breed in the US from the 1950s onward. The American Chinese Crested Club was founded in 1979, and the AKC recognized the breed in the Toy Group in 1991.\n\nBoth Hairless and Powderpuff puppies can be born in the same litter. The coated Powderpuff carries a recessive gene, while Hairless dogs carry one copy of a dominant hairless gene, which is also linked to missing or irregular teeth.",
+  "personalityDeepDive": "Chinese Cresteds are affectionate, playful, and devoted to their people. Many attach strongly to one person and want to be close at all times, often burrowing under blankets or perching in a lap. They are lively and clownish at home, and many are surprisingly athletic, enjoying agility and short bursts of zoomies.\n\nWith strangers they are often reserved or shy, and a poorly socialized Crested can become timid. Early, gentle exposure to new people, places, and sounds builds confidence.\n\nCresteds are sensitive to tone and do best in calm households. They are generally good with other dogs and cats, though their small size means they need protection from rough play with large dogs.",
+  "livingWith": "Chinese Cresteds fit apartments and small homes well and need only moderate exercise. They dislike being left alone for long periods and may develop separation anxiety or barking if isolated. Many are skilled climbers and jumpers, so secure balconies and check fences.\n\nHairless Cresteds need protection from the elements: sunscreen or a shirt in strong sun, and a sweater or coat in cold weather. Powderpuffs have a soft, double coat that mats easily. Both varieties are sensitive to cold and enjoy warm beds and blankets. House-training can take time, as with many toy breeds, so be patient and consistent.",
+  "healthCareGuide": "Ask breeders for an eye exam and DNA tests for progressive retinal atrophy (PRA) and primary lens luxation, plus a patella evaluation. Dental care is especially important in Hairless Cresteds, which often have missing, crowded, or fragile teeth; brush daily and expect regular dental cleanings.\n\nHairless dogs can develop acne, blackheads, sunburn, and contact allergies, including reactions to wool or certain shampoos. Other conditions seen in the breed include Legg-Calvé-Perthes disease, which affects the hip, and allergies. Cresteds often live 13 to 18 years with good care.",
   "funFact": "Chinese Cresteds come in two varieties, Hairless and Powderpuff, and both can be in the same litter.",
-  "famousQuote": "\"Every Chinese Crested owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A lively, devoted toy dog that comes in two very different looks: the nearly bare Hairless and the fully coated Powderpuff.",
   "popularity": 72,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:50:10.043",
   "funFacts": [
-   "Chinese Cresteds come in two varieties, Hairless and Powderpuff, and both can be in the same litter.",
-   "The Chinese Crested originated in China/Africa, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Chinese Crested shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Chinese Crested is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Chinese Crested lifespan is 13-18 years, meaning families should plan for that full commitment when bringing one home."
+   "Hairless and Powderpuff puppies can be born in the same litter.",
+   "Burlesque star Gypsy Rose Lee bred Chinese Cresteds and helped popularize them in the US.",
+   "Chinese Cresteds have won the World's Ugliest Dog Contest several times, though their fans think they're beautiful.",
+   "The gene that causes hairlessness is also linked to missing teeth."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Chinese Crested's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Chinese Crested: their China/Africa origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to dental issues risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Chinese Crested owner understands the breed's toy-group heritage from China/Africa and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Chinese Crested (notably dental issues and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Skin care for hairless variety, brushing for powderpuff. Coat care is centered on skin care for hairless variety, brushing for powderpuff. Hairless breeds need diligent skin care, sunscreen, moisturizer, and protection from temperature extremes. Their hairless coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a hairless dog needs no grooming. Hairless Cresteds need regular baths, moisturizing, sun protection, and dental care. Another misconception is that Cresteds are fully hypoallergenic; they produce less hair, but no dog is allergen-free.",
+  "idealOwnerProfile": "People who are home often and want an affectionate, playful lap dog, including apartment dwellers, seniors, and families with gentle older children.",
+  "notGoodFor": "Homes where the dog would be alone most of the day, families with rough young children, and owners unwilling to manage skin or dental care.",
+  "groomingGuide": "Hairless: bathe weekly or every other week with a gentle shampoo, moisturize with a non-comedogenic lotion, apply dog-safe sunscreen outdoors, and trim the silky hair on the head (crest), feet (socks), and tail (plume) as you like. Powderpuff: brush every day or two to prevent mats, bathe every few weeks, and trim or shave the face if you prefer a clean look. Brush teeth daily and trim nails regularly for both.",
   "faqs": [
    {
-    "answer": "Yes, the Chinese Crested is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Chinese Crested a good family dog?"
+    "question": "Are Chinese Cresteds good family dogs?",
+    "answer": "Yes, for calm families with gentle children. They're affectionate and playful but small and sensitive."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Chinese Cresteds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Chinese Crested need?"
+    "question": "Do Chinese Cresteds shed?",
+    "answer": "Very little. Hairless dogs have hair only on the head, feet, and tail, and Powderpuffs shed lightly."
    },
    {
-    "answer": "Chinese Cresteds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Chinese Cresteds easy to train?"
+    "question": "Are Chinese Cresteds hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is truly hypoallergenic."
    },
    {
-    "answer": "Their hairless coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Chinese Crested is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Chinese Cresteds shed?"
+    "question": "Do hairless Chinese Cresteds need sunscreen?",
+    "answer": "Yes. Use a dog-safe sunscreen or a light shirt in strong sun to prevent sunburn."
    },
    {
-    "answer": "The typical Chinese Crested lifespan is 13-18 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: dental issues, patellar luxation, eye problems.",
-    "question": "What is the lifespan of a Chinese Crested?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Chinese Cresteds live in an apartment?"
-   },
-   {
-    "answer": "The Chinese Crested is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Chinese Crested good with other dogs?"
+    "question": "How long do Chinese Cresteds live?",
+    "answer": "Often 13 to 18 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Flat-Coated Retriever",
