@@ -6612,7 +6612,7 @@
   "slug": "bullmastiff",
   "breedGroup": "Working",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1933,
   "sizeCategory": "Giant",
   "weightRange": "100-130 lbs",
   "heightRange": "24-27 in",
@@ -6630,60 +6630,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": false,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Cancer, hip dysplasia, bloat",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Bullmastiff's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Bullmastiffs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Bullmastiff's lineage traces back to England, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Bullmastiff carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Bullmastiff sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Bullmastiffs were bred to catch poachers, they were trained to pin and hold, not bite.",
-  "personalityDeepDive": "Owners who live with the Bullmastiff consistently describe them as affectionate, loyal and brave, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, cautious around other dogs and benefits from careful introductions, and cautious around new people and benefits from careful introductions; they rarely bark, a quiet companion in most households. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Bullmastiff thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Bullmastiff is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.",
-  "healthCareGuide": "The Bullmastiff has an average lifespan of 7-9 years, which is their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.\n\nBreed-specific concerns to discuss with your vet include: cancer, hip dysplasia, bloat. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Two moderate walks a day, about 30 to 45 minutes in total",
+  "groomingFrequency": "Brush weekly; wipe facial wrinkles and drool as needed",
+  "commonHealthIssues": "Hip and elbow dysplasia, bloat, cancer (lymphoma), entropion, hypothyroidism",
+  "dietNotes": "Feed a large- or giant-breed puppy formula to support slow growth, then a quality adult diet in measured portions. Split food into two meals and avoid exercise around mealtimes to reduce bloat risk. Keep your Bullmastiff lean to protect joints.",
+  "trainingNotes": "Bullmastiffs are intelligent but independent and sometimes stubborn. Use calm, consistent, reward-based training and avoid harsh corrections. Start leash manners and basic obedience early, while your puppy is small. Socialize widely with people and dogs to build a confident, discerning guardian. Rally, obedience, and carting are good activities.",
+  "history": "The Bullmastiff was developed in 19th-century England by gamekeepers protecting large estates from poachers. Poaching was a serious crime, and gamekeepers needed a dog that was fast enough to catch an intruder, strong enough to pin him, and controlled enough not to maul him. They crossed the Mastiff, for size and steadiness, with the old English Bulldog, for speed and tenacity, aiming for roughly 60 percent Mastiff and 40 percent Bulldog.\n\nThe result was nicknamed 'the Gamekeeper's Night Dog'. Darker brindle dogs were favored because they were harder to see at night. As poaching declined, the Bullmastiff became an estate guardian and family companion. The Kennel Club in England recognized the breed in 1924, and the AKC recognized it in 1933.",
+  "personalityDeepDive": "Bullmastiffs are affectionate, loyal, and brave. They are devoted to their families and gentle with children they know, often content to lounge nearby. Most are calm and quiet indoors, and they rarely bark without reason.\n\nAs natural guardians, they are reserved and watchful with strangers. They tend to assess situations calmly rather than react noisily, but they will defend their home and family if needed. Early socialization helps them distinguish real threats from ordinary visitors.\n\nSome Bullmastiffs are dog-aggressive, particularly with dogs of the same sex, and many are independent thinkers who can be stubborn. They need confident, consistent owners.",
+  "livingWith": "Bullmastiffs are surprisingly adaptable and can live in a house with a small yard or even a larger apartment, as long as they get daily walks. A securely fenced yard is helpful. They are sensitive to heat because of their short muzzle and should exercise in the cool parts of the day, with air conditioning in hot weather.\n\nExpect drool, especially after drinking or eating, and some snoring. They shed moderately. Adolescent Bullmastiffs are strong and can be pushy, so start leash manners and household rules early. Their size means higher costs for food, equipment, and vet care, and their lifespan is relatively short.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and thyroid and cardiac screening. Hip and elbow dysplasia are common, and bloat is a serious risk in this deep-chested breed; learn the warning signs and discuss preventive gastropexy with your vet.\n\nCancer, especially lymphoma, is a leading cause of death in Bullmastiffs. Other conditions seen in the breed include entropion, hypothyroidism, cruciate ligament tears, and subaortic stenosis. Bullmastiffs typically live 7 to 9 years.",
   "funFact": "Bullmastiffs were bred to catch poachers, they were trained to pin and hold, not bite.",
-  "famousQuote": "\"Every Bullmastiff owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The gamekeeper's night dog: a powerful, quiet guardian that is gentle and affectionate with its family.",
   "popularity": 78,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:52:36.020",
   "funFacts": [
-   "Bullmastiffs were bred to catch poachers, they were trained to pin and hold, not bite.",
-   "The Bullmastiff originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Bullmastiff shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Bullmastiff lifespan is 7-9 years, meaning families should plan for that full commitment when bringing one home."
+   "Bullmastiffs were nicknamed 'the Gamekeeper's Night Dog'.",
+   "Dark brindle Bullmastiffs were favored because they were harder for poachers to see at night.",
+   "The breed was developed from roughly 60 percent Mastiff and 40 percent Bulldog.",
+   "Bullmastiffs rarely bark, preferring to watch quietly."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Don't assume a \"moderate energy\" label like the Bullmastiff's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Bullmastiff: their England origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to cancer risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Bullmastiff owner understands the breed's working-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Bullmastiff (notably cancer and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Bullmastiffs are aggressive attack dogs. They were bred to hold intruders, not maul them, and they are generally calm and gentle with family. Another misconception is that they need huge amounts of exercise; moderate daily walks are usually enough.",
+  "idealOwnerProfile": "Experienced, confident owners who want a calm, loyal family guardian and can manage a large, strong dog.",
+  "notGoodFor": "First-time owners, hot climates without air conditioning, homes with other dominant dogs, and people who dislike drool.",
+  "groomingGuide": "The short, dense coat needs weekly brushing with a rubber curry or hound glove, more during seasonal sheds. Wipe facial folds and the area around the mouth regularly to prevent irritation. Keep a towel handy for drool. Bathe occasionally, trim nails regularly, and check ears and teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Bullmastiff is generally an excellent family dog. With children they are generally great with children, and they rarely bark, a quiet companion in most households. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Bullmastiff a good family dog?"
+    "question": "Are Bullmastiffs good family dogs?",
+    "answer": "Yes. They're affectionate and gentle with their families, though their size means supervision around small children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Bullmastiffs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Bullmastiff need?"
+    "question": "Are Bullmastiffs good guard dogs?",
+    "answer": "Yes. They're natural, quiet guardians that are watchful with strangers."
    },
    {
-    "answer": "Bullmastiffs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Bullmastiffs easy to train?"
+    "question": "Do Bullmastiffs drool?",
+    "answer": "Yes, especially after eating or drinking."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Bullmastiffs shed?"
+    "question": "How much exercise does a Bullmastiff need?",
+    "answer": "Moderate daily walks, about 30 to 45 minutes in total."
    },
    {
-    "answer": "The typical Bullmastiff lifespan is 7-9 years. Their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring. Common breed-specific health concerns to discuss with your vet include: cancer, hip dysplasia, bloat.",
-    "question": "What is the lifespan of a Bullmastiff?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Bullmastiffs live in an apartment?"
-   },
-   {
-    "answer": "The Bullmastiff is cautious around other dogs and benefits from careful introductions. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Bullmastiff good with other dogs?"
+    "question": "How long do Bullmastiffs live?",
+    "answer": "Typically 7 to 9 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Toy Fox Terrier",
@@ -12457,7 +12450,7 @@
   "slug": "coton-de-tulear",
   "breedGroup": "Non-Sporting",
   "originCountry": "Madagascar",
-  "yearRecognized": null,
+  "yearRecognized": 2014,
   "sizeCategory": "Small",
   "weightRange": "8-15 lbs",
   "heightRange": "9-11 in",
@@ -12475,61 +12468,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 5,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Daily brushing",
-  "commonHealthIssues": "Hip dysplasia, eye problems, luxating patella",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Coton de Tulear's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Coton de Tulears are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Coton de Tulear's lineage traces back to Madagascar, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Coton de Tulear carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Coton de Tulear is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Cotons are named after the French word for cotton, their coat has a cotton-like texture.",
-  "personalityDeepDive": "Owners who live with the Coton de Tulear consistently describe them as charming, bright and happy-go-lucky, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and excellent with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Coton de Tulear thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Coton de Tulear is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Coton de Tulear has an average lifespan of 15-19 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye problems, luxating patella. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Daily walks and play, about 30 to 45 minutes in total",
+  "groomingFrequency": "Brush every day or two; bathe every few weeks",
+  "commonHealthIssues": "Patellar luxation, hip dysplasia, eye problems (PRA), allergies",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Cotons can be picky eaters, so avoid adding too many extras that encourage fussiness. Keep treats small and support dental health with daily brushing.",
+  "trainingNotes": "Cotons are intelligent and eager to please, and they respond well to gentle, reward-based training. Keep sessions short and fun. Start house-training early, with a consistent schedule. Socialize your puppy with people, dogs, and new places. Many Cotons enjoy agility, rally, trick training, and therapy work.",
+  "history": "The Coton de Tulear comes from Madagascar, an island off the southeast coast of Africa. Its ancestors were small bichon-type dogs that likely arrived in the port of Tulear (now Toliara) on trading ships in the 16th or 17th century. On the island, they became favorites of Malagasy royalty and nobility, and were known as the 'Royal Dog of Madagascar'.\n\nThe breed was largely unknown outside Madagascar until the 1970s, when French tourists brought Cotons back to Europe. They arrived in the United States in the same decade. The Coton entered the AKC Foundation Stock Service in 1996 and was fully recognized in the Non-Sporting Group in 2014.",
+  "personalityDeepDive": "Cotons are charming, bright, and happy-go-lucky. They love people and want to be part of every family activity, often following their owners from room to room. Most are friendly with strangers, children, and other pets.\n\nThey are playful, clownish, and known for entertaining their families with antics. Many Cotons will walk on their hind legs or 'talk' with grunts and yips to get attention.\n\nCotons are sensitive and do best with gentle handling. They thrive on companionship and can develop separation anxiety if left alone for long periods.",
+  "livingWith": "Cotons are excellent apartment dogs and adapt well to city or country life. They need daily walks and play but are not high-energy. They do best in homes where someone is around for much of the day.\n\nTheir long, cotton-like coat sheds very little but mats easily, especially during the coat change between puppy and adult coats at around 8 to 14 months. Expect daily brushing during that time. They handle moderate cold and heat but should be kept comfortable in extreme weather. House-training may take some patience.",
+  "healthCareGuide": "Ask breeders for patella evaluations, OFA hip results, an eye exam, and DNA tests for progressive retinal atrophy (PRA) and other conditions found in the breed. Patellar luxation and hip dysplasia are the most common orthopedic concerns.\n\nOther conditions seen in Cotons include allergies, dental disease, and a neurological condition called neonatal ataxia, for which a DNA test exists. Cotons are generally healthy and long-lived, typically reaching 15 to 19 years.",
   "funFact": "Cotons are named after the French word for cotton, their coat has a cotton-like texture.",
-  "famousQuote": "\"Every Coton de Tulear owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'Royal Dog of Madagascar': a cheerful, cotton-coated companion that is bright, happy-go-lucky, and devoted.",
   "popularity": 79,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-28 18:52:36.020",
   "funFacts": [
-   "Cotons are named after the French word for cotton, their coat has a cotton-like texture.",
-   "The Coton de Tulear originated in Madagascar, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Coton de Tulear shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Coton de Tulear is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Coton de Tulear lifespan is 15-19 years, meaning families should plan for that full commitment when bringing one home."
+   "The Coton de Tulear is the national dog of Madagascar.",
+   "Coton is French for cotton, describing the breed's soft coat.",
+   "Cotons are known for walking on their hind legs to get attention.",
+   "Cotons go through a coat change at around 8 to 14 months, when they need extra brushing."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. Don't assume a \"moderate energy\" label like the Coton de Tulear's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Coton de Tulear: their Madagascar origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Coton de Tulear owner understands the breed's non-sporting-group heritage from Madagascar and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Coton de Tulear (notably hip dysplasia and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing. Coat care is centered on daily brushing. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Cotons are delicate lap dogs. They're sturdy, playful, and enjoy walks and games. Another misconception is that their low-shedding coat is low-maintenance; it mats without frequent brushing.",
+  "idealOwnerProfile": "Families, seniors, and singles who want a cheerful, affectionate small dog and are home much of the day.",
+  "notGoodFor": "Owners away for long hours, people unwilling to brush often, and anyone wanting an independent or guarding dog.",
+  "groomingGuide": "The soft, cotton-like coat is about four inches long when mature and needs brushing every day or two to prevent mats, right down to the skin. Bathe every few weeks and dry thoroughly. Many pet owners keep a shorter trim for easier care. Keep the hair around the eyes clean, check ears, brush teeth daily, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Coton de Tulear is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Coton de Tulear a good family dog?"
+    "question": "Are Cotons de Tulear good family dogs?",
+    "answer": "Yes. They're friendly, playful, and good with children and other pets."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Coton de Tulears commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Coton de Tulear need?"
+    "question": "Do Cotons shed?",
+    "answer": "Very little, though their coat needs frequent brushing to prevent mats."
    },
    {
-    "answer": "Coton de Tulears are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Coton de Tulears easy to train?"
+    "question": "Are Cotons hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Coton de Tulear is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Coton de Tulears shed?"
+    "question": "Can Cotons be left alone?",
+    "answer": "Not for long periods. They're companion dogs that can develop separation anxiety."
    },
    {
-    "answer": "The typical Coton de Tulear lifespan is 15-19 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye problems, luxating patella.",
-    "question": "What is the lifespan of a Coton de Tulear?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Coton de Tulears live in an apartment?"
-   },
-   {
-    "answer": "The Coton de Tulear is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Coton de Tulear good with other dogs?"
+    "question": "How long do Cotons de Tulear live?",
+    "answer": "Typically 15 to 19 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Portuguese Podengo Pequeno",
