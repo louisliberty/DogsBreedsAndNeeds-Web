@@ -72,7 +72,7 @@ export const productsForSize = (size) => products.filter((p) => p.suitableSizes.
 // Breeds without their own photo yet (photo: false) use a copy of the placeholder image at the same path.
 export const breedImg = (slug) => `/breeds/${slug}.webp`;
 export const breedThumb = (slug) => `/breeds/thumbs/${slug}.webp`;
-export const breedAlt = (b) => `${b.name}, ${b.sizeCategory} ${b.breedGroup} dog breed portrait`;
+export const breedAlt = (b) => b.photo === false ? `${b.name}: photo coming soon` : `${b.name}, ${b.sizeCategory} ${b.breedGroup} dog breed portrait`;
 
 export const fmtDate = (isoStr) =>
   new Date(isoStr).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });

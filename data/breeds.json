@@ -3641,7 +3641,7 @@
   "slug": "airedale-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1888,
   "sizeCategory": "Medium",
   "weightRange": "50-70 lbs",
   "heightRange": "23 in",
@@ -3659,61 +3659,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Hand-stripping or clipping every 8 weeks",
+  "exerciseNeeds": "At least an hour of vigorous exercise and play daily",
+  "groomingFrequency": "Brush weekly; hand-strip or clip every 6 to 8 weeks",
   "commonHealthIssues": "Hip dysplasia, allergies, cardiac issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Airedale Terrier's life stage and medium size. Active Airedale Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Airedale Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Airedale Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Airedale Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Airedale Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Airedale Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Airedales are called the 'King of Terriers' as they are the largest terrier breed.",
-  "personalityDeepDive": "Owners who live with the Airedale Terrier consistently describe them as friendly, clever and courageous, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Airedale Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Airedale Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Airedale Terrier has an average lifespan of 11-14 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, allergies, cardiac issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet matched to activity in measured portions. Airedales are athletic and should stay lean. If skin allergies are a problem, ask your vet whether a food trial might help.",
+  "trainingNotes": "Airedales are intelligent and learn quickly, but they bore easily and resist harsh handling. Keep sessions short, fun, and varied, with food and play rewards. Socialize early with people and dogs. Agility, tracking, barn hunt, obedience, and protection sports are good outlets for their brains and energy.",
+  "history": "The Airedale Terrier was developed in the mid-1800s in the valley of the River Aire in West Yorkshire, England. Mill workers and farmers crossed the old Black and Tan Terrier with the Otterhound to create a dog that could hunt rats and otters along the river, swim well, and also tackle larger game. The result was the biggest of the terriers.\n\nAiredales proved remarkably versatile. They served as messenger, sentry, and ambulance dogs in World War I, where an Airedale named Jack famously carried a message through enemy fire despite severe wounds. They were also among the first breeds used for police work in Britain and Germany. The AKC recognized the Airedale in 1888, and Presidents Theodore Roosevelt, Woodrow Wilson, Calvin Coolidge, and Warren Harding all owned them.",
+  "personalityDeepDive": "Airedales are clever, confident, and outgoing. They are friendly with people and usually good with children, though their exuberance can be a lot for toddlers. Many have a playful, clownish streak that lasts well into adulthood.\n\nThey are independent thinkers with typical terrier tenacity, so they can be stubborn and easily bored by repetitive training. Their prey drive is strong, and some are assertive with other dogs.\n\nAiredales are loyal and protective of their families without being aggressive, making them good watchdogs. With enough activity and engaging training, they are versatile, entertaining companions.",
+  "livingWith": "An Airedale needs an active home with daily exercise: long walks, runs, hikes, swimming, or dog sports. A securely fenced yard is valuable, because they dig, chase, and explore. Apartment life is possible only with a very committed owner.\n\nTheir wiry coat sheds little but needs regular grooming, and the beard collects water and food. Puppies and adolescents are energetic and mouthy, and destructive chewing is common in bored young Airedales. They may not be safe with cats or small pets unless raised together.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and thyroid testing on both parents. Hip dysplasia is the most common orthopedic concern, and hypothyroidism is also frequent.\n\nOther conditions seen in the breed include skin allergies, umbilical hernias, some cancers, and a kidney disease called renal dysplasia. Bloat can occur in this deep-chested breed. Airedales tend to be stoic, so watch for subtle signs of pain or illness.",
   "funFact": "Airedales are called the 'King of Terriers' as they are the largest terrier breed.",
-  "famousQuote": "\"Every Airedale Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'King of Terriers': the largest terrier, a clever, confident all-rounder with a wiry coat and a sense of humor.",
   "popularity": 70,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:49:08.739",
   "funFacts": [
-   "Airedales are called the 'King of Terriers' as they are the largest terrier breed.",
-   "The Airedale Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Airedale Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Airedale Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Airedale Terrier lifespan is 11-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The Airedale is the largest of all terrier breeds.",
+   "An Airedale named Jack carried a vital message through enemy fire in World War I and was posthumously honored.",
+   "Four US presidents owned Airedales, including Warren Harding, whose dog Laddie Boy had his own chair at Cabinet meetings.",
+   "The breed is named after the Aire Valley in Yorkshire, England."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Airedale Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Airedale Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Airedale Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Airedale Terrier (notably hip dysplasia and  allergies) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping or clipping every 8 weeks. Coat care is centered on hand-stripping or clipping every 8 weeks. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a terrier this big must be aggressive. Airedales are generally friendly and confident, though protective. Another misconception is that their low-shedding coat is low-maintenance; it needs regular professional grooming.",
+  "idealOwnerProfile": "Active families and experienced owners who want a smart, versatile, playful dog and enjoy training and outdoor adventures.",
+  "notGoodFor": "Sedentary households, homes with cats or small pets, and owners who want a quiet, always-obedient dog.",
+  "groomingGuide": "The hard, wiry outer coat and soft undercoat need weekly brushing and hand-stripping or clipping every six to eight weeks. Hand-stripping keeps the coat's color and weather resistance; clipping is easier but softens it. Wipe the beard after meals, trim nails, and check ears.",
   "faqs": [
    {
-    "answer": "Yes, the Airedale Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Airedale Terrier a good family dog?"
+    "question": "Are Airedale Terriers good family dogs?",
+    "answer": "Yes. They're friendly, playful, and protective, though their energy suits active families."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Airedale Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Airedale Terrier need?"
+    "question": "Do Airedales shed?",
+    "answer": "Very little. Their wiry coat needs regular grooming instead."
    },
    {
-    "answer": "Airedale Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Airedale Terriers easy to train?"
+    "question": "How much exercise does an Airedale need?",
+    "answer": "At least an hour of vigorous activity daily, plus mental stimulation."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Airedale Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Airedale Terriers shed?"
+    "question": "Are Airedales good guard dogs?",
+    "answer": "They're alert, protective watchdogs without being aggressive."
    },
    {
-    "answer": "The typical Airedale Terrier lifespan is 11-14 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, allergies, cardiac issues.",
-    "question": "What is the lifespan of a Airedale Terrier?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Airedale Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Airedale Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Airedale Terrier good with other dogs?"
+    "question": "How long do Airedale Terriers live?",
+    "answer": "Typically 11 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Soft Coated Wheaten Terrier",
@@ -15617,5 +15609,76 @@
    }
   ],
   "akcRecognized": true
+ },
+ {
+  "slug": "greater-swiss-mountain-dog",
+  "photo": false,
+  "name": "Greater Swiss Mountain Dog",
+  "breedGroup": "Working",
+  "originCountry": "Switzerland",
+  "yearRecognized": 1995,
+  "sizeCategory": "Giant",
+  "weightRange": "85-140 lbs",
+  "heightRange": "23.5-28.5 in",
+  "lifespan": "8-11 years",
+  "coatType": "Short double coat",
+  "coatColors": "Black, Rust, and White (tricolor)",
+  "sheddingLevel": "High",
+  "hypoallergenic": false,
+  "temperamentSummary": "Faithful, Family-Oriented, Dependable",
+  "energyLevel": "Moderate",
+  "trainability": "Moderate",
+  "barkingTendency": "Frequent",
+  "goodWithKids": 4,
+  "goodWithDogs": 3,
+  "goodWithCats": 3,
+  "strangerFriendliness": 3,
+  "apartmentSuitable": false,
+  "exerciseNeeds": "Daily walks of 30 to 60 minutes plus carting or play",
+  "groomingFrequency": "Brush weekly, more during seasonal sheds",
+  "commonHealthIssues": "Splenic torsion, bloat, hip and elbow dysplasia, lick fits",
+  "dietNotes": "Feed a large- or giant-breed puppy formula to support slow, steady growth, then a quality adult diet in measured portions. Divide food into two or three meals a day and avoid vigorous exercise around mealtimes to lower bloat and torsion risk. Many Swissies are food-motivated, so secure counters and trash.",
+  "trainingNotes": "Swissies are intelligent and willing but can be strong-willed. Use positive, consistent training and start leash manners, polite greetings, and a reliable 'leave it' as soon as your puppy comes home. Socialize widely with people and dogs. Carting, drafting, weight pull, obedience, and hiking are excellent outlets.",
+  "history": "The Greater Swiss Mountain Dog, or Grosser Schweizer Sennenhund, is the largest and probably the oldest of the four Swiss mountain dog breeds, which also include the Bernese Mountain Dog, Appenzeller, and Entlebucher. Its ancestors were likely large mastiff-type dogs brought over the Alps by Roman legions, crossed with local farm dogs. For centuries Swiss farmers used these powerful dogs to pull carts of milk and cheese, drive cattle, and guard the farm, and the breed was sometimes called 'the poor man's horse'.\n\nBy the late 1800s, machines and other breeds had nearly replaced it. In 1908, Swiss geologist Professor Albert Heim saw a short-haired 'Bernese' at a dog show and recognized it as a distinct, older type, and he championed its revival. The Swiss Kennel Club recognized the breed in 1909. The first Swissies came to the US in 1968, and the AKC recognized the breed in 1995.",
+  "personalityDeepDive": "Swissies are faithful, family-oriented, and dependable. They bond strongly with their people and like to be involved in daily life. Most are gentle with children in their own family and good-natured with visitors once introduced, though they are alert and naturally watchful.\n\nThey are confident, bold, and strong, and they mature slowly; many stay puppyish and boisterous until two or three years old. Some can be stubborn or pushy if they lack clear, consistent guidance.\n\nAs working farm dogs, Swissies enjoy having a job, and many love carting, drafting, and hiking. They are vocal and will bark to announce anything unusual, a trait from their guarding past.",
+  "livingWith": "A Greater Swiss Mountain Dog needs space, a securely fenced yard, and owners who can manage a large, strong dog. Leash manners must be taught early, because an adult Swissy can easily pull a person over. They handle cold well and need shade and cooling in hot weather.\n\nTheir short double coat sheds year-round and heavily twice a year. Unlike Bernese and Newfoundlands, Swissies are 'dry-mouthed' and drool little. They can be enthusiastic chewers and diggers when young. Some are dog-selective, particularly with dogs of the same sex, so early socialization matters. Food, equipment, and vet care cost more than for smaller breeds.",
+  "healthCareGuide": "Bloat and splenic torsion (twisting of the spleen) are serious risks; Swissies have a notably high rate of splenic torsion compared with most breeds. Learn the warning signs, including a swollen belly, retching, restlessness, and pale gums, and discuss a preventive gastropexy with your vet.\n\nAsk breeders for OFA hip and elbow results, shoulder evaluations (osteochondritis dissecans occurs), an eye exam, and a DNA test for degenerative myelopathy. Some Swissies have 'lick fits', episodes of frantic licking and swallowing linked to gastrointestinal discomfort, as well as urinary incontinence in spayed females and epilepsy. They typically live 8 to 11 years.",
+  "famousQuote": "The largest and oldest of the Swiss mountain dogs: a short-coated, tricolor draft dog that is steady, loyal, and strong.",
+  "popularity": 71,
+  "funFacts": [
+   "Swiss farmers called the breed 'the poor man's horse' because it pulled carts of milk and cheese to market.",
+   "Professor Albert Heim recognized the short-haired dog as a distinct breed at a 1908 dog show.",
+   "The Greater Swiss is the largest of the four Swiss mountain dog breeds.",
+   "Unlike many giant breeds, Swissies drool very little."
+  ],
+  "commonMisconceptions": "That a Swissy is a short-haired Bernese Mountain Dog. They're a separate, older breed, larger and more muscular, with a short coat and generally a longer lifespan. Another misconception is that all Swiss mountain dogs drool heavily; Swissies are dry-mouthed.",
+  "idealOwnerProfile": "Experienced or committed owners with space and a fenced yard who want a loyal, steady, working-style family dog and enjoy training and outdoor activities.",
+  "notGoodFor": "Apartment dwellers, people who can't physically manage a 100-plus-pound dog, hot climates without air conditioning, and owners who want a quiet dog.",
+  "groomingGuide": "The short, dense double coat needs weekly brushing with a rubber curry or undercoat rake, and more frequent brushing during the twice-yearly sheds. Bathe occasionally. Trim nails regularly, since long nails affect a large dog's gait, and check ears and teeth.",
+  "faqs": [
+   {
+    "question": "Are Greater Swiss Mountain Dogs good family dogs?",
+    "answer": "Yes. They're loyal and usually gentle with their own children, though their size and strength mean supervision and early training."
+   },
+   {
+    "question": "What's the difference between a Greater Swiss and a Bernese Mountain Dog?",
+    "answer": "Swissies are larger and more muscular, with a short coat, while Bernese have long coats. Both have the same tricolor pattern."
+   },
+   {
+    "question": "Do Greater Swiss Mountain Dogs shed?",
+    "answer": "Yes. They shed year-round and heavily twice a year."
+   },
+   {
+    "question": "Do Swissies drool?",
+    "answer": "Very little. They're known as a dry-mouthed breed."
+   },
+   {
+    "question": "How long do Greater Swiss Mountain Dogs live?",
+    "answer": "Typically 8 to 11 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-28 18:49:08.739"
  }
 ]

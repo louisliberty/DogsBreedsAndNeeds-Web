@@ -185,10 +185,7 @@ function breedPage(b) {
       ? `${b.famousQuote} ${b.name} temperament, care, health and FAQs.`
       : `Learn everything about the ${b.name}: temperament, size, exercise needs, health tips, and more. See if this ${b.breedGroup} breed is right for you!`,
     ogType: "article",
-    ogImage: breedImg(b.slug),
-    ogImageW: 1280,
-    ogImageH: 896,
-    ogImageAlt: breedAlt(b),
+    ...(b.photo === false ? {} : { ogImage: breedImg(b.slug), ogImageW: 1280, ogImageH: 896, ogImageAlt: breedAlt(b) }),
     preloadImage: breedImg(b.slug),
     scripts: ["breed"],
     jsonLd: [
@@ -205,7 +202,7 @@ function breedPage(b) {
         "@type": "Article",
         headline: `${b.name}: Breed Info, Temperament & Care Guide`,
         description: `Complete guide to the ${b.name}: temperament, size, exercise needs, health, training, and care for this ${b.breedGroup} Group breed.`,
-        image: `${DOMAIN}${breedImg(b.slug)}`,
+        ...(b.photo === false ? {} : { image: `${DOMAIN}${breedImg(b.slug)}` }),
         url,
         mainEntityOfPage: url,
         datePublished: b.lastUpdated,

@@ -81,7 +81,7 @@ const url = (loc, lastmod, cf, pr, extra = "") =>
   `  <url>\n    <loc>${DOMAIN}${loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${cf}</changefreq>\n    <priority>${pr}</priority>\n${extra}  </url>\n`;
 for (const [loc, pr, cf] of STATIC) xml += url(loc, today, cf, pr);
 for (const b of breeds) {
-  xml += url(`/breeds/${b.slug}`, day(b.lastUpdated), "monthly", "0.6",
+  xml += url(`/breeds/${b.slug}`, day(b.lastUpdated), "monthly", "0.6", b.photo === false ? "" :
     `    <image:image>\n      <image:loc>${DOMAIN}/breeds/${b.slug}.webp</image:loc>\n      <image:title>${xmlEsc(`${b.name}, ${b.sizeCategory} ${b.breedGroup} dog breed portrait`)}</image:title>\n    </image:image>\n`);
 }
 for (const slug of rescuesBySlug.keys()) {
