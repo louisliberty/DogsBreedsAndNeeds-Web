@@ -5874,7 +5874,7 @@
   "popularity": 117,
   "lastUpdated": "2026-11-28 19:05:38.672",
   "funFacts": [
-   "Barbie had a pet Afghan Hound named Beauty in the 1970s.",
+   "Barbie's pet Afghan Hound was named Beauty.",
    "Pablo Picasso owned an Afghan Hound named Kabul.",
    "Afghan Hounds have large paw pads that helped them run on rough terrain.",
    "An Afghan Hound named Zardin was the model for the breed's early standard."
@@ -6268,7 +6268,7 @@
   "slug": "tibetan-terrier",
   "breedGroup": "Non-Sporting",
   "originCountry": "Tibet",
-  "yearRecognized": null,
+  "yearRecognized": 1973,
   "sizeCategory": "Medium",
   "weightRange": "20-24 lbs",
   "heightRange": "14-17 in",
@@ -6286,61 +6286,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Daily brushing to prevent matting",
-  "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, lens luxation",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Tibetan Terrier's life stage and medium size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Tibetan Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Tibetan Terrier's lineage traces back to Tibet, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Tibetan Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Tibetan Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Despite the name, Tibetan Terriers are not true terriers, they were kept as good luck charms.",
-  "personalityDeepDive": "Owners who live with the Tibetan Terrier consistently describe them as affectionate, loyal and sensitive, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Tibetan Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Tibetan Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Tibetan Terrier has an average lifespan of 15-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, lens luxation. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About 45 minutes to an hour of walks and play daily",
+  "groomingFrequency": "Brush thoroughly 2 to 3 times a week; trim every 6 to 8 weeks if kept short",
+  "commonHealthIssues": "Primary lens luxation, progressive retinal atrophy, hip dysplasia, hypothyroidism, neuronal ceroid lipofuscinosis (NCL)",
+  "dietNotes": "Feed a quality diet in measured portions. Keep your TT lean and active. Ask your vet about diet if allergies or skin problems develop.",
+  "trainingNotes": "Tibetan Terriers are intelligent but can be stubborn and sensitive. Use gentle, positive, reward-based training with short sessions. Socialize your puppy with people, dogs, and new places to reduce wariness. Agility, rally, obedience, and therapy work suit them well.",
+  "history": "The Tibetan Terrier is an ancient breed from the mountains of Tibet, where it was kept for centuries in monasteries and by nomadic herders. Tibetans called them 'Holy Dogs' or 'luck bringers', and they were never sold but given as gifts. They served as companions, watchdogs, and herding helpers, and they are not true terriers; European visitors gave them the name because of their size.\n\nIn 1922, Dr. Agnes Greig, an English physician working in India, received a Tibetan Terrier as a gift for treating a patient. She later established the breed in England, and The Kennel Club recognized it in 1937. The first Tibetan Terriers came to the United States in the 1950s, and the AKC recognized the breed in the Non-Sporting Group in 1973.",
+  "personalityDeepDive": "Tibetan Terriers are affectionate, loyal, and sensitive. They are devoted to their families and want to be included in everything. Many are reserved with strangers, reflecting their history as watchdogs.\n\nThey are playful, adaptable, and often clownish, and many keep a puppyish spirit into adulthood. Tibetan Terriers are intelligent but can be stubborn and independent.\n\nThey are usually good with children and other pets, especially if raised with them. TTs are sensitive to tone and household tension, and they do best with gentle handling and a consistent routine.",
+  "livingWith": "Tibetan Terriers adapt to apartments or houses as long as they get daily exercise and companionship. They are agile and athletic, and many enjoy hiking and dog sports.\n\nTheir long double coat sheds little but tangles easily and needs regular care. Many pet owners keep a shorter trim. TTs handle cold well, thanks to their coat and large, flat 'snowshoe' feet. They dislike being left alone for long periods and may bark if bored.",
+  "healthCareGuide": "Ask breeders for an eye exam and DNA tests for primary lens luxation (PLL), progressive retinal atrophy (PRA), and neuronal ceroid lipofuscinosis (NCL), a fatal neurological disease. Also ask for OFA hip results and thyroid testing.\n\nOther conditions seen in the breed include hypothyroidism, allergies, cataracts, and patellar luxation. Tibetan Terriers are generally healthy and long-lived, typically 15 to 16 years.",
   "funFact": "Despite the name, Tibetan Terriers are not true terriers, they were kept as good luck charms.",
-  "famousQuote": "\"Every Tibetan Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'Holy Dog of Tibet': not a true terrier but an affectionate, loyal, sensitive companion with snowshoe feet.",
   "popularity": 118,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 19:06:22.374",
   "funFacts": [
-   "Despite the name, Tibetan Terriers are not true terriers, they were kept as good luck charms.",
-   "The Tibetan Terrier originated in Tibet, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Tibetan Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Tibetan Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Tibetan Terrier lifespan is 15-16 years, meaning families should plan for that full commitment when bringing one home."
+   "Tibetan Terriers are known as the 'Holy Dogs of Tibet'.",
+   "Tibetan Terriers have large, flat 'snowshoe' feet for walking on snow.",
+   "Tibetan Terriers were never sold in Tibet, only given as gifts.",
+   "Despite the name, the Tibetan Terrier is not a terrier."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. Don't assume a \"moderate energy\" label like the Tibetan Terrier's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Tibetan Terrier: their Tibet origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Tibetan Terrier owner understands the breed's non-sporting-group heritage from Tibet and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Tibetan Terrier (notably hip dysplasia and  progressive retinal atrophy) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing to prevent matting. Coat care is centered on daily brushing to prevent matting. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Tibetan Terriers are true terriers. They're not; Europeans named them for their size. Another misconception is that their low-shedding coat is low-maintenance; it needs regular brushing.",
+  "idealOwnerProfile": "Families and individuals who want an affectionate, adaptable, low-shedding medium-sized companion and enjoy grooming.",
+  "notGoodFor": "Owners unwilling to groom, people away for long hours, and homes with a lot of tension or noise.",
+  "groomingGuide": "The long, fine double coat needs thorough brushing to the skin two or three times a week to prevent mats, especially during the coat change from puppy to adult. Many pet owners prefer a shorter trim every six to eight weeks. Trim the hair between the paw pads, keep hair out of the eyes, and check ears. Bathe every few weeks. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Tibetan Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Tibetan Terrier a good family dog?"
+    "question": "Are Tibetan Terriers good family dogs?",
+    "answer": "Yes. They're affectionate, playful, and usually good with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Tibetan Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Tibetan Terrier need?"
+    "question": "Do Tibetan Terriers shed?",
+    "answer": "Very little, but their coat needs regular brushing."
    },
    {
-    "answer": "Tibetan Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Tibetan Terriers easy to train?"
+    "question": "Are Tibetan Terriers hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Tibetan Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Tibetan Terriers shed?"
+    "question": "Are Tibetan Terriers real terriers?",
+    "answer": "No. They were named for their size by European visitors."
    },
    {
-    "answer": "The typical Tibetan Terrier lifespan is 15-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, lens luxation.",
-    "question": "What is the lifespan of a Tibetan Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Tibetan Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Tibetan Terrier is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Tibetan Terrier good with other dogs?"
+    "question": "How long do Tibetan Terriers live?",
+    "answer": "Typically 15 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Irish Terrier",
@@ -15501,5 +15493,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-28 18:58:17.987"
+ },
+ {
+  "slug": "neapolitan-mastiff",
+  "photo": false,
+  "name": "Neapolitan Mastiff",
+  "breedGroup": "Working",
+  "originCountry": "Italy",
+  "yearRecognized": 2004,
+  "sizeCategory": "Giant",
+  "weightRange": "110-150 lbs",
+  "heightRange": "24-31 in",
+  "lifespan": "7-9 years",
+  "coatType": "Short",
+  "coatColors": "Gray (Blue), Black, Mahogany, Tawny, with or without brindling",
+  "sheddingLevel": "Moderate",
+  "hypoallergenic": false,
+  "temperamentSummary": "Dignified, Loyal, Protective",
+  "energyLevel": "Low",
+  "trainability": "Challenging",
+  "barkingTendency": "Rare",
+  "goodWithKids": 3,
+  "goodWithDogs": 2,
+  "goodWithCats": 2,
+  "strangerFriendliness": 1,
+  "apartmentSuitable": false,
+  "exerciseNeeds": "Two moderate walks a day, about 30 to 45 minutes in total",
+  "groomingFrequency": "Brush weekly; clean skin folds daily",
+  "commonHealthIssues": "Hip and elbow dysplasia, cherry eye, entropion and ectropion, heart disease (cardiomyopathy), bloat, skin fold infections",
+  "dietNotes": "Feed a giant-breed puppy food to support slow, steady growth, then a quality adult diet in measured portions. Split food into two or three meals and avoid exercise around mealtimes to reduce bloat risk. Keep your Neapolitan lean to protect joints.",
+  "trainingNotes": "Neapolitan Mastiffs are intelligent but stubborn and independent. Use calm, consistent, reward-based training and start early, while your puppy is small. Socialize your puppy extensively with people, dogs, and new places. Focus on leash manners, calm greetings, and reliable basic obedience. Never use harsh methods.",
+  "history": "The Neapolitan Mastiff (Mastino Napoletano) descends from the giant Molossian war and guard dogs of ancient Rome, which fought alongside legions and in arenas. Over the centuries, large mastiffs continued to guard estates and farms in southern Italy, particularly in the countryside around Naples, where they were valued for their imposing size and protective instincts.\n\nThe breed was nearly unknown outside Italy until 1946, when Italian journalist and painter Piero Scanziani saw several at a dog show in Naples. He wrote the first breed standard and campaigned for the breed's preservation. Neapolitan Mastiffs came to the United States in the 1970s and 1980s. The AKC recognized the breed in the Working Group in 2004. A Neapolitan Mastiff played Fang, Hagrid's dog, in the Harry Potter films.",
+  "personalityDeepDive": "Neapolitan Mastiffs are dignified, loyal, and protective. They are deeply devoted to their families and often affectionate, though not usually demonstrative. Most are calm, quiet, and somewhat lazy indoors.\n\nAs natural guardians, they are highly suspicious of strangers and protective of their home and family. Neapolitans don't bark much; they tend to watch quietly and intervene if needed. Early, extensive socialization is essential.\n\nThey can be stubborn and independent, and many are dog-aggressive, particularly with dogs of the same sex. Neapolitans need confident, experienced owners who use positive methods.",
+  "livingWith": "A Neapolitan Mastiff needs space, a securely fenced property, and experienced owners who can manage a very large, powerful dog. They are calm indoors and need moderate exercise, but leash manners must be taught early.\n\nExpect a lot of drool, slobber, and snoring, and drooping skin and folds that need daily care. Neapolitans are sensitive to heat; exercise them in cool hours and provide air conditioning in hot weather. Their size means higher costs for food, equipment, and vet care. They are not suited to homes with frequent visitors or other dominant dogs. Check local laws, since some places restrict mastiff-type breeds.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, cardiac screening, and an eye exam. Hip and elbow dysplasia are common. Cherry eye, entropion, and ectropion are very common because of the breed's loose facial skin, and many Neapolitans need eye surgery.\n\nBloat is a serious risk; learn the warning signs and discuss preventive gastropexy with your vet. Other concerns include cardiomyopathy, skin fold infections, demodectic mange, and difficult births. Neapolitans have a short lifespan, typically 7 to 9 years.",
+  "famousQuote": "An ancient Roman guardian reborn in Naples: a massive, loose-skinned mastiff that is dignified, loyal, and devoted to its family.",
+  "popularity": 119,
+  "funFacts": [
+   "A Neapolitan Mastiff played Fang, Hagrid's dog, in the Harry Potter films.",
+   "The breed descends from the Molossian war dogs of ancient Rome.",
+   "Piero Scanziani wrote the first breed standard after seeing Neapolitans at a 1946 dog show.",
+   "Neapolitan Mastiffs have a distinctive rolling, bear-like gait."
+  ],
+  "commonMisconceptions": "That Neapolitan Mastiffs are aggressive. They're protective and wary of strangers but loyal and calm with their families. Another misconception is that their wrinkles are only cosmetic; their loose skin causes eye and skin problems that need care.",
+  "idealOwnerProfile": "Experienced, confident owners with space and a fenced property who want a loyal, dignified guardian and don't mind drool.",
+  "notGoodFor": "First-time owners, apartment dwellers, hot climates without air conditioning, homes with other dogs or frequent visitors, and people who dislike drool.",
+  "groomingGuide": "The short, dense coat needs weekly brushing with a rubber curry or hound glove. Clean and dry skin folds and wrinkles daily, especially around the face, to prevent infection. Keep towels handy for drool. Bathe occasionally and dry folds thoroughly. Trim nails regularly, and check ears, eyes, and teeth.",
+  "faqs": [
+   {
+    "question": "Are Neapolitan Mastiffs good family dogs?",
+    "answer": "They can be for experienced families. They're loyal and calm but powerful and protective."
+   },
+   {
+    "question": "Do Neapolitan Mastiffs drool?",
+    "answer": "Yes, a lot."
+   },
+   {
+    "question": "Are Neapolitan Mastiffs good guard dogs?",
+    "answer": "Yes. They're natural, imposing guardians."
+   },
+   {
+    "question": "How much exercise does a Neapolitan Mastiff need?",
+    "answer": "Moderate daily walks, about 30 to 45 minutes in total."
+   },
+   {
+    "question": "How long do Neapolitan Mastiffs live?",
+    "answer": "Typically 7 to 9 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-28 19:06:22.374"
  }
 ]
