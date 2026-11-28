@@ -5135,7 +5135,7 @@
   "slug": "cardigan-welsh-corgi",
   "breedGroup": "Herding",
   "originCountry": "Wales",
-  "yearRecognized": null,
+  "yearRecognized": 1935,
   "sizeCategory": "Small",
   "weightRange": "25-38 lbs",
   "heightRange": "10.5-12.5 in",
@@ -5153,60 +5153,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Weekly brushing, more during shedding",
+  "exerciseNeeds": "About an hour of walks, play, and training daily",
+  "groomingFrequency": "Brush two to three times a week, daily during sheds",
   "commonHealthIssues": "Hip dysplasia, degenerative myelopathy, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Cardigan Welsh Corgi's life stage and small size. Active Cardigan Welsh Corgis burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Cardigan Welsh Corgis are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Cardigan Welsh Corgi learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Cardigan Welsh Corgi's lineage traces back to Wales, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Cardigan Welsh Corgi carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Cardigan Welsh Corgi sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Cardigans are the older of the two Corgi breeds by about 2,000 years.",
-  "personalityDeepDive": "Owners who live with the Cardigan Welsh Corgi consistently describe them as affectionate, loyal and smart, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Cardigan Welsh Corgi thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Cardigan Welsh Corgi is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Cardigan Welsh Corgi has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, degenerative myelopathy, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality diet in measured portions. Cardigans gain weight easily, which strains their backs. Use part of the daily ration for training.",
+  "trainingNotes": "Cardigans are intelligent and learn quickly with positive, reward-based training. They can be independent and may test boundaries. Redirect heel-nipping early and teach a 'quiet' cue. Herding, agility, obedience, and rally are excellent outlets.",
+  "history": "The Cardigan Welsh Corgi is one of the oldest herding breeds in the British Isles. Its ancestors are thought to have come to Cardiganshire in Wales with Celtic tribes from central Europe around 3,000 years ago, making it older than its cousin, the Pembroke. Welsh farmers used Cardigans to drive cattle to market by nipping at their heels and to guard the farm.\n\nCardigans and Pembrokes were shown together as one breed until The Kennel Club separated them in 1934. The AKC recognized the Cardigan in 1935. It remains much rarer than the Pembroke.",
+  "personalityDeepDive": "Cardigans are affectionate, loyal, and smart. They bond closely with their families and are often reserved with strangers until they get to know them. Many are steadier and a little more serious than Pembrokes.\n\nThey are working dogs with a strong herding instinct and may try to herd children or other pets. They are alert watchdogs and can be vocal.\n\nCardigans are adaptable and enjoy activities with their people, from walks to dog sports. They do best with owners who give them both exercise and mental work.",
+  "livingWith": "Cardigans adapt well to houses or apartments as long as they get daily walks, play, and some training. They are sturdy, surefooted dogs that enjoy hikes and outdoor adventures more than their short legs suggest. They shed heavily, so expect hair on floors, clothes, and furniture, especially in spring and fall.\n\nMany are vocal watchdogs with a deep bark, which may be an issue in shared buildings. Protect their long backs by limiting jumps off high furniture, using ramps for cars and beds, and keeping them lean. They are usually good with respectful children and other pets, especially when raised with them, though some herd by nipping at heels.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and DNA tests for degenerative myelopathy (DM) and progressive retinal atrophy (rcd3-PRA). Hip dysplasia is surprisingly common for a short-legged breed. DM causes progressive hind-leg weakness in older dogs.\n\nIntervertebral disc disease can occur because of the long back. Obesity worsens back and joint problems, so weight control matters.",
   "funFact": "Cardigans are the older of the two Corgi breeds by about 2,000 years.",
-  "famousQuote": "\"Every Cardigan Welsh Corgi owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The older, long-tailed Corgi: a sturdy, steady Welsh cattle dog with big ears and a big-dog attitude.",
   "popularity": 65,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:44:37.450",
   "funFacts": [
-   "Cardigans are the older of the two Corgi breeds by about 2,000 years.",
-   "The Cardigan Welsh Corgi originated in Wales, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Cardigan Welsh Corgi shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Cardigan Welsh Corgi lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Cardigan is the older of the two Corgi breeds.",
+   "Cardigans have long, fox-like tails, while Pembrokes are often bobtailed.",
+   "Cardigans come in more colors than Pembrokes, including blue merle and brindle.",
+   "The two Corgi breeds were separated by The Kennel Club in 1934."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Cardigan Welsh Corgi. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Cardigan Welsh Corgi: their Wales origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Cardigan Welsh Corgi owner understands the breed's herding-group heritage from Wales and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Cardigan Welsh Corgi (notably hip dysplasia and  degenerative myelopathy) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing, more during shedding. Coat care is centered on weekly brushing, more during shedding. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Cardigans and Pembrokes are the same breed. They're separate breeds with different histories, builds, and tails. Another misconception is that short legs mean low energy; Cardigans are active herding dogs.",
+  "idealOwnerProfile": "Active individuals and families who want a sturdy, smart, loyal medium-energy dog and don't mind shedding.",
+  "notGoodFor": "People who want a quiet dog, owners who dislike dog hair, and homes unable to provide daily exercise and training.",
+  "groomingGuide": "Brush two to three times a week with a slicker brush and undercoat rake, and daily during heavy sheds. Do not shave the double coat. Trim nails, check ears, and brush teeth regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Cardigan Welsh Corgi is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Cardigan Welsh Corgi a good family dog?"
+    "question": "What's the difference between Cardigan and Pembroke Corgis?",
+    "answer": "Cardigans are larger and heavier-boned, with long tails, rounded ears, and more color options. Pembrokes are smaller, often bobtailed, with pointed ears."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Cardigan Welsh Corgis commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Cardigan Welsh Corgi need?"
+    "question": "Are Cardigan Welsh Corgis good family dogs?",
+    "answer": "Yes. They're affectionate and loyal, though they may herd children."
    },
    {
-    "answer": "Cardigan Welsh Corgis are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Cardigan Welsh Corgis easy to train?"
+    "question": "Do Cardigan Corgis shed a lot?",
+    "answer": "Yes, heavily, especially in spring and fall."
    },
    {
-    "answer": "Their medium coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Cardigan Welsh Corgis shed?"
+    "question": "Do Cardigan Corgis bark a lot?",
+    "answer": "They can be vocal watchdogs. Training helps."
    },
    {
-    "answer": "The typical Cardigan Welsh Corgi lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, degenerative myelopathy, eye problems.",
-    "question": "What is the lifespan of a Cardigan Welsh Corgi?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Cardigan Welsh Corgis live in an apartment?"
-   },
-   {
-    "answer": "The Cardigan Welsh Corgi is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Cardigan Welsh Corgi good with other dogs?"
+    "question": "How long do Cardigan Welsh Corgis live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Irish Wolfhound",
@@ -7069,7 +7062,7 @@
   "slug": "boykin-spaniel",
   "breedGroup": "Sporting",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2009,
   "sizeCategory": "Medium",
   "weightRange": "25-40 lbs",
   "heightRange": "14-18 in",
@@ -7087,60 +7080,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
+  "exerciseNeeds": "At least an hour of running, swimming, or retrieving daily",
+  "groomingFrequency": "Brush weekly; trim feathering every few months",
   "commonHealthIssues": "Hip dysplasia, heart disease, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Boykin Spaniel's life stage and medium size. Active Boykin Spaniels burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Boykin Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Boykin Spaniel learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Boykin Spaniel's lineage traces back to United States, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Boykin Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Boykin Spaniel sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: The Boykin Spaniel is the state dog of South Carolina.",
-  "personalityDeepDive": "Owners who live with the Boykin Spaniel consistently describe them as friendly, eager and lovable, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Boykin Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Boykin Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Boykin Spaniel has an average lifespan of 10-15 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, heart disease, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet matched to activity in measured portions. Working dogs need more calories during hunting season. Keep them lean to protect their hips.",
+  "trainingNotes": "Boykins are eager to please and quick learners. Use positive, upbeat training and keep sessions varied. Start recall and steadiness early, and introduce water gradually. Hunt tests, dock diving, agility, and obedience are good outlets for their energy and retrieving instinct.",
+  "history": "The Boykin Spaniel was developed in the early 1900s in the swamps along South Carolina's Wateree River. According to breed lore, a small brown stray spaniel befriended a banker named Alexander L. White outside his church in Spartanburg. White noticed the dog's retrieving talent and sent it to his hunting partner, Lemuel Whitaker Boykin, who used it as the foundation for a line of compact hunting dogs.\n\nHunters wanted a dog small enough to ride in a narrow boat without tipping it, yet tough enough to retrieve ducks and flush wild turkeys. Chesapeake Bay Retrievers, Cocker Spaniels, American Water Spaniels, and Springer Spaniels were likely added along the way. The Boykin Spaniel Society was founded in 1977, the breed became South Carolina's state dog in 1985, and the AKC recognized it in 2009.",
+  "personalityDeepDive": "Boykins are friendly, eager, and lovable. They are devoted to their families and usually get along with children, strangers, and other dogs. Their tails, traditionally docked, rarely stop wagging.\n\nThey are hunting dogs at heart, with plenty of energy and a strong desire to retrieve. A Boykin with nothing to do can become restless, whiny, or destructive.\n\nThey are sensitive and respond best to gentle, positive handling. With enough exercise, they are relaxed, affectionate housemates who like to be close to their people.",
+  "livingWith": "Boykins suit active families who enjoy outdoor activities, especially swimming and hiking. They love water and mud, so expect a damp, dirty dog after outings. A fenced yard is helpful.\n\nTheir medium size makes them easy to travel with. Their ears and feathering pick up burrs and need regular checking. They dislike being left alone for long hours and do best with someone home much of the day.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, a cardiac exam, an eye exam, and DNA tests for exercise-induced collapse (EIC), degenerative myelopathy, and collie eye anomaly. Hip dysplasia is the most common orthopedic problem in the breed, and responsible breeders screen for it carefully.\n\nEar infections are common, especially in dogs that swim often. Pulmonic stenosis, a heart defect, and juvenile cataracts also occur. Dry the ears after every swim.",
   "funFact": "The Boykin Spaniel is the state dog of South Carolina.",
-  "famousQuote": "\"Every Boykin Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "South Carolina's own 'little brown dog': a compact, cheerful duck and turkey dog made to fit in a boat.",
   "popularity": 64,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:44:37.450",
   "funFacts": [
-   "The Boykin Spaniel is the state dog of South Carolina.",
-   "The Boykin Spaniel originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Boykin Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Boykin Spaniel lifespan is 10-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Boykin Spaniel is the official state dog of South Carolina.",
+   "Boykins were bred to be small enough to ride in a narrow hunting boat without tipping it.",
+   "The breed traces back to a stray spaniel found outside a church in Spartanburg.",
+   "Boykins are always solid liver or chocolate brown."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Boykin Spaniel. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Boykin Spaniel: their United States origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Boykin Spaniel owner understands the breed's sporting-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Boykin Spaniel (notably hip dysplasia and  heart disease) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a Boykin is a brown Cocker Spaniel. It's a separate, larger, more athletic hunting breed developed in South Carolina. Another misconception is that small hunting dogs need little exercise; Boykins have a lot of stamina.",
+  "idealOwnerProfile": "Active families, hunters, and outdoor lovers who want a friendly, mid-sized, trainable dog that loves water.",
+  "notGoodFor": "Sedentary owners, people away all day, and anyone who wants a tidy, dry dog.",
+  "groomingGuide": "The medium-length coat can be flat to curly. Brush weekly and comb out the feathering on the ears, legs, and belly. Trim the feathering and around the feet every few months. Clean and dry ears weekly and after swimming.",
   "faqs": [
    {
-    "answer": "Yes, the Boykin Spaniel is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Boykin Spaniel a good family dog?"
+    "question": "Are Boykin Spaniels good family dogs?",
+    "answer": "Yes. They're friendly, affectionate, and usually great with kids, as long as they get enough exercise."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Boykin Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Boykin Spaniel need?"
+    "question": "Do Boykin Spaniels shed?",
+    "answer": "Moderately. Weekly brushing helps manage it."
    },
    {
-    "answer": "Boykin Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Boykin Spaniels easy to train?"
+    "question": "How much exercise does a Boykin Spaniel need?",
+    "answer": "At least an hour a day of running, swimming, or retrieving."
    },
    {
-    "answer": "Their medium coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Boykin Spaniels shed?"
+    "question": "Are Boykin Spaniels good swimmers?",
+    "answer": "Yes. They were bred to retrieve ducks and love the water."
    },
    {
-    "answer": "The typical Boykin Spaniel lifespan is 10-15 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, heart disease, eye problems.",
-    "question": "What is the lifespan of a Boykin Spaniel?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Boykin Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The Boykin Spaniel is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Boykin Spaniel good with other dogs?"
+    "question": "How long do Boykin Spaniels live?",
+    "answer": "Typically 10 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Bouvier des Flandres",
