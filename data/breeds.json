@@ -5998,7 +5998,7 @@
   "slug": "wire-fox-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Small",
   "weightRange": "15-18 lbs",
   "heightRange": "15.5 in max",
@@ -6016,61 +6016,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Hand-stripping regularly",
-  "commonHealthIssues": "Patellar luxation, Legg-Calve-Perthes, lens luxation",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Wire Fox Terrier's life stage and small size. Active Wire Fox Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Wire Fox Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Wire Fox Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Wire Fox Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Wire Fox Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Wire Fox Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Wire Fox Terriers have won more Best in Show at Westminster than any other breed.",
-  "personalityDeepDive": "Owners who live with the Wire Fox Terrier consistently describe them as friendly, alert and confident, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and generally great with new people; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Wire Fox Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Wire Fox Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Wire Fox Terrier has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, lens luxation. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "At least an hour of vigorous exercise and play daily",
+  "groomingFrequency": "Brush weekly; hand-strip or clip every 6 to 8 weeks",
+  "commonHealthIssues": "Primary lens luxation, patellar luxation, Legg-Calvé-Perthes disease, deafness, allergies",
+  "dietNotes": "Feed a quality diet in measured portions. Wire Fox Terriers are usually lean and active. Ask your vet about diet if allergies or skin problems develop.",
+  "trainingNotes": "Wire Fox Terriers are intelligent but stubborn and easily bored. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Teach a reliable recall early, though prey drive may override it. Agility, earthdog, barn hunt, and rally are excellent outlets.",
+  "history": "The Wire Fox Terrier was developed in England in the 18th and 19th centuries to bolt foxes from their dens during hunts. Its small size let it go to ground, while its predominantly white coat helped hunters distinguish it from the fox. The wire-coated variety is thought to descend from old rough-coated working terriers of Wales, Derbyshire, and Durham.\n\nWire and Smooth Fox Terriers were long considered one breed with two coat types, and they were often interbred. The AKC recognized the Fox Terrier in 1885, and the Wire and Smooth were split into separate breeds in 1985. The Wire Fox Terrier has won Best in Show at the Westminster Kennel Club Dog Show more times than any other breed, most recently with King in 2019.",
+  "personalityDeepDive": "Wire Fox Terriers are friendly, alert, and confident. They are affectionate with their families and often good with children who can keep up with their energy. Many are outgoing with strangers.\n\nThey are high-energy, curious, and tenacious, with a strong prey drive. Wire Fox Terriers love to dig, chase, and explore, and they can be stubborn and independent. Some are scrappy with other dogs.\n\nThey are intelligent and quick, but easily bored. With enough exercise and mental stimulation, Wire Fox Terriers are entertaining, spirited companions.",
+  "livingWith": "Wire Fox Terriers need active owners and plenty of daily exercise. A securely fenced yard is helpful, but they dig and climb, so check fences carefully. Keep them leashed in unfenced areas, because they will chase small animals.\n\nThey can live in apartments if well exercised, but they can be vocal. Their wiry coat sheds little but needs regular grooming. Wire Fox Terriers may not be safe with cats or small pets unless raised together, and they can be destructive if bored or left alone for long periods.",
+  "healthCareGuide": "Ask breeders for a DNA test for primary lens luxation (PLL), patella evaluations, an eye exam, and BAER hearing tests. PLL can cause painful glaucoma and blindness if untreated.\n\nOther conditions seen in the breed include Legg-Calvé-Perthes disease, deafness, allergies, and skin problems. Wire Fox Terriers typically live 12 to 15 years.",
   "funFact": "Wire Fox Terriers have won more Best in Show at Westminster than any other breed.",
-  "famousQuote": "\"Every Wire Fox Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A dapper, confident English foxhunting terrier with a wiry coat and boundless energy; the breed with the most Westminster Best in Show wins.",
   "popularity": 107,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 19:02:22.253",
   "funFacts": [
-   "Wire Fox Terriers have won more Best in Show at Westminster than any other breed.",
-   "The Wire Fox Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Wire Fox Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Wire Fox Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Wire Fox Terrier lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Wire Fox Terrier has won Best in Show at Westminster more than any other breed.",
+   "Snowy, Tintin's loyal companion in the Belgian comic series, is a Wire Fox Terrier.",
+   "Asta, the dog in the 1934 film The Thin Man, was a Wire Fox Terrier.",
+   "The AKC split the Wire and Smooth Fox Terriers into separate breeds in 1985."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Wire Fox Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Wire Fox Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Wire Fox Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Wire Fox Terrier (notably patellar luxation and  legg-calve-perthes) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping regularly. Coat care is centered on hand-stripping regularly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Wire Fox Terriers are low-energy because they're small. They're very energetic and need lots of exercise. Another misconception is that their low-shedding coat is low-maintenance.",
+  "idealOwnerProfile": "Active families and experienced owners who want a spirited, playful, confident terrier and enjoy training and outdoor activities.",
+  "notGoodFor": "Sedentary households, homes with cats or small pets, owners who want a quiet dog, and people away for long hours.",
+  "groomingGuide": "The dense, wiry outer coat and soft undercoat need weekly brushing and hand-stripping or clipping every six to eight weeks. Hand-stripping maintains the coat's texture and color; clipping softens it. Comb the beard and leg furnishings. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Wire Fox Terrier is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Wire Fox Terrier a good family dog?"
+    "question": "Are Wire Fox Terriers good family dogs?",
+    "answer": "Yes, for active families with children who can keep up."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Wire Fox Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Wire Fox Terrier need?"
+    "question": "Do Wire Fox Terriers shed?",
+    "answer": "Very little. Their wiry coat needs regular grooming."
    },
    {
-    "answer": "Wire Fox Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Wire Fox Terriers easy to train?"
+    "question": "How much exercise does a Wire Fox Terrier need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Wire Fox Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Wire Fox Terriers shed?"
+    "question": "Are Wire Fox Terriers good with cats?",
+    "answer": "Only if raised with them; their prey drive is strong."
    },
    {
-    "answer": "The typical Wire Fox Terrier lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, lens luxation.",
-    "question": "What is the lifespan of a Wire Fox Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Wire Fox Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Wire Fox Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Wire Fox Terrier good with other dogs?"
+    "question": "How long do Wire Fox Terriers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Anatolian Shepherd Dog",
@@ -6597,7 +6589,7 @@
   "slug": "toy-fox-terrier",
   "breedGroup": "Toy",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2003,
   "sizeCategory": "Small",
   "weightRange": "3.5-7 lbs",
   "heightRange": "8.5-11.5 in",
@@ -6615,60 +6607,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Patellar luxation, Legg-Calve-Perthes, allergies",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Toy Fox Terrier's life stage and small size. Active Toy Fox Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Toy Fox Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Toy Fox Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Toy Fox Terrier's lineage traces back to United States, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Toy Fox Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Toy Fox Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Toy Fox Terriers were popular circus dogs and performed in many traveling shows.",
-  "personalityDeepDive": "Owners who live with the Toy Fox Terrier consistently describe them as friendly, alert and intelligent, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Toy Fox Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Toy Fox Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Toy Fox Terrier has an average lifespan of 13-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, allergies. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Two short walks a day plus indoor play, about 30 to 45 minutes in total",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Patellar luxation, Legg-Calvé-Perthes disease, congenital hypothyroidism with goiter (CHG), allergies, dental problems",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured meals. Young puppies should eat several times a day to prevent low blood sugar. Keep treats small and count them to avoid weight gain.",
+  "trainingNotes": "Toy Fox Terriers are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions short and fun. Start house-training early with a consistent routine. Socialize your puppy with people, dogs, and new places. Agility, rally, obedience, barn hunt, and trick training are excellent outlets.",
+  "history": "The Toy Fox Terrier was developed in the United States in the early 20th century from the smallest Smooth Fox Terriers, crossed with toy breeds such as the Chihuahua, Manchester Terrier, Italian Greyhound, and Miniature Pinscher. Farmers wanted a small, fast terrier to keep barns free of rats and mice, and the result was a tiny dog with the energy and tenacity of a full-sized terrier.\n\nToy Fox Terriers also became popular performers in circuses and traveling shows because of their intelligence, agility, and eagerness to learn tricks. The United Kennel Club recognized the breed in 1936. The AKC recognized the Toy Fox Terrier in the Toy Group in 2003, though the breed retains its terrier personality.",
+  "personalityDeepDive": "Toy Fox Terriers are friendly, alert, and intelligent. They are affectionate with their families and often bond closely with one person. Many are confident and outgoing, with a playful, clownish streak.\n\nThey have true terrier spirit: energetic, curious, and tenacious, with a strong prey drive toward small animals. TFTs are alert watchdogs and will bark to announce visitors or unusual sounds.\n\nToy Fox Terriers are quick learners and eager to please, making them more trainable than many terriers. They thrive on companionship and enjoy being involved in family activities. Some can be bold with larger dogs, which can be risky.",
+  "livingWith": "Toy Fox Terriers are excellent apartment dogs and adapt well to city or country life, as long as they get daily exercise and mental stimulation. Their small size means they can be injured by falls, rough handling, or larger dogs, so supervise young children.\n\nTheir short, smooth coat is easy to care for, but they feel the cold and may need a sweater in winter. TFTs can be vocal, so teach a 'quiet' cue early. They are skilled climbers and jumpers, so check fences and balconies. They may chase cats or small pets unless raised with them.",
+  "healthCareGuide": "Ask breeders for patella evaluations and a DNA test for congenital hypothyroidism with goiter (CHG), an inherited thyroid condition. Patellar luxation and Legg-Calvé-Perthes disease, which affects the hip joint, are the most common orthopedic concerns.\n\nOther conditions seen in the breed include allergies, demodectic mange, von Willebrand's disease, and dental disease, which is common in small breeds. Brush teeth often and plan for regular dental cleanings. Toy Fox Terriers are generally healthy and long-lived, typically 13 to 15 years.",
   "funFact": "Toy Fox Terriers were popular circus dogs and performed in many traveling shows.",
-  "famousQuote": "\"Every Toy Fox Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An all-American toy terrier with a big terrier heart: friendly, alert, intelligent, and always ready for action.",
   "popularity": 106,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 19:02:22.253",
   "funFacts": [
-   "Toy Fox Terriers were popular circus dogs and performed in many traveling shows.",
-   "The Toy Fox Terrier originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Toy Fox Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Toy Fox Terrier lifespan is 13-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Toy Fox Terriers were popular circus performers because they learn tricks quickly.",
+   "The UKC recognized the breed in 1936, decades before the AKC.",
+   "TFTs are classified in the AKC Toy Group but have a true terrier personality.",
+   "Toy Fox Terriers are sometimes called 'Amertoys'."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. A daily walk around the block is not \"exercise\" for a high-energy breed like the Toy Fox Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Toy Fox Terrier: their United States origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Toy Fox Terrier owner understands the breed's toy-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Toy Fox Terrier (notably patellar luxation and  legg-calve-perthes) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Toy Fox Terriers are delicate lap dogs. They're energetic, tough little terriers. Another misconception is that they're Chihuahua mixes; they're a distinct American breed.",
+  "idealOwnerProfile": "Apartment dwellers, seniors, and active singles or families with older children who want a smart, energetic, affectionate toy dog.",
+  "notGoodFor": "Families with toddlers, homes with small pets like hamsters or rabbits, and owners who want a quiet dog.",
+  "groomingGuide": "The short, fine, satiny coat needs weekly brushing with a soft brush or hound glove. Bathe occasionally. Trim nails regularly, check ears, and brush teeth several times a week.",
   "faqs": [
    {
-    "answer": "The Toy Fox Terrier can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Toy Fox Terrier a good family dog?"
+    "question": "Are Toy Fox Terriers good family dogs?",
+    "answer": "Yes, for families with older children. They're affectionate and playful but small."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Toy Fox Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Toy Fox Terrier need?"
+    "question": "Do Toy Fox Terriers shed?",
+    "answer": "Lightly. Weekly brushing helps."
    },
    {
-    "answer": "Toy Fox Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Toy Fox Terriers easy to train?"
+    "question": "Are Toy Fox Terriers easy to train?",
+    "answer": "Yes. They're intelligent and eager to please."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Toy Fox Terriers shed?"
+    "question": "Do Toy Fox Terriers bark a lot?",
+    "answer": "They're alert watchdogs and can be vocal, but training helps."
    },
    {
-    "answer": "The typical Toy Fox Terrier lifespan is 13-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, allergies.",
-    "question": "What is the lifespan of a Toy Fox Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Toy Fox Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Toy Fox Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Toy Fox Terrier good with other dogs?"
+    "question": "How long do Toy Fox Terriers live?",
+    "answer": "Typically 13 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Tibetan Spaniel",
