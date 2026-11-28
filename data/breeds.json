@@ -6140,10 +6140,10 @@
   "slug": "norwich-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1936,
   "sizeCategory": "Small",
-  "weightRange": "12 lbs",
-  "heightRange": "10 in",
+  "weightRange": "11-12 lbs",
+  "heightRange": "Up to 10 in",
   "lifespan": "12-15 years",
   "coatType": "Wiry",
   "coatColors": "Red, Wheaten, Black and Tan, Grizzle",
@@ -6158,60 +6158,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Hand-stripping twice yearly",
-  "commonHealthIssues": "Epilepsy, hip dysplasia, respiratory issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Norwich Terrier's life stage and small size. Active Norwich Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Norwich Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Norwich Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Norwich Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Norwich Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Norwich Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Norwich Terriers have prick ears while their close cousins Norfolk Terriers have drop ears.",
-  "personalityDeepDive": "Owners who live with the Norwich Terrier consistently describe them as affectionate, curious and fearless, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Norwich Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Norwich Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Norwich Terrier has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: epilepsy, hip dysplasia, respiratory issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly; hand-strip 2 to 3 times a year",
+  "commonHealthIssues": "Upper airway syndrome, epilepsy, hip dysplasia, patellar luxation, difficult births",
+  "dietNotes": "Feed a quality diet in measured portions. Norwich Terriers are food-motivated and can gain weight easily, so count treats.",
+  "trainingNotes": "Norwich Terriers are intelligent but can be stubborn. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Recall is unreliable around prey, so train in safe areas. Earthdog, barn hunt, agility, and rally are excellent outlets.",
+  "history": "The Norwich Terrier was developed in East Anglia, England, in the late 1800s, around the city of Norwich. Small, red terriers were popular as ratters on farms and in stables, and with students at Cambridge University in the 1880s, where they were known as 'Cantab' or 'Trumpington' terriers. An Irish horseman named Frank Jones brought some to the United States in the early 1900s, and the dogs were sometimes called 'Jones Terriers'.\n\nOriginally, Norwich Terriers came with both prick ears and drop ears. In 1964, The Kennel Club in England separated them into two breeds: the prick-eared Norwich and the drop-eared Norfolk Terrier. The AKC recognized the Norwich Terrier in 1936 and followed with the split in 1979.",
+  "personalityDeepDive": "Norwich Terriers are affectionate, curious, and fearless. They are friendly with people, including strangers, and usually good with children and other dogs, making them more sociable than many terriers.\n\nThey have true terrier spirit: energetic, tenacious, and with a strong prey drive. Norwich Terriers love to dig, chase, and explore, and they should never be trusted off-leash in unfenced areas.\n\nThey are intelligent and can be stubborn, but they are generally eager to please. Norwich Terriers are adaptable, cheerful companions that do well in many homes.",
+  "livingWith": "Norwich Terriers adapt to apartments or houses as long as they get daily exercise and mental stimulation. A securely fenced yard is helpful, but they dig, so check fences carefully. Keep them leashed in unfenced areas.\n\nTheir wiry coat sheds little and needs only occasional grooming. Norwich Terriers are generally good with other dogs but may chase cats or small pets. They dislike being left alone for long periods and may become destructive or barky.",
+  "healthCareGuide": "Ask breeders for OFA hip results, patella evaluations, an eye exam, and information about upper airway syndrome, a condition affecting breathing that is seen in the breed. Watch for noisy breathing or exercise intolerance.\n\nOther conditions seen in the breed include epilepsy, hip dysplasia, patellar luxation, and difficult births; many female Norwich need cesarean deliveries. Norwich Terriers typically live 12 to 15 years.",
   "funFact": "Norwich Terriers have prick ears while their close cousins Norfolk Terriers have drop ears.",
-  "famousQuote": "\"Every Norwich Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "One of the smallest working terriers: an affectionate, curious, and fearless little dog with prick ears and a big heart.",
   "popularity": 109,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 19:03:10.997",
   "funFacts": [
-   "Norwich Terriers have prick ears while their close cousins Norfolk Terriers have drop ears.",
-   "The Norwich Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Norwich Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Norwich Terrier lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Norwich Terriers have prick ears; the drop-eared Norfolk Terrier was once the same breed.",
+   "Norwich Terriers were popular with Cambridge University students in the 1880s.",
+   "A Norwich Terrier named Fairewood Frolic won Best in Show at Westminster in 1998.",
+   "Norwich Terriers are among the smallest working terriers."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Norwich Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Norwich Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to epilepsy risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Norwich Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Norwich Terrier (notably epilepsy and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping twice yearly. Coat care is centered on hand-stripping twice yearly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Norwich and Norfolk Terriers are the same breed. They're separate breeds, distinguished by ear type: Norwich have prick ears, Norfolks have drop ears. Another misconception is that terriers aren't sociable; Norwich are generally friendly.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, sociable, energetic small terrier and enjoy outdoor activities.",
+  "notGoodFor": "Homes with small pets like hamsters or rabbits, owners who want an off-leash dog, and people away for long hours.",
+  "groomingGuide": "The hard, wiry outer coat and soft undercoat need weekly brushing and hand-stripping two or three times a year to remove dead hair. Clipping softens the coat. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Norwich Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Norwich Terrier a good family dog?"
+    "question": "Are Norwich Terriers good family dogs?",
+    "answer": "Yes. They're friendly, affectionate, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Norwich Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Norwich Terrier need?"
+    "question": "Do Norwich Terriers shed?",
+    "answer": "Lightly. Hand-stripping removes dead hair."
    },
    {
-    "answer": "Norwich Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Norwich Terriers easy to train?"
+    "question": "What's the difference between a Norwich and a Norfolk Terrier?",
+    "answer": "Norwich have prick ears; Norfolks have drop ears."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Norwich Terriers shed?"
+    "question": "How much exercise does a Norwich Terrier need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Norwich Terrier lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: epilepsy, hip dysplasia, respiratory issues.",
-    "question": "What is the lifespan of a Norwich Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Norwich Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Norwich Terrier is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Norwich Terrier good with other dogs?"
+    "question": "How long do Norwich Terriers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Keeshond",
@@ -6624,7 +6617,7 @@
    "Toy Fox Terriers were popular circus performers because they learn tricks quickly.",
    "The UKC recognized the breed in 1936, decades before the AKC.",
    "TFTs are classified in the AKC Toy Group but have a true terrier personality.",
-   "Toy Fox Terriers are sometimes called 'Amertoys'."
+   "Toy Fox Terriers are also known as American Toy Terriers."
   ],
   "commonMisconceptions": "That Toy Fox Terriers are delicate lap dogs. They're energetic, tough little terriers. Another misconception is that they're Chihuahua mixes; they're a distinct American breed.",
   "idealOwnerProfile": "Apartment dwellers, seniors, and active singles or families with older children who want a smart, energetic, affectionate toy dog.",
@@ -13045,7 +13038,7 @@
   "slug": "american-hairless-terrier",
   "breedGroup": "Terrier",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2016,
   "sizeCategory": "Small",
   "weightRange": "12-16 lbs",
   "heightRange": "12-16 in",
@@ -13063,61 +13056,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Skin care (sunscreen, moisturizer)",
-  "commonHealthIssues": "Patellar luxation, Legg-Calve-Perthes, skin sensitivities",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the American Hairless Terrier's life stage and small size. Active American Hairless Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "American Hairless Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired American Hairless Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The American Hairless Terrier's lineage traces back to United States, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the American Hairless Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The American Hairless Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: American Hairless Terriers are the only hairless breed native to the United States.",
-  "personalityDeepDive": "Owners who live with the American Hairless Terrier consistently describe them as energetic, alert and curious, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the American Hairless Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged American Hairless Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The American Hairless Terrier has an average lifespan of 14-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, skin sensitivities. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Bathe every week or two; apply sunscreen outdoors",
+  "commonHealthIssues": "Sunburn and skin sensitivity, patellar luxation, Legg-Calvé-Perthes disease, allergies",
+  "dietNotes": "Feed a quality diet in measured portions. AHTs are active and usually lean. Hairless dogs may burn slightly more calories in cold weather to stay warm. Ask your vet about diet if skin problems develop.",
+  "trainingNotes": "American Hairless Terriers are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions short and fun. Socialize your puppy with people, dogs, and new places. Agility, rally, obedience, barn hunt, and earthdog are excellent outlets.",
+  "history": "The American Hairless Terrier began in Louisiana in 1972, when a hairless puppy named Josephine was born in a litter of Rat Terriers. Edwin and Willie Scott, who received Josephine, bred her and eventually produced more hairless puppies. They and other breeders developed the hairless line into a distinct breed.\n\nUnlike other hairless breeds such as the Chinese Crested and Xoloitzcuintli, whose hairlessness comes from a dominant gene linked to missing teeth, the American Hairless Terrier's hairlessness comes from a recessive gene, so the dogs have a full set of teeth. The breed entered the AKC Foundation Stock Service in 2011 and was fully recognized in the Terrier Group in 2016. Some coated American Hairless Terriers are also born and are registered as part of the breed.",
+  "personalityDeepDive": "American Hairless Terriers are energetic, alert, and curious. They are affectionate with their families and usually good with children and other dogs. Many are playful and outgoing, with a lively sense of fun.\n\nThey have typical terrier traits, including a prey drive and a love of digging and chasing, but they are generally more biddable than many terriers. AHTs are intelligent and eager to please, making them relatively easy to train.\n\nAHTs are alert watchdogs and will bark to announce visitors. They thrive on companionship and enjoy being involved in family activities, and many love to snuggle under blankets.",
+  "livingWith": "American Hairless Terriers adapt to apartments or houses as long as they get daily exercise and mental stimulation. A securely fenced yard is helpful, but they may dig. Keep them leashed in unfenced areas, because they may chase small animals.\n\nHairless AHTs need protection from the elements: sunscreen or a shirt in strong sun, and a sweater or coat in cold weather. They should not be left outside for long periods. Their skin can be scratched by rough play or brush. They are a popular choice for people with dog allergies, though no dog is fully allergen-free.",
+  "healthCareGuide": "Ask breeders for patella evaluations and OFA hip results. Patellar luxation and Legg-Calvé-Perthes disease are the most common orthopedic concerns.\n\nHairless dogs can develop sunburn, skin irritation, acne, and contact allergies. Use a dog-safe sunscreen and gentle skin-care products. Other conditions seen in the breed include allergies and dental disease. AHTs are generally healthy and long-lived, typically 14 to 16 years.",
   "funFact": "American Hairless Terriers are the only hairless breed native to the United States.",
-  "famousQuote": "\"Every American Hairless Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An energetic, curious American terrier born from a single hairless Rat Terrier puppy, and a popular choice for allergy sufferers.",
   "popularity": 108,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-28 19:03:10.997",
   "funFacts": [
-   "American Hairless Terriers are the only hairless breed native to the United States.",
-   "The American Hairless Terrier originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the American Hairless Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The American Hairless Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical American Hairless Terrier lifespan is 14-16 years, meaning families should plan for that full commitment when bringing one home."
+   "The breed began with a single hairless puppy named Josephine, born in 1972.",
+   "Unlike other hairless breeds, American Hairless Terriers have a full set of teeth.",
+   "American Hairless Terrier puppies are born with a light fuzz that they lose by about eight weeks.",
+   "The breed was developed in Louisiana, where its founding puppy was born."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the American Hairless Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the American Hairless Terrier: their United States origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal American Hairless Terrier owner understands the breed's terrier-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the American Hairless Terrier (notably patellar luxation and  legg-calve-perthes) and budget for the preventive care that follows.",
-  "groomingGuide": "Skin care (sunscreen, moisturizer). Coat care is centered on skin care (sunscreen, moisturizer). Hairless breeds need diligent skin care, sunscreen, moisturizer, and protection from temperature extremes. Their hairless coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That hairless dogs need no care. AHTs need regular baths, sunscreen, and protection from cold. Another misconception is that AHTs are completely hypoallergenic; they're often better for allergy sufferers, but no dog is allergen-free.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, energetic, trainable small terrier, including many people with dog allergies.",
+  "notGoodFor": "Owners who want a dog to spend long periods outdoors, homes with small pets like hamsters, and people unwilling to manage skin care.",
+  "groomingGuide": "Hairless AHTs need a bath every week or two with a gentle shampoo to keep pores clear, plus moisturizer if the skin becomes dry. Apply dog-safe sunscreen before outdoor activity. Coated AHTs have a short coat that needs weekly brushing. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the American Hairless Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the American Hairless Terrier a good family dog?"
+    "question": "Are American Hairless Terriers good family dogs?",
+    "answer": "Yes. They're friendly, playful, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised American Hairless Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a American Hairless Terrier need?"
+    "question": "Do American Hairless Terriers shed?",
+    "answer": "Hairless AHTs don't shed hair, though their skin sheds normally."
    },
    {
-    "answer": "American Hairless Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are American Hairless Terriers easy to train?"
+    "question": "Are American Hairless Terriers hypoallergenic?",
+    "answer": "They're often better for allergy sufferers, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their hairless coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The American Hairless Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do American Hairless Terriers shed?"
+    "question": "Do AHTs need sunscreen?",
+    "answer": "Yes. Hairless AHTs need sunscreen or a shirt in strong sun."
    },
    {
-    "answer": "The typical American Hairless Terrier lifespan is 14-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, skin sensitivities.",
-    "question": "What is the lifespan of a American Hairless Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can American Hairless Terriers live in an apartment?"
-   },
-   {
-    "answer": "The American Hairless Terrier is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the American Hairless Terrier good with other dogs?"
+    "question": "How long do American Hairless Terriers live?",
+    "answer": "Typically 14 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Russell Terrier",
