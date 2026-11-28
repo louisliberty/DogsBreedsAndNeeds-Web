@@ -1504,7 +1504,7 @@
   "slug": "siberian-husky",
   "breedGroup": "Working",
   "originCountry": "Russia",
-  "yearRecognized": null,
+  "yearRecognized": 1930,
   "sizeCategory": "Medium",
   "weightRange": "35-60 lbs",
   "heightRange": "20-23.5 in",
@@ -1522,60 +1522,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "90+ minutes daily of vigorous activity",
-  "groomingFrequency": "Weekly brushing, daily during shedding season",
+  "exerciseNeeds": "Two hours a day of running, hiking, or pulling",
+  "groomingFrequency": "Brush weekly, daily during the twice-yearly coat blow",
   "commonHealthIssues": "Eye conditions, hip dysplasia, zinc deficiency",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Siberian Husky's life stage and medium size. Active Siberian Huskys burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Siberian Huskys are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Siberian Husky learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Siberian Husky's lineage traces back to Russia, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Siberian Husky carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the Siberian Husky ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: Siberian Huskies were the heroes of the 1925 serum run to Nome, Alaska, which inspired the Iditarod.",
-  "personalityDeepDive": "Owners who live with the Siberian Husky consistently describe them as loyal, mischievous and outgoing, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Siberian Husky thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Siberian Husky is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Siberian Husky has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: eye conditions, hip dysplasia, zinc deficiency. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Huskies are efficient eaters that often need less food than you would expect for their size, unless they are working hard. Feed a quality diet, measure meals, and adjust for activity. Sled dogs in training need significantly more calories.",
+  "trainingNotes": "Huskies are smart but independent, so training works best when it is fun, short, and well rewarded. Expect them to test rules. Recall is the hardest skill; keep them leashed or in secure areas. Channel their drive into sledding, canicross, bikejoring, or skijoring, which they love. Crate training helps prevent destruction while they are young.",
+  "history": "The Siberian Husky was developed by the Chukchi people of northeastern Siberia, who bred dogs that could pull light loads over long distances in extreme cold while using little food. These dogs were also part of family life and were known for their gentle temperament.\n\nHuskies were brought to Alaska in the early 1900s for sled racing. They became famous in 1925 during the 'Serum Run' to Nome, when relay teams carried diphtheria antitoxin across Alaska. The AKC recognized the breed in 1930.",
+  "personalityDeepDive": "Siberian Huskies are friendly, outgoing, and playful. Most greet strangers like old friends, which makes them terrible guard dogs and very good party guests. They usually enjoy other dogs, a legacy of working in teams.\n\nThey are also independent thinkers. Huskies were bred to run long distances and make decisions on the trail, so they don't always see the point of a command. They are famous for 'talking', howling, and dramatic protests when they don't get their way.\n\nMany have a strong prey drive and will chase cats, rabbits, and squirrels. Combine that with stamina and curiosity, and you get the breed's reputation as an escape artist. With enough running and adventure, they are joyful, affectionate companions.",
+  "livingWith": "Huskies need a lot of exercise: running, hiking, skijoring, or pulling a bike or scooter. A tired Husky is a pleasant housemate; a bored one digs, chews, and howls. They need a tall, secure fence, because many can climb, jump, or dig out, and most cannot be trusted off leash.\n\nThey shed heavily all year and 'blow' their undercoat twice a year, when hair comes out in clumps. They do best in cool climates and need shade, water, and air conditioning in warm weather. Most are quiet barkers but enthusiastic howlers, which neighbors may notice.",
+  "healthCareGuide": "Ask breeders for OFA hip results and an annual eye exam on both parents. The breed is prone to hereditary eye diseases including juvenile cataracts, progressive retinal atrophy, and corneal dystrophy, which is why the Siberian Husky Club of America emphasizes eye screening.\n\nZinc-responsive dermatosis (crusty skin around the face and feet) and hypothyroidism also occur. Overall, Huskies are a hardy breed with a long lifespan when bred carefully. Watch for heat stress in warm weather.",
   "funFact": "Siberian Huskies were the heroes of the 1925 serum run to Nome, Alaska, which inspired the Iditarod.",
-  "famousQuote": "\"Every Siberian Husky owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A friendly, tireless sled dog with a wolfish look, an escape artist's brain, and a lot of opinions.",
   "popularity": 30,
-  "lastUpdated": "2026-05-03 01:07:05.487",
+  "lastUpdated": "2026-11-28 18:15:07.400",
   "funFacts": [
-   "Siberian Huskies were the heroes of the 1925 serum run to Nome, Alaska, which inspired the Iditarod.",
-   "The Siberian Husky originated in Russia, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Siberian Husky shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Siberian Husky lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Huskies helped deliver diphtheria medicine to Nome, Alaska, in 1925.",
+   "The sled dog Balto became famous from the Serum Run, though Togo ran the longest leg.",
+   "Huskies can have blue eyes, brown eyes, or one of each.",
+   "They were bred by the Chukchi people of Siberia."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. A daily walk around the block is not \"exercise\" for a high-energy breed like the Siberian Husky. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Siberian Husky: their Russia origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to eye conditions risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Families with respectful children are usually a great fit. Above all, the ideal Siberian Husky owner understands the breed's working-group heritage from Russia and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Siberian Husky (notably eye conditions and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing, daily during shedding season. Coat care is centered on weekly brushing, daily during shedding season. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Huskies are part wolf. They are a domestic breed with no recent wolf ancestry. Another misconception is that their friendly nature makes them easy; their independence, escape skills, and energy make them challenging for many owners. Blue eyes are a normal breed trait and don't indicate poor vision.",
+  "idealOwnerProfile": "Very active owners in cool climates who want a friendly, adventurous dog.",
+  "notGoodFor": "Hot climates, small apartments, people who want an obedient off-leash dog, and homes with small pets.",
+  "groomingGuide": "Brush weekly with an undercoat rake and slicker brush, and daily during the twice-yearly coat blow. Their coat stays fairly clean and odor-free, so baths are rarely needed. Never shave a Husky; the double coat insulates against heat as well as cold. Trim nails and check paws regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Siberian Husky is generally an excellent family dog. With children they are generally great with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Siberian Husky a good family dog?"
+    "question": "Are Siberian Huskies good family dogs?",
+    "answer": "Yes, for active families. They are friendly but need lots of exercise."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Siberian Huskys commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Siberian Husky need?"
+    "question": "Do Huskies shed a lot?",
+    "answer": "Yes. They shed heavily, especially when blowing their coat twice a year."
    },
    {
-    "answer": "Siberian Huskys are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Siberian Huskys easy to train?"
+    "question": "Can Huskies live in hot climates?",
+    "answer": "It's challenging. They need shade, air conditioning, and exercise in cool hours."
    },
    {
-    "answer": "Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Siberian Huskys shed?"
+    "question": "Are Huskies easy to train?",
+    "answer": "They are smart but independent. Patience and positive training are key."
    },
    {
-    "answer": "The typical Siberian Husky lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: eye conditions, hip dysplasia, zinc deficiency.",
-    "question": "What is the lifespan of a Siberian Husky?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Siberian Huskys live in an apartment?"
-   },
-   {
-    "answer": "The Siberian Husky is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Siberian Husky good with other dogs?"
+    "question": "Why do Huskies howl?",
+    "answer": "Howling is a natural way they communicate, inherited from their sled dog ancestors."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Bernese Mountain Dog",
@@ -1866,7 +1859,7 @@
   "slug": "english-springer-spaniel",
   "breedGroup": "Sporting",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1910,
   "sizeCategory": "Medium",
   "weightRange": "40-50 lbs",
   "heightRange": "19-20 in",
@@ -1884,67 +1877,60 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Brushing 2-3 times weekly",
+  "exerciseNeeds": "At least an hour a day of running, retrieving, or hiking",
+  "groomingFrequency": "Brush two to three times a week; trim every few months",
   "commonHealthIssues": "Hip dysplasia, eye conditions, ear infections",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the English Springer Spaniel's life stage and medium size. Active English Springer Spaniels burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "English Springer Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired English Springer Spaniel learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The English Springer Spaniel's lineage traces back to England, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the English Springer Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the English Springer Spaniel ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: English Springer Spaniels 'spring' game from hiding by flushing birds into the air.",
-  "personalityDeepDive": "Owners who live with the English Springer Spaniel consistently describe them as friendly, playful and obedient, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the English Springer Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged English Springer Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The English Springer Spaniel has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, ear infections. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet suited to activity. Measure meals; Springers can gain weight if they get less exercise.",
+  "trainingNotes": "Springers learn quickly with positive training. Focus on recall, leash manners, and impulse control. Field work, hunt tests, agility, flyball, and obedience are great outlets.",
+  "history": "Spaniels have been used in Britain for centuries to find and flush game birds. Early litters often included both small 'cockers' for woodcock and larger 'springers' that sprang game into the air for hunters. In the early 1900s, the larger dogs were recognized as a separate breed, the English Springer Spaniel, by The Kennel Club in 1902.\n\nThe breed came to North America in the early 20th century and the AKC recognized it in 1910. Over time it split into two types: field lines bred for hunting and show lines bred for appearance. Both are recognized as the same breed.",
+  "personalityDeepDive": "Springers are friendly, eager to please, and full of energy. They love people and often greet everyone with enthusiasm. They are typically good with children and other dogs.\n\nThey are smart and trainable but can be excitable and easily distracted. Field-bred dogs are usually more intense and driven than show-bred dogs.\n\nSpringers want to be with their family and can be clingy. They are happiest when included in outdoor adventures and daily activities.",
+  "livingWith": "Springers need daily exercise and do best with active families who enjoy walks, hiking, or swimming. They love water and mud, so expect a dirty dog after outings.\n\nThey can be destructive or noisy if bored or left alone too long. Their ears are prone to infections, especially after swimming.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, eye exams, and DNA tests for phosphofructokinase (PFK) deficiency and fucosidosis. Ear infections are common because of their long, heavy ears. Other concerns include progressive retinal atrophy, epilepsy, and immune-mediated diseases.\n\nA small number of Springers have shown sudden aggression sometimes called 'rage syndrome', more often in show lines. Choose a breeder who prioritizes stable temperament.",
   "funFact": "English Springer Spaniels 'spring' game from hiding by flushing birds into the air.",
-  "famousQuote": "\"Every English Springer Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A cheerful, eager gun dog that flushes birds, loves water, and wants to be part of everything you do.",
   "popularity": 27,
-  "lastUpdated": "2026-05-03 01:07:05.487",
+  "lastUpdated": "2026-11-28 18:15:07.400",
   "funFacts": [
-   "English Springer Spaniels 'spring' game from hiding by flushing birds into the air.",
-   "The English Springer Spaniel originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the English Springer Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical English Springer Spaniel lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Springers got their name from 'springing' game birds into the air for hunters.",
+   "President George H. W. Bush's Springer, Millie, 'wrote' a bestselling book about life in the White House.",
+   "English Springer Spaniels are widely used as detection dogs for drugs and explosives.",
+   "Field-bred and show-bred Springers can look so different that they seem like separate breeds."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the English Springer Spaniel. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the English Springer Spaniel: their England origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal English Springer Spaniel owner understands the breed's sporting-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the English Springer Spaniel (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times weekly. Coat care is centered on brushing 2-3 times weekly. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That all Springers are the same. Field and show lines differ significantly in energy and appearance. Another misconception is that their friendliness means they don't need training; they need structure to manage excitement.",
+  "idealOwnerProfile": "Active families, hunters, and outdoor lovers who want a friendly, trainable companion.",
+  "notGoodFor": "Sedentary owners, people away all day, and those unwilling to handle grooming and ear care.",
+  "groomingGuide": "Brush two to three times a week, especially the feathering on ears, legs, and belly. Trim hair around feet and ears every few months. Clean and dry ears weekly and after swimming.",
   "faqs": [
    {
-    "answer": "Yes, the English Springer Spaniel is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the English Springer Spaniel a good family dog?"
+    "question": "Are English Springer Spaniels good family dogs?",
+    "answer": "Yes. They are friendly, affectionate, and usually great with kids and other pets."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised English Springer Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a English Springer Spaniel need?"
+    "question": "How much exercise do Springer Spaniels need?",
+    "answer": "At least an hour a day of vigorous activity, plus mental stimulation."
    },
    {
-    "answer": "English Springer Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are English Springer Spaniels easy to train?"
+    "question": "Do Springer Spaniels shed?",
+    "answer": "Yes, moderately. Regular brushing helps manage it."
    },
    {
-    "answer": "Their medium coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do English Springer Spaniels shed?"
+    "question": "What's the difference between field and show Springers?",
+    "answer": "Field Springers are lighter, faster, and more driven. Show Springers have longer coats and are usually calmer."
    },
    {
-    "answer": "The typical English Springer Spaniel lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, ear infections.",
-    "question": "What is the lifespan of a English Springer Spaniel?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can English Springer Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The English Springer Spaniel is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the English Springer Spaniel good with other dogs?"
+    "question": "How long do Springer Spaniels live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Shetland Sheepdog",
   "slug": "shetland-sheepdog",
   "breedGroup": "Herding",
   "originCountry": "Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1911,
   "sizeCategory": "Small",
   "weightRange": "15-25 lbs",
   "heightRange": "13-16 in",
@@ -1962,60 +1948,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
+  "exerciseNeeds": "About an hour a day of walks, play, and training",
+  "groomingFrequency": "Brush two to three times a week, daily during sheds",
   "commonHealthIssues": "Hip dysplasia, eye anomaly, dermatomyositis",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Shetland Sheepdog's life stage and small size. Active Shetland Sheepdogs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Shetland Sheepdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Shetland Sheepdog learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Shetland Sheepdog's lineage traces back to Scotland, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Shetland Sheepdog carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the Shetland Sheepdog ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: Shelties are so intelligent they consistently rank among the top breeds in obedience competitions.",
-  "personalityDeepDive": "Owners who live with the Shetland Sheepdog consistently describe them as playful, energetic and bright, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Shetland Sheepdog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Shetland Sheepdog is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Shetland Sheepdog has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye anomaly, dermatomyositis. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality diet for small to medium breeds in measured portions. Shelties gain weight easily, and their fluffy coat can hide extra pounds, so check by feeling the ribs. Ask your vet about fat levels if your dog has a history of gallbladder or pancreatic problems.",
+  "trainingNotes": "Shelties are among the most trainable breeds. Positive, reward-based methods work best; harsh corrections shut them down. Teach a quiet cue and a calm 'settle' early. Socialize widely to build confidence with strangers and new places. Agility, obedience, rally, herding, and tricks are excellent outlets for their brains.",
+  "history": "The Shetland Sheepdog comes from the Shetland Islands, about 100 miles north of mainland Scotland, where everything from the ponies to the sheep is small. Crofters kept compact, quick dogs to herd sheep and poultry and to chase birds and sheep out of gardens. These island dogs were likely crossed with small working collies from the mainland and with toy breeds brought by visiting ships, producing a miniature herder with a soft temperament.\n\nThe breed was first shown as the Shetland Collie, but Collie breeders objected to the name, and it became the Shetland Sheepdog. The AKC registered its first Sheltie in 1911, and The Kennel Club gave the breed full recognition under its new name in 1914.",
+  "personalityDeepDive": "Shelties are gentle, affectionate, and remarkably smart. They are tuned in to their people's moods and routines, and many seem to anticipate what you want before you ask. With strangers they tend to be reserved, standing back until they decide a newcomer is safe.\n\nThey are sensitive dogs. A harsh voice can upset them, and they do best with calm, consistent handling. Their alarm-dog past shows in their barking, which is frequent and high-pitched.\n\nShelties love to learn and work with you, which is why they dominate obedience and agility rings. They also love to herd and may circle and nip at running children or chase cars if allowed.",
+  "livingWith": "Shelties adapt well to houses or apartments as long as they get daily walks, play, and training. Barking is the biggest lifestyle issue: they alert to every noise, which can be a problem with close neighbors. Teaching a 'quiet' cue and avoiding boredom both help.\n\nTheir abundant double coat sheds steadily and heavily twice a year, and hair collects behind the ears and on the 'pants'. They are generally good with respectful children and other pets. Many are sensitive to loud noises such as thunderstorms or fireworks, so a calm retreat space is useful.",
+  "healthCareGuide": "Ask breeders for eye exams and DNA tests for collie eye anomaly (CEA), MDR1 drug sensitivity, and von Willebrand disease type III, plus OFA hip results. Dermatomyositis, an inherited inflammatory condition affecting the skin and muscles, occurs in the breed and often appears as sores on the face, ears, and legs in young dogs.\n\nHypothyroidism, gallbladder mucoceles, and progressive retinal atrophy are also seen. Keep your Sheltie's MDR1 status on file, as dogs with the mutation react badly to certain common medications.",
   "funFact": "Shelties are so intelligent they consistently rank among the top breeds in obedience competitions.",
-  "famousQuote": "\"Every Shetland Sheepdog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A small, sensitive, very bright herding dog from the Shetland Islands, with a gorgeous coat and a voice to match.",
   "popularity": 29,
-  "lastUpdated": "2026-05-03 01:07:05.487",
+  "lastUpdated": "2026-11-28 18:15:07.400",
   "funFacts": [
-   "Shelties are so intelligent they consistently rank among the top breeds in obedience competitions.",
-   "The Shetland Sheepdog originated in Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Shetland Sheepdog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Shetland Sheepdog lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Shelties come from the Shetland Islands, also known for small ponies and sheep.",
+   "The breed was originally called the Shetland Collie.",
+   "Shelties consistently rank among the top breeds in agility competitions.",
+   "Many Shelties have a 'blue merle' coat with marbled gray and black patches."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Shetland Sheepdog. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Shetland Sheepdog: their Scotland origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Shetland Sheepdog owner understands the breed's herding-group heritage from Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Shetland Sheepdog (notably hip dysplasia and  eye anomaly) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Shelties are miniature Rough Collies. They look similar but are a separate breed with different origins. Another misconception is that their size makes them low-energy; Shelties are active herding dogs that need daily exercise and mental work.",
+  "idealOwnerProfile": "Families and individuals who want a gentle, smart, trainable dog and don't mind barking or shedding.",
+  "notGoodFor": "Owners who want a quiet dog, homes with thin shared walls, people who dislike dog hair, and households that prefer rough, loud play.",
+  "groomingGuide": "Brush two to three times a week with a pin brush and undercoat rake, working down to the skin, and daily during seasonal sheds. Check behind the ears, under the legs, and the rear for mats. Trim hair between the paw pads and around the feet. Never shave the coat, which protects against both cold and heat.",
   "faqs": [
    {
-    "answer": "Yes, the Shetland Sheepdog is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Shetland Sheepdog a good family dog?"
+    "question": "Do Shetland Sheepdogs bark a lot?",
+    "answer": "Yes, many do. Training a quiet cue and providing enough activity helps."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Shetland Sheepdogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Shetland Sheepdog need?"
+    "question": "Are Shelties good family dogs?",
+    "answer": "Yes. They are gentle and affectionate, though they may herd children."
    },
    {
-    "answer": "Shetland Sheepdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Shetland Sheepdogs easy to train?"
+    "question": "Do Shelties shed a lot?",
+    "answer": "Yes. Their double coat sheds heavily, especially in spring and fall."
    },
    {
-    "answer": "Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Shetland Sheepdogs shed?"
+    "question": "Are Shelties easy to train?",
+    "answer": "Yes. They are among the most trainable breeds."
    },
    {
-    "answer": "The typical Shetland Sheepdog lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye anomaly, dermatomyositis.",
-    "question": "What is the lifespan of a Shetland Sheepdog?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Shetland Sheepdogs live in an apartment?"
-   },
-   {
-    "answer": "The Shetland Sheepdog is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Shetland Sheepdog good with other dogs?"
+    "question": "How long do Shelties live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Brittany",
@@ -2178,7 +2157,7 @@
   "slug": "miniature-american-shepherd",
   "breedGroup": "Herding",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2015,
   "sizeCategory": "Small",
   "weightRange": "20-40 lbs",
   "heightRange": "13-18 in",
@@ -2196,67 +2175,60 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
+  "exerciseNeeds": "At least an hour a day of exercise plus training or herding games",
+  "groomingFrequency": "Brush weekly, more during seasonal sheds",
   "commonHealthIssues": "Hip dysplasia, eye defects, MDR1 gene mutation",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Miniature American Shepherd's life stage and small size. Active Miniature American Shepherds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Miniature American Shepherds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Miniature American Shepherd learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Miniature American Shepherd's lineage traces back to United States, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Miniature American Shepherd carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the Miniature American Shepherd ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: Mini Americans were developed from small Australian Shepherds selected for their compact size.",
-  "personalityDeepDive": "Owners who live with the Miniature American Shepherd consistently describe them as intelligent, versatile and loyal, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Miniature American Shepherd thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Miniature American Shepherd is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Miniature American Shepherd has an average lifespan of 12-13 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye defects, mdr1 gene mutation. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality diet matched to activity; a dog doing agility several times a week needs more than a pet that walks twice a day. Measure meals and keep a visible waist. Use part of the daily ration for training or in puzzle toys to add mental exercise.",
+  "trainingNotes": "Minis learn fast and love a job. Use positive, upbeat training with food and toy rewards, and keep sessions varied so they don't get bored. Teach impulse control early: waiting at doors, settling on a mat, and leaving moving things alone. Socialize widely between 8 and 16 weeks and keep it up through adolescence. Agility, herding, rally, disc dog, and trick training are all excellent outlets.",
+  "history": "The Miniature American Shepherd was developed in California in the late 1960s from small Australian Shepherds. Breeders selected for size while keeping the herding ability and temperament of the larger dogs. The dogs became popular with horse people and rodeo riders, who liked their size for travel.\n\nThe breed was first known as the Miniature Australian Shepherd. It was renamed and recognized by the AKC as the Miniature American Shepherd in 2015.",
+  "personalityDeepDive": "Miniature American Shepherds are intelligent, energetic, and deeply loyal. Most attach strongly to their own people and follow them from room to room, while staying reserved or watchful with strangers until they have had time to size them up. That caution is part of their herding heritage, not shyness, but it needs early socialization so it doesn't tip into fearfulness.\n\nThey have the full herding instinct of their larger Aussie ancestors. Expect circling, staring, and sometimes nipping at the heels of running children, bikes, or other pets. Redirecting that drive into games and training works far better than scolding it.\n\nGiven enough to do, Minis are affectionate, playful, and funny companions who fit into smaller homes and cars than a standard Aussie. Left bored, they become barkers, chewers, or worriers.",
+  "livingWith": "A Mini American is a full-power herding dog in a medium-small body. It can live in an apartment or townhouse, but only with owners who walk, run, hike, or train every day; size does not reduce energy. A fenced yard helps for games of fetch.\n\nThey shed moderately all year and heavily twice a year. Many are sensitive to sudden noises and fast movement, and some react to skateboards or joggers until taught to settle. Because they bond closely, they do best in homes where someone is around for a good part of the day, and they travel well, which makes them popular with people who take their dogs everywhere.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an annual eye exam, and DNA tests for MDR1, hereditary cataracts (HSF4), and progressive retinal atrophy (prcd-PRA). The MDR1 mutation makes affected dogs sensitive to certain common drugs, including some dewormers and anti-diarrhea medicines, so keep your dog's result on file with your vet.\n\nNever buy from a merle-to-merle breeding: puppies that inherit two merle genes have a high risk of deafness and blindness. Epilepsy and luxating kneecaps are also seen in the breed. Overall, carefully bred Minis are sturdy, long-lived dogs.",
   "funFact": "Mini Americans were developed from small Australian Shepherds selected for their compact size.",
-  "famousQuote": "\"Every Miniature American Shepherd owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An Aussie in a smaller package: smart, athletic, devoted, and still every bit a herding dog.",
   "popularity": 28,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:15:07.400",
   "funFacts": [
-   "Mini Americans were developed from small Australian Shepherds selected for their compact size.",
-   "The Miniature American Shepherd originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Miniature American Shepherd shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Miniature American Shepherd lifespan is 12-13 years, meaning families should plan for that full commitment when bringing one home."
+   "The breed was originally called the Miniature Australian Shepherd.",
+   "Many have eyes of two different colors.",
+   "They were popular with horse riders for their portable size.",
+   "The AKC recognized the breed in 2015."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Miniature American Shepherd. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Miniature American Shepherd: their United States origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Miniature American Shepherd owner understands the breed's herding-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Miniature American Shepherd (notably hip dysplasia and  eye defects) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a smaller Aussie needs less exercise. Minis have the same drive and energy as full-size Australian Shepherds. Another misconception is that 'toy Aussies' are the same breed; toy-sized dogs sold under that name are not part of the AKC standard and are often bred for size over health.",
+  "idealOwnerProfile": "Active individuals and families who want a smart, trainable, portable companion for hiking, dog sports, or travel, and who enjoy daily training.",
+  "notGoodFor": "Sedentary owners, people away for long workdays, homes with very young children who run and squeal (which triggers herding), and anyone expecting a calm lap dog because of the smaller size.",
+  "groomingGuide": "The medium-length double coat needs weekly brushing with a slicker brush and undercoat rake, and more frequent brushing during spring and fall sheds. Pay attention to the feathering behind the ears and on the back legs, where tangles form. Trim nails every few weeks, check ears, and brush teeth regularly. Don't shave the coat.",
   "faqs": [
    {
-    "answer": "Yes, the Miniature American Shepherd is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Miniature American Shepherd a good family dog?"
+    "question": "How big do Miniature American Shepherds get?",
+    "answer": "They stand about 13 to 18 inches tall and weigh about 20 to 40 pounds."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Miniature American Shepherds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Miniature American Shepherd need?"
+    "question": "Are Miniature American Shepherds good family dogs?",
+    "answer": "Yes, for active families. They may herd children, so supervision is important."
    },
    {
-    "answer": "Miniature American Shepherds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Miniature American Shepherds easy to train?"
+    "question": "Do Miniature American Shepherds shed?",
+    "answer": "Yes, moderately to heavily, especially during seasonal changes."
    },
    {
-    "answer": "Their medium coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Miniature American Shepherds shed?"
+    "question": "What is the difference between a Miniature American Shepherd and an Australian Shepherd?",
+    "answer": "Mainly size. Miniature Americans are smaller but similar in temperament and energy."
    },
    {
-    "answer": "The typical Miniature American Shepherd lifespan is 12-13 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye defects, mdr1 gene mutation.",
-    "question": "What is the lifespan of a Miniature American Shepherd?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Miniature American Shepherds live in an apartment?"
-   },
-   {
-    "answer": "The Miniature American Shepherd is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Miniature American Shepherd good with other dogs?"
+    "question": "How long do Miniature American Shepherds live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Border Collie",
   "slug": "border-collie",
   "breedGroup": "Herding",
   "originCountry": "Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1995,
   "sizeCategory": "Medium",
   "weightRange": "30-55 lbs",
   "heightRange": "18-22 in",
@@ -2274,60 +2246,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "90+ minutes daily of intense activity",
-  "groomingFrequency": "Brushing 2-3 times per week",
+  "exerciseNeeds": "Two hours or more of vigorous activity and mental work a day",
+  "groomingFrequency": "Brush once or twice a week, more during sheds",
   "commonHealthIssues": "Hip dysplasia, epilepsy, collie eye anomaly",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Border Collie's life stage and medium size. Active Border Collies burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Border Collies are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Border Collie learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Border Collie's lineage traces back to Scotland, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Border Collie carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Border Collie sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Border Collies are widely regarded as the most intelligent of all dog breeds.",
-  "personalityDeepDive": "Owners who live with the Border Collie consistently describe them as affectionate, smart and energetic, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Border Collie thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Border Collie is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Border Collie has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, epilepsy, collie eye anomaly. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet that matches activity; working dogs may need much more food than pets. Keep them lean and athletic. Use food puzzles and training to add mental work to meals.",
+  "trainingNotes": "Border Collies learn faster than almost any breed. Use positive, engaging training and give them a job. Teach impulse control early: settling on a mat, ignoring moving objects, and waiting calmly. Herding, agility, frisbee, obedience, flyball, and treibball are excellent outlets.",
+  "history": "The Border Collie was developed in the hill country along the border between Scotland and England, where shepherds needed a fast, tireless dog that could gather sheep across huge, rough pastures and respond to whistles at long distance. Breeding was based purely on working ability, and appearance varied widely.\n\nThe breed's modern form traces to a dog named Old Hemp, born in Northumberland in 1893, whose quiet, intense herding style became the model for generations of working dogs. The International Sheep Dog Society, founded in 1906, still keeps a studbook focused on herding ability. Many Border Collie fanciers opposed AKC recognition to keep the breed focused on work, but the AKC recognized it in 1995.",
+  "personalityDeepDive": "Border Collies are intensely smart, sensitive, and driven. They watch everything and learn incredibly fast, both good habits and bad ones. Many show the classic 'eye', a fixed stare used to control sheep, which they may turn on balls, cats, or children.\n\nThey are affectionate and loyal with their family but can be reserved with strangers. They are sensitive to tone and noise, and some are anxious or reactive if not well socialized.\n\nA Border Collie without enough to do will invent work: herding cars, chasing shadows, or obsessively fetching. With real work or sports, they are extraordinary partners.",
+  "livingWith": "Border Collies need much more than a walk around the block. They do best with active owners who run, hike, train, or do dog sports, or on farms with livestock. Mental exercise matters as much as physical.\n\nThey may herd children, nipping at ankles, so supervise and redirect. Many are sensitive to sudden noises and movement. They shed moderately to heavily. Apartment life is hard unless the owner is unusually active.",
+  "healthCareGuide": "Ask breeders for OFA hip results and DNA tests for collie eye anomaly (CEA), trapped neutrophil syndrome (TNS), neuronal ceroid lipofuscinosis (CL), MDR1, and imaging of the eyes. Epilepsy occurs in the breed. Some Border Collies develop exercise-induced collapse syndrome after intense work in heat.\n\nDeafness is more common in dogs with a lot of white on the head. Overall, Border Collies are a fairly healthy, long-lived breed when bred carefully.",
   "funFact": "Border Collies are widely regarded as the most intelligent of all dog breeds.",
-  "famousQuote": "\"Every Border Collie owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The workaholic of the dog world: brilliant, intense, and happiest with a job to do every single day.",
   "popularity": 26,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:15:07.400",
   "funFacts": [
-   "Border Collies are widely regarded as the most intelligent of all dog breeds.",
-   "The Border Collie originated in Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Border Collie shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Border Collie lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "A Border Collie named Chaser learned the names of more than 1,000 toys.",
+   "Old Hemp, born in 1893, is considered the father of the modern Border Collie.",
+   "Many Border Collie breeders resisted AKC recognition to keep the breed focused on herding.",
+   "Border Collies dominate sheepdog trials and agility competitions worldwide."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Border Collie. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Border Collie: their Scotland origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Border Collie owner understands the breed's herding-group heritage from Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Border Collie (notably hip dysplasia and  epilepsy) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a big yard is enough. Border Collies need structured activity with their people. Another misconception is that their intelligence makes them easy; smart dogs need more management, not less.",
+  "idealOwnerProfile": "Very active owners, farmers, and dog-sport enthusiasts who want a brilliant, devoted working partner and can provide daily exercise and training.",
+  "notGoodFor": "Apartment dwellers without an active lifestyle, families wanting a relaxed pet, people away all day, and first-time owners unprepared for a high-drive dog.",
+  "groomingGuide": "Border Collies come in rough (medium-length) and smooth (short) coats. Brush once or twice a week, more often during seasonal sheds. Check feet and ears after outdoor work. Trim nails and brush teeth regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Border Collie is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Border Collie a good family dog?"
+    "question": "How much exercise does a Border Collie need?",
+    "answer": "A lot: two hours or more of activity a day, including mental challenges like training or herding."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Border Collies commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Border Collie need?"
+    "question": "Are Border Collies good family dogs?",
+    "answer": "Yes, for active families. They may try to herd children, so supervision and training are important."
    },
    {
-    "answer": "Border Collies are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Border Collies easy to train?"
+    "question": "Can Border Collies live in apartments?",
+    "answer": "It's difficult unless the owner is very active and committed to daily exercise and training."
    },
    {
-    "answer": "Their medium coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Border Collies shed?"
+    "question": "Do Border Collies shed a lot?",
+    "answer": "They shed moderately year-round and more heavily during seasonal changes."
    },
    {
-    "answer": "The typical Border Collie lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, epilepsy, collie eye anomaly.",
-    "question": "What is the lifespan of a Border Collie?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Border Collies live in an apartment?"
-   },
-   {
-    "answer": "The Border Collie is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Border Collie good with other dogs?"
+    "question": "Are Border Collies the smartest dog breed?",
+    "answer": "They are widely considered among the most intelligent breeds, especially for learning commands and working tasks."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Vizsla",
