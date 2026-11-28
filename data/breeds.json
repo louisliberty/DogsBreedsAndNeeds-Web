@@ -3442,7 +3442,7 @@
   "slug": "chesapeake-bay-retriever",
   "breedGroup": "Sporting",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 1878,
   "sizeCategory": "Large",
   "weightRange": "55-80 lbs",
   "heightRange": "21-26 in",
@@ -3460,60 +3460,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "At least an hour of swimming, retrieving, or running daily",
+  "groomingFrequency": "Brush weekly; bathe rarely to protect the coat's oils",
   "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, bloat",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Chesapeake Bay Retriever's life stage and large size. Active Chesapeake Bay Retrievers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Chesapeake Bay Retrievers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Chesapeake Bay Retriever learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Chesapeake Bay Retriever's lineage traces back to United States, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Chesapeake Bay Retriever carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Chesapeake Bay Retriever sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Chesapeake Bay Retrievers have a wavy, waterproof coat and can break through ice to retrieve waterfowl.",
-  "personalityDeepDive": "Owners who live with the Chesapeake Bay Retriever consistently describe them as affectionate, bright and sensitive, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Chesapeake Bay Retriever thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Chesapeake Bay Retriever is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Chesapeake Bay Retriever has an average lifespan of 10-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, bloat. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a quality diet matched to activity; working retrievers in cold water burn many calories. Measure meals to keep them lean when they are less active.",
+  "trainingNotes": "Chesapeakes are intelligent and capable but can be stubborn and sensitive to unfairness. Use consistent, positive training and start socialization early. They respond well to purposeful work. Retrieving, hunt tests, dock diving, tracking, and obedience are excellent outlets.",
+  "history": "The Chesapeake Bay Retriever traces its roots to 1807, when an English ship wrecked off the coast of Maryland and two Newfoundland-type puppies, a male named Sailor and a female named Canton, were rescued. Both became renowned water retrievers. Local hunters bred them and their descendants with other dogs, likely including flat-coated and curly-coated retrievers and local hounds, to create a dog that could retrieve ducks from the icy, rough waters of the Chesapeake Bay.\n\nMarket hunters prized Chessies for retrieving hundreds of ducks a day in freezing conditions. The AKC recognized the breed in 1878, making it one of the earliest breeds in the AKC studbook. It is the state dog of Maryland.",
+  "personalityDeepDive": "Chesapeakes are loyal, bright, and courageous, with a stronger, more independent personality than most retrievers. They tend to bond closely with their families and are often protective and reserved with strangers. Many have a strong sense of territory.\n\nThey are hard workers with tremendous stamina and toughness, bred to retrieve for hours in frigid water. That determination can show up as stubbornness in training.\n\nWith their own people, Chessies are affectionate and playful. They are not the easygoing, everyone-is-a-friend retriever many people expect, and they do best with experienced owners who appreciate a dog with opinions.",
+  "livingWith": "A Chessie needs daily exercise, ideally swimming and retrieving, and a family that enjoys outdoor activities. They love cold water and are happy in conditions that would send other dogs running inside. A fenced yard is valuable.\n\nTheir oily, wavy coat sheds moderately and has a distinctive musky odor, especially when wet. Because of their protective nature and sometimes dominant attitude with other dogs, early socialization and consistent training are essential. They are generally good with their own family's children.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and DNA tests for degenerative myelopathy, progressive retinal atrophy (prcd-PRA), exercise-induced collapse, and von Willebrand disease. Hip dysplasia is the main orthopedic concern.\n\nBloat can occur, and ear infections are common in dogs that swim often. Chessies are otherwise a hardy, rugged breed.",
   "funFact": "Chesapeake Bay Retrievers have a wavy, waterproof coat and can break through ice to retrieve waterfowl.",
-  "famousQuote": "\"Every Chesapeake Bay Retriever owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A tough, oily-coated water retriever from Maryland: powerful, loyal, and far more serious than a Lab.",
   "popularity": 56,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:26:46.850",
   "funFacts": [
-   "Chesapeake Bay Retrievers have a wavy, waterproof coat and can break through ice to retrieve waterfowl.",
-   "The Chesapeake Bay Retriever originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Chesapeake Bay Retriever shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Chesapeake Bay Retriever lifespan is 10-13 years, meaning families should plan for that full commitment when bringing one home."
+   "The Chesapeake Bay Retriever is the state dog of Maryland.",
+   "The breed's foundation dogs, Sailor and Canton, were rescued from a shipwreck in 1807.",
+   "Chessie coat colors are described as brown, sedge, and deadgrass, to match their hunting environment.",
+   "Their oily, wavy coat sheds water like a duck's feathers."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Chesapeake Bay Retriever. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Chesapeake Bay Retriever: their United States origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Chesapeake Bay Retriever owner understands the breed's sporting-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Chesapeake Bay Retriever (notably hip dysplasia and  progressive retinal atrophy) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Their double coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That all retrievers have the same temperament. Chessies are more independent, protective, and strong-willed than Labs or Goldens. Another misconception is that their coat needs frequent bathing; bathing damages its waterproofing.",
+  "idealOwnerProfile": "Experienced, active owners and hunters who want a loyal, rugged, protective retriever and enjoy training.",
+  "notGoodFor": "First-time owners expecting a Lab-like temperament, sedentary households, and people who want a dog that loves every stranger.",
+  "groomingGuide": "Brush weekly with a rubber curry or bristle brush. Bathe rarely, because shampoo strips the oils that make the coat waterproof. Rinse with fresh water after swimming in salt water. Trim nails and dry ears after swims.",
   "faqs": [
    {
-    "answer": "Yes, the Chesapeake Bay Retriever is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Chesapeake Bay Retriever a good family dog?"
+    "question": "Are Chesapeake Bay Retrievers good family dogs?",
+    "answer": "They can be with experienced owners. They're loyal and affectionate with family but more protective and independent than Labs."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Chesapeake Bay Retrievers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Chesapeake Bay Retriever need?"
+    "question": "Do Chesapeake Bay Retrievers shed?",
+    "answer": "Moderately. Weekly brushing helps."
    },
    {
-    "answer": "Chesapeake Bay Retrievers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Chesapeake Bay Retrievers easy to train?"
+    "question": "Why does my Chessie smell?",
+    "answer": "Their oily, waterproof coat has a natural musky odor, especially when wet."
    },
    {
-    "answer": "Their double coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Chesapeake Bay Retrievers shed?"
+    "question": "How much exercise does a Chesapeake need?",
+    "answer": "At least an hour a day, ideally including swimming or retrieving."
    },
    {
-    "answer": "The typical Chesapeake Bay Retriever lifespan is 10-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, bloat.",
-    "question": "What is the lifespan of a Chesapeake Bay Retriever?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Chesapeake Bay Retrievers live in an apartment?"
-   },
-   {
-    "answer": "The Chesapeake Bay Retriever is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Chesapeake Bay Retriever good with other dogs?"
+    "question": "How long do Chesapeake Bay Retrievers live?",
+    "answer": "Typically 10 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Akita",
@@ -4182,11 +4175,11 @@
   "slug": "scottish-terrier",
   "breedGroup": "Terrier",
   "originCountry": "Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Small",
   "weightRange": "18-22 lbs",
   "heightRange": "10 in",
-  "lifespan": "12 years",
+  "lifespan": "11-13 years",
   "coatType": "Wiry",
   "coatColors": "Black, Wheaten, Brindle",
   "sheddingLevel": "Low",
@@ -4200,61 +4193,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Hand-stripping or clipping regularly",
+  "exerciseNeeds": "Daily walks and play; about 45 minutes",
+  "groomingFrequency": "Brush a few times a week; strip or clip every 6 to 8 weeks",
   "commonHealthIssues": "Scottie cramp, von Willebrand's disease, cancer",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Scottish Terrier's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Scottish Terriers are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Scottish Terrier's lineage traces back to Scotland, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Scottish Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Scottish Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Three U.S. presidents, Roosevelt, Eisenhower, and George W. Bush, owned Scottish Terriers.",
-  "personalityDeepDive": "Owners who live with the Scottish Terrier consistently describe them as independent, confident and spirited, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, cautious around other dogs and benefits from careful introductions, and cautious around new people and benefits from careful introductions; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Scottish Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Scottish Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Scottish Terrier has an average lifespan of 12 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: scottie cramp, von willebrand's disease, cancer. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality small-breed diet in measured portions and keep your Scottie lean. Some research suggests that adding vegetables such as leafy greens to the diet may be associated with lower bladder cancer risk in Scotties; ask your vet before making changes.",
+  "trainingNotes": "Scotties are smart but independent and can be stubborn. Use short, positive sessions with food rewards. Socialize them early with people and dogs. Teach a 'quiet' cue. Earthdog trials and barn hunt suit their instincts.",
+  "history": "The Scottish Terrier comes from the Highlands of Scotland, where small, tough terriers hunted foxes, badgers, and rats among the rocks. Several short-legged Highland terriers, including the Skye, Cairn, and West Highland White, share this background, and early names were used loosely.\n\nThe Scottie was standardized in the late 1800s in Aberdeen, which is why it was once called the Aberdeen Terrier. The Earl of Dumbarton nicknamed the breed 'little Diehard' for its toughness. The first Scotties arrived in the US in the 1880s, and the AKC recognized the breed in 1885.",
+  "personalityDeepDive": "Scotties are confident, dignified, and independent. They are loyal to their families, often attaching most strongly to one person, and reserved with strangers. They are not usually lap dogs, preferring to sit nearby and watch over the household.\n\nThey are brave and determined, with strong terrier instincts to dig and chase. Many are vocal watchdogs. They can be stubborn and sensitive, responding poorly to harsh handling.\n\nScotties can be scrappy with other dogs and may not tolerate small pets. With early socialization, they are steady, entertaining companions with a lot of character.",
+  "livingWith": "Scotties adapt to apartments or houses and need daily walks and play. They may dig in yards and chase squirrels, so keep them leashed or in secure areas. Their short legs mean they can't swim well, so supervise them near water.\n\nThey are often wary of strangers and can be protective. They do best with adults or families with older, respectful children who won't push their boundaries.",
+  "healthCareGuide": "Scottish Terriers are prone to several cancers, especially bladder cancer (transitional cell carcinoma), which is far more common in the breed than in most others; watch for blood in the urine or straining. Scottie cramp, a harmless neurological condition causing temporary stiffness during excitement, also occurs.\n\nAsk breeders about von Willebrand disease (a bleeding disorder, DNA test available) and craniomandibular osteopathy. Liver enzyme elevations, allergies, and hypothyroidism are also seen.",
   "funFact": "Three U.S. presidents, Roosevelt, Eisenhower, and George W. Bush, owned Scottish Terriers.",
-  "famousQuote": "\"Every Scottish Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The dignified 'Diehard': a short-legged, bearded Scottish terrier with a bold heart and an independent streak.",
   "popularity": 57,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:26:46.850",
   "funFacts": [
-   "Three U.S. presidents, Roosevelt, Eisenhower, and George W. Bush, owned Scottish Terriers.",
-   "The Scottish Terrier originated in Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Scottish Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Scottish Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Scottish Terrier lifespan is 12 years, meaning families should plan for that full commitment when bringing one home."
+   "President Franklin D. Roosevelt's Scottie, Fala, was famous and is included in his memorial in Washington, D.C.",
+   "The Scottie is one of the original Monopoly tokens.",
+   "The breed was once called the Aberdeen Terrier.",
+   "The Earl of Dumbarton nicknamed Scotties the 'little Diehard'."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. Don't assume a \"moderate energy\" label like the Scottish Terrier's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Scottish Terrier: their Scotland origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to scottie cramp risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Scottish Terrier owner understands the breed's terrier-group heritage from Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Scottish Terrier (notably scottie cramp and  von willebrand's disease) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping or clipping regularly. Coat care is centered on hand-stripping or clipping regularly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Scotties are aloof because they're unfriendly. They're loyal but reserved. Another misconception is that small terriers need little exercise; they need daily activity.",
+  "idealOwnerProfile": "Adults and experienced owners who appreciate a dignified, independent small dog.",
+  "notGoodFor": "Homes with cats, rabbits, or other small pets, families with very young children, and people who want a cuddly, always-agreeable lapdog.",
+  "groomingGuide": "The wiry double coat needs brushing a few times a week and hand-stripping or clipping every six to eight weeks to keep the classic shape; show dogs are hand-stripped, while many pets are clipped. Trim and comb the beard, eyebrows, and leg furnishings, and wipe the beard after meals. Trim nails regularly.",
   "faqs": [
    {
-    "answer": "The Scottish Terrier can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Scottish Terrier a good family dog?"
+    "question": "Are Scottish Terriers good family dogs?",
+    "answer": "They can be with older, respectful children. They're loyal but independent."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Scottish Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Scottish Terrier need?"
+    "question": "Do Scottish Terriers shed?",
+    "answer": "Very little. Their wiry coat needs regular grooming."
    },
    {
-    "answer": "Scottish Terriers are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Scottish Terriers easy to train?"
+    "question": "What is Scottie cramp?",
+    "answer": "A harmless neurological condition causing temporary stiffness during excitement."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Scottish Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Scottish Terriers shed?"
+    "question": "Are Scottish Terriers prone to cancer?",
+    "answer": "Yes, especially bladder cancer. Regular checkups are important."
    },
    {
-    "answer": "The typical Scottish Terrier lifespan is 12 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: scottie cramp, von willebrand's disease, cancer.",
-    "question": "What is the lifespan of a Scottish Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Scottish Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Scottish Terrier is cautious around other dogs and benefits from careful introductions. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Scottish Terrier good with other dogs?"
+    "question": "How long do Scottish Terriers live?",
+    "answer": "Typically 11 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Whippet",
@@ -6651,7 +6636,7 @@
   "slug": "german-wirehaired-pointer",
   "breedGroup": "Sporting",
   "originCountry": "Germany",
-  "yearRecognized": null,
+  "yearRecognized": 1959,
   "sizeCategory": "Large",
   "weightRange": "50-70 lbs",
   "heightRange": "22-26 in",
@@ -6669,60 +6654,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Hand-stripping periodically",
+  "exerciseNeeds": "At least 90 minutes of vigorous activity daily",
+  "groomingFrequency": "Brush weekly; hand-strip a few times a year",
   "commonHealthIssues": "Hip dysplasia, eye conditions, von Willebrand's disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the German Wirehaired Pointer's life stage and large size. Active German Wirehaired Pointers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "German Wirehaired Pointers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired German Wirehaired Pointer learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The German Wirehaired Pointer's lineage traces back to Germany, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the German Wirehaired Pointer carries hallmark traits of the group, visible in everything from how they move to how they read situations. The German Wirehaired Pointer sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: German Wirehaired Pointers have a water-repellent, wiry coat that protects them in harsh terrain.",
-  "personalityDeepDive": "Owners who live with the German Wirehaired Pointer consistently describe them as affectionate, eager and enthusiastic, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the German Wirehaired Pointer thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged German Wirehaired Pointer is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The German Wirehaired Pointer has an average lifespan of 14-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, von willebrand's disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a quality diet matched to activity; working GWPs in hunting season need significantly more calories. Measure meals and keep them lean. Divide food into two meals to lower bloat risk.",
+  "trainingNotes": "GWPs are smart and trainable but can be strong-willed, especially as adolescents. Use consistent, positive training with clear rules, and exercise them before sessions. Socialize widely from puppyhood. Hunt tests, NAVHDA, tracking, field trials, and agility are excellent outlets.",
+  "history": "The German Wirehaired Pointer, or Deutsch Drahthaar, was developed in Germany in the late 1800s by hunters who wanted a versatile dog that could point, retrieve, track, and work in all terrain and weather. They combined the Pudelpointer, Griffon, German Shorthaired Pointer, and other breeds, selecting for a harsh, water-repellent wire coat.\n\nThe German breed club was founded in 1902, and its strict testing focused on working ability. The breed came to the US in the 1920s and was recognized by the AKC in 1959.",
+  "personalityDeepDive": "German Wirehaired Pointers are energetic, intelligent, and deeply loyal. Many attach most strongly to one person and are affectionate and even clingy at home. With strangers they tend to be reserved or aloof, and many are naturally watchful and protective of their property, more so than most pointing breeds.\n\nThey were bred to do everything on a hunt, from pointing birds to tracking wounded deer and retrieving from cold water, and that drive and stamina are still strong. Without real exercise and work, a GWP can become restless, vocal, or destructive.\n\nSome are assertive with other dogs, and most have a strong prey drive toward cats and small animals. In the right home, they are devoted, capable, and fun-loving partners.",
+  "livingWith": "A GWP needs daily vigorous exercise: running, hiking, swimming, or hunting. They are poorly suited to apartments or to owners who are away all day, and they need a secure fence, since many will roam after scents or wildlife.\n\nTheir harsh, wiry coat protects them from thorns, cold water, and brush and sheds moderately. The beard and eyebrows collect water and food. Their protective streak and wariness of strangers mean early socialization is essential, and introductions to other dogs and small pets should be handled carefully.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and DNA tests for von Willebrand disease (a bleeding disorder) and cone degeneration. Hip dysplasia and eyelid problems such as entropion occur in the breed.\n\nBloat is a risk for this deep-chested dog. Active field dogs commonly pick up cuts, torn nails, ticks, and foxtails, so check ears, feet, and coat after outings. Ear infections are common in dogs that swim often.",
   "funFact": "German Wirehaired Pointers have a water-repellent, wiry coat that protects them in harsh terrain.",
-  "famousQuote": "\"Every German Wirehaired Pointer owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A rugged German all-round hunter in a weatherproof wire coat: tireless in the field, loyal at home.",
   "popularity": 58,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:26:46.850",
   "funFacts": [
-   "German Wirehaired Pointers have a water-repellent, wiry coat that protects them in harsh terrain.",
-   "The German Wirehaired Pointer originated in Germany, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the German Wirehaired Pointer shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical German Wirehaired Pointer lifespan is 14-16 years, meaning families should plan for that full commitment when bringing one home."
+   "In Germany the breed is called the Deutsch Drahthaar.",
+   "Their wiry coat sheds water and protects against thorns.",
+   "GWPs have beards and bushy eyebrows.",
+   "The breed was recognized by the AKC in 1959."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the German Wirehaired Pointer. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the German Wirehaired Pointer: their Germany origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal German Wirehaired Pointer owner understands the breed's sporting-group heritage from Germany and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the German Wirehaired Pointer (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping periodically. Coat care is centered on hand-stripping periodically. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That GWPs are just wire-coated German Shorthaired Pointers. They are a separate breed and are often more reserved, protective, and strong-willed. Another misconception is that their scruffy coat is high-maintenance; it's actually easy to care for.",
+  "idealOwnerProfile": "Hunters and very active owners who want a loyal, versatile, weatherproof working dog and enjoy training.",
+  "notGoodFor": "Apartment dwellers, sedentary households, homes with cats or small pets, and owners who want a dog that greets every stranger warmly.",
+  "groomingGuide": "Brush weekly and hand-strip loose hair a few times a year to keep the wire coat harsh and weatherproof. Clipping softens it. Trim the beard if it gets messy, wipe it after meals, check and clean ears regularly, and trim nails.",
   "faqs": [
    {
-    "answer": "Yes, the German Wirehaired Pointer is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the German Wirehaired Pointer a good family dog?"
+    "question": "Are German Wirehaired Pointers good family dogs?",
+    "answer": "Yes, for active families. They're loyal but need lots of exercise."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised German Wirehaired Pointers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a German Wirehaired Pointer need?"
+    "question": "Do GWPs shed?",
+    "answer": "Moderately. Weekly brushing helps."
    },
    {
-    "answer": "German Wirehaired Pointers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are German Wirehaired Pointers easy to train?"
+    "question": "How much exercise does a GWP need?",
+    "answer": "At least 90 minutes daily."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do German Wirehaired Pointers shed?"
+    "question": "Are GWPs protective?",
+    "answer": "Many are, which makes socialization important."
    },
    {
-    "answer": "The typical German Wirehaired Pointer lifespan is 14-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, von willebrand's disease.",
-    "question": "What is the lifespan of a German Wirehaired Pointer?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can German Wirehaired Pointers live in an apartment?"
-   },
-   {
-    "answer": "The German Wirehaired Pointer is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the German Wirehaired Pointer good with other dogs?"
+    "question": "How long do German Wirehaired Pointers live?",
+    "answer": "Typically 14 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Bullmastiff",
