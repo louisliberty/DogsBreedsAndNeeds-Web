@@ -3279,7 +3279,7 @@
   "slug": "saint-bernard",
   "breedGroup": "Working",
   "originCountry": "Switzerland",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Giant",
   "weightRange": "120-180 lbs",
   "heightRange": "26-30 in",
@@ -3297,60 +3297,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "30-60 minutes daily moderate exercise",
-  "groomingFrequency": "Brushing 2-3 times per week",
+  "exerciseNeeds": "Moderate daily walks of 30 to 60 minutes",
+  "groomingFrequency": "Brush weekly, more during sheds; wipe drool often",
   "commonHealthIssues": "Hip dysplasia, bloat, heart conditions",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Saint Bernard's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Saint Bernards are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Saint Bernard's lineage traces back to Switzerland, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Saint Bernard carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Saint Bernard sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Saint Bernards rescued more than 2,000 people in the Swiss Alps over 200 years.",
-  "personalityDeepDive": "Owners who live with the Saint Bernard consistently describe them as playful, charming and inquisitive, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Saint Bernard thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Saint Bernard is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.",
-  "healthCareGuide": "The Saint Bernard has an average lifespan of 8-10 years, which is their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, heart conditions. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a giant-breed puppy formula to support slow, steady growth, then a quality adult diet in measured portions. Avoid calcium supplements unless your vet recommends them. Split food into two or three meals a day and avoid vigorous exercise around mealtimes to reduce bloat risk. Keep adults lean to protect their joints.",
+  "trainingNotes": "Start training the day your puppy comes home, while it's still small enough to manage. Use positive, consistent methods and short sessions. Focus on loose-leash walking, calm greetings, 'off', and a reliable 'stay'; a 150-pound dog that jumps or pulls is a real hazard. Socialize widely. Carting, drafting, and therapy-dog work suit the breed's steady temperament.",
+  "history": "The Saint Bernard takes its name from the Great St. Bernard Hospice, a refuge for travelers in the Swiss-Italian Alps founded around 1050. Monks there kept large dogs from at least the late 1600s, using them to guard the hospice and later to find and rescue travelers lost in snow and fog on the dangerous mountain pass.\n\nThe most famous rescue dog was Barry, who is credited with saving more than 40 lives in the early 1800s and is now preserved at the Natural History Museum in Bern. After avalanches and disease reduced their numbers, the monks crossed their dogs with Newfoundlands, producing longer-coated dogs. The AKC recognized the Saint Bernard in 1885.",
+  "personalityDeepDive": "Saint Bernards are gentle, patient, and friendly. They are usually very good with children and tolerant of other pets. Most are calm adults that enjoy being with their families.\n\nThey are intelligent and eager to please, but their size means training must start early. Puppies are clumsy and energetic, and adolescents can be strong-willed.\n\nThey are not usually aggressive, though their size alone deters most intruders. Many Saints are sensitive and do best in calm, loving homes.",
+  "livingWith": "A Saint Bernard needs space to move, sturdy furniture, a large vehicle, and a cool climate or reliable air conditioning. Their heavy bodies and thick coats make them prone to overheating, so summer walks happen early and late, with shade and water on hand. They love snow.\n\nExpect drool, especially after eating, drinking, or excitement, and many owners keep 'drool towels' around the house. Saints shed moderately all year and heavily twice a year. Their size means food, crates, beds, medication, and vet care all cost more. Adults need only moderate exercise, and puppies should avoid long runs, stairs, and repetitive jumping while their bones grow. A tail wag at their height can clear a coffee table.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, a cardiac exam, and an eye exam on both parents. Hip and elbow dysplasia, dilated cardiomyopathy, and osteosarcoma (bone cancer) are significant concerns; lameness that doesn't improve should be checked promptly. Bloat is a serious risk, so learn the signs and discuss a preventive gastropexy with your vet.\n\nEyelid problems such as entropion and ectropion are common because of the breed's loose facial skin, and some Saints need corrective surgery. Wobbler syndrome and epilepsy also occur. Saint Bernards have a relatively short lifespan of about 8 to 10 years, so regular checkups and a lean body are especially important.",
   "funFact": "Saint Bernards rescued more than 2,000 people in the Swiss Alps over 200 years.",
-  "famousQuote": "\"Every Saint Bernard owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The legendary Alpine rescue dog: enormous, gentle, patient, and happiest in cool weather with its family.",
   "popularity": 63,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:43:43.462",
   "funFacts": [
-   "Saint Bernards rescued more than 2,000 people in the Swiss Alps over 200 years.",
-   "The Saint Bernard originated in Switzerland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Saint Bernard shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Saint Bernard lifespan is 8-10 years, meaning families should plan for that full commitment when bringing one home."
+   "Barry, a famous Saint Bernard, is credited with saving over 40 lives.",
+   "The brandy barrel image comes from a painting by Edwin Landseer.",
+   "Beethoven, from the 1992 movie, is a Saint Bernard.",
+   "Saints come in short-haired and long-haired varieties."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Don't assume a \"moderate energy\" label like the Saint Bernard's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Saint Bernard: their Switzerland origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Saint Bernard owner understands the breed's working-group heritage from Switzerland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Saint Bernard (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Expect heavy year-round shedding from their medium coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Saint Bernards carried brandy barrels around their necks on rescues. The image comes from 19th-century paintings, particularly by Edwin Landseer, rather than documented practice. Another misconception is that giant dogs need huge amounts of exercise; adult Saints need moderate activity, and overdoing it while young can harm their joints.",
+  "idealOwnerProfile": "Families with space in cool climates who want a gentle, patient giant dog and are comfortable with drool, shedding, higher costs, and a shorter lifespan.",
+  "notGoodFor": "Hot climates without air conditioning, small apartments with stairs, very tidy households, tight budgets, and owners who can't physically manage a very large dog.",
+  "groomingGuide": "Saints come in short-haired and long-haired varieties, both with a dense double coat. Brush the short coat weekly and the long coat two to three times a week, more often during seasonal sheds. Wipe drool and facial folds daily, clean around the eyes, check ears weekly, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Saint Bernard is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Saint Bernard a good family dog?"
+    "question": "Are Saint Bernards good family dogs?",
+    "answer": "Yes. They're gentle, patient, and usually wonderful with children, though their size means supervision with toddlers."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Saint Bernards commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Saint Bernard need?"
+    "question": "Do Saint Bernards drool a lot?",
+    "answer": "Yes. Most drool heavily, especially after eating and drinking."
    },
    {
-    "answer": "Saint Bernards are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Saint Bernards easy to train?"
+    "question": "How big do Saint Bernards get?",
+    "answer": "Males usually weigh about 140 to 180 pounds and females 120 to 140 pounds."
    },
    {
-    "answer": "Expect heavy year-round shedding from their medium coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Saint Bernards shed?"
+    "question": "Can Saint Bernards live in hot climates?",
+    "answer": "It's difficult. They overheat easily and need air conditioning and shade."
    },
    {
-    "answer": "The typical Saint Bernard lifespan is 8-10 years. Their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, heart conditions.",
-    "question": "What is the lifespan of a Saint Bernard?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Saint Bernards live in an apartment?"
-   },
-   {
-    "answer": "The Saint Bernard is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Saint Bernard good with other dogs?"
+    "question": "How long do Saint Bernards live?",
+    "answer": "Typically 8 to 10 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Bull Terrier",
@@ -3506,7 +3499,7 @@
   "slug": "akita",
   "breedGroup": "Working",
   "originCountry": "Japan",
-  "yearRecognized": null,
+  "yearRecognized": 1972,
   "sizeCategory": "Large",
   "weightRange": "70-130 lbs",
   "heightRange": "24-28 in",
@@ -3524,60 +3517,53 @@
   "goodWithCats": 1,
   "strangerFriendliness": 1,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Brushing 2 times per week",
+  "exerciseNeeds": "About an hour of walks and play daily",
+  "groomingFrequency": "Brush weekly, daily during the twice-yearly coat blow",
   "commonHealthIssues": "Hip dysplasia, bloat, thyroid conditions",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Akita's life stage and large size. Active Akitas burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Akitas are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Akita learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Akita's lineage traces back to Japan, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Akita carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Akita sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Hachiko, the most famous Akita, waited at a train station for his deceased owner every day for nearly 10 years.",
-  "personalityDeepDive": "Owners who live with the Akita consistently describe them as courageous, dignified and profoundly loyal, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, cautious around other dogs and benefits from careful introductions, and not naturally suited to new people and requires expert handling around them; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Akita thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Akita is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and not naturally suited to cats and requires expert handling around them. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Akita has an average lifespan of 10-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, thyroid conditions. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a quality large-breed diet in measured portions. Split food into two meals to reduce bloat risk. Some Akitas are possessive of food, so feed separately from other pets.",
+  "trainingNotes": "Akitas are intelligent but independent and need firm, fair, consistent training from an early age. Use positive methods; harsh handling can provoke resistance. Socialize extensively with people and dogs. Professional guidance is valuable. Obedience and tracking are good outlets.",
+  "history": "The Akita comes from the mountainous Akita Prefecture in northern Japan, where it was used to hunt large game such as boar, deer, and bear, and to guard homes. In the 1600s and later, Akitas were prized by Japanese nobility. The breed declined in the early 20th century due to crossbreeding with mastiffs and German Shepherds for dog fighting and later due to wartime hardship.\n\nJapan declared the Akita a natural monument in 1931. The famous Akita Hachikō, who waited at Shibuya Station for his deceased owner for nearly ten years, made the breed a symbol of loyalty. Helen Keller brought the first Akita to the US in 1937. After World War II, American servicemen brought home larger, heavier dogs, and the American type developed. The AKC recognized the Akita in 1972.",
+  "personalityDeepDive": "Akitas are dignified, courageous, and intensely loyal. They form deep bonds with their families and are often affectionate and playful in private, but they are typically aloof and suspicious with strangers. They are natural guardians.\n\nThey are independent and strong-willed, and they don't tolerate being pushed around. Many Akitas are intolerant of other dogs, especially of the same sex, and they have strong prey drive.\n\nAkitas are usually quiet and clean, almost catlike in their grooming habits. In the right home, with experienced, consistent owners, they are devoted companions and impressive protectors.",
+  "livingWith": "Akitas need experienced owners, a securely fenced yard, and careful management around visitors and other animals. They are usually best as the only dog in the home or with a dog of the opposite sex. Their size and strength make leash manners essential.\n\nThey shed moderately year-round and dramatically twice a year, when the undercoat comes out in clumps. Akitas do well in cold climates. Some landlords and insurers restrict the breed.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, thyroid testing, and eye exams on both parents. Hip dysplasia, hypothyroidism, and progressive retinal atrophy occur. Bloat is a serious risk for this deep-chested breed.\n\nAkitas are prone to autoimmune diseases, including sebaceous adenitis (skin), uveodermatologic syndrome (eyes and skin), and immune-mediated conditions. Some Akitas have red blood cells with high potassium, which affects bloodwork interpretation.",
   "funFact": "Hachiko, the most famous Akita, waited at a train station for his deceased owner every day for nearly 10 years.",
-  "famousQuote": "\"Every Akita owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A powerful, dignified Japanese guardian: profoundly loyal to its family and naturally wary of everyone else.",
   "popularity": 62,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:43:43.462",
   "funFacts": [
-   "Hachiko, the most famous Akita, waited at a train station for his deceased owner every day for nearly 10 years.",
-   "The Akita originated in Japan, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Akita shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Akita lifespan is 10-13 years, meaning families should plan for that full commitment when bringing one home."
+   "Hachikō, an Akita who waited for his late owner at Shibuya Station for nearly ten years, is commemorated with a statue in Tokyo.",
+   "Helen Keller brought the first Akita to the United States in 1937.",
+   "In Japan, Akita figurines are traditionally given to wish health and happiness.",
+   "Akitas have webbed feet that help them walk on snow."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. A daily walk around the block is not \"exercise\" for a high-energy breed like the Akita. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Akita: their Japan origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Above all, the ideal Akita owner understands the breed's working-group heritage from Japan and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Akita (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2 times per week. Coat care is centered on brushing 2 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Akitas are big, cuddly teddy bears with everyone. They're loyal to family but naturally wary of strangers and often intolerant of other dogs. Another misconception is that Japanese and American Akitas are identical; many countries treat them as separate breeds.",
+  "idealOwnerProfile": "Experienced owners who want a loyal, dignified guardian and can provide training, socialization, and secure management.",
+  "notGoodFor": "First-time owners, homes with other dogs or small pets, busy households with frequent visitors, and families with young children unless the owner is very experienced.",
+  "groomingGuide": "Brush weekly with an undercoat rake and slicker brush, and daily during the twice-yearly coat blow. Akitas are clean and need only occasional baths. Do not shave the coat. Trim nails regularly.",
   "faqs": [
    {
-    "answer": "The Akita can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Akita a good family dog?"
+    "question": "Are Akitas good family dogs?",
+    "answer": "They can be loyal family dogs with experienced owners, but they're protective and need careful management with children and visitors."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Akitas commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Akita need?"
+    "question": "Do Akitas get along with other dogs?",
+    "answer": "Often not, especially with dogs of the same sex. Many do best as the only dog."
    },
    {
-    "answer": "Akitas are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Akitas easy to train?"
+    "question": "Do Akitas shed a lot?",
+    "answer": "Yes, especially during their twice-yearly coat blow."
    },
    {
-    "answer": "Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Akitas shed?"
+    "question": "Are Akitas good for first-time owners?",
+    "answer": "Generally not. Their independence and guarding instincts suit experienced owners."
    },
    {
-    "answer": "The typical Akita lifespan is 10-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, thyroid conditions.",
-    "question": "What is the lifespan of a Akita?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Akitas live in an apartment?"
-   },
-   {
-    "answer": "The Akita is cautious around other dogs and benefits from careful introductions. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Akita good with other dogs?"
+    "question": "How long do Akitas live?",
+    "answer": "Typically 10 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Australian Cattle Dog",
@@ -4530,7 +4516,7 @@
   "slug": "staffordshire-bull-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1974,
   "sizeCategory": "Medium",
   "weightRange": "24-38 lbs",
   "heightRange": "14-16 in",
@@ -4548,60 +4534,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "About an hour of walks and active play daily",
+  "groomingFrequency": "Brush weekly with a rubber curry",
   "commonHealthIssues": "Hip dysplasia, patellar luxation, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Staffordshire Bull Terrier's life stage and medium size. Active Staffordshire Bull Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Staffordshire Bull Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Staffordshire Bull Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Staffordshire Bull Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Staffordshire Bull Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Staffordshire Bull Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Staffordshire Bull Terriers are nicknamed 'nanny dogs' in England for their affinity with children.",
-  "personalityDeepDive": "Owners who live with the Staffordshire Bull Terrier consistently describe them as clever, brave and tenacious, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are excellent with children, friendly with other dogs when properly socialized, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Staffordshire Bull Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Staffordshire Bull Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Staffordshire Bull Terrier has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, patellar luxation, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet in measured portions. Staffies are muscular and can gain weight easily if overfed. If your dog has itchy skin, ask your vet whether a food trial might help.",
+  "trainingNotes": "Staffies are smart and eager to please but can be stubborn and excitable. Use positive, consistent training and start early with loose-leash walking and calm greetings, since adults are very strong. Socialize carefully with other dogs and teach a reliable recall and 'leave it'. Obedience, agility, weight pull, and rally are good outlets.",
+  "history": "The Staffordshire Bull Terrier was developed in the early 1800s in the Black Country of the English Midlands, especially Staffordshire, by crossing Bulldogs with terriers. The aim was a small, agile, powerful dog for the blood sports of the time, including bull-baiting and dog fighting. After Britain banned those sports in 1835, illegal fighting persisted for decades, but the breed also became a beloved companion in working-class homes.\n\nBreeders worked to win respectability for the dogs, and The Kennel Club recognized the Staffordshire Bull Terrier in 1935. Selection since then has emphasized a stable, affectionate temperament with people. The AKC recognized the breed in 1974. It should not be confused with the larger American Staffordshire Terrier or the American Pit Bull Terrier, though they share ancestry.",
+  "personalityDeepDive": "Staffies are famously affectionate with people. They are usually exuberant greeters who want to lick faces, lean on legs, and climb into laps, and they are known in Britain as a family dog with a special fondness for children. Most are friendly with strangers and make poor guard dogs.\n\nThey are brave, tenacious, and very strong for their size. That courage and their fighting ancestry mean some Staffies are intolerant of other dogs, especially of the same sex, and many will chase cats or small animals. Socialization and supervision matter.\n\nThey are clever and playful, with a clownish streak. A bored Staffy may chew or dig, but a well-exercised one is a cuddly, loyal companion.",
+  "livingWith": "Staffies adapt well to apartments or houses as long as they get daily exercise and plenty of time with their people. They are sturdy enough for active play with children but strong enough to knock over a toddler, so supervision and manners training are important.\n\nThey can be powerful chewers, so choose durable toys. Their short coat offers little protection from cold, and many enjoy a blanket or jacket in winter. Be aware that some landlords, insurers, and local laws restrict bull-type breeds, so check before you commit. Dog-dog introductions should be gradual, and off-leash dog parks are not always a good fit.",
+  "healthCareGuide": "Staffordshire Bull Terriers are generally robust. Ask breeders for DNA tests for L-2-hydroxyglutaric aciduria (L2-HGA), a metabolic disease affecting the brain, and hereditary cataracts (HC-HSF4), both of which responsible breeders screen for. Also ask for OFA hip and patella evaluations.\n\nSkin allergies, mast cell tumors, and cruciate ligament tears are seen in the breed. Staffies have a high pain tolerance, so injuries may not be obvious; watch for limping or changes in behavior.",
   "funFact": "Staffordshire Bull Terriers are nicknamed 'nanny dogs' in England for their affinity with children.",
-  "famousQuote": "\"Every Staffordshire Bull Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A muscular, people-loving British terrier with a huge grin, boundless enthusiasm, and a soft spot for children.",
   "popularity": 61,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:43:43.462",
   "funFacts": [
-   "Staffordshire Bull Terriers are nicknamed 'nanny dogs' in England for their affinity with children.",
-   "The Staffordshire Bull Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Staffordshire Bull Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Staffordshire Bull Terrier lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Staffordshire Bull Terriers are consistently among the most popular breeds in the United Kingdom.",
+   "The Kennel Club recognized the breed in 1935, a century after bull-baiting was banned.",
+   "Staffies are much smaller than American Staffordshire Terriers, usually weighing 24 to 38 pounds.",
+   "The breed's standard emphasizes affection for people as a key trait."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Staffordshire Bull Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Staffordshire Bull Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Staffordshire Bull Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Staffordshire Bull Terrier (notably hip dysplasia and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Staffies are aggressive toward people. The breed is known for affection toward humans and was nicknamed 'the nanny dog' in Britain, though that phrase is informal, and no dog should be left unsupervised with young children. Another misconception is that Staffies are the same as American Pit Bull Terriers; they're a distinct, smaller breed.",
+  "idealOwnerProfile": "Active families and individuals who want an affectionate, sturdy, people-loving dog and will invest in training and socialization.",
+  "notGoodFor": "Homes with cats or small pets, multi-dog households unprepared for careful management, renters facing breed restrictions, and owners who can't handle a strong dog.",
+  "groomingGuide": "The short, smooth coat needs only a weekly rub with a rubber curry or hound mitt. Bathe occasionally with a gentle shampoo. Trim nails regularly, check ears, and brush teeth several times a week.",
   "faqs": [
    {
-    "answer": "Yes, the Staffordshire Bull Terrier is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Staffordshire Bull Terrier a good family dog?"
+    "question": "Are Staffordshire Bull Terriers good family dogs?",
+    "answer": "Yes. They're affectionate and usually great with children, though their strength and energy mean supervision with young kids."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Staffordshire Bull Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Staffordshire Bull Terrier need?"
+    "question": "Do Staffordshire Bull Terriers get along with other dogs?",
+    "answer": "Some do, especially when well socialized, but many are intolerant of other dogs, particularly of the same sex."
    },
    {
-    "answer": "Staffordshire Bull Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Staffordshire Bull Terriers easy to train?"
+    "question": "Are Staffies good apartment dogs?",
+    "answer": "They can be if they get enough daily exercise and attention."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Staffordshire Bull Terriers shed?"
+    "question": "What's the difference between a Staffy and an American Staffordshire Terrier?",
+    "answer": "Staffies are smaller and originated in England; American Staffordshire Terriers are larger and were developed in the US."
    },
    {
-    "answer": "The typical Staffordshire Bull Terrier lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, patellar luxation, eye problems.",
-    "question": "What is the lifespan of a Staffordshire Bull Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Staffordshire Bull Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Staffordshire Bull Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Staffordshire Bull Terrier good with other dogs?"
+    "question": "How long do Staffordshire Bull Terriers live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Alaskan Malamute",
