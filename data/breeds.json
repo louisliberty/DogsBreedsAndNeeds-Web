@@ -10725,7 +10725,7 @@
   "slug": "belgian-sheepdog",
   "breedGroup": "Herding",
   "originCountry": "Belgium",
-  "yearRecognized": null,
+  "yearRecognized": 1912,
   "sizeCategory": "Large",
   "weightRange": "45-75 lbs",
   "heightRange": "22-26 in",
@@ -10743,60 +10743,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, epilepsy, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Belgian Sheepdog's life stage and large size. Active Belgian Sheepdogs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Belgian Sheepdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Belgian Sheepdog learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Belgian Sheepdog's lineage traces back to Belgium, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Belgian Sheepdog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Belgian Sheepdog is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Belgian Sheepdogs excelled as war dogs in both World Wars, serving as ambulance and messenger dogs.",
-  "personalityDeepDive": "Owners who live with the Belgian Sheepdog consistently describe them as bright, watchful and serious-minded, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Belgian Sheepdog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Belgian Sheepdog is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Belgian Sheepdog has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, epilepsy, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Brush 2 to 3 times a week; daily during seasonal sheds",
+  "commonHealthIssues": "Hip and elbow dysplasia, epilepsy, eye problems (PRA, cataracts), hypothyroidism, cancer",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Belgian Sheepdog lean and fit. Very active or working dogs may need more calories.",
+  "trainingNotes": "Belgian Sheepdogs are intelligent, eager to please, and quick to learn, but sensitive. Use positive, reward-based training and keep sessions varied. Socialize your puppy extensively with people, dogs, and new places. Herding, obedience, agility, tracking, and protection sports are excellent outlets.",
+  "history": "The Belgian Sheepdog, known in Europe as the Groenendael, is one of four Belgian herding breeds developed from the same local shepherd dogs, along with the Malinois, Tervuren, and Laekenois. In the 1890s, Professor Adolphe Reul and other Belgian fanciers sorted the dogs by coat type and color. The long-haired black variety was developed by Nicholas Rose, owner of the Château de Groenendael near Brussels, from whom it takes its European name.\n\nBelgian Sheepdogs served as police dogs in Paris and New York in the early 1900s, and as sentries, messengers, and ambulance dogs in World War I. The AKC first registered them in 1912. All Belgian shepherds were then shown as one breed until 1959, when the AKC separated the Belgian Sheepdog, Tervuren, and Malinois.",
+  "personalityDeepDive": "Belgian Sheepdogs are bright, watchful, and serious-minded. They are devoted to their families and often bond closely with one person. Many are reserved with strangers and protective of their home.\n\nThey are high-energy, sensitive, and quick to learn, and they need plenty of exercise and mental stimulation. A bored Belgian Sheepdog may become destructive, anxious, or obsessive.\n\nThey are usually good with children in their family, though their herding instinct may lead them to circle, nip, or chase. Belgian Sheepdogs thrive on being included in family activities.",
+  "livingWith": "A Belgian Sheepdog needs an active, experienced owner and a securely fenced yard. They need daily vigorous exercise and mental stimulation, and they excel at herding, obedience, agility, tracking, and other dog sports.\n\nTheir long black double coat sheds year-round and heavily once or twice a year. Belgian Sheepdogs are sensitive to their environment and thrive on routine and companionship. They dislike being left alone for long periods. They are not suited to apartments unless the owner is very active.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and thyroid testing. Hip and elbow dysplasia are common. Epilepsy is a significant concern in Belgian shepherds, so ask about family history.\n\nOther conditions seen in the breed include progressive retinal atrophy, cataracts, hypothyroidism, and some cancers, such as hemangiosarcoma. Belgian Sheepdogs typically live 12 to 14 years.",
   "funFact": "Belgian Sheepdogs excelled as war dogs in both World Wars, serving as ambulance and messenger dogs.",
-  "famousQuote": "\"Every Belgian Sheepdog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The black Belgian shepherd (Groenendael): a bright, watchful, serious-minded herding dog with a glossy coat and a devoted heart.",
   "popularity": 120,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-28 19:07:05.158",
   "funFacts": [
-   "Belgian Sheepdogs excelled as war dogs in both World Wars, serving as ambulance and messenger dogs.",
-   "The Belgian Sheepdog originated in Belgium, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Belgian Sheepdog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Belgian Sheepdog lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The Belgian Sheepdog is called the Groenendael in Europe.",
+   "The breed takes its European name from the Château de Groenendael near Brussels.",
+   "Belgian Sheepdogs worked as police dogs in Paris and New York in the early 1900s.",
+   "The Belgian Sheepdog is always solid black, sometimes with a little white on the chest and toes."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Belgian Sheepdog. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Belgian Sheepdog: their Belgium origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Belgian Sheepdog owner understands the breed's herding-group heritage from Belgium and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Belgian Sheepdog (notably hip dysplasia and  epilepsy) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Belgian Sheepdogs are black German Shepherds. They're a separate Belgian breed, lighter and more elegant. Another misconception is that they're calm couch dogs; they need lots of exercise and mental work.",
+  "idealOwnerProfile": "Experienced, active owners who want a smart, devoted, versatile working dog and enjoy training and dog sports.",
+  "notGoodFor": "First-time owners, sedentary households, apartment dwellers, and people away for long hours.",
+  "groomingGuide": "The long, straight black double coat needs brushing two or three times a week with a pin brush and undercoat rake, and daily brushing during heavy sheds. Never shave the coat. Trim the hair on the feet. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Belgian Sheepdog is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Belgian Sheepdog a good family dog?"
+    "question": "Are Belgian Sheepdogs good family dogs?",
+    "answer": "Yes, for experienced, active families. They're devoted and protective."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Belgian Sheepdogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Belgian Sheepdog need?"
+    "question": "Do Belgian Sheepdogs shed?",
+    "answer": "Yes. They shed year-round and heavily once or twice a year."
    },
    {
-    "answer": "Belgian Sheepdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Belgian Sheepdogs easy to train?"
+    "question": "What's the difference between a Belgian Sheepdog and a Tervuren?",
+    "answer": "They differ mainly in color: Belgian Sheepdogs are black, Tervurens fawn to mahogany with black overlay."
    },
    {
-    "answer": "Their long coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Belgian Sheepdogs shed?"
+    "question": "How much exercise does a Belgian Sheepdog need?",
+    "answer": "At least an hour of vigorous exercise daily, plus mental stimulation."
    },
    {
-    "answer": "The typical Belgian Sheepdog lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, epilepsy, eye problems.",
-    "question": "What is the lifespan of a Belgian Sheepdog?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Belgian Sheepdogs live in an apartment?"
-   },
-   {
-    "answer": "The Belgian Sheepdog is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Belgian Sheepdog good with other dogs?"
+    "question": "How long do Belgian Sheepdogs live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Norfolk Terrier",
@@ -15564,5 +15557,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-28 19:06:22.374"
+ },
+ {
+  "slug": "parson-russell-terrier",
+  "photo": false,
+  "name": "Parson Russell Terrier",
+  "breedGroup": "Terrier",
+  "originCountry": "England",
+  "yearRecognized": 1997,
+  "sizeCategory": "Small",
+  "weightRange": "13-17 lbs",
+  "heightRange": "13-14 in",
+  "lifespan": "13-15 years",
+  "coatType": "Smooth or broken (rough)",
+  "coatColors": "White, White with Tan, Black, or Brown markings, Tricolor",
+  "sheddingLevel": "Moderate",
+  "hypoallergenic": false,
+  "temperamentSummary": "Friendly, Clever, Athletic",
+  "energyLevel": "Very High",
+  "trainability": "Challenging",
+  "barkingTendency": "Frequent",
+  "goodWithKids": 3,
+  "goodWithDogs": 2,
+  "goodWithCats": 2,
+  "strangerFriendliness": 4,
+  "apartmentSuitable": false,
+  "exerciseNeeds": "At least an hour of vigorous exercise and play daily",
+  "groomingFrequency": "Brush weekly; hand-strip broken coats a few times a year",
+  "commonHealthIssues": "Primary lens luxation, deafness, patellar luxation, Legg-Calvé-Perthes disease, spinocerebellar ataxia",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Parsons are usually lean and active. Count treats, since they're often used heavily in training.",
+  "trainingNotes": "Parson Russell Terriers are intelligent but independent and easily bored. Use positive, reward-based training with short, varied sessions and plenty of play. Socialize your puppy extensively with people, dogs, and new places. Teach a reliable recall early, though prey drive may override it. Agility, earthdog, barn hunt, flyball, and lure coursing are excellent outlets.",
+  "history": "The Parson Russell Terrier is named after the Reverend John Russell, a 19th-century English clergyman in Devon and an avid foxhunter. In 1819, while a student at Oxford, he bought a white-and-tan terrier named Trump from a milkman, and she became the foundation of his line. Russell bred terriers with long enough legs to keep up with horses and hounds on the hunt, and small, flexible chests to go to ground and bolt foxes without killing them.\n\nRussell's terriers were widely known in Britain, and the type became popular with hunters. In the United States, the breed was registered by the AKC in 1997 as the Jack Russell Terrier and renamed the Parson Russell Terrier in 2003. A separate, shorter-legged breed, the Russell Terrier, was recognized by the AKC in 2012. Many dogs called 'Jack Russells' in the US are registered with other clubs or are not purebred.",
+  "personalityDeepDive": "Parson Russell Terriers are friendly, clever, and athletic. They are affectionate with their families and often outgoing with strangers. Many are playful, entertaining, and full of personality.\n\nThey have an extremely high energy level and a strong prey drive, and they love to dig, chase, and explore. Parsons are independent, bold, and tenacious, and they can be stubborn. Many are scrappy with other dogs, especially of the same sex.\n\nA Parson Russell that lacks exercise and mental stimulation is likely to become destructive, barky, or escape. With an active owner, they are fun, devoted companions.",
+  "livingWith": "A Parson Russell Terrier needs a very active owner and plenty of daily exercise and mental stimulation. A securely fenced yard is essential, but they dig, climb, and jump, so fences should be sturdy and checked often. Keep them leashed in unfenced areas, because they will chase small animals.\n\nThey are not well suited to apartments or sedentary homes. Parsons may not be safe with cats or small pets, and some are not good with other dogs. They can be vocal. They do best with older children who can handle their energy.",
+  "healthCareGuide": "Ask breeders for a DNA test for primary lens luxation (PLL), BAER hearing tests, patella evaluations, and an eye exam. PLL can cause painful glaucoma and blindness if untreated, and deafness is seen in the breed.\n\nOther conditions include Legg-Calvé-Perthes disease, spinocerebellar ataxia (a neurological disease, for which a DNA test exists), and allergies. Parson Russell Terriers are generally healthy and typically live 13 to 15 years.",
+  "famousQuote": "The parson's foxhunting terrier: a bold, clever, tireless little athlete with a big personality and endless energy.",
+  "popularity": 121,
+  "funFacts": [
+   "The breed is named after the Reverend John Russell, a 19th-century foxhunting parson.",
+   "Russell's first terrier, Trump, was bought from a milkman in 1819.",
+   "The AKC registered the breed as the Jack Russell Terrier until 2003.",
+   "Eddie on the TV series Frasier was played by a Jack Russell-type terrier named Moose."
+  ],
+  "commonMisconceptions": "That Parson Russells are easy small dogs because they're small. They're among the most energetic and demanding terriers. Another misconception is that every 'Jack Russell' is a Parson; the AKC recognizes the Parson and Russell Terrier as separate breeds.",
+  "idealOwnerProfile": "Very active, experienced owners who want a bold, clever, energetic terrier and enjoy dog sports or outdoor adventures.",
+  "notGoodFor": "First-time owners, apartment dwellers, sedentary households, homes with cats or small pets, and people away for long hours.",
+  "groomingGuide": "Parson Russells have a smooth or broken coat. Smooth coats need weekly brushing with a rubber curry or hound glove. Broken coats need weekly brushing and hand-stripping a few times a year. Both shed moderately. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
+  "faqs": [
+   {
+    "question": "Are Parson Russell Terriers good family dogs?",
+    "answer": "Yes, for very active families with older children. They're affectionate but extremely energetic."
+   },
+   {
+    "question": "What's the difference between a Parson Russell and a Jack Russell?",
+    "answer": "The AKC renamed its Jack Russell Terrier the Parson Russell in 2003; the shorter-legged Russell Terrier is a separate breed."
+   },
+   {
+    "question": "Do Parson Russell Terriers shed?",
+    "answer": "Yes, moderately."
+   },
+   {
+    "question": "How much exercise does a Parson Russell need?",
+    "answer": "At least an hour of vigorous exercise and play daily."
+   },
+   {
+    "question": "How long do Parson Russell Terriers live?",
+    "answer": "Typically 13 to 15 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-28 19:07:05.158"
  }
 ]
