@@ -4706,7 +4706,7 @@
   "slug": "lhasa-apso",
   "breedGroup": "Non-Sporting",
   "originCountry": "Tibet",
-  "yearRecognized": null,
+  "yearRecognized": 1935,
   "sizeCategory": "Small",
   "weightRange": "12-18 lbs",
   "heightRange": "10-11 in",
@@ -4724,61 +4724,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 2,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Daily brushing or keep in a puppy cut",
-  "commonHealthIssues": "Kidney disease, eye problems, allergies",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Lhasa Apso's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Lhasa Apsos are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Lhasa Apso's lineage traces back to Tibet, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Lhasa Apso carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Lhasa Apso sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Lhasa Apsos served as sentinels in Tibetan monasteries and palaces for thousands of years.",
-  "personalityDeepDive": "Owners who live with the Lhasa Apso consistently describe them as confident, smart and comical, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Lhasa Apso thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Lhasa Apso is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Lhasa Apso has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: kidney disease, eye problems, allergies. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Daily walks and play, about 30 minutes in total",
+  "groomingFrequency": "Long coat: brush daily; puppy cut: brush weekly and trim every 6 to 8 weeks",
+  "commonHealthIssues": "Kidney disease (renal dysplasia), eye problems (PRA, cherry eye, dry eye), patellar luxation, allergies",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Keep your Lhasa lean, and support dental health with daily brushing. Discuss diet with your vet if your dog has kidney concerns or allergies.",
+  "trainingNotes": "Lhasas are intelligent but independent and can be stubborn. Use patient, positive, reward-based training and keep sessions short. Start house-training early with a consistent routine. Socialize your puppy widely with people, dogs, and new places to reduce wariness. Many Lhasas enjoy agility, rally, and trick training.",
+  "history": "The Lhasa Apso is an ancient breed from Tibet, named after the holy city of Lhasa. For centuries, Lhasas lived in Buddhist monasteries and the homes of nobility, where they served as indoor sentinels, alerting monks to intruders with their sharp bark while larger Tibetan Mastiffs guarded outside. Tibetans believed the dogs brought good luck and that the souls of lamas could be reborn in them.\n\nLhasas were rarely sold, but the Dalai Lama sometimes gave them as gifts to dignitaries. Some of the first Lhasas in the United States arrived in the 1930s as gifts from the 13th Dalai Lama to the explorer C. Suydam Cutting. The AKC recognized the breed in 1935.",
+  "personalityDeepDive": "Lhasa Apsos are confident, smart, and comical. They are affectionate and playful with their families but tend to be reserved or suspicious with strangers, reflecting their history as watchdogs. Many take time to warm up to new people.\n\nThey are independent and can be stubborn, with a mind of their own. Lhasas are not usually clingy; they enjoy company but are content to entertain themselves.\n\nLhasas are alert and will bark to announce visitors or unusual sounds. Some can be snappy if teased or handled roughly, so they do best with older children who respect their space.",
+  "livingWith": "Lhasa Apsos are well suited to apartments and need only moderate exercise. They are sturdy for their size and adapt to many living situations. They do best in calm households with older children.\n\nTheir long coat needs regular care, and many pet owners keep a shorter puppy cut. Lhasas can be slow to house-train. Teach a 'quiet' cue early to manage barking, especially in apartments. They tolerate cold better than many small dogs but should be kept cool in hot weather.",
+  "healthCareGuide": "Ask breeders for an eye exam, patella evaluations, and information about kidney health. Renal dysplasia, a hereditary kidney condition, is a concern in the breed; regular blood and urine tests can help detect kidney problems early.\n\nLhasas are prone to eye problems, including progressive retinal atrophy, cherry eye, and dry eye (keratoconjunctivitis sicca). Allergies, skin problems, and dental disease are also seen. Lhasas are often long-lived, typically 12 to 15 years, and many live longer.",
   "funFact": "Lhasa Apsos served as sentinels in Tibetan monasteries and palaces for thousands of years.",
-  "famousQuote": "\"Every Lhasa Apso owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A Tibetan monastery sentinel: confident, smart, and comical, with a floor-length coat and a watchful nature.",
   "popularity": 83,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:54:02.618",
   "funFacts": [
-   "Lhasa Apsos served as sentinels in Tibetan monasteries and palaces for thousands of years.",
-   "The Lhasa Apso originated in Tibet, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Lhasa Apso shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Lhasa Apso is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Lhasa Apso lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Lhasas served as indoor sentinels in Tibetan monasteries.",
+   "The 13th Dalai Lama gave Lhasas to American explorer C. Suydam Cutting in the 1930s.",
+   "Tibetans believed the souls of lamas could be reborn in Lhasa Apsos.",
+   "The breed's Tibetan name, 'Abso Seng Kye', means 'bark lion sentinel dog'."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. Don't assume a \"moderate energy\" label like the Lhasa Apso's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Lhasa Apso: their Tibet origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to kidney disease risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Lhasa Apso owner understands the breed's non-sporting-group heritage from Tibet and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Lhasa Apso (notably kidney disease and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing or keep in a puppy cut. Coat care is centered on daily brushing or keep in a puppy cut. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Lhasas are pampered lap dogs. They were bred as watchdogs and are confident, independent, and sometimes wary. Another misconception is that they're the same as Shih Tzus; Lhasas have longer muzzles and are more independent.",
+  "idealOwnerProfile": "Adults, seniors, and families with older children who want a confident, independent small dog and an alert watchdog.",
+  "notGoodFor": "Families with toddlers, owners who want an eager-to-please dog, and people unwilling to commit to coat care.",
+  "groomingGuide": "The long, heavy, straight coat reaches the floor if left untrimmed and needs daily brushing to prevent mats. Many pet owners prefer a puppy cut, trimmed every six to eight weeks and brushed weekly. Bathe every few weeks, keep hair out of the eyes, clean around the eyes daily, check ears, brush teeth regularly, and trim nails.",
   "faqs": [
    {
-    "answer": "The Lhasa Apso can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Lhasa Apso a good family dog?"
+    "question": "Are Lhasa Apsos good family dogs?",
+    "answer": "Yes, for families with older children. They're affectionate but independent and can be wary of strangers."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Lhasa Apsos commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Lhasa Apso need?"
+    "question": "Do Lhasa Apsos shed?",
+    "answer": "Very little, but their coat needs regular grooming."
    },
    {
-    "answer": "Lhasa Apsos are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Lhasa Apsos easy to train?"
+    "question": "Are Lhasa Apsos hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Lhasa Apso is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Lhasa Apsos shed?"
+    "question": "Do Lhasa Apsos bark a lot?",
+    "answer": "They're alert watchdogs and bark at visitors and unusual sounds."
    },
    {
-    "answer": "The typical Lhasa Apso lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: kidney disease, eye problems, allergies.",
-    "question": "What is the lifespan of a Lhasa Apso?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Lhasa Apsos live in an apartment?"
-   },
-   {
-    "answer": "The Lhasa Apso is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Lhasa Apso good with other dogs?"
+    "question": "How long do Lhasa Apsos live?",
+    "answer": "Typically 12 to 15 years, often longer."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Miniature Pinscher",
@@ -7202,7 +7194,7 @@
   "slug": "brussels-griffon",
   "breedGroup": "Toy",
   "originCountry": "Belgium",
-  "yearRecognized": null,
+  "yearRecognized": 1910,
   "sizeCategory": "Small",
   "weightRange": "8-10 lbs",
   "heightRange": "7-10 in",
@@ -7220,61 +7212,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Hand-stripping for rough coat, brushing for smooth",
-  "commonHealthIssues": "Hip dysplasia, eye problems, patellar luxation",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Brussels Griffon's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Brussels Griffons are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Brussels Griffon's lineage traces back to Belgium, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Brussels Griffon carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Brussels Griffon sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Brussels Griffons starred alongside Jack Nicholson in the movie 'As Good as It Gets.'",
-  "personalityDeepDive": "Owners who live with the Brussels Griffon consistently describe them as alert, curious and loyal, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Brussels Griffon thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Brussels Griffon is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Brussels Griffon has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye problems, patellar luxation. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Short daily walks and indoor play, about 30 minutes in total",
+  "groomingFrequency": "Rough coat: brush weekly and hand-strip a few times a year; smooth coat: brush weekly",
+  "commonHealthIssues": "Brachycephalic airway problems, eye injuries and disorders, patellar luxation, hip dysplasia, syringomyelia",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured portions. Griffons gain weight easily, which strains their breathing and joints, so count treats. Smaller kibble may suit their short jaws.",
+  "trainingNotes": "Brussels Griffons are intelligent but can be stubborn and sensitive. Use gentle, reward-based training in short sessions. House-training needs patience and a consistent routine. Socialize your puppy with people, dogs, and new places to prevent shyness. Many Griffons enjoy agility, rally, trick training, and therapy work.",
+  "history": "The Brussels Griffon comes from Belgium, where small, rough-coated terrier-type dogs called 'griffons d'écurie' (stable griffons) were kept in the 1800s to catch rats in the stables of Brussels cab drivers. Breeders crossed them with toy breeds, including the Pug and the English Toy Spaniel, which gave the breed its short muzzle, round head, and the smooth-coated variety.\n\nThe breed caught the attention of Belgian Queen Marie Henriette in the late 1800s, which made it fashionable among the nobility. The Griffon arrived in the United States in the early 1900s, and the AKC recognized it in 1910. The breed nearly disappeared in Europe during the World Wars, but British and American breeders kept it going. Its popularity rose after a Griffon appeared alongside Jack Nicholson in the 1997 film As Good as It Gets.",
+  "personalityDeepDive": "Brussels Griffons are alert, curious, and loyal. They bond strongly with their people, often with one person in particular, and want to be involved in everything. Many are confident, self-important, and full of personality, with a comical streak.\n\nThey are sensitive and can be shy with strangers or upset by rough handling or loud homes. Some Griffons are bold enough to challenge much larger dogs, so supervise play.\n\nGriffons are alert watchdogs and will bark to announce visitors. They thrive on companionship and do not like being left alone for long periods.",
+  "livingWith": "Brussels Griffons are well suited to apartments and need only moderate exercise. Their small size and short muzzle make them sensitive to heat; walk them in cool hours and keep them indoors on hot days. Their prominent eyes are prone to injury, so take care during play and around plants.\n\nThey are best with adults or families with older, gentle children, since young children may handle them roughly. House-training can be slow, so be patient and consistent. Use a harness rather than a collar to protect the neck and airway.",
+  "healthCareGuide": "Ask breeders for patella evaluations, OFA hip results, an eye exam, and screening for syringomyelia, a neurological condition linked to skull shape. The breed's short muzzle can cause brachycephalic airway syndrome, so watch for noisy breathing or exercise intolerance.\n\nGriffons are prone to eye injuries and disorders, including corneal ulcers, cataracts, and progressive retinal atrophy. Dental crowding is common, and many females need cesarean deliveries. Griffons typically live 12 to 15 years.",
   "funFact": "Brussels Griffons starred alongside Jack Nicholson in the movie 'As Good as It Gets.'",
-  "famousQuote": "\"Every Brussels Griffon owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A tiny Belgian stable dog with a big personality and an almost human expression, often compared to an Ewok.",
   "popularity": 82,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 18:54:02.618",
   "funFacts": [
-   "Brussels Griffons starred alongside Jack Nicholson in the movie 'As Good as It Gets.'",
-   "The Brussels Griffon originated in Belgium, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Brussels Griffon shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Brussels Griffon is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Brussels Griffon lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "A Brussels Griffon co-starred with Jack Nicholson in the 1997 film As Good as It Gets.",
+   "The Griffon's expressive face is said to have inspired the look of the Ewoks in Star Wars.",
+   "Griffons were originally kept by Brussels cab drivers to catch rats in stables.",
+   "The breed comes in rough and smooth coats; smooth Griffons are sometimes called Petit Brabançon."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Brussels Griffon's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Brussels Griffon: their Belgium origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Brussels Griffon owner understands the breed's toy-group heritage from Belgium and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Brussels Griffon (notably hip dysplasia and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping for rough coat, brushing for smooth. Coat care is centered on hand-stripping for rough coat, brushing for smooth. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That all Brussels Griffons are wiry and bearded. There are two coat types, rough and smooth. Another misconception is that small dogs need no training; Griffons benefit from early socialization and consistent house-training.",
+  "idealOwnerProfile": "Adults, seniors, and families with older children who want a devoted, entertaining small dog and are home much of the day.",
+  "notGoodFor": "Families with toddlers, hot climates without air conditioning, and owners away for long hours.",
+  "groomingGuide": "Rough-coated Griffons have a wiry coat that needs weekly brushing and hand-stripping a few times a year to maintain its texture; many pet owners clip instead. Smooth-coated Griffons need weekly brushing and shed seasonally. Clean the beard and facial hair, check eyes daily, brush teeth regularly, and trim nails.",
   "faqs": [
    {
-    "answer": "The Brussels Griffon can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Brussels Griffon a good family dog?"
+    "question": "Are Brussels Griffons good family dogs?",
+    "answer": "Yes, for families with older, gentle children. They're affectionate and loyal but small and sensitive."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Brussels Griffons commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Brussels Griffon need?"
+    "question": "Do Brussels Griffons shed?",
+    "answer": "Rough-coated Griffons shed little; smooth-coated Griffons shed seasonally."
    },
    {
-    "answer": "Brussels Griffons are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Brussels Griffons easy to train?"
+    "question": "Are Brussels Griffons easy to house-train?",
+    "answer": "They can be slow to house-train, so patience and consistency are key."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Brussels Griffon is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Brussels Griffons shed?"
+    "question": "Do Brussels Griffons bark a lot?",
+    "answer": "They're alert watchdogs and will bark at visitors, but training helps."
    },
    {
-    "answer": "The typical Brussels Griffon lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye problems, patellar luxation.",
-    "question": "What is the lifespan of a Brussels Griffon?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Brussels Griffons live in an apartment?"
-   },
-   {
-    "answer": "The Brussels Griffon is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Brussels Griffon good with other dogs?"
+    "question": "How long do Brussels Griffons live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Treeing Walker Coonhound",
