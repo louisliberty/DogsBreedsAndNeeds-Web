@@ -4886,7 +4886,7 @@
   "slug": "cairn-terrier",
   "breedGroup": "Terrier",
   "originCountry": "Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1913,
   "sizeCategory": "Small",
   "weightRange": "13-14 lbs",
   "heightRange": "9.5-10 in",
@@ -4904,61 +4904,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Hand-stripping or clipping regularly",
+  "exerciseNeeds": "About 45 to 60 minutes of walks and play daily",
+  "groomingFrequency": "Brush weekly; hand-strip a few times a year",
   "commonHealthIssues": "Globoid cell leukodystrophy, allergies, cataracts",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Cairn Terrier's life stage and small size. Active Cairn Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Cairn Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Cairn Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Cairn Terrier's lineage traces back to Scotland, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Cairn Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Cairn Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Toto from The Wizard of Oz was a Cairn Terrier named Terry.",
-  "personalityDeepDive": "Owners who live with the Cairn Terrier consistently describe them as alert, cheerful and busy, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Cairn Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Cairn Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Cairn Terrier has an average lifespan of 13-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: globoid cell leukodystrophy, allergies, cataracts. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Cairns can gain weight easily, especially if they get less exercise. Keep treats small.",
+  "trainingNotes": "Cairns are intelligent but independent, so keep training positive, short, and varied. Food rewards work well. Teach a 'quiet' cue and practice recall in secure areas. Earthdog trials, barn hunt, agility, and trick training suit their instincts and brains.",
+  "history": "The Cairn Terrier is one of the oldest Highland terriers, developed on the Isle of Skye and in the western Highlands of Scotland. Farmers and crofters used these small, hardy dogs to hunt foxes, rats, and otters that hid among cairns, the piles of stones used to mark fields and graves, which gave the breed its name.\n\nCairns share ancestry with the West Highland White, Scottish, and Skye Terriers, and early on they were often grouped together. The Kennel Club recognized the Cairn in 1910, and the AKC in 1913. The breed's most famous member is Terry, the female Cairn who played Toto in 'The Wizard of Oz' in 1939.",
+  "personalityDeepDive": "Cairns are cheerful, alert, and busy. They are curious about everything and like to investigate, dig, and supervise household activity. They are affectionate with their families but independent, and many prefer sitting next to you over being held.\n\nThey are sturdy and brave, true working terriers with strong prey drive. Small animals such as rodents and sometimes cats may be seen as quarry. Most are friendly with people and generally less scrappy with other dogs than some terriers.\n\nCairns are clever and can be stubborn. They thrive with owners who enjoy their spirit and give them daily exercise and mental stimulation.",
+  "livingWith": "Cairns adapt well to apartments or houses as long as they get daily walks and play. They love to dig, so a yard may gain a few holes, and a sandbox or designated digging spot helps. Keep them leashed or in a secure yard, as they chase squirrels and other small animals.\n\nThey are sturdy enough for families with respectful children and usually travel well. Many are vocal watchdogs. Their shaggy coat sheds little and has a natural, slightly unkempt look that is part of the breed's charm.",
+  "healthCareGuide": "Ask breeders for patella evaluations, an eye exam, and DNA testing for globoid cell leukodystrophy (Krabbe disease), a fatal neurological disorder for which responsible breeders screen. Ocular melanosis, a pigment disorder that can lead to glaucoma, is also seen in the breed.\n\nOther concerns include luxating kneecaps, allergies, cataracts, liver shunts, and craniomandibular osteopathy in puppies. Cairns are generally hardy and long-lived.",
   "funFact": "Toto from The Wizard of Oz was a Cairn Terrier named Terry.",
-  "famousQuote": "\"Every Cairn Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Toto's breed: a shaggy, cheerful, busy little Highland terrier that loves to dig, explore, and be with its people.",
   "popularity": 68,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:46:18.614",
   "funFacts": [
-   "Toto from The Wizard of Oz was a Cairn Terrier named Terry.",
-   "The Cairn Terrier originated in Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Cairn Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Cairn Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Cairn Terrier lifespan is 13-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Terry, the Cairn Terrier who played Toto in 'The Wizard of Oz', earned more per week than some of the human actors.",
+   "Cairns are named after the stone piles where they hunted foxes and rodents.",
+   "The breed comes in many colors, including wheaten, red, gray, and brindle.",
+   "Cairns are one of the oldest Scottish terrier breeds."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Cairn Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Cairn Terrier: their Scotland origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to globoid cell leukodystrophy risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Cairn Terrier owner understands the breed's terrier-group heritage from Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Cairn Terrier (notably globoid cell leukodystrophy and  allergies) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping or clipping regularly. Coat care is centered on hand-stripping or clipping regularly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Cairns are lapdogs because they're small. They're energetic working terriers that like activity. Another misconception is that their scruffy look means they're neglected; it's the correct, natural coat.",
+  "idealOwnerProfile": "Families, singles, and seniors who want a sturdy, cheerful, low-shedding small dog with plenty of personality.",
+  "notGoodFor": "Homes with pet rodents, owners who want a quiet dog or a pristine garden, and people who want a dog that loves to be held.",
+  "groomingGuide": "The harsh, weather-resistant double coat needs weekly brushing and hand-stripping a few times a year to remove dead hair and keep its texture. Clipping softens the coat. Trim around the eyes and ears for a tidy look, trim nails, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Cairn Terrier is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Cairn Terrier a good family dog?"
+    "question": "Do Cairn Terriers shed?",
+    "answer": "Very little. Their wiry coat sheds minimally but benefits from weekly brushing and occasional hand-stripping."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Cairn Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Cairn Terrier need?"
+    "question": "Are Cairn Terriers good family dogs?",
+    "answer": "Yes. They're sturdy, cheerful, and usually good with respectful children."
    },
    {
-    "answer": "Cairn Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Cairn Terriers easy to train?"
+    "question": "Do Cairn Terriers bark a lot?",
+    "answer": "They can be vocal watchdogs. Training a quiet cue helps."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Cairn Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Cairn Terriers shed?"
+    "question": "Was Toto a Cairn Terrier?",
+    "answer": "Yes. Toto in 'The Wizard of Oz' was played by a female Cairn named Terry."
    },
    {
-    "answer": "The typical Cairn Terrier lifespan is 13-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: globoid cell leukodystrophy, allergies, cataracts.",
-    "question": "What is the lifespan of a Cairn Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Cairn Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Cairn Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Cairn Terrier good with other dogs?"
+    "question": "How long do Cairn Terriers live?",
+    "answer": "Typically 13 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Irish Setter",
@@ -7748,7 +7740,7 @@
   "slug": "nova-scotia-duck-tolling-retriever",
   "breedGroup": "Sporting",
   "originCountry": "Canada",
-  "yearRecognized": null,
+  "yearRecognized": 2003,
   "sizeCategory": "Medium",
   "weightRange": "35-50 lbs",
   "heightRange": "17-21 in",
@@ -7766,60 +7758,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
+  "exerciseNeeds": "At least 90 minutes of vigorous exercise and retrieving daily",
+  "groomingFrequency": "Brush weekly, more during seasonal sheds",
   "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, Addison's disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Nova Scotia Duck Tolling Retriever's life stage and medium size. Active Nova Scotia Duck Tolling Retrievers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Nova Scotia Duck Tolling Retrievers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Nova Scotia Duck Tolling Retriever learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Nova Scotia Duck Tolling Retriever's lineage traces back to Canada, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Nova Scotia Duck Tolling Retriever carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Nova Scotia Duck Tolling Retriever is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Tollers lure waterfowl within gunshot range by playing along the shoreline, a technique called 'tolling.'",
-  "personalityDeepDive": "Owners who live with the Nova Scotia Duck Tolling Retriever consistently describe them as intelligent, affectionate and outgoing, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Nova Scotia Duck Tolling Retriever thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Nova Scotia Duck Tolling Retriever is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Nova Scotia Duck Tolling Retriever has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, addison's disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet matched to activity in measured portions. Very active Tollers burn a lot of calories, while less active ones gain weight easily. Keep them lean and athletic.",
+  "trainingNotes": "Tollers learn quickly and love to work, so positive, engaging training works very well. Keep sessions varied to hold their interest. Teach impulse control around toys and a calm 'settle' early. Retrieving, hunt tests, dock diving, agility, flyball, and obedience are excellent outlets.",
+  "history": "The Nova Scotia Duck Tolling Retriever was developed in the early 1800s in Yarmouth County, Nova Scotia, Canada. Hunters there used dogs to 'toll', or lure, ducks within shooting range. The dog would play along the shoreline, retrieving sticks thrown by the hunter, and curious ducks would swim closer to investigate. The dog then retrieved the downed birds.\n\nThis technique may have been inspired by foxes, which play near the shore to attract waterfowl. The breed likely descends from retrievers, spaniels, setters, and farm collies. The Canadian Kennel Club recognized it in 1945, and the AKC in 2003. It's the provincial dog of Nova Scotia.",
+  "personalityDeepDive": "Tollers are intelligent, affectionate, and outgoing with their families, and they love to play. When a ball or bumper appears, they switch into an intense, almost obsessive focus that reflects their tolling work. With strangers, many are reserved or watchful at first, which is unusual among retrievers.\n\nThey have high energy and quick minds, and they need daily exercise and mental challenges. A bored Toller can become restless, vocal, or destructive. Tollers are known for the 'Toller scream', a loud, high-pitched cry of excitement, often heard when they anticipate a retrieve or a walk.\n\nWith enough activity, they are loving, funny companions who stay playful well into old age.",
+  "livingWith": "Tollers need active families who enjoy running, hiking, swimming, or dog sports. They love water and will retrieve for hours. A fenced yard helps, but they need structured exercise with their people, not just time outside alone.\n\nThey shed moderately all year and more during seasonal changes, and their feathering collects burrs. The Toller scream can startle neighbors and visitors. Most Tollers get along well with children and other dogs, especially when raised with them, though their play can be intense.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an annual eye exam, and DNA tests for progressive retinal atrophy (prcd-PRA), collie eye anomaly, cleft lip/palate and syndactyly, degenerative myelopathy, and juvenile Addison's disease where available. The breed's small founding population means responsible breeders track health carefully.\n\nAutoimmune conditions are a recognized concern, including Addison's disease, hypothyroidism, immune-mediated rheumatic disease, and steroid-responsive meningitis-arteritis (SRMA), which causes fever and neck pain in young dogs. See a vet promptly for unexplained lethargy, fever, or stiffness.",
   "funFact": "Tollers lure waterfowl within gunshot range by playing along the shoreline, a technique called 'tolling.'",
-  "famousQuote": "\"Every Nova Scotia Duck Tolling Retriever owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The smallest retriever: a fox-red Canadian dog that lures ducks with play, and brings endless energy home.",
   "popularity": 69,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 18:46:18.614",
   "funFacts": [
-   "Tollers lure waterfowl within gunshot range by playing along the shoreline, a technique called 'tolling.'",
-   "The Nova Scotia Duck Tolling Retriever originated in Canada, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Nova Scotia Duck Tolling Retriever shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Nova Scotia Duck Tolling Retriever lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Tollers are the smallest of the AKC retrievers.",
+   "Their tolling technique mimics foxes playing on the shore to lure ducks.",
+   "The 'Toller scream' is a high-pitched cry of excitement.",
+   "The breed is the provincial dog of Nova Scotia."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Nova Scotia Duck Tolling Retriever. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Nova Scotia Duck Tolling Retriever: their Canada origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Nova Scotia Duck Tolling Retriever owner understands the breed's sporting-group heritage from Canada and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Nova Scotia Duck Tolling Retriever (notably hip dysplasia and  progressive retinal atrophy) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Tollers are small Golden Retrievers. They're a separate breed with more energy and intensity. Another misconception is that their size makes them low-energy.",
+  "idealOwnerProfile": "Active families and dog-sport enthusiasts who want a smart, energetic, affectionate retriever.",
+  "notGoodFor": "Sedentary owners, apartment dwellers without much outdoor time, and people who dislike noise.",
+  "groomingGuide": "The medium-length, water-repellent double coat needs weekly brushing with a slicker brush and comb, and more frequent brushing during seasonal sheds. Trim the hair around the feet and ears for neatness. Dry ears after swimming, trim nails, and bathe only occasionally to protect the coat's water resistance.",
   "faqs": [
    {
-    "answer": "Yes, the Nova Scotia Duck Tolling Retriever is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Nova Scotia Duck Tolling Retriever a good family dog?"
+    "question": "Are Nova Scotia Duck Tolling Retrievers good family dogs?",
+    "answer": "Yes, for active families. They're affectionate but need lots of exercise."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Nova Scotia Duck Tolling Retrievers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Nova Scotia Duck Tolling Retriever need?"
+    "question": "What is the Toller scream?",
+    "answer": "A high-pitched vocalization Tollers make when excited, often before retrieving."
    },
    {
-    "answer": "Nova Scotia Duck Tolling Retrievers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Nova Scotia Duck Tolling Retrievers easy to train?"
+    "question": "How much exercise does a Toller need?",
+    "answer": "At least 90 minutes of vigorous activity daily."
    },
    {
-    "answer": "Their medium coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Nova Scotia Duck Tolling Retrievers shed?"
+    "question": "Do Tollers shed?",
+    "answer": "Yes, moderately, with heavier shedding seasonally."
    },
    {
-    "answer": "The typical Nova Scotia Duck Tolling Retriever lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, addison's disease.",
-    "question": "What is the lifespan of a Nova Scotia Duck Tolling Retriever?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Nova Scotia Duck Tolling Retrievers live in an apartment?"
-   },
-   {
-    "answer": "The Nova Scotia Duck Tolling Retriever is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Nova Scotia Duck Tolling Retriever good with other dogs?"
+    "question": "How long do Tollers live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Saluki",
