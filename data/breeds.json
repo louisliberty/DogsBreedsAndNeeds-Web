@@ -8837,7 +8837,7 @@
   "slug": "chow-chow",
   "breedGroup": "Non-Sporting",
   "originCountry": "China",
-  "yearRecognized": null,
+  "yearRecognized": 1903,
   "sizeCategory": "Medium",
   "weightRange": "45-70 lbs",
   "heightRange": "17-20 in",
@@ -8855,60 +8855,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 1,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, entropion, bloat",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Chow Chow's life stage and medium size. Because their energy level is low, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Chow Chows are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their low energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Chow Chow's lineage traces back to China, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Chow Chow carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Chow Chow is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Chow Chows have a distinctive blue-black tongue, shared only with the Shar-Pei.",
-  "personalityDeepDive": "Owners who live with the Chow Chow consistently describe them as dignified, bright and serious-minded, a personality shaped by generations of purposeful breeding. In daily life this shows up as laid-back energy and a love of comfortable downtime, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are cautious around children and benefits from careful introductions, cautious around other dogs and benefits from careful introductions, and not naturally suited to new people and requires expert handling around them; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Chow Chow thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Chow Chow is genuinely one of the best companions you can ask for.",
-  "livingWith": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is cautious around kids and benefits from careful introductions and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.",
-  "healthCareGuide": "The Chow Chow has an average lifespan of 8-12 years, which is their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, entropion, bloat. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "Two moderate walks a day, about 30 to 45 minutes in total",
+  "groomingFrequency": "Brush 2 to 3 times a week; daily during heavy seasonal sheds",
+  "commonHealthIssues": "Hip and elbow dysplasia, entropion, glaucoma, hypothyroidism, heat intolerance",
+  "dietNotes": "Feed a quality diet in measured portions. Chows can be picky eaters and may have food allergies; ask your vet about diet if skin or digestive problems develop.",
+  "trainingNotes": "Chow Chows are intelligent but independent and stubborn. Use calm, consistent, reward-based training and start early. Socialize your puppy extensively with people, dogs, and new places. Keep sessions short and avoid repetition. Focus on practical manners rather than complex obedience.",
+  "history": "The Chow Chow is one of the oldest dog breeds, originating in northern China, where dogs resembling it appear in pottery and art from the Han Dynasty, more than 2,000 years ago. DNA studies confirm the breed's ancient roots. Chows were all-purpose dogs used for hunting, herding, pulling carts, and guarding homes and temples. Some were also kept by Chinese nobility.\n\nChows arrived in England in the late 1700s, and Queen Victoria's interest in the breed helped popularize it in the 19th century. The name may come from a pidgin English term for miscellaneous cargo from the Orient. The AKC recognized the Chow Chow in 1903. The breed was very popular in the US in the 1980s.",
+  "personalityDeepDive": "Chow Chows are dignified, bright, and serious-minded. They are loyal and devoted to their families, often to one person in particular, but they are not effusive or clingy. Many have a cat-like independence and aloofness.\n\nChows are naturally suspicious of strangers and protective of their home, making them good watchdogs. Early, thorough socialization is essential to prevent excessive wariness or aggression. Some are dog-selective, and many have a prey drive.\n\nThey are generally quiet and calm indoors. Chows do not tolerate rough handling or teasing and may snap if mishandled, so they suit adult homes or families with older, respectful children.",
+  "livingWith": "Chow Chows adapt well to apartments or houses, needing only moderate exercise. They are naturally clean and often easy to house-train. Their thick coat makes them very sensitive to heat; exercise them in cool hours and provide air conditioning in hot weather.\n\nChows have limited peripheral vision because of their deep-set eyes, so approach them from the front to avoid startling them. Their coat sheds heavily, especially seasonally. Chows are best suited to experienced owners who understand their independent, reserved nature.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and thyroid testing. Hip and elbow dysplasia are common. Entropion, where eyelids roll inward, is very common, and many Chows need corrective surgery.\n\nOther conditions seen in the breed include glaucoma, cataracts, hypothyroidism, allergies, and some cancers, such as melanoma and gastric cancer. Chows are prone to heatstroke. They typically live 8 to 12 years.",
   "funFact": "Chow Chows have a distinctive blue-black tongue, shared only with the Shar-Pei.",
-  "famousQuote": "\"Every Chow Chow owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An ancient Chinese spitz with a lion's mane, a blue-black tongue, and a dignified, cat-like reserve.",
   "popularity": 94,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 18:58:17.987",
   "funFacts": [
-   "Chow Chows have a distinctive blue-black tongue, shared only with the Shar-Pei.",
-   "The Chow Chow originated in China, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Chow Chow shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Chow Chow lifespan is 8-12 years, meaning families should plan for that full commitment when bringing one home."
+   "Chow Chows have a blue-black tongue, shared with the Shar-Pei.",
+   "Chows have a stilted, almost stiff-legged gait because of their straight hind legs.",
+   "Sigmund Freud's Chow, Jofi, sat in on his therapy sessions.",
+   "Chows come in rough and smooth coat types."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. Low energy doesn't mean zero exercise. Even calm breeds need consistent walks and mental stimulation to stay healthy and balanced. One specific point worth correcting about the Chow Chow: their China origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Chow Chow owner understands the breed's non-sporting-group heritage from China and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Marathon trainers or anyone looking for a long-distance running partner. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Households with very young or unsupervised children. Anyone unwilling to research the specific health risks common in the Chow Chow (notably hip dysplasia and  entropion) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Chows are aggressive. They're reserved and protective but loyal and calm with their families when well socialized. Another misconception is that their blue-black tongue is a sign of illness; it's a breed trait.",
+  "idealOwnerProfile": "Experienced owners in calm, adult homes who want a dignified, loyal, independent dog and can provide socialization and consistent training.",
+  "notGoodFor": "First-time owners, families with young children, hot climates without air conditioning, and people who want an affectionate or eager-to-please dog.",
+  "groomingGuide": "Chows come in two coat types: rough (long and thick) and smooth (short and dense). Both have a dense undercoat that needs brushing two or three times a week with a pin brush and undercoat rake, and daily brushing during heavy seasonal sheds. Never shave a Chow's coat. Bathe occasionally and dry thoroughly. Trim nails, check ears and eyes, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Chow Chow can work in the right family, but they are cautious around children and benefits from careful introductions. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Chow Chow a good family dog?"
+    "question": "Are Chow Chows good family dogs?",
+    "answer": "They can be for experienced adults or families with older children. They're loyal but reserved."
    },
    {
-    "answer": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Chow Chows commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Chow Chow need?"
+    "question": "Do Chow Chows shed?",
+    "answer": "Yes. They shed heavily, especially seasonally."
    },
    {
-    "answer": "Chow Chows are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Chow Chows easy to train?"
+    "question": "Why do Chow Chows have blue tongues?",
+    "answer": "It's a breed trait; the reason is unknown."
    },
    {
-    "answer": "Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Chow Chows shed?"
+    "question": "Are Chow Chows easy to train?",
+    "answer": "They're intelligent but independent and stubborn."
    },
    {
-    "answer": "The typical Chow Chow lifespan is 8-12 years. Their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, entropion, bloat.",
-    "question": "What is the lifespan of a Chow Chow?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Chow Chows live in an apartment?"
-   },
-   {
-    "answer": "The Chow Chow is cautious around other dogs and benefits from careful introductions. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Chow Chow good with other dogs?"
+    "question": "How long do Chow Chows live?",
+    "answer": "Typically 8 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Field Spaniel",
@@ -15596,5 +15589,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-28 18:56:51.773"
+ },
+ {
+  "slug": "dogue-de-bordeaux",
+  "photo": false,
+  "name": "Dogue de Bordeaux",
+  "breedGroup": "Working",
+  "originCountry": "France",
+  "yearRecognized": 2008,
+  "sizeCategory": "Giant",
+  "weightRange": "99-110+ lbs",
+  "heightRange": "23-27 in",
+  "lifespan": "5-8 years",
+  "coatType": "Short",
+  "coatColors": "Fawn, Mahogany, Isabella, Red, with or without a black or brown mask",
+  "sheddingLevel": "Moderate",
+  "hypoallergenic": false,
+  "temperamentSummary": "Loyal, Affectionate, Courageous",
+  "energyLevel": "Low",
+  "trainability": "Moderate",
+  "barkingTendency": "Rare",
+  "goodWithKids": 3,
+  "goodWithDogs": 2,
+  "goodWithCats": 2,
+  "strangerFriendliness": 2,
+  "apartmentSuitable": false,
+  "exerciseNeeds": "Two moderate walks a day, about 30 to 45 minutes in total",
+  "groomingFrequency": "Brush weekly; clean facial wrinkles daily",
+  "commonHealthIssues": "Heart disease (aortic stenosis, cardiomyopathy), bloat, hip and elbow dysplasia, cancer, brachycephalic airway problems",
+  "dietNotes": "Feed a giant-breed puppy food to support slow, steady growth, then a quality adult diet in measured portions. Split food into two or three meals and avoid exercise around mealtimes to reduce bloat risk. Keep your Dogue lean to protect joints and heart.",
+  "trainingNotes": "Dogues de Bordeaux are intelligent but can be stubborn. Use calm, consistent, reward-based training and start early, while your puppy is still small. Socialize your puppy extensively with people, dogs, and new places. Focus on leash manners, calm greetings, and reliable basic obedience.",
+  "history": "The Dogue de Bordeaux, or French Mastiff, is one of France's oldest breeds, dating back at least to the 14th century and probably earlier. Its ancestors may include the Molossian war dogs of ancient Rome and the Alaunt hounds of the Alani people. In southwestern France, particularly around Bordeaux, these powerful dogs guarded estates and vineyards, hunted boar, drove cattle, and, sadly, were used in animal fighting.\n\nThe breed suffered heavy losses during the French Revolution, when many dogs belonging to aristocrats were killed, and again during the World Wars. In the 1960s, French veterinarian Raymond Triquet led an effort to revive the breed. The Dogue became widely known in the US after the 1989 film Turner & Hooch, in which a Dogue co-starred with Tom Hanks. The AKC recognized the Dogue de Bordeaux in the Working Group in 2008.",
+  "personalityDeepDive": "Dogues de Bordeaux are loyal, affectionate, and courageous. They are devoted to their families and often very affectionate, leaning on and following their people. Most are calm and somewhat lazy indoors.\n\nAs natural guardians, they are wary of strangers and protective of their home and family. Early, thorough socialization is essential. Some Dogues are dog-aggressive, particularly with dogs of the same sex, and they can be territorial.\n\nThey are intelligent but can be stubborn and sensitive. Dogues need confident, consistent owners who use positive methods; harsh handling can backfire with a dog this powerful.",
+  "livingWith": "A Dogue de Bordeaux needs space, a securely fenced yard, and owners who can manage a powerful dog. They are fairly calm indoors and need only moderate exercise, but leash manners must be taught early. Their short muzzle makes them very sensitive to heat; exercise them in cool hours and provide air conditioning in hot weather.\n\nExpect a lot of drool, especially after eating or drinking, and snoring. Dogues shed moderately. Their size means higher costs for food, equipment, and vet care. Their lifespan is short, typically 5 to 8 years. Check local laws, since some places restrict mastiff-type breeds.",
+  "healthCareGuide": "Heart disease, including aortic stenosis and dilated cardiomyopathy, is a major concern; ask breeders for cardiac screening results and have your dog's heart checked regularly. Bloat is a serious risk, so learn the warning signs and discuss preventive gastropexy with your vet.\n\nAsk breeders for OFA hip and elbow results. Other concerns include cancer (especially lymphoma), brachycephalic airway problems, skin fold infections, entropion and ectropion, and hyperkeratosis of the footpads, for which a DNA test exists. Dogues have one of the shortest lifespans of any breed, typically 5 to 8 years.",
+  "famousQuote": "The ancient French mastiff: a massive, loyal guardian with a huge head, a wrinkled face, and a soft spot for its family.",
+  "popularity": 95,
+  "funFacts": [
+   "A Dogue de Bordeaux co-starred with Tom Hanks in the 1989 film Turner & Hooch.",
+   "The Dogue has one of the largest heads in proportion to its body of any dog breed.",
+   "The breed is also known as the French Mastiff.",
+   "Dogues come in shades of fawn to mahogany, always with a solid-colored coat."
+  ],
+  "commonMisconceptions": "That Dogues are aggressive. They're protective and wary of strangers but affectionate and gentle with their families. Another misconception is that they need lots of exercise; moderate daily walks are enough.",
+  "idealOwnerProfile": "Experienced, confident owners with space who want a loyal, affectionate guardian and can handle a powerful, drooling giant breed.",
+  "notGoodFor": "First-time owners, apartment dwellers, hot climates without air conditioning, homes with other dominant dogs, and people who dislike drool.",
+  "groomingGuide": "The short, fine coat needs weekly brushing with a rubber curry or hound glove. Clean and dry facial wrinkles daily to prevent infection. Keep a towel handy for drool. Bathe occasionally, trim nails regularly, and check ears, eyes, and teeth.",
+  "faqs": [
+   {
+    "question": "Are Dogues de Bordeaux good family dogs?",
+    "answer": "They can be for experienced families. They're loyal and affectionate but powerful and protective."
+   },
+   {
+    "question": "Do Dogues de Bordeaux drool?",
+    "answer": "Yes, a lot, especially after eating or drinking."
+   },
+   {
+    "question": "How long do Dogues de Bordeaux live?",
+    "answer": "Typically 5 to 8 years."
+   },
+   {
+    "question": "Are Dogues de Bordeaux good guard dogs?",
+    "answer": "Yes. They're natural guardians, protective of their home and family."
+   },
+   {
+    "question": "How much exercise does a Dogue need?",
+    "answer": "Moderate daily walks, about 30 to 45 minutes in total."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-28 18:58:17.987"
  }
 ]
