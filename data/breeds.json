@@ -7920,7 +7920,7 @@
   "slug": "border-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England/Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1930,
   "sizeCategory": "Small",
   "weightRange": "11.5-15.5 lbs",
   "heightRange": "12-15 in",
@@ -7938,60 +7938,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Hand-stripping twice yearly",
-  "commonHealthIssues": "Hip dysplasia, heart defects, seizures",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Border Terrier's life stage and small size. Active Border Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Border Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Border Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Border Terrier's lineage traces back to England/Scotland, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Border Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Border Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Border Terriers were bred to have legs long enough to keep up with horses.",
-  "personalityDeepDive": "Owners who live with the Border Terrier consistently describe them as affectionate, happy and plucky, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Border Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Border Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Border Terrier has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, heart defects, seizures. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly; hand-strip 2 to 4 times a year",
+  "commonHealthIssues": "Hip dysplasia, heart defects, canine epileptoid cramping syndrome (Spike's disease), hypothyroidism, eye problems",
+  "dietNotes": "Feed a quality diet in measured portions. Borders are food-motivated and can gain weight easily, so count treats. If your dog has signs of CECS, ask your vet about a gluten-free diet.",
+  "trainingNotes": "Border Terriers are intelligent and generally eager to please, and they respond well to positive, reward-based training. Keep sessions short and fun. Socialize your puppy with people, dogs, and new places. Teach a reliable recall early, though prey drive may override it. Agility, earthdog, barn hunt, and rally are excellent outlets.",
+  "history": "The Border Terrier was developed in the Cheviot Hills along the border between England and Scotland in the 18th century. Farmers and shepherds needed a small, tough terrier that could keep up with horses on a fox hunt, then go to ground to bolt a fox that had been preying on lambs. The Border's long legs, narrow body, and weather-resistant coat suited the rugged terrain.\n\nThe breed was associated with the Border Hunt in Northumberland, and it took its name from the region. The Kennel Club in England recognized the Border Terrier in 1920, and the AKC recognized it in 1930. Unlike many terriers, Borders have changed little from their working origins.",
+  "personalityDeepDive": "Border Terriers are affectionate, happy, and plucky. They are friendly with people, usually good with children, and often get along with other dogs better than many terriers. Most are adaptable, good-natured, and eager to be part of family life.\n\nThey have typical terrier traits: a strong prey drive, curiosity, and determination. Borders will chase small animals and dig after vermin, and some are escape artists. They can be stubborn but are generally more biddable than many terriers.\n\nBorders are energetic and need daily exercise and mental stimulation, but many are calm and cuddly indoors after a good outing.",
+  "livingWith": "Border Terriers adapt to apartments or houses if they get daily exercise. A securely fenced yard is helpful, but Borders dig and climb, so check fences carefully. Keep them leashed in unfenced areas, because they will chase small animals.\n\nThey are generally good with other dogs, but cats and small pets may trigger their prey drive unless raised together. Borders can be destructive if bored or left alone too long. Their wiry coat needs relatively little grooming but should be hand-stripped periodically.",
+  "healthCareGuide": "Ask breeders for OFA hip results, cardiac screening, an eye exam, and thyroid testing. Hip dysplasia and heart defects are concerns in the breed.\n\nCanine epileptoid cramping syndrome (CECS), also called Spike's disease, is a neurological condition seen in Borders that causes episodes of cramping, trembling, or unsteadiness; some dogs improve on a gluten-free diet. Other conditions include hypothyroidism, seizures, and progressive retinal atrophy. Borders typically live 12 to 15 years.",
   "funFact": "Border Terriers were bred to have legs long enough to keep up with horses.",
-  "famousQuote": "\"Every Border Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A plucky little working terrier from the Scottish borderlands, with an otter-shaped head and a happy, affectionate nature.",
   "popularity": 91,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 18:56:51.773",
   "funFacts": [
-   "Border Terriers were bred to have legs long enough to keep up with horses.",
-   "The Border Terrier originated in England/Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Border Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Border Terrier lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Border Terriers are known for their otter-shaped head.",
+   "Borders were bred to keep up with horses on fox hunts.",
+   "The Border Terrier has changed little since its working origins.",
+   "Border Terriers have a thick, loose skin that helped protect them when facing a fox underground."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Border Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Border Terrier: their England/Scotland origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Border Terrier owner understands the breed's terrier-group heritage from England/Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Border Terrier (notably hip dysplasia and  heart defects) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping twice yearly. Coat care is centered on hand-stripping twice yearly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Border Terriers are as scrappy as other terriers. They're generally more easygoing and dog-friendly. Another misconception is that their wiry coat is high-maintenance; it needs only weekly brushing and periodic stripping.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, adaptable, energetic small terrier and enjoy outdoor activities or dog sports.",
+  "notGoodFor": "Homes with small pets like hamsters or rabbits, owners who want a calm or quiet dog, and people away for long hours.",
+  "groomingGuide": "The wiry outer coat and soft undercoat need weekly brushing and hand-stripping two to four times a year to remove dead hair and maintain texture. Clipping softens the coat and reduces its weather resistance. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Border Terrier is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Border Terrier a good family dog?"
+    "question": "Are Border Terriers good family dogs?",
+    "answer": "Yes. They're friendly, affectionate, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Border Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Border Terrier need?"
+    "question": "Do Border Terriers shed?",
+    "answer": "Lightly. Hand-stripping removes dead hair."
    },
    {
-    "answer": "Border Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Border Terriers easy to train?"
+    "question": "Are Border Terriers good with other dogs?",
+    "answer": "Generally yes, more so than many terriers."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Border Terriers shed?"
+    "question": "How much exercise do Border Terriers need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Border Terrier lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, heart defects, seizures.",
-    "question": "What is the lifespan of a Border Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Border Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Border Terrier is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Border Terrier good with other dogs?"
+    "question": "How long do Border Terriers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Basenji",
@@ -15547,5 +15540,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-28 18:49:08.739"
+ },
+ {
+  "slug": "pekingese",
+  "photo": false,
+  "name": "Pekingese",
+  "breedGroup": "Toy",
+  "originCountry": "China",
+  "yearRecognized": 1906,
+  "sizeCategory": "Toy",
+  "weightRange": "Up to 14 lbs",
+  "heightRange": "6-9 in",
+  "lifespan": "12-14 years",
+  "coatType": "Long double coat",
+  "coatColors": "All colors and patterns, including Gold, Red, Sable, Cream, Black, White, and Parti-color",
+  "sheddingLevel": "High",
+  "hypoallergenic": false,
+  "temperamentSummary": "Affectionate, Loyal, Regal",
+  "energyLevel": "Low",
+  "trainability": "Independent",
+  "barkingTendency": "Occasional",
+  "goodWithKids": 2,
+  "goodWithDogs": 3,
+  "goodWithCats": 4,
+  "strangerFriendliness": 2,
+  "apartmentSuitable": true,
+  "exerciseNeeds": "Short, gentle walks and indoor play, about 20 to 30 minutes a day",
+  "groomingFrequency": "Brush several times a week; clean facial wrinkle daily",
+  "commonHealthIssues": "Brachycephalic airway syndrome, eye injuries and disorders, intervertebral disc disease, skin fold infections, heat intolerance",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured portions. Pekingese gain weight easily, and extra pounds worsen breathing and back problems, so count treats. A shallow bowl may suit their flat face.",
+  "trainingNotes": "Pekingese are intelligent but independent and stubborn. Use gentle, patient, reward-based training with short sessions. House-training can take time, so stick to a consistent routine. Socialize your puppy with people, dogs, and new places to reduce wariness. Don't expect eager obedience; aim for good household manners.",
+  "history": "The Pekingese is an ancient breed from China, where it was a treasured companion of the imperial court for centuries. DNA studies place it among the oldest dog breeds. Pekingese were kept in the Forbidden City in Beijing (then called Peking), and only members of the imperial family were allowed to own them. Legend says the breed came from the union of a lion and a marmoset, giving it a lion's courage in a small body. Very small Pekingese, called 'sleeve dogs', were carried in the wide sleeves of court robes.\n\nIn 1860, during the Second Opium War, British troops looted the Old Summer Palace and took five Pekingese back to England. One was presented to Queen Victoria and named 'Looty'. More Pekingese reached the West in the late 1800s, and the breed quickly became fashionable. The AKC recognized the Pekingese in 1906. Pekingese have won Best in Show at Westminster several times, most recently Wasabi in 2021.",
+  "personalityDeepDive": "Pekingese are affectionate, loyal, and regal. They are devoted to their families, often to one person in particular, and enjoy quiet companionship. Many are dignified and aloof with strangers, carrying themselves with the self-importance of a palace dog.\n\nThey are independent and strong-willed, and they don't feel a need to please. Pekingese are surprisingly brave and will stand their ground against much larger dogs, which can be risky. They make alert watchdogs and will bark at visitors.\n\nPekingese do not tolerate rough handling or teasing and may snap if mishandled, so they suit calm adult homes or families with older, respectful children.",
+  "livingWith": "Pekingese are well suited to apartments and quiet homes, needing only short daily walks and indoor play. Their short muzzle makes them very sensitive to heat; exercise them in the cool parts of the day, keep them indoors on hot days, and use air conditioning. Use a harness rather than a collar to protect the airway.\n\nTheir long, heavy coat sheds a lot and needs regular care. Their prominent eyes are easily injured. Pekingese have a long back and short legs, so discourage jumping on and off furniture; ramps or steps help. They can be slow to house-train and often snore.",
+  "healthCareGuide": "Brachycephalic obstructive airway syndrome (BOAS) is a major concern; watch for noisy breathing, snoring, gagging, and exercise intolerance, and ask your vet whether surgery to widen the nostrils or shorten the soft palate would help. Pekingese are at high risk of heatstroke.\n\nTheir large, prominent eyes are prone to corneal ulcers, dry eye, and injury, and the nasal fold can rub the eye. Intervertebral disc disease (IVDD) is common because of the breed's long back. Other concerns include skin fold infections, patellar luxation, dental crowding, and difficult births. Pekingese typically live 12 to 14 years.",
+  "famousQuote": "The lion dog of China's imperial court: a dignified, loyal toy companion with a mane, a rolling gait, and a mind of its own.",
+  "popularity": 90,
+  "funFacts": [
+   "Only members of the Chinese imperial family were allowed to own Pekingese.",
+   "A Pekingese named Looty was presented to Queen Victoria in 1860.",
+   "Tiny Pekingese called 'sleeve dogs' were carried in the sleeves of court robes.",
+   "A Pekingese named Wasabi won Best in Show at Westminster in 2021."
+  ],
+  "commonMisconceptions": "That Pekingese are fragile lap ornaments. They're sturdy for their size and surprisingly bold. Another misconception is that their flat faces are harmless; their facial structure causes breathing and eye problems that owners must manage.",
+  "idealOwnerProfile": "Adults and seniors in calm homes who want a loyal, dignified, low-exercise companion and can manage grooming and health care.",
+  "notGoodFor": "Families with young children, hot climates without air conditioning, owners who want an active or eager-to-please dog, and people unwilling to groom.",
+  "groomingGuide": "The long, coarse outer coat and thick undercoat need brushing several times a week, right down to the skin, to prevent mats, especially behind the ears, in the 'pants', and under the legs. Many pet owners keep a shorter trim for easier care. Clean and dry the facial wrinkle above the nose daily, keep the area under the tail clean, wipe eyes gently, trim nails regularly, and brush teeth.",
+  "faqs": [
+   {
+    "question": "Are Pekingese good family dogs?",
+    "answer": "They're best with adults or families with older, gentle children. They're loyal but don't tolerate rough handling."
+   },
+   {
+    "question": "Do Pekingese shed?",
+    "answer": "Yes. Their long, thick coat sheds a lot and needs regular brushing."
+   },
+   {
+    "question": "How much exercise do Pekingese need?",
+    "answer": "Not much: short, gentle walks and indoor play, avoiding heat."
+   },
+   {
+    "question": "Are Pekingese easy to train?",
+    "answer": "They're independent and stubborn, so training takes patience."
+   },
+   {
+    "question": "How long do Pekingese live?",
+    "answer": "Typically 12 to 14 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-28 18:56:51.773"
  }
 ]
