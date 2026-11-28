@@ -12,7 +12,7 @@ const ALLOWED = new Set([
   "history", "personalityDeepDive", "livingWith", "healthCareGuide", "trainingNotes", "dietNotes", "groomingGuide",
   "idealOwnerProfile", "notGoodFor", "commonMisconceptions", "famousQuote", "funFact", "funFacts", "faqs",
   "exerciseNeeds", "groomingFrequency", "commonHealthIssues", "temperamentSummary", "yearRecognized",
-  "weightRange", "heightRange", "lifespan", "coatColors", "originCountry",
+  "weightRange", "heightRange", "lifespan", "coatColors", "originCountry", "sizeCategory", "temperamentSummary",
 ]);
 
 const breeds = JSON.parse(readFileSync(FILE, "utf8"));

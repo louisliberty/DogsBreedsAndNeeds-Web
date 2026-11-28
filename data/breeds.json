@@ -2427,7 +2427,7 @@
   "slug": "weimaraner",
   "breedGroup": "Sporting",
   "originCountry": "Germany",
-  "yearRecognized": null,
+  "yearRecognized": 1943,
   "sizeCategory": "Large",
   "weightRange": "55-90 lbs",
   "heightRange": "23-27 in",
@@ -2445,60 +2445,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "90+ minutes daily of intense exercise",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "Two hours of vigorous exercise daily",
+  "groomingFrequency": "Wipe down weekly",
   "commonHealthIssues": "Bloat, hip dysplasia, hypertrophic osteodystrophy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Weimaraner's life stage and large size. Active Weimaraners burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Weimaraners are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Weimaraner learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Weimaraner's lineage traces back to Germany, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Weimaraner carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Weimaraner sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Weimaraners are known as the 'Gray Ghost' due to their distinctive silver coat.",
-  "personalityDeepDive": "Owners who live with the Weimaraner consistently describe them as friendly, fearless and obedient, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Weimaraner thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Weimaraner is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Weimaraner has an average lifespan of 10-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: bloat, hip dysplasia, hypertrophic osteodystrophy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a quality diet matched to activity, in measured portions. Divide food into two meals a day and avoid hard exercise right before and after eating to lower bloat risk. Keep food and trash secured.",
+  "trainingNotes": "Weimaraners are intelligent and eager but strong-willed. Use consistent, positive training and start early with leash manners and impulse control, since adults are strong and fast. Teach calm alone time gradually from puppyhood. Field work, hunt tests, tracking, agility, and canicross are excellent outlets for their drive.",
+  "history": "The Weimaraner was developed in the early 1800s at the court of Grand Duke Karl August of Weimar, in Germany. Nobles wanted an all-purpose hunting dog for large game such as deer, boar, and bears. The breed was tightly controlled by a German breed club, which restricted ownership.\n\nAs large game declined, the breed shifted to bird hunting. Weimaraners came to the US in the 1920s and 1930s, and the AKC recognized the breed in 1943.",
+  "personalityDeepDive": "Weimaraners are friendly, fearless, and intensely devoted to their people. Many are true shadows, following their owners from room to room and leaning against them on the couch. They usually love children and visitors, though their exuberance can be overwhelming.\n\nThey were bred to hunt big game and later birds all day, and that energy and prey drive are still very much present. A bored or under-exercised Weimaraner can become destructive, noisy, or anxious, chewing doors, raiding counters, or escaping fences.\n\nThey are smart and learn quickly, but they test boundaries and can be stubborn. With enough exercise, training, and company, they are loving, entertaining companions.",
+  "livingWith": "A Weimaraner needs active owners who run, hike, hunt, or train, and a home where someone is around most of the day. Separation anxiety is common in the breed, and many dislike being crated for long periods. A tall, secure fence is important, as they can jump and dig.\n\nTheir short gray coat sheds lightly and is easy to care for, but it offers little protection from cold, so a jacket helps in winter. Their prey drive means cats and small pets need careful introductions, and squirrels are irresistible. Expect counter-surfing and food theft unless the kitchen is managed.",
+  "healthCareGuide": "Bloat (gastric dilatation-volvulus) is a serious risk for this deep-chested breed. Learn the signs, including a swollen belly, unproductive retching, and restlessness, and ask your vet about a preventive gastropexy. Ask breeders for OFA hip results and thyroid tests on both parents.\n\nHypertrophic osteodystrophy (HOD), a painful bone condition causing fever and swollen joints in fast-growing puppies, occurs in the breed. Other concerns include spinal dysraphism, von Willebrand disease, and immune reactions to vaccines in young dogs, so discuss vaccination timing with your vet.",
   "funFact": "Weimaraners are known as the 'Gray Ghost' due to their distinctive silver coat.",
-  "famousQuote": "\"Every Weimaraner owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'Gray Ghost': a sleek, silver German hunting dog with boundless energy and a deep need for company.",
   "popularity": 54,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:25:34.084",
   "funFacts": [
-   "Weimaraners are known as the 'Gray Ghost' due to their distinctive silver coat.",
-   "The Weimaraner originated in Germany, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Weimaraner shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Weimaraner lifespan is 10-13 years, meaning families should plan for that full commitment when bringing one home."
+   "Weimaraners are nicknamed the 'Gray Ghost'.",
+   "Photographer William Wegman made Weimaraners famous in his photos.",
+   "Puppies are born with stripes that fade.",
+   "Their eyes are often light amber, gray, or blue-gray."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Weimaraner. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Weimaraner: their Germany origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to bloat risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Weimaraner owner understands the breed's sporting-group heritage from Germany and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Weimaraner (notably bloat and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Weimaraners are calm, elegant companions because of how they look in photographs. They are high-energy hunting dogs that need plenty of exercise and company. Another misconception is that a blue or long-haired Weimaraner is a rare type; these colors and coats are not accepted in the AKC standard.",
+  "idealOwnerProfile": "Active singles and families who are home much of the day and want an affectionate, athletic companion for running, hiking, or hunting.",
+  "notGoodFor": "People away for long workdays, sedentary households, homes with small pets, and first-time owners unprepared for a high-energy, strong-willed dog.",
+  "groomingGuide": "The short, smooth coat is easy: wipe or brush weekly with a rubber curry or grooming mitt. Weimaraners shed lightly. Trim nails regularly, clean ears, and brush teeth several times a week.",
   "faqs": [
    {
-    "answer": "Yes, the Weimaraner is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Weimaraner a good family dog?"
+    "question": "Are Weimaraners good family dogs?",
+    "answer": "Yes, for active families who are home often. They are affectionate and playful but need lots of exercise and company."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Weimaraners commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Weimaraner need?"
+    "question": "Do Weimaraners have separation anxiety?",
+    "answer": "Many do. They are very people-oriented and need gradual training to be comfortable alone."
    },
    {
-    "answer": "Weimaraners are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Weimaraners easy to train?"
+    "question": "How much exercise does a Weimaraner need?",
+    "answer": "About two hours of vigorous activity a day, plus training or scent games."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Weimaraners shed?"
+    "question": "Do Weimaraners shed?",
+    "answer": "Lightly. Their short coat is easy to care for."
    },
    {
-    "answer": "The typical Weimaraner lifespan is 10-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: bloat, hip dysplasia, hypertrophic osteodystrophy.",
-    "question": "What is the lifespan of a Weimaraner?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Weimaraners live in an apartment?"
-   },
-   {
-    "answer": "The Weimaraner is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Weimaraner good with other dogs?"
+    "question": "How long do Weimaraners live?",
+    "answer": "Typically 10 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Belgian Malinois",
@@ -3976,7 +3969,7 @@
   "slug": "italian-greyhound",
   "breedGroup": "Toy",
   "originCountry": "Italy",
-  "yearRecognized": null,
+  "yearRecognized": 1886,
   "sizeCategory": "Small",
   "weightRange": "7-14 lbs",
   "heightRange": "13-15 in",
@@ -3994,60 +3987,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Occasional brushing",
+  "exerciseNeeds": "Daily walks plus safe sprints; about 30 to 60 minutes",
+  "groomingFrequency": "Wipe down weekly",
   "commonHealthIssues": "Fractures, patellar luxation, dental disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Italian Greyhound's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Italian Greyhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Italian Greyhound's lineage traces back to Italy, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Italian Greyhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Italian Greyhound sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Italian Greyhounds can reach speeds of up to 25 mph.",
-  "personalityDeepDive": "Owners who live with the Italian Greyhound consistently describe them as playful, alert and sensitive, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Italian Greyhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Italian Greyhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Italian Greyhound has an average lifespan of 14-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: fractures, patellar luxation, dental disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Italian Greyhounds are naturally slim, with a slight outline of ribs and hip bones; keep them lean to protect their fine legs.",
+  "trainingNotes": "IGs respond best to gentle, positive training with food rewards; harsh handling makes them shut down. Keep sessions short. Be very patient and consistent with house training, using a routine, crate, and lots of praise. Practice recall only in secure areas. Lure coursing and agility are fun outlets.",
+  "history": "Small sighthounds resembling the Italian Greyhound appear in art from ancient Greece and the Mediterranean, and small greyhound-like dogs have been found in Roman sites, including Pompeii. The breed became especially fashionable in Renaissance Italy, where nobles kept them as elegant companions and painters included them in portraits, which is how it acquired its name.\n\nItalian Greyhounds became favorites of royalty across Europe, including Frederick the Great of Prussia, Catherine the Great of Russia, and Queen Victoria. Breeding for extreme smallness in the 1800s caused health problems, and later breeders worked to restore soundness. The AKC recognized the breed in 1886.",
+  "personalityDeepDive": "Italian Greyhounds are affectionate, sensitive, and playful. They attach closely to their people and love to cuddle under blankets or curl up in warm laps. Many are shy or reserved with strangers and need gentle socialization.\n\nUnder the elegance is a true sighthound: fast, agile, and quick to chase small moving things. They also have a mischievous, stubborn side and can be very persistent when they want something.\n\nThey are generally gentle and quiet, and they do best in calm homes where they feel secure.",
+  "livingWith": "IGs are well suited to apartments and city life, needing daily walks and occasional safe sprints in a fenced area. Their long, fine leg bones break easily, especially in young dogs jumping off furniture or being dropped, so supervise play and consider ramps or steps.\n\nThey feel the cold and need sweaters or coats in cool weather, and many refuse to go out in rain. House training is famously difficult, so plan for patience, routine, and possibly an indoor potty area. Keep them leashed in open spaces because of their prey drive.",
+  "healthCareGuide": "Leg fractures, especially of the front legs in young dogs, are the most common serious injury in Italian Greyhounds. Dental disease is also very common and can lead to early tooth loss, so brush daily and plan regular cleanings.\n\nAsk breeders for patella evaluations, an eye exam, and hip and thyroid results. Legg-Calvé-Perthes disease, progressive retinal atrophy, epilepsy, and autoimmune conditions also occur. Like other sighthounds, IGs can be sensitive to some anesthetics.",
   "funFact": "Italian Greyhounds can reach speeds of up to 25 mph.",
-  "famousQuote": "\"Every Italian Greyhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A miniature sighthound of elegance and speed, affectionate, sensitive, and devoted to warm laps.",
   "popularity": 53,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:25:34.084",
   "funFacts": [
-   "Italian Greyhounds can reach speeds of up to 25 mph.",
-   "The Italian Greyhound originated in Italy, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Italian Greyhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Italian Greyhound lifespan is 14-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Italian Greyhounds were found in the ruins of Pompeii.",
+   "Catherine the Great owned Italian Greyhounds.",
+   "IGs can run up to 25 miles per hour.",
+   "They're the smallest of the sighthounds."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Italian Greyhound's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Italian Greyhound: their Italy origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to fractures risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Italian Greyhound owner understands the breed's toy-group heritage from Italy and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Italian Greyhound (notably fractures and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Occasional brushing. Coat care is centered on occasional brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Italian Greyhounds are just puppy or miniature Greyhounds. They are a separate toy breed with their own long history. Another misconception is that small size means low maintenance; their fragile legs, dental needs, and house training all take real care.",
+  "idealOwnerProfile": "Calm households and adults who want an affectionate, elegant companion.",
+  "notGoodFor": "Homes with toddlers or rough-playing large dogs, cold climates without a plan for coats and warm bedding, and owners who are not prepared for slow house training.",
+  "groomingGuide": "The short, fine coat needs only a weekly wipe with a soft cloth or mitt. They shed lightly and have little odor. Brush teeth daily if possible, trim nails regularly, and check ears.",
   "faqs": [
    {
-    "answer": "The Italian Greyhound can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Italian Greyhound a good family dog?"
+    "question": "Are Italian Greyhounds good with kids?",
+    "answer": "They're better with older, gentle children due to fragile bones."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Italian Greyhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Italian Greyhound need?"
+    "question": "Are Italian Greyhounds hard to house-train?",
+    "answer": "Yes, many are. Patience and routine help."
    },
    {
-    "answer": "Italian Greyhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Italian Greyhounds easy to train?"
+    "question": "Do Italian Greyhounds get cold?",
+    "answer": "Yes. They need coats in cool weather."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Italian Greyhounds shed?"
+    "question": "Do Italian Greyhounds shed?",
+    "answer": "Lightly. Their short coat is easy to care for."
    },
    {
-    "answer": "The typical Italian Greyhound lifespan is 14-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: fractures, patellar luxation, dental disease.",
-    "question": "What is the lifespan of a Italian Greyhound?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Italian Greyhounds live in an apartment?"
-   },
-   {
-    "answer": "The Italian Greyhound is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Italian Greyhound good with other dogs?"
+    "question": "How long do Italian Greyhounds live?",
+    "answer": "Typically 14 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Mastiff",
@@ -4125,7 +4111,7 @@
   "slug": "samoyed",
   "breedGroup": "Working",
   "originCountry": "Russia",
-  "yearRecognized": null,
+  "yearRecognized": 1906,
   "sizeCategory": "Medium",
   "weightRange": "35-65 lbs",
   "heightRange": "19-23.5 in",
@@ -4143,60 +4129,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Daily brushing during shedding, regular otherwise",
+  "exerciseNeeds": "An hour or more of exercise daily",
+  "groomingFrequency": "Brush two to three times a week, daily during sheds",
   "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, heart conditions",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Samoyed's life stage and medium size. Active Samoyeds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Samoyeds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Samoyed learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Samoyed's lineage traces back to Russia, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Samoyed carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Samoyed sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Samoyeds have a permanent 'smile' that actually serves to prevent drooling and icicle formation.",
-  "personalityDeepDive": "Owners who live with the Samoyed consistently describe them as adaptable, friendly and gentle, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Samoyed thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Samoyed is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Samoyed has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, heart conditions. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet in measured portions and adjust for activity level. Samoyeds can gain weight if they get less exercise, and their fluffy coat can hide extra pounds.",
+  "trainingNotes": "Samoyeds are smart but independent, so keep training positive, short, and varied. They respond well to food and play rewards. Recall can be unreliable, so keep them leashed in open areas. Sledding, carting, herding, agility, and obedience are good outlets.",
+  "history": "The Samoyed is named for the Samoyedic peoples of northern Siberia, especially the Nenets, who lived as nomadic reindeer herders. Their dogs herded reindeer, pulled sleds, guarded camps, and slept with families in their tents for warmth, which helped shape the breed's famously gentle, people-loving temperament.\n\nBritish zoologist Ernest Kilburn-Scott brought Samoyeds to England in the late 1880s and helped establish the breed. Samoyeds pulled sleds on polar expeditions, including Roald Amundsen's journey to the South Pole in 1911. The AKC recognized the breed in 1906.",
+  "personalityDeepDive": "Samoyeds are friendly, gentle, and playful. They love people, including strangers, and are rarely protective, so they make poor guard dogs. They are usually excellent with children and get along with other dogs.\n\nThey are intelligent but independent, a trait from working with herders who let them make decisions. They can be stubborn and easily bored, and they have a mischievous streak.\n\nSamoyeds are vocal dogs that bark, howl, and 'talk'. They want to be part of family life and do poorly when isolated in a yard or left alone for long hours.",
+  "livingWith": "Samoyeds need daily exercise, such as long walks, hikes, running, or pulling activities like sledding or skijoring. They do best in cool climates and need shade, air conditioning, and limited activity in heat.\n\nThey shed heavily all year and blow their undercoat once or twice a year, when hair comes out in drifts. Many dig, and some will escape poorly secured yards. Their friendliness and voice mean they may greet everyone loudly. A bored Samoyed can be destructive.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and DNA tests for progressive retinal atrophy (X-linked PRA). Samoyed hereditary glomerulopathy, an inherited kidney disease that mainly affects males, also occurs, and a DNA test is available.\n\nOther concerns include diabetes, hypothyroidism, and heart conditions such as pulmonic stenosis. Samoyeds are generally hardy and long-lived when bred carefully.",
   "funFact": "Samoyeds have a permanent 'smile' that actually serves to prevent drooling and icicle formation.",
-  "famousQuote": "\"Every Samoyed owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A smiling white Arctic spitz: friendly, gentle, chatty, and covered in a spectacular coat that sheds a lot.",
   "popularity": 55,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:25:34.084",
   "funFacts": [
-   "Samoyeds have a permanent 'smile' that actually serves to prevent drooling and icicle formation.",
-   "The Samoyed originated in Russia, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Samoyed shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Samoyed lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Samoyeds are famous for their 'Sammy smile'.",
+   "They were used on polar expeditions.",
+   "Samoyed fur shed in spring has traditionally been spun into soft, warm yarn.",
+   "They were bred by the Nenets people."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. A daily walk around the block is not \"exercise\" for a high-energy breed like the Samoyed. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Samoyed: their Russia origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Samoyed owner understands the breed's working-group heritage from Russia and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Samoyed (notably hip dysplasia and  progressive retinal atrophy) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing during shedding, regular otherwise. Coat care is centered on daily brushing during shedding, regular otherwise. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a white coat is hard to keep clean. Samoyed coats are fairly dirt-resistant and brush clean once dry. Another misconception is that they are low-energy fluffy dogs; Samoyeds are working dogs that need daily exercise.",
+  "idealOwnerProfile": "Active families in cool climates who want a friendly, sociable, gentle dog and don't mind lots of hair and a talkative companion.",
+  "notGoodFor": "Hot climates without air conditioning, people who want a guard dog, very tidy households, and owners away for long hours.",
+  "groomingGuide": "Brush two to three times a week with a slicker brush and undercoat rake, and daily during heavy sheds. Work down to the skin to prevent mats. The coat is surprisingly dirt-resistant and rarely needs bathing. Never shave a Samoyed; the coat insulates against heat as well as cold. Trim nails and hair between paw pads.",
   "faqs": [
    {
-    "answer": "Yes, the Samoyed is generally an excellent family dog. With children they are excellent with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Samoyed a good family dog?"
+    "question": "Do Samoyeds shed a lot?",
+    "answer": "Yes. Samoyeds shed heavily year-round and blow their undercoat once or twice a year. Regular brushing helps manage it."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Samoyeds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Samoyed need?"
+    "question": "Are Samoyeds good family dogs?",
+    "answer": "Yes. They are gentle, playful, and usually great with children and other pets."
    },
    {
-    "answer": "Samoyeds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Samoyeds easy to train?"
+    "question": "Do Samoyeds bark a lot?",
+    "answer": "They are vocal dogs that bark, howl, and 'talk'. Training and exercise help."
    },
    {
-    "answer": "Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Samoyeds shed?"
+    "question": "Can Samoyeds live in hot climates?",
+    "answer": "It's challenging. They need air conditioning, shade, and exercise in the coolest parts of the day."
    },
    {
-    "answer": "The typical Samoyed lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, heart conditions.",
-    "question": "What is the lifespan of a Samoyed?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Samoyeds live in an apartment?"
-   },
-   {
-    "answer": "The Samoyed is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Samoyed good with other dogs?"
+    "question": "How long do Samoyeds live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Scottish Terrier",
@@ -4502,7 +4481,7 @@
   "slug": "wirehaired-pointing-griffon",
   "breedGroup": "Sporting",
   "originCountry": "France/Netherlands",
-  "yearRecognized": null,
+  "yearRecognized": 1887,
   "sizeCategory": "Medium",
   "weightRange": "50-70 lbs",
   "heightRange": "20-24 in",
@@ -4520,60 +4499,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Hand-stripping regularly",
+  "exerciseNeeds": "At least an hour of running, swimming, or field work daily",
+  "groomingFrequency": "Brush weekly; hand-strip a few times a year",
   "commonHealthIssues": "Hip dysplasia, eye conditions, hypothyroidism",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Wirehaired Pointing Griffon's life stage and medium size. Active Wirehaired Pointing Griffons burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Wirehaired Pointing Griffons are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Wirehaired Pointing Griffon learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Wirehaired Pointing Griffon's lineage traces back to France/Netherlands, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Wirehaired Pointing Griffon carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Wirehaired Pointing Griffon sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Wirehaired Pointing Griffons are nicknamed 'supreme gundog' for their versatility in the field.",
-  "personalityDeepDive": "Owners who live with the Wirehaired Pointing Griffon consistently describe them as friendly, devoted and trainable, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Wirehaired Pointing Griffon thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Wirehaired Pointing Griffon is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Wirehaired Pointing Griffon has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, hypothyroidism. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet matched to activity; hunting dogs in season may need more food. Measure meals to keep a lean, athletic body.",
+  "trainingNotes": "Griffs are cooperative and sensitive, so reward-based training works very well. They tend to mature slowly, and puppies can be silly and distractible. Start recall and leash manners early, and introduce birds and water gradually. NAVHDA tests, hunt tests, tracking, and dock diving are great outlets.",
+  "history": "The Wirehaired Pointing Griffon was created in the late 1800s by Eduard Karel Korthals, a Dutchman who spent much of his life in Germany and France. Starting in 1873, he set out to build a single versatile gundog that could point, retrieve on land and water, and track wounded game, with a harsh coat to protect it in marshes and thorny cover. He kept careful records and bred from a small group of foundation dogs, including a female named Mouche.\n\nThe breed spread rapidly through France, where it is still known as the Korthals Griffon. One of Korthals' dogs was registered in the United States as early as 1887, the year the AKC recognized the breed, making it one of the earliest sporting breeds in the AKC studbook.",
+  "personalityDeepDive": "Griffs are friendly, devoted, and eager to please. They tend to bond closely with their families and want to be involved in everything, and many are clownish and affectionate at home. They are usually good with children and polite with visitors.\n\nIn the field, they are methodical, close-working hunters that stay in touch with their handler rather than ranging far ahead. That cooperative nature makes them unusually trainable for a bird dog.\n\nThey are energetic and need daily exercise, but they are generally a bit calmer and softer than some other pointing breeds. They dislike being left out of family life.",
+  "livingWith": "Griffs do best with active families who hike, run, swim, or hunt. They love water and mud, and their shaggy coat brings both indoors, so a towel by the door is useful. A fenced yard helps, though they need real exercise with their people.\n\nTheir harsh coat sheds very little, which some allergy sufferers appreciate, and has little odor when kept clean. Many grow a distinctive beard and eyebrows that collect water from the bowl. They are generally good with other dogs; cats are usually fine if the dog is raised with them.",
+  "healthCareGuide": "The breed is relatively healthy thanks to a small, carefully managed gene pool. Ask breeders for OFA hip and elbow results and an eye exam on both parents. Hip dysplasia is the main orthopedic concern, and entropion and ectropion (eyelid problems) occur.\n\nHypothyroidism and ear infections are also seen, the latter especially after swimming. Active field dogs pick up burrs, foxtails, and cuts, so check ears, feet, and coat after outings.",
   "funFact": "Wirehaired Pointing Griffons are nicknamed 'supreme gundog' for their versatility in the field.",
-  "famousQuote": "\"Every Wirehaired Pointing Griffon owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'supreme gundog': a shaggy, versatile bird dog with a rough coat, a soft heart, and a love of water.",
   "popularity": 51,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:25:34.084",
   "funFacts": [
-   "Wirehaired Pointing Griffons are nicknamed 'supreme gundog' for their versatility in the field.",
-   "The Wirehaired Pointing Griffon originated in France/Netherlands, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Wirehaired Pointing Griffon shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Wirehaired Pointing Griffon lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "In France the breed is called the Korthals Griffon after its creator, Eduard Korthals.",
+   "Korthals kept detailed breeding records that trace the breed to a handful of foundation dogs.",
+   "Griffs have a harsh coat that protects them in thorny cover and cold water.",
+   "The breed is sometimes nicknamed the 'supreme gundog' for its versatility."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Wirehaired Pointing Griffon. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Wirehaired Pointing Griffon: their France/Netherlands origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Wirehaired Pointing Griffon owner understands the breed's sporting-group heritage from France/Netherlands and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Wirehaired Pointing Griffon (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping regularly. Coat care is centered on hand-stripping regularly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a scruffy-looking dog is a mixed breed. The Griffon's rough look is a carefully bred working coat. Another misconception is that it's the same as the German Wirehaired Pointer; they are separate breeds with different histories.",
+  "idealOwnerProfile": "Active families and hunters who want a friendly, trainable, low-shedding gundog that is easy to live with indoors.",
+  "notGoodFor": "Sedentary owners, people away all day, and anyone who wants a sleek, tidy-looking dog.",
+  "groomingGuide": "The harsh, wiry outer coat and dense undercoat need weekly brushing and a few hand-stripping sessions a year to remove dead hair and keep the coat weatherproof. Clipping softens the coat. Wipe the beard after meals, check ears weekly, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Wirehaired Pointing Griffon is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Wirehaired Pointing Griffon a good family dog?"
+    "question": "Do Wirehaired Pointing Griffons shed?",
+    "answer": "Very little. Their wiry coat sheds minimally but benefits from weekly brushing and occasional hand-stripping."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Wirehaired Pointing Griffons commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Wirehaired Pointing Griffon need?"
+    "question": "Are Wirehaired Pointing Griffons good family dogs?",
+    "answer": "Yes. They are affectionate, gentle, and usually great with children, as long as they get enough exercise."
    },
    {
-    "answer": "Wirehaired Pointing Griffons are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Wirehaired Pointing Griffons easy to train?"
+    "question": "How much exercise does a Griffon need?",
+    "answer": "At least an hour a day of running, swimming, or field work."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Wirehaired Pointing Griffons shed?"
+    "question": "What's the difference between a Griffon and a German Wirehaired Pointer?",
+    "answer": "They're separate breeds. Griffons were developed by Korthals and are usually softer in temperament and closer-working; GWPs are German and often more intense."
    },
    {
-    "answer": "The typical Wirehaired Pointing Griffon lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, hypothyroidism.",
-    "question": "What is the lifespan of a Wirehaired Pointing Griffon?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Wirehaired Pointing Griffons live in an apartment?"
-   },
-   {
-    "answer": "The Wirehaired Pointing Griffon is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Wirehaired Pointing Griffon good with other dogs?"
+    "question": "How long do Wirehaired Pointing Griffons live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Staffordshire Bull Terrier",
@@ -5668,8 +5640,8 @@
   "slug": "giant-schnauzer",
   "breedGroup": "Working",
   "originCountry": "Germany",
-  "yearRecognized": null,
-  "sizeCategory": "Giant",
+  "yearRecognized": 1930,
+  "sizeCategory": "Large",
   "weightRange": "55-85 lbs",
   "heightRange": "23.5-27.5 in",
   "lifespan": "12-15 years",
@@ -5686,61 +5658,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Hand-stripping or clipping every 6-8 weeks",
+  "exerciseNeeds": "Two hours of vigorous exercise and training daily",
+  "groomingFrequency": "Brush weekly; clip or hand-strip every 6 to 8 weeks",
   "commonHealthIssues": "Hip dysplasia, bloat, eye conditions",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Giant Schnauzer's life stage and giant size. Active Giant Schnauzers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Giant Schnauzers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Giant Schnauzer learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Giant Schnauzer's lineage traces back to Germany, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Giant Schnauzer carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Giant Schnauzer sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Giant Schnauzers were originally bred to drive cattle and guard breweries in Bavaria.",
-  "personalityDeepDive": "Owners who live with the Giant Schnauzer consistently describe them as loyal, alert and trainable, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they're vocal and quick to alert you to anything new. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Giant Schnauzer thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Giant Schnauzer is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Giant Schnauzer has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, eye conditions. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a quality large-breed diet in measured portions. Split food into two meals to reduce bloat risk.",
+  "trainingNotes": "Giants are very smart and learn quickly but can be stubborn. Use consistent, positive training with clear rules. Socialize thoroughly from puppyhood. Obedience, protection sports, herding, and agility are excellent outlets. Professional guidance is helpful for first-time owners of the breed.",
+  "history": "The Giant Schnauzer was developed in Bavaria and Württemberg in southern Germany in the 1800s, where cattle drovers wanted a larger version of the Standard Schnauzer to drive livestock to market. They likely crossed Standard Schnauzers with larger breeds such as the Great Dane and the Bouvier des Flandres, along with black sheepdogs.\n\nAs railways replaced cattle drives, the dogs found new work guarding breweries, butcher shops, and stockyards in Munich and other cities. In the early 20th century, they were trained as police dogs. The AKC recognized the Giant Schnauzer in 1930.",
+  "personalityDeepDive": "Giant Schnauzers are intelligent, loyal, and deeply protective of their families and homes. They bond closely with their people and often choose one favorite. With strangers they are watchful and reserved, and they take their guardian role seriously.\n\nThey are strong-willed and will test rules, especially as adolescents, so they need consistent, fair leadership rather than harshness. Their energy and work drive are high; a Giant without enough exercise and mental challenge often becomes destructive, pushy, or difficult to manage.\n\nWith experienced owners who train regularly, they are devoted, capable companions, playful at home and steady on the job.",
+  "livingWith": "A Giant Schnauzer needs a large home, a securely fenced yard, and owners who enjoy daily training and vigorous exercise such as running, hiking, or dog sports. They are not suited to apartments or to households that are away all day. Their protective nature means visitors need introductions, and some owners crate or separate the dog when guests arrive.\n\nThe wiry coat sheds very little but needs regular grooming, and the beard holds food and water. Giants can be territorial with unfamiliar dogs and may chase cats unless raised with them. Puppies and adolescents are boisterous, mouthy, and strong.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and thyroid testing on both parents. Hip dysplasia and hypothyroidism are among the most common problems. Bloat is a risk for this deep-chested breed, so learn the signs and discuss a preventive gastropexy with your vet.\n\nGiants are also prone to squamous cell carcinoma of the toe (nail-bed cancer), especially in black dogs; a swollen toe or nail that won't heal should be checked. Progressive retinal atrophy and inherited cobalamin malabsorption (a vitamin B12 disorder with a DNA test) also occur.",
   "funFact": "Giant Schnauzers were originally bred to drive cattle and guard breweries in Bavaria.",
-  "famousQuote": "\"Every Giant Schnauzer owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A powerful, bearded German working dog: loyal, protective, very smart, and a lot of dog to handle.",
   "popularity": 52,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:25:34.084",
   "funFacts": [
-   "Giant Schnauzers were originally bred to drive cattle and guard breweries in Bavaria.",
-   "The Giant Schnauzer originated in Germany, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Giant Schnauzer shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Giant Schnauzer is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Giant Schnauzer lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Giant Schnauzers once guarded breweries in Munich.",
+   "In Germany they're called Riesenschnauzer, 'riese' meaning giant.",
+   "The breed comes in solid black and salt and pepper.",
+   "Giants have been used as police dogs since the early 1900s."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. A daily walk around the block is not \"exercise\" for a high-energy breed like the Giant Schnauzer. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Giant Schnauzer: their Germany origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Giant Schnauzer owner understands the breed's working-group heritage from Germany and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Giant Schnauzer (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping or clipping every 6-8 weeks. Coat care is centered on hand-stripping or clipping every 6-8 weeks. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a Giant Schnauzer is simply a big Miniature Schnauzer. It's a powerful, high-drive working and guarding breed with very different exercise, training, and socialization needs. Another misconception is that their low-shedding coat makes them easy; the coat needs regular professional grooming.",
+  "idealOwnerProfile": "Experienced, active owners who want a loyal guardian and enjoy training.",
+  "notGoodFor": "First-time owners, apartment dwellers, and people who want a low-energy dog.",
+  "groomingGuide": "Brush weekly and clip or hand-strip every six to eight weeks. Wipe the beard after meals. Trim nails and clean ears.",
   "faqs": [
    {
-    "answer": "Yes, the Giant Schnauzer is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Giant Schnauzer a good family dog?"
+    "question": "Are Giant Schnauzers good family dogs?",
+    "answer": "They can be with experienced owners. They're protective and need lots of training and exercise."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Giant Schnauzers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Giant Schnauzer need?"
+    "question": "Do Giant Schnauzers shed?",
+    "answer": "Very little. Their wiry coat needs regular grooming."
    },
    {
-    "answer": "Giant Schnauzers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Giant Schnauzers easy to train?"
+    "question": "How much exercise does a Giant Schnauzer need?",
+    "answer": "About two hours of vigorous activity and training daily."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Giant Schnauzer is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Giant Schnauzers shed?"
+    "question": "Are Giant Schnauzers good guard dogs?",
+    "answer": "Yes. They're naturally protective and alert."
    },
    {
-    "answer": "The typical Giant Schnauzer lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, eye conditions.",
-    "question": "What is the lifespan of a Giant Schnauzer?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Giant Schnauzers live in an apartment?"
-   },
-   {
-    "answer": "The Giant Schnauzer is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Giant Schnauzer good with other dogs?"
+    "question": "How long do Giant Schnauzers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Gordon Setter",
