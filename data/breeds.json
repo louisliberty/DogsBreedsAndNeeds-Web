@@ -3350,7 +3350,7 @@
   "slug": "bull-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Medium",
   "weightRange": "50-70 lbs",
   "heightRange": "21-22 in",
@@ -3368,60 +3368,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Heart disease, kidney disease, deafness",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Bull Terrier's life stage and medium size. Active Bull Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Bull Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Bull Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Bull Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Bull Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Bull Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Bull Terriers have a distinctive egg-shaped head found in no other breed.",
-  "personalityDeepDive": "Owners who live with the Bull Terrier consistently describe them as playful, charming and mischievous, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Bull Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Bull Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Bull Terrier has an average lifespan of 12-13 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: heart disease, kidney disease, deafness. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About an hour of exercise and play daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Deafness (especially in white dogs), hereditary nephritis and kidney disease, heart disease (mitral valve dysplasia, aortic stenosis), lethal acrodermatitis, compulsive behaviors",
+  "dietNotes": "Feed a quality diet in measured portions. Bull Terriers can gain weight easily, so count treats. Some have skin allergies, so ask your vet about diet if itching or skin problems develop.",
+  "trainingNotes": "Bull Terriers are intelligent but stubborn. Use consistent, positive, reward-based training with high-value treats, and keep sessions short and varied. Start leash manners and socialization early. Teach calm behavior around other dogs. Agility, rally, and nose work are good outlets.",
+  "history": "The Bull Terrier was developed in 19th-century England by James Hinks of Birmingham, who crossed the old Bulldog with the now-extinct English White Terrier, and later added Dalmatian and other blood. Hinks's all-white dogs, introduced around 1860, were elegant and athletic, and they became fashionable companions for gentlemen; they were nicknamed 'the White Cavalier' for their courage and good manners.\n\nColored Bull Terriers were later developed by crossing in Staffordshire Bull Terriers, and they gained acceptance in the early 20th century. The breed's distinctive egg-shaped head, with no stop between the forehead and muzzle, developed gradually over decades of breeding. The AKC recognized the Bull Terrier in 1885. The Miniature Bull Terrier is a separate AKC breed.",
+  "personalityDeepDive": "Bull Terriers are playful, charming, and mischievous. They love their families and often act like clowns, with goofy antics and bursts of energy known as 'hucklebutting'. They are affectionate and enjoy physical contact.\n\nThey are also strong-willed and independent, and they can be stubborn. Bull Terriers need clear, consistent boundaries and plenty of exercise and mental stimulation, or they may become destructive.\n\nSome are dog-selective, particularly with dogs of the same sex, and many have a strong prey drive. A few Bull Terriers develop compulsive behaviors such as tail-chasing or spinning, which can be linked to boredom or genetics.",
+  "livingWith": "Bull Terriers need active owners and daily exercise, including walks, play, and games. A securely fenced yard is helpful, and supervised play with other dogs is wise. Their short coat makes them sensitive to cold, and white Bull Terriers can sunburn.\n\nThey are strong, muscular dogs that can pull hard on leash, so start leash training early. Bull Terriers dislike being left alone for long periods and may chew or dig if bored. They do best with older children who can handle a boisterous dog. Check local laws, since some places restrict bull-type breeds.",
+  "healthCareGuide": "Ask breeders for BAER hearing tests, cardiac screening, and urine protein-to-creatinine ratio (UPC) tests for kidney disease, along with a patella evaluation. Deafness is common, particularly in white Bull Terriers. Hereditary nephritis and polycystic kidney disease are also seen.\n\nOther conditions include mitral valve dysplasia, aortic stenosis, lethal acrodermatitis (a rare inherited condition in white dogs), allergies, and compulsive tail-chasing. Bull Terriers typically live 12 to 13 years.",
   "funFact": "Bull Terriers have a distinctive egg-shaped head found in no other breed.",
-  "famousQuote": "\"Every Bull Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'egghead' of the dog world: a playful, charming, mischievous terrier with a one-of-a-kind profile.",
   "popularity": 86,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:55:24.450",
   "funFacts": [
-   "Bull Terriers have a distinctive egg-shaped head found in no other breed.",
-   "The Bull Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Bull Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Bull Terrier lifespan is 12-13 years, meaning families should plan for that full commitment when bringing one home."
+   "Target's mascot, Bullseye, is a white Bull Terrier.",
+   "General George S. Patton owned a Bull Terrier named Willie.",
+   "Bull Terriers' bursts of frantic running are called 'hucklebutting'.",
+   "Bull Terriers have a distinctive egg-shaped head with no stop between forehead and muzzle."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Bull Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Bull Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to heart disease risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Bull Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Bull Terrier (notably heart disease and  kidney disease) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Bull Terriers are aggressive fighting dogs. They're generally friendly and clownish with people, though some are dog-selective. Another misconception is that they're Pit Bulls; they're a distinct breed with a different history and appearance.",
+  "idealOwnerProfile": "Experienced, active owners who want a playful, affectionate, humorous dog and can provide consistent training and plenty of exercise.",
+  "notGoodFor": "First-time owners, homes with cats or small pets, multi-dog homes with same-sex dogs, and people away for long hours.",
+  "groomingGuide": "The short, flat coat needs weekly brushing with a rubber curry or hound glove, more during seasonal sheds. Bathe occasionally. Use dog-safe sunscreen on white Bull Terriers in strong sun. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Bull Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Bull Terrier a good family dog?"
+    "question": "Are Bull Terriers good family dogs?",
+    "answer": "Yes, for active families with older children. They're affectionate and playful but strong-willed."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Bull Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Bull Terrier need?"
+    "question": "Do Bull Terriers shed?",
+    "answer": "Yes, moderately, especially seasonally."
    },
    {
-    "answer": "Bull Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Bull Terriers easy to train?"
+    "question": "Are Bull Terriers aggressive?",
+    "answer": "They're generally friendly with people, though some are dog-selective."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Bull Terriers shed?"
+    "question": "Are Bull Terriers easy to train?",
+    "answer": "They're intelligent but stubborn, so consistent, positive training is needed."
    },
    {
-    "answer": "The typical Bull Terrier lifespan is 12-13 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: heart disease, kidney disease, deafness.",
-    "question": "What is the lifespan of a Bull Terrier?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Bull Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Bull Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Bull Terrier good with other dogs?"
+    "question": "How long do Bull Terriers live?",
+    "answer": "Typically 12 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Chesapeake Bay Retriever",
@@ -4990,7 +4983,7 @@
   "slug": "old-english-sheepdog",
   "breedGroup": "Herding",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1905,
   "sizeCategory": "Large",
   "weightRange": "60-100 lbs",
   "heightRange": "21+ in",
@@ -5008,60 +5001,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Extensive brushing 3-4 times per week",
-  "commonHealthIssues": "Hip dysplasia, eye problems, hypothyroidism",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Old English Sheepdog's life stage and large size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Old English Sheepdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Old English Sheepdog's lineage traces back to England, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Old English Sheepdog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Old English Sheepdog sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Old English Sheepdogs' bark is distinctive, it sounds like cracking pots.",
-  "personalityDeepDive": "Owners who live with the Old English Sheepdog consistently describe them as adaptable, gentle and smart, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Old English Sheepdog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Old English Sheepdog is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Old English Sheepdog has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye problems, hypothyroidism. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "About an hour of exercise daily, including walks, play, and games",
+  "groomingFrequency": "Full coat: brush thoroughly several times a week; puppy cut: brush weekly and trim every 6 to 8 weeks",
+  "commonHealthIssues": "Hip dysplasia, eye problems (cataracts, PRA), hypothyroidism, deafness, multidrug sensitivity (MDR1)",
+  "dietNotes": "Feed a quality diet appropriate to size and activity, in measured portions. Keep your OES lean to protect joints. Large-breed puppy food helps support steady growth.",
+  "trainingNotes": "Old English Sheepdogs are intelligent but can be stubborn. Use consistent, positive, reward-based training and keep sessions fun. Start early with basic obedience and leash manners. Socialize your puppy with people, dogs, and new places. Herding, agility, rally, and obedience are good outlets.",
+  "history": "The Old English Sheepdog was developed in the west of England, probably in the 18th or early 19th century, to drive cattle and sheep to market. Its ancestors may include the Bearded Collie and various European herding dogs. Drovers' dogs were exempt from a tax on working dogs if their tails were docked, which led to the breed's nickname 'Bobtail'.\n\nThe breed was first shown in England in 1873. It quickly became popular with wealthy Americans, and by the early 1900s several prominent families, including the Vanderbilts and Morgans, owned Old English Sheepdogs. The AKC recognized the breed in 1905. The breed's popularity peaked in the 1970s, helped by appearances in films and advertising.",
+  "personalityDeepDive": "Old English Sheepdogs are adaptable, gentle, and smart. They are affectionate with their families and often good with children, sometimes trying to herd them. Many are friendly with strangers and other pets.\n\nThey have a playful, clownish side and a sense of humor. Some can be stubborn or independent, a trait from their herding background. OES are alert and have a loud, distinctive bark, making them good watchdogs.\n\nThey thrive on companionship and don't like being left alone for long periods. With enough exercise and attention, they are steady, loving family dogs.",
+  "livingWith": "An Old English Sheepdog does best in a house with a fenced yard and an active family. They need daily exercise and mental stimulation, and they may herd children or other pets by nudging or bumping.\n\nTheir long, shaggy coat is a major commitment, collecting dirt, debris, and water. Many pet owners keep a shorter puppy cut. OES are sensitive to heat because of their thick coat, so provide shade, water, and air conditioning in hot weather. They can be boisterous and clumsy as puppies.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, thyroid testing, and DNA tests for MDR1 (multidrug sensitivity), which affects how some herding breeds react to certain medications. Hip dysplasia is the most common orthopedic concern.\n\nOther conditions seen in the breed include cataracts, progressive retinal atrophy, deafness, hypothyroidism, and autoimmune diseases such as immune-mediated hemolytic anemia. OES typically live 10 to 12 years.",
   "funFact": "Old English Sheepdogs' bark is distinctive, it sounds like cracking pots.",
-  "famousQuote": "\"Every Old English Sheepdog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A shaggy, bear-like herding dog with a rolling gait, a booming bark, and a gentle, adaptable nature.",
   "popularity": 87,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:55:24.450",
   "funFacts": [
-   "Old English Sheepdogs' bark is distinctive, it sounds like cracking pots.",
-   "The Old English Sheepdog originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Old English Sheepdog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Old English Sheepdog lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "Old English Sheepdogs are nicknamed 'Bobtails' because their tails were traditionally docked.",
+   "The Beatles' song 'Martha My Dear' was inspired by Paul McCartney's Old English Sheepdog, Martha.",
+   "OES puppies are born black and white, with the gray coming in as they mature.",
+   "The breed has a distinctive rolling, bear-like gait."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. Don't assume a \"moderate energy\" label like the Old English Sheepdog's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Old English Sheepdog: their England origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Old English Sheepdog owner understands the breed's herding-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Old English Sheepdog (notably hip dysplasia and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Extensive brushing 3-4 times per week. Coat care is centered on extensive brushing 3-4 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That an OES's long coat is low-maintenance. It requires extensive grooming or regular trims. Another misconception is that OES are lazy because of their shaggy appearance; they're active herding dogs.",
+  "idealOwnerProfile": "Active families with space and time for grooming who want a gentle, playful, adaptable companion.",
+  "notGoodFor": "Apartment dwellers, hot climates without air conditioning, owners unwilling to commit to grooming, and people away for long hours.",
+  "groomingGuide": "The long, shaggy double coat needs thorough brushing to the skin several times a week to prevent mats, which can take hours each week. Many pet owners prefer a puppy cut, trimmed every six to eight weeks and brushed weekly. Keep hair around the eyes, rear, and paws trimmed. Bathe every few weeks and dry thoroughly. Trim nails regularly and check ears.",
   "faqs": [
    {
-    "answer": "Yes, the Old English Sheepdog is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Old English Sheepdog a good family dog?"
+    "question": "Are Old English Sheepdogs good family dogs?",
+    "answer": "Yes. They're gentle, playful, and usually good with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Old English Sheepdogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Old English Sheepdog need?"
+    "question": "Do Old English Sheepdogs shed?",
+    "answer": "Yes, they shed, and their coat needs extensive grooming."
    },
    {
-    "answer": "Old English Sheepdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Old English Sheepdogs easy to train?"
+    "question": "Can Old English Sheepdogs see through their hair?",
+    "answer": "Their vision can be obstructed, so many owners trim or tie up the hair around their eyes."
    },
    {
-    "answer": "Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Old English Sheepdogs shed?"
+    "question": "How much exercise does an OES need?",
+    "answer": "About an hour daily, including walks, play, and games."
    },
    {
-    "answer": "The typical Old English Sheepdog lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye problems, hypothyroidism.",
-    "question": "What is the lifespan of a Old English Sheepdog?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Old English Sheepdogs live in an apartment?"
-   },
-   {
-    "answer": "The Old English Sheepdog is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Old English Sheepdog good with other dogs?"
+    "question": "How long do Old English Sheepdogs live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Cardigan Welsh Corgi",
