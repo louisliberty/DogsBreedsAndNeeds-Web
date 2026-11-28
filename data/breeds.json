@@ -2285,7 +2285,7 @@
   "slug": "vizsla",
   "breedGroup": "Sporting",
   "originCountry": "Hungary",
-  "yearRecognized": null,
+  "yearRecognized": 1960,
   "sizeCategory": "Medium",
   "weightRange": "44-60 lbs",
   "heightRange": "21-24 in",
@@ -2303,67 +2303,60 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "90+ minutes daily of vigorous exercise",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "At least 90 minutes of vigorous exercise every day",
+  "groomingFrequency": "Wipe down or brush weekly",
   "commonHealthIssues": "Hip dysplasia, epilepsy, lymphosarcoma",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Vizsla's life stage and medium size. Active Vizslas burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Vizslas are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Vizsla learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Vizsla's lineage traces back to Hungary, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Vizsla carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Vizsla sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Vizslas are called 'Velcro dogs' because they always want to be touching their owners.",
-  "personalityDeepDive": "Owners who live with the Vizsla consistently describe them as affectionate, gentle and energetic, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Vizsla thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Vizsla is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Vizsla has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, epilepsy, lymphosarcoma. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet matched to activity; active Vizslas can burn a lot of calories. Keep them lean and athletic, with ribs easy to feel. Divide food into two meals a day.",
+  "trainingNotes": "Vizslas learn quickly and are eager to please, but they're sensitive and shut down with harsh corrections. Use reward-based training and keep sessions upbeat. Work on recall with a long line, and teach calm alone time from puppyhood. Field work, agility, obedience, dock diving, and canicross are excellent outlets.",
+  "history": "The Vizsla's ancestors arrived in the Carpathian Basin with the Magyar tribes more than a thousand years ago, and Hungarian nobles developed the dogs into fine pointing and retrieving hunters for the open plains. The breed was prized by the aristocracy and kept relatively pure for centuries.\n\nIt came close to extinction twice: after World War I and again after World War II, when Soviet occupation scattered Hungarian estates. Hungarian émigrés smuggled dogs out of the country, and a small number reached the United States in the 1950s. The AKC recognized the Vizsla in 1960.",
+  "personalityDeepDive": "Vizslas are famously affectionate and want to be physically close to their people, leaning against legs, sleeping under covers, and following from room to room. That's why they're nicknamed 'velcro dogs'. They're usually gentle and friendly with children, strangers, and other dogs.\n\nThey are also sensitive and can be anxious if left alone or handled harshly. Positive, patient training brings out their best.\n\nUnderneath the cuddles is a high-energy hunting dog. A Vizsla needs a daily outlet for running and sniffing, or it becomes restless, whiny, and destructive.",
+  "livingWith": "A Vizsla does best with active owners who run, hike, cycle, or hunt, and who are home much of the day. They're not suited to long hours alone; separation distress is common. Their short coat offers little protection from cold, so many need a jacket in winter, and they love warm beds and blankets.\n\nThey're clean dogs with little odor and light shedding. They may chase birds and small animals, so a secure fence and solid recall are important. Their enthusiasm can overwhelm toddlers until they're trained.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and thyroid and cardiac evaluations on both parents. Idiopathic epilepsy is a concern in the breed, and responsible breeders track it in their pedigrees. Hypothyroidism and certain cancers, including lymphoma and hemangiosarcoma, also occur.\n\nVizslas are active and lean, so watch for injuries such as torn nails or cuts after outings. Overall, they're a fairly healthy breed with a lifespan of 12 to 14 years.",
   "funFact": "Vizslas are called 'Velcro dogs' because they always want to be touching their owners.",
-  "famousQuote": "\"Every Vizsla owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Hungary's golden-rust pointer: a sleek, affectionate 'velcro dog' with the stamina of an athlete.",
   "popularity": 36,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:19:14.773",
   "funFacts": [
-   "Vizslas are called 'Velcro dogs' because they always want to be touching their owners.",
-   "The Vizsla originated in Hungary, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Vizsla shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Vizsla lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Vizslas are nicknamed 'velcro dogs' because they like to stay touching their people.",
+   "A Vizsla named Szizzle won both a conformation and field championship, and the breed was the first to earn AKC 'quintuple champion' status.",
+   "The breed's nose, eyes, and nails blend with its golden-rust coat.",
+   "Vizslas nearly disappeared after World War II and were preserved by Hungarian émigrés."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Vizsla. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Vizsla: their Hungary origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Vizsla owner understands the breed's sporting-group heritage from Hungary and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Vizsla (notably hip dysplasia and  epilepsy) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a Vizsla is like a Weimaraner in a different color. They're separate breeds; Vizslas are lighter and usually softer in temperament. Another misconception is that their short coat means they're low-maintenance; their exercise and companionship needs are high.",
+  "idealOwnerProfile": "Active singles and families who are home much of the day and want an affectionate, athletic companion for running, hiking, or hunting.",
+  "notGoodFor": "People away for long hours, sedentary households, and homes in very cold climates without a plan to keep the dog warm.",
+  "groomingGuide": "The short, smooth coat needs little care: a weekly rub with a grooming mitt or rubber brush is enough. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Vizsla is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Vizsla a good family dog?"
+    "question": "Are Vizslas good family dogs?",
+    "answer": "Yes, for active families. They're affectionate and gentle but need lots of exercise and company."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Vizslas commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Vizsla need?"
+    "question": "Can Vizslas be left alone?",
+    "answer": "They don't do well alone for long periods. Many develop separation anxiety without careful training."
    },
    {
-    "answer": "Vizslas are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Vizslas easy to train?"
+    "question": "Do Vizslas shed?",
+    "answer": "Lightly. Their short coat is easy to care for."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Vizslas shed?"
+    "question": "How much exercise does a Vizsla need?",
+    "answer": "At least 90 minutes of vigorous activity a day, such as running or field work."
    },
    {
-    "answer": "The typical Vizsla lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, epilepsy, lymphosarcoma.",
-    "question": "What is the lifespan of a Vizsla?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Vizslas live in an apartment?"
-   },
-   {
-    "answer": "The Vizsla is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Vizsla good with other dogs?"
+    "question": "What's the difference between a Vizsla and a Weimaraner?",
+    "answer": "Vizslas are smaller and golden-rust in color; Weimaraners are larger and gray. Both are high-energy hunting dogs."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Pug",
   "slug": "pug",
   "breedGroup": "Toy",
   "originCountry": "China",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Small",
   "weightRange": "14-18 lbs",
   "heightRange": "10-13 in",
@@ -2381,60 +2374,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 5,
   "apartmentSuitable": true,
-  "exerciseNeeds": "Short daily walks, avoid overheating",
-  "groomingFrequency": "Weekly brushing, daily facial fold cleaning",
+  "exerciseNeeds": "Two short walks and play daily; avoid heat",
+  "groomingFrequency": "Brush weekly; clean facial wrinkles daily",
   "commonHealthIssues": "Brachycephalic syndrome, eye injuries, patellar luxation",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Pug's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Pugs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Pug's lineage traces back to China, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Pug carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Pug sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Pugs were treasured by Chinese emperors and lived in lavish accommodations with guards.",
-  "personalityDeepDive": "Owners who live with the Pug consistently describe them as charming, mischievous and loving, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are excellent with children, generally great with other dogs, and excellent with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Pug thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Pug is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Pug has an average lifespan of 13-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: brachycephalic syndrome, eye injuries, patellar luxation. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Pugs are prone to obesity, and extra weight worsens breathing, joint, and spinal problems. Measure meals, count treats, and use part of the daily ration for training. A slow-feeder bowl helps gulpers. If you can't feel your Pug's ribs easily, cut back a little and check with your vet.",
+  "trainingNotes": "Pugs are smart and very food-driven, so short, cheerful sessions with small treats work well. They can be stubborn, so make training a game. House training may take patience. Always use a harness instead of a collar, since pressure on the throat makes breathing harder, and keep training short in warm weather.",
+  "history": "Pugs are one of the oldest dog breeds, developed in China more than 2,000 years ago as companions for emperors. They were treasured by the imperial court and sometimes guarded by soldiers.\n\nDutch traders brought Pugs to Europe in the 1500s, where they became favorites of the House of Orange; a Pug is said to have saved William the Silent from an assassination attempt by barking. They later became popular in England and France. The AKC recognized the Pug in 1885.",
+  "personalityDeepDive": "Pugs are charming, mischievous, and devoted. They love people and are usually friendly with strangers, children, and other pets, which makes them easy dogs to take places. Their expressive faces and comic timing earn them their reputation as clowns.\n\nThey are not especially obedient, but they are very food-motivated, and that helps a lot with training. Some are stubborn about walks, rain, or anything that interrupts a nap.\n\nAbove all, Pugs are companion dogs. They want to be on your lap or at your feet, and they tend to follow their people from room to room. They do poorly when left alone for long days.",
+  "livingWith": "Pugs fit apartments and small homes well and need only moderate exercise: short daily walks and indoor play. Heat is the big danger. Their flat faces make it hard to cool down by panting, so walk early and late in summer, never leave them in a car, and keep air conditioning running on hot days.\n\nExpect snoring, snorting, and reverse sneezing. Pugs shed heavily for their size, and fawn Pugs in particular leave hair everywhere. They gain weight easily, and every extra pound makes breathing harder. Their prominent eyes are easily scratched, so watch them around thorny plants, cats, and rough play.",
+  "healthCareGuide": "Brachycephalic obstructive airway syndrome (BOAS) is the main concern. Choose a puppy with open nostrils from parents that breathe quietly at rest; loud breathing, exercise intolerance, and collapse in heat are warning signs, and surgery can help some dogs. Their prominent eyes are prone to ulcers, dry eye, and pigmentary keratitis, so see a vet promptly for squinting or cloudiness.\n\nPug dog encephalitis (necrotizing meningoencephalitis) is a fatal inflammatory brain disease seen in the breed, and a DNA test can indicate risk. Hemivertebrae and other spinal problems, hip dysplasia, luxating kneecaps, and skin fold infections are also common. Ask breeders about BOAS grading, eye exams, and hip and patella results.",
   "funFact": "Pugs were treasured by Chinese emperors and lived in lavish accommodations with guards.",
-  "famousQuote": "\"Every Pug owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A compact, wrinkly comedian from imperial China that lives to be near its people, and needs care for its flat face.",
   "popularity": 38,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:19:14.773",
   "funFacts": [
-   "Pugs were treasured by Chinese emperors and lived in lavish accommodations with guards.",
-   "The Pug originated in China, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Pug shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Pug lifespan is 13-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Pugs were companions to Chinese emperors over 2,000 years ago.",
+   "A Pug named Pompey is said to have saved William the Silent of Orange.",
+   "The Latin motto for Pugs is 'multum in parvo', meaning 'a lot in a little'.",
+   "Pugs come in fawn and black."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Pug's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Pug: their China origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to brachycephalic syndrome risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Pug owner understands the breed's toy-group heritage from China and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Pug (notably brachycephalic syndrome and  eye injuries) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing, daily facial fold cleaning. Coat care is centered on weekly brushing, daily facial fold cleaning. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That snorting and snoring are just cute Pug noises. Loud breathing often means the airway is partly blocked, and it tends to worsen with age and weight. Another misconception is that a short coat means little shedding; Pugs are heavy shedders.",
+  "idealOwnerProfile": "Families, seniors, and apartment dwellers who want an affectionate, funny companion and can manage health needs.",
+  "notGoodFor": "Hot climates, active owners wanting a running partner, and people unprepared for vet costs.",
+  "groomingGuide": "Brush weekly, or more often in spring and fall; a rubber curry or deshedding tool helps with the dense double coat. Clean and thoroughly dry the facial wrinkles daily, especially the fold over the nose, to prevent infections. Trim nails regularly, clean ears weekly, and brush teeth several times a week.",
   "faqs": [
    {
-    "answer": "Yes, the Pug is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Pug a good family dog?"
+    "question": "Are Pugs good family dogs?",
+    "answer": "Yes. They're affectionate, playful, and usually great with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Pugs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Pug need?"
+    "question": "Do Pugs shed?",
+    "answer": "Yes, quite a lot for their size."
    },
    {
-    "answer": "Pugs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Pugs easy to train?"
+    "question": "Do Pugs have breathing problems?",
+    "answer": "Many do because of their flat faces. Keep them cool and lean."
    },
    {
-    "answer": "Their short coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Pugs shed?"
+    "question": "How much exercise does a Pug need?",
+    "answer": "Short daily walks and play; avoid heat and overexertion."
    },
    {
-    "answer": "The typical Pug lifespan is 13-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: brachycephalic syndrome, eye injuries, patellar luxation.",
-    "question": "What is the lifespan of a Pug?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Pugs live in an apartment?"
-   },
-   {
-    "answer": "The Pug is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Pug good with other dogs?"
+    "question": "How long do Pugs live?",
+    "answer": "Typically 13 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Weimaraner",
@@ -2661,7 +2647,7 @@
   "slug": "maltese",
   "breedGroup": "Toy",
   "originCountry": "Malta",
-  "yearRecognized": null,
+  "yearRecognized": 1888,
   "sizeCategory": "Small",
   "weightRange": "4-7 lbs",
   "heightRange": "7-9 in",
@@ -2679,61 +2665,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "Short daily walks",
-  "groomingFrequency": "Daily brushing for full coat",
+  "exerciseNeeds": "Short walks and indoor play; about 20 to 30 minutes a day",
+  "groomingFrequency": "Daily brushing for a long coat; trim every 4 to 6 weeks",
   "commonHealthIssues": "Patellar luxation, portosystemic shunt, dental issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Maltese's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Malteses are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Maltese's lineage traces back to Malta, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Maltese carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Maltese sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Maltese have been lap dogs of luxury for over 2,000 years.",
-  "personalityDeepDive": "Owners who live with the Maltese consistently describe them as gentle, playful and charming, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are friendly with children when properly socialized, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Maltese thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Maltese is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Maltese has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, portosystemic shunt, dental issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality toy-breed food in small, measured meals; puppies need three or four meals a day to keep blood sugar steady. Keep treats tiny, since a few extra calories matter a lot in a 6-pound dog. Some owners find that filtered water and a stainless steel or ceramic bowl help with tear staining, though the main causes are usually shallow tear ducts and hair around the eyes.",
+  "trainingNotes": "Maltese are bright and eager to please, and they learn quickly with gentle, reward-based training and tiny treats. Keep sessions short and fun. House training needs patience and consistency. Socialize them early with people, sounds, and other dogs so they don't become fearful or yappy, and teach a 'quiet' cue. Many enjoy trick training and therapy-dog work.",
+  "history": "The Maltese is one of the oldest toy breeds, associated with the island of Malta in the Mediterranean for well over two thousand years. Greek and Roman writers described small white dogs from Malta, and they appear on ancient pottery. These dogs were prized as companions by wealthy women and royalty throughout the ancient world.\n\nThe breed continued as a favorite of European aristocracy through the Renaissance. Maltese were shown in early British dog shows in the 1800s, and the AKC recognized the breed in 1888.",
+  "personalityDeepDive": "Maltese are gentle, affectionate, and playful. They adore their people and enjoy being carried, cuddled, and included in everything. Many are lively and spirited despite their delicate appearance.\n\nThey can be wary of strangers and may bark at unfamiliar sounds. Some are sensitive and can become anxious if left alone for long periods.\n\nWith consistent training and socialization, Maltese are friendly, adaptable companions well suited to small homes.",
+  "livingWith": "Maltese are ideal for apartments and small homes, and they need only modest exercise: a couple of short walks and some indoor games. They are fragile, though, and a fall from a couch or a misstep by a child can break a leg, so they suit adults and families with older, gentle children best.\n\nHouse training is often the hardest part of owning one. A consistent schedule, a crate or pen, and an indoor potty area for bad weather help a lot. The white coat shows every bit of dirt and the reddish tear stains common in the breed, and many owners keep a short puppy cut for easier care. Maltese feel both cold and heat, so a sweater in winter and shade in summer are sensible.",
+  "healthCareGuide": "Dental disease is the most common problem in Maltese: small mouths crowd teeth together, and tartar builds quickly. Brush daily and plan on regular professional cleanings. Luxating kneecaps are also frequent, showing up as an occasional skip or hop in the back legs.\n\nAsk breeders for patella evaluations and a bile acid test, which screens for portosystemic liver shunt, a blood vessel defect that can cause stunted growth and odd behavior after meals. Collapsing trachea (a honking cough, so use a harness), white shaker syndrome (whole-body tremors that respond to treatment), and low blood sugar in tiny puppies are also seen.",
   "funFact": "Maltese have been lap dogs of luxury for over 2,000 years.",
-  "famousQuote": "\"Every Maltese owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An ancient Mediterranean lapdog in a pure white coat: gentle, playful, and devoted to its people.",
   "popularity": 37,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:19:14.773",
   "funFacts": [
-   "Maltese have been lap dogs of luxury for over 2,000 years.",
-   "The Maltese originated in Malta, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Maltese shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Maltese is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Maltese lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Maltese has been a companion dog for more than 2,000 years.",
+   "Ancient Greeks erected tombs for their beloved Maltese dogs.",
+   "Maltese have a single coat with no undercoat.",
+   "The breed is always pure white."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Maltese's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Maltese: their Malta origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Maltese owner understands the breed's toy-group heritage from Malta and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Maltese (notably patellar luxation and  portosystemic shunt) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing for full coat. Coat care is centered on daily brushing for full coat. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Maltese are inactive ornaments. They are playful, curious, and surprisingly athletic indoors, and some compete in agility. Another misconception is that a low-shedding coat means low upkeep; the coat needs frequent brushing or regular trims to avoid painful mats.",
+  "idealOwnerProfile": "Seniors, apartment dwellers, and families with older children who want a gentle, low-shedding companion.",
+  "notGoodFor": "Homes with toddlers, owners away all day, and people who don't want to groom.",
+  "groomingGuide": "The Maltese has a single, silky coat with no undercoat that grows long and mats easily. A full coat needs daily brushing and combing down to the skin; most pets wear a short trim every four to six weeks instead. Wipe around the eyes daily to reduce tear stains, keep the hair above the eyes trimmed or tied up, brush teeth daily, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "The Maltese can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Maltese a good family dog?"
+    "question": "Do Maltese shed?",
+    "answer": "Very little. Their hair-like coat sheds minimally."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Malteses commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Maltese need?"
+    "question": "Are Maltese good with kids?",
+    "answer": "They're better with older, gentle children."
    },
    {
-    "answer": "Malteses are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Malteses easy to train?"
+    "question": "How do I prevent tear stains on my Maltese?",
+    "answer": "Wipe the eyes daily, keep hair trimmed around them, and ask your vet about underlying causes."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Maltese is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Malteses shed?"
+    "question": "Do Maltese bark a lot?",
+    "answer": "Some do, especially at strangers or noises. Training helps."
    },
    {
-    "answer": "The typical Maltese lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, portosystemic shunt, dental issues.",
-    "question": "What is the lifespan of a Maltese?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Malteses live in an apartment?"
-   },
-   {
-    "answer": "The Maltese is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Maltese good with other dogs?"
+    "question": "How long do Maltese live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "West Highland White Terrier",
@@ -2819,7 +2797,7 @@
   "slug": "collie",
   "breedGroup": "Herding",
   "originCountry": "Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Large",
   "weightRange": "50-75 lbs",
   "heightRange": "22-26 in",
@@ -2837,60 +2815,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
+  "exerciseNeeds": "About an hour of walks, play, and training a day",
+  "groomingFrequency": "Rough coats two to three times a week; smooth coats weekly",
   "commonHealthIssues": "Collie eye anomaly, dermatomyositis, bloat",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Collie's life stage and large size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Collies are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Collie's lineage traces back to Scotland, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Collie carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Collie sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: The TV show 'Lassie' made the Collie one of the most recognizable breeds in the world.",
-  "personalityDeepDive": "Owners who live with the Collie consistently describe them as devoted, graceful and proud, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they're vocal and quick to alert you to anything new. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Collie thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Collie is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Collie has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: collie eye anomaly, dermatomyositis, bloat. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a quality diet in measured portions and keep your Collie lean; the full coat can hide extra pounds. Feed two meals a day and avoid hard exercise right after eating to lower the risk of bloat.",
+  "trainingNotes": "Collies learn quickly and want to please, so gentle, reward-based training works well. Teach a 'quiet' cue early to manage barking, and redirect herding behaviors such as nipping or circling. They excel at obedience, agility, rally, herding, and therapy work.",
+  "history": "The Collie was developed in the Scottish Highlands as a herding dog for sheep. Early Collies were smaller and varied in appearance. Queen Victoria fell in love with the breed during visits to Balmoral Castle in the 1860s, and her enthusiasm made Collies fashionable.\n\nBreeders refined the dogs into the elegant Rough and Smooth Collies known today. The AKC recognized the Collie in 1885. The breed became world-famous in the 1940s and 1950s through the 'Lassie' films and TV series.",
+  "personalityDeepDive": "Collies are gentle, intelligent, and devoted. They form deep bonds with their families and are famously good with children, often watching over them like a flock. Most are friendly but a little reserved with strangers until introduced.\n\nThey are sensitive dogs that pick up on household moods and respond best to calm, positive handling. Harsh training damages their trust.\n\nCollies enjoy activity and learning but are generally more relaxed at home than Border Collies or Australian Shepherds. Many are vocal and will bark to alert you, a legacy of herding work.",
+  "livingWith": "Collies do best in homes with some outdoor space and owners who enjoy daily walks, play, and training. They are not hyperactive, but they need mental stimulation to stay content. Many are sensitive to loud noises.\n\nRough Collies have a large, dense coat that sheds heavily, especially in spring and fall; Smooth Collies shed less but still have a double coat. Collies may try to herd children or other pets by circling or nudging, and some bark at passing cars or people. They usually get along well with other dogs and cats.",
+  "healthCareGuide": "Collie eye anomaly (CEA) is common in the breed; ask breeders for eye exams and DNA results. The MDR1 mutation is also widespread and makes affected dogs sensitive to certain drugs, including some dewormers, anti-diarrhea medicines, and chemotherapy agents, so get your dog tested and tell your vet.\n\nDermatomyositis, an inherited skin and muscle condition, and degenerative myelopathy also occur, and DNA tests are available for several of these. Bloat is a risk for this deep-chested breed. Responsible breeders also screen for progressive retinal atrophy.",
   "funFact": "The TV show 'Lassie' made the Collie one of the most recognizable breeds in the world.",
-  "famousQuote": "\"Every Collie owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Lassie's breed: a graceful, devoted Scottish herding dog that is gentle with family and sensitive at heart.",
   "popularity": 39,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:19:14.773",
   "funFacts": [
-   "The TV show 'Lassie' made the Collie one of the most recognizable breeds in the world.",
-   "The Collie originated in Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Collie shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Collie lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Lassie, the famous TV Collie, was played by male dogs.",
+   "Queen Victoria helped popularize the breed.",
+   "Collies come in Rough and Smooth coat varieties.",
+   "The breed was developed in Scotland for herding sheep."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. Don't assume a \"moderate energy\" label like the Collie's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Collie: their Scotland origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to collie eye anomaly risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Collie owner understands the breed's herding-group heritage from Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Collie (notably collie eye anomaly and  dermatomyositis) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That all Collies look like Lassie. The Smooth Collie is the same breed with a short coat. Another misconception is that Collies are as intense as Border Collies; they are generally calmer and more family-oriented, though still intelligent and active.",
+  "idealOwnerProfile": "Families who want a gentle, loyal, smart dog and don't mind shedding.",
+  "notGoodFor": "Owners who want a quiet dog, people who dislike dog hair, and households that are away for most of the day.",
+  "groomingGuide": "Rough Collies need brushing two to three times a week with a pin brush and undercoat rake, and daily during heavy sheds, paying attention to the hair behind the ears, the mane, and the 'pants'. Smooth Collies need weekly brushing. Don't shave the coat. Trim nails, check ears, and brush teeth regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Collie is generally an excellent family dog. With children they are excellent with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Collie a good family dog?"
+    "question": "Are Collies good family dogs?",
+    "answer": "Yes. They're gentle, loyal, and great with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Collies commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Collie need?"
+    "question": "Do Collies shed a lot?",
+    "answer": "Rough Collies shed heavily; Smooth Collies less so."
    },
    {
-    "answer": "Collies are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Collies easy to train?"
+    "question": "Do Collies bark a lot?",
+    "answer": "Many do. Training helps manage barking."
    },
    {
-    "answer": "Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Collies shed?"
+    "question": "What is the MDR1 gene in Collies?",
+    "answer": "A mutation that makes some dogs sensitive to certain drugs. A DNA test can identify it."
    },
    {
-    "answer": "The typical Collie lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: collie eye anomaly, dermatomyositis, bloat.",
-    "question": "What is the lifespan of a Collie?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Collies live in an apartment?"
-   },
-   {
-    "answer": "The Collie is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Collie good with other dogs?"
+    "question": "How long do Collies live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Rhodesian Ridgeback",
@@ -4141,7 +4112,7 @@
   "slug": "mastiff",
   "breedGroup": "Working",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Giant",
   "weightRange": "120-230 lbs",
   "heightRange": "27.5-30+ in",
@@ -4159,60 +4130,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "30-45 minutes daily moderate exercise",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "Moderate daily walks of 30 to 60 minutes",
+  "groomingFrequency": "Brush weekly; wipe drool as needed",
   "commonHealthIssues": "Hip dysplasia, bloat, heart disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Mastiff's life stage and giant size. Because their energy level is low, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Mastiffs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their low energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Mastiff's lineage traces back to England, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Mastiff carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Mastiff sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: The largest Mastiff ever recorded weighed 343 pounds.",
-  "personalityDeepDive": "Owners who live with the Mastiff consistently describe them as good-natured, courageous and dignified, a personality shaped by generations of purposeful breeding. In daily life this shows up as laid-back energy and a love of comfortable downtime, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Mastiff thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Mastiff is genuinely one of the best companions you can ask for.",
-  "livingWith": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.",
-  "healthCareGuide": "The Mastiff has an average lifespan of 6-10 years, which is their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, heart disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a giant-breed puppy formula to support slow, steady growth, then a quality adult diet in measured portions. Split food into two or three meals a day and avoid vigorous exercise around mealtimes to reduce bloat risk. Keep Mastiffs lean to protect their joints.",
+  "trainingNotes": "Begin training the day your puppy comes home, while it is still small enough to manage. Use consistent, positive methods and short sessions. Focus on leash manners, not jumping, and calm greetings. Socialize widely so their natural protectiveness stays balanced.",
+  "history": "Mastiff-type dogs have existed in Britain for over 2,000 years. Julius Caesar described their courage when the Romans invaded Britain. They were used as war dogs, estate guardians, and in brutal blood sports.\n\nThe breed nearly vanished after World War II, when food shortages made keeping giant dogs difficult. Breeders rebuilt it using dogs from North America. The AKC recognized the Mastiff in 1885.",
+  "personalityDeepDive": "Mastiffs are calm, dignified, and deeply affectionate with their families. Many are gentle giants who lean against their people or try to climb into laps. They are protective and watchful, but well-bred Mastiffs rarely show aggression; their sheer size is usually enough of a deterrent.\n\nThey can be stubborn and sensitive. Harsh handling backfires, while patient, positive training works well.\n\nAdult Mastiffs are generally quiet and happy to spend much of the day resting. Puppies and adolescents, by contrast, are clumsy and strong, which makes early training essential.",
+  "livingWith": "A Mastiff needs space to move, a large car, sturdy furniture, and a budget for giant-dog food, beds, and vet care. Adults need moderate daily walks but are not built for running. They are sensitive to heat and should be kept cool in summer.\n\nExpect drool, especially after eating and drinking, as well as snoring and shedding. Their size makes leash manners, polite greetings, and a reliable 'stay' essential from puppyhood. Mastiffs usually do well with respectful children, though a wagging tail or bump can knock over a toddler.",
+  "healthCareGuide": "Bloat (gastric dilatation-volvulus) is a serious risk; learn the signs and discuss a preventive gastropexy with your vet. Ask breeders for OFA hip and elbow results, a cardiac exam, and DNA tests for progressive retinal atrophy (PRA) and cystinuria, which can cause bladder stones in males.\n\nOther concerns include cruciate ligament tears, osteosarcoma, and eyelid problems. Mastiffs have a short lifespan, typically 6 to 10 years, so regular checkups and a lean body weight are especially important.",
   "funFact": "The largest Mastiff ever recorded weighed 343 pounds.",
-  "famousQuote": "\"Every Mastiff owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A massive, dignified guardian with a gentle soul: calm, loyal, and one of the heaviest breeds on earth.",
   "popularity": 40,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:19:14.773",
   "funFacts": [
-   "The largest Mastiff ever recorded weighed 343 pounds.",
-   "The Mastiff originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Mastiff shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Mastiff lifespan is 6-10 years, meaning families should plan for that full commitment when bringing one home."
+   "A Mastiff named Zorba was once listed as the heaviest dog on record, at over 340 pounds.",
+   "Mastiffs came to America on the Mayflower.",
+   "Julius Caesar wrote about British mastiffs.",
+   "The breed is also called the English Mastiff."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Low energy doesn't mean zero exercise. Even calm breeds need consistent walks and mental stimulation to stay healthy and balanced. One specific point worth correcting about the Mastiff: their England origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Mastiff owner understands the breed's working-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Marathon trainers or anyone looking for a long-distance running partner. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Mastiff (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Mastiffs are aggressive guard dogs. Well-bred Mastiffs are typically gentle and calm, protecting mainly through presence. Another misconception is that giant dogs need huge amounts of exercise; adult Mastiffs need moderate activity, and puppies should avoid strenuous exercise while growing.",
+  "idealOwnerProfile": "Owners with space and budget who want a calm, loyal, protective giant dog and are prepared for drool, shedding, and a shorter lifespan.",
+  "notGoodFor": "Small apartments with stairs, tight budgets, hot climates without air conditioning, and owners who can't physically manage a 150-pound dog.",
+  "groomingGuide": "The short double coat needs weekly brushing and sheds more in spring and fall. Wipe drool and clean facial folds regularly. Trim nails often, since long nails affect a giant dog's posture, and clean ears and brush teeth regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Mastiff is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Mastiff a good family dog?"
+    "question": "Are Mastiffs good family dogs?",
+    "answer": "Yes. They're gentle and loyal, though their size needs supervision with kids."
    },
    {
-    "answer": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Mastiffs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Mastiff need?"
+    "question": "How big do Mastiffs get?",
+    "answer": "Males often weigh 160 to 230 pounds; females 120 to 170 pounds."
    },
    {
-    "answer": "Mastiffs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Mastiffs easy to train?"
+    "question": "Do Mastiffs drool?",
+    "answer": "Yes, quite a lot."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Mastiffs shed?"
+    "question": "How long do Mastiffs live?",
+    "answer": "Typically 6 to 10 years."
    },
    {
-    "answer": "The typical Mastiff lifespan is 6-10 years. Their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, heart disease.",
-    "question": "What is the lifespan of a Mastiff?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Mastiffs live in an apartment?"
-   },
-   {
-    "answer": "The Mastiff is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Mastiff good with other dogs?"
+    "question": "Do Mastiffs need a lot of exercise?",
+    "answer": "No, moderate daily walks are enough for adults."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Samoyed",
