@@ -3712,7 +3712,7 @@
   "slug": "soft-coated-wheaten-terrier",
   "breedGroup": "Terrier",
   "originCountry": "Ireland",
-  "yearRecognized": null,
+  "yearRecognized": 1973,
   "sizeCategory": "Medium",
   "weightRange": "30-40 lbs",
   "heightRange": "17-19 in",
@@ -3730,61 +3730,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Daily brushing to prevent matting",
-  "commonHealthIssues": "Protein-losing nephropathy, Addison's disease, allergies",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Soft Coated Wheaten Terrier's life stage and medium size. Active Soft Coated Wheaten Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Soft Coated Wheaten Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Soft Coated Wheaten Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Soft Coated Wheaten Terrier's lineage traces back to Ireland, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Soft Coated Wheaten Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Soft Coated Wheaten Terrier sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Wheatens greet everyone with their signature 'Wheaten greetin', an enthusiastic jumping welcome.",
-  "personalityDeepDive": "Owners who live with the Soft Coated Wheaten Terrier consistently describe them as happy, friendly and deeply devoted, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Soft Coated Wheaten Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Soft Coated Wheaten Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Soft Coated Wheaten Terrier has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: protein-losing nephropathy, addison's disease, allergies. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush and comb every day or two; trim every 6 to 8 weeks",
+  "commonHealthIssues": "Protein-losing nephropathy (PLN), protein-losing enteropathy (PLE), Addison's disease, allergies, renal dysplasia",
+  "dietNotes": "Feed a quality diet in measured portions to keep your Wheaten fit. Because of the breed's risk of protein-losing conditions, discuss diet choices with your vet, especially if your dog has digestive upset, weight loss, or abnormal blood or urine tests.",
+  "trainingNotes": "Wheatens are intelligent but can be stubborn and easily bored. Use short, fun, positive training sessions with food and play rewards. Start teaching calm greetings and a reliable recall early. Socialize your puppy with people, dogs, and new places. Agility, rally, obedience, and barn hunt suit their energy and brains.",
+  "history": "The Soft Coated Wheaten Terrier is one of Ireland's native terriers, along with the Kerry Blue and Irish Terrier. For more than 200 years it was an all-purpose farm dog for Irish tenant farmers, who were not allowed to own hounds or hunting spaniels. Wheatens herded livestock, guarded the farm, and hunted rats, rabbits, and badgers.\n\nThe Irish Kennel Club recognized the breed in 1937, on St. Patrick's Day. The first Wheatens arrived in the United States in 1946, but the breed grew slowly. American breed clubs worked for years to build numbers, and the AKC recognized the Soft Coated Wheaten Terrier in 1973.\n\nAmerican breeders developed a silkier, more profuse coat than the original Irish type, which is somewhat wavier and less full. Both types are wheaten-colored as adults, though puppies are born darker and lighten over their first two years.",
+  "personalityDeepDive": "Wheatens are happy, friendly, and deeply devoted to their families. They are famous for the 'Wheaten greetin'', an exuberant jump-and-kiss welcome they give to people they love. They are generally less scrappy than many terriers and enjoy being part of family life.\n\nThey are playful and energetic, and many keep a puppyish spirit into old age. Like other terriers, they can be stubborn and have a strong prey drive, so small animals may be chased. Most get along with other dogs, though some can be assertive.\n\nWheatens are alert and will bark to announce visitors, but they are usually friendly once introduced and are not natural guard dogs.",
+  "livingWith": "Wheatens adapt to apartments or houses as long as they get daily exercise and attention. A securely fenced yard is helpful; their recall can be unreliable when they spot a squirrel or cat, so keep them leashed in open areas.\n\nTheir single coat sheds very little but collects dirt, leaves, and snow, and the beard drips water after drinking. Many owners keep the coat trimmed shorter for easier care. Wheatens dislike being left alone for long hours and can become bored, barky, or destructive. Teaching calm greetings early helps manage their bouncy welcome, especially around children and older visitors.",
+  "healthCareGuide": "Wheatens have a breed-specific risk of two protein-losing diseases: protein-losing nephropathy (PLN), which affects the kidneys, and protein-losing enteropathy (PLE), which affects the intestines. Ask breeders about the PLN-associated DNA test and family health history, and have your vet run yearly blood and urine tests, including a urine protein check, from middle age onward.\n\nOther conditions seen in the breed include Addison's disease, renal dysplasia, allergies, hip dysplasia, and eye problems such as progressive retinal atrophy. Wheatens typically live 12 to 14 years.",
   "funFact": "Wheatens greet everyone with their signature 'Wheaten greetin', an enthusiastic jumping welcome.",
-  "famousQuote": "\"Every Soft Coated Wheaten Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A joyful, bouncy Irish farm terrier with a silky wheaten coat and a famous greeting: the 'Wheaten greetin''.",
   "popularity": 76,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:51:49.429",
   "funFacts": [
-   "Wheatens greet everyone with their signature 'Wheaten greetin', an enthusiastic jumping welcome.",
-   "The Soft Coated Wheaten Terrier originated in Ireland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Soft Coated Wheaten Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Soft Coated Wheaten Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Soft Coated Wheaten Terrier lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The Irish Kennel Club recognized the Wheaten on St. Patrick's Day in 1937.",
+   "Wheaten puppies are born dark and lighten to their wheaten color over about two years.",
+   "Wheatens are famous for the 'Wheaten greetin'', an enthusiastic jump-and-kiss welcome.",
+   "The breed was once known as 'the poor man's dog' because Irish tenant farmers kept it as an all-purpose worker."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Soft Coated Wheaten Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Soft Coated Wheaten Terrier: their Ireland origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to protein-losing nephropathy risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Soft Coated Wheaten Terrier owner understands the breed's terrier-group heritage from Ireland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Soft Coated Wheaten Terrier (notably protein-losing nephropathy and  addison's disease) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing to prevent matting. Coat care is centered on daily brushing to prevent matting. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a low-shedding coat means easy grooming. Wheatens need frequent brushing and regular trims or they mat. Another misconception is that Wheatens are fully hypoallergenic; they may be better for some allergy sufferers, but no dog is allergen-free.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, playful, low-shedding terrier and are willing to commit to regular grooming and training.",
+  "notGoodFor": "Owners who want a quiet, low-maintenance dog, homes with small pets, and people away from home most of the day.",
+  "groomingGuide": "The soft, silky single coat mats easily and needs brushing and combing every day or two, right down to the skin. Trim every six to eight weeks, either at home or by a groomer; many pet owners keep a shorter 'puppy cut'. Keep the hair around the eyes, ears, and rear trimmed, clean the beard after meals, bathe every few weeks, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Soft Coated Wheaten Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Soft Coated Wheaten Terrier a good family dog?"
+    "question": "Are Soft Coated Wheaten Terriers good family dogs?",
+    "answer": "Yes. They're friendly, playful, and affectionate, though their bouncy greetings need training."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Soft Coated Wheaten Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Soft Coated Wheaten Terrier need?"
+    "question": "Do Wheatens shed?",
+    "answer": "Very little. Their silky coat needs frequent brushing and regular trims instead."
    },
    {
-    "answer": "Soft Coated Wheaten Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Soft Coated Wheaten Terriers easy to train?"
+    "question": "Are Wheatens hypoallergenic?",
+    "answer": "They're often a good option for allergy sufferers because they shed little, but no dog is completely hypoallergenic."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Soft Coated Wheaten Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Soft Coated Wheaten Terriers shed?"
+    "question": "How much exercise does a Wheaten need?",
+    "answer": "About an hour a day of walks, play, and games."
    },
    {
-    "answer": "The typical Soft Coated Wheaten Terrier lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: protein-losing nephropathy, addison's disease, allergies.",
-    "question": "What is the lifespan of a Soft Coated Wheaten Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Soft Coated Wheaten Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Soft Coated Wheaten Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Soft Coated Wheaten Terrier good with other dogs?"
+    "question": "How long do Wheatens live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Dalmatian",
@@ -5194,8 +5186,8 @@
   "trainingNotes": "Irish Wolfhounds are intelligent and sensitive, and they respond to gentle, positive training. Start leash manners early, while your puppy is still a manageable size. Socialize widely with people, dogs, and situations. Expect a slow-maturing dog; patience pays. Lure coursing and rally are good outlets once the dog is fully grown.",
   "history": "The Irish Wolfhound is an ancient breed. Huge hounds were prized in Ireland for more than 2,000 years, used in war and for hunting wolves, deer, and the giant Irish elk, and they were often given as gifts to kings and nobles. The Roman consul Quintus Aurelius Symmachus wrote of seven Irish dogs given to him in 391 AD that 'all Rome viewed with wonder'.\n\nAs wolves disappeared from Ireland in the 18th century, so did the need for the hounds, and the breed nearly vanished. In the 1860s, Captain George Augustus Graham, a Scottish army officer, set out to revive it, using the few remaining dogs and crossing in Scottish Deerhound, Great Dane, Borzoi, and mastiff blood. The AKC recognized the Irish Wolfhound in 1897, and the breed remains a symbol of Ireland today.",
   "personalityDeepDive": "Irish Wolfhounds are gentle, calm, and dignified. The breed motto, 'gentle when stroked, fierce when provoked', describes them well: they are easygoing and patient with people, including children, but were bred to be brave in the hunt.\n\nThey are friendly with strangers and make poor guard dogs, although their size alone is a deterrent. Most get along well with other dogs. As sighthounds, they have a strong chase instinct, and small animals running away can trigger it.\n\nWolfhounds are sensitive and affectionate, and they like to lean against their people. Puppies are clumsy and boisterous but generally mature into quiet, gentle companions.",
-  "livingWith": "An Irish Wolfhound needs room. They can be calm indoors, but they take up a lot of space, can clear a table with one wag, and need large beds, crates, and vehicles. A securely fenced yard is essential, because they chase moving animals and won't reliably come when called. Invisible fencing is not suitable for sighthounds.\n\nPuppies grow very quickly and need controlled exercise to protect developing joints: no forced running or long hikes until they are fully grown at around 18 months to two years. Everything costs more with a dog this size, from food to medication to vet care. Their lifespan is short, typically 6 to 10 years, which is hard for families to face.",
-  "healthCareGuide": "Heart disease, especially dilated cardiomyopathy (DCM) and atrial fibrillation, is a major concern; ask breeders for annual cardiac screening results, and have your dog's heart checked regularly. Bloat is a serious risk, so learn the warning signs and discuss preventive gastropexy with your vet.\n\nOther concerns include osteosarcoma (bone cancer), hip and elbow dysplasia, portosystemic liver shunt (puppies should be bile-acid tested), and pneumonia. Wolfhounds can be sensitive to anesthesia, as other sighthounds are, so choose a vet familiar with giant breeds. The breed's average lifespan is 6 to 10 years.",
+  "livingWith": "An Irish Wolfhound needs room. They can be calm indoors, but they take up a lot of space, can clear a table with one wag, and need large beds, crates, and vehicles. A securely fenced yard is essential, because they chase moving animals and won't reliably come when called. Invisible fencing is not suitable for sighthounds.\n\nPuppies grow very quickly and need controlled exercise to protect developing joints: no forced running or long hikes until they are fully grown at around 18 months to two years. Everything costs more with a dog this size, from food to medication to vet care. Their lifespan is short, typically 6 to 8 years, which is hard for families to face.",
+  "healthCareGuide": "Heart disease, especially dilated cardiomyopathy (DCM) and atrial fibrillation, is a major concern; ask breeders for annual cardiac screening results, and have your dog's heart checked regularly. Bloat is a serious risk, so learn the warning signs and discuss preventive gastropexy with your vet.\n\nOther concerns include osteosarcoma (bone cancer), hip and elbow dysplasia, portosystemic liver shunt (puppies should be bile-acid tested), and pneumonia. Wolfhounds can be sensitive to anesthesia, as other sighthounds are, so choose a vet familiar with giant breeds. The breed's average lifespan is 6 to 8 years.",
   "funFact": "Irish Wolfhounds are the tallest of all AKC breeds and were once used to hunt wolves.",
   "famousQuote": "The tallest of all dog breeds: an ancient Irish war hound, gentle when stroked and fierce when provoked.",
   "popularity": 75,
@@ -5229,7 +5221,7 @@
    },
    {
     "question": "How long do Irish Wolfhounds live?",
-    "answer": "Typically 6 to 10 years."
+    "answer": "Typically 6 to 8 years."
    }
   ],
   "akcRecognized": true,
@@ -7160,7 +7152,7 @@
   "slug": "lagotto-romagnolo",
   "breedGroup": "Sporting",
   "originCountry": "Italy",
-  "yearRecognized": null,
+  "yearRecognized": 2015,
   "sizeCategory": "Medium",
   "weightRange": "24-35 lbs",
   "heightRange": "16-19 in",
@@ -7178,61 +7170,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Regular trimming of curly coat",
-  "commonHealthIssues": "Hip dysplasia, juvenile epilepsy, storage disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Lagotto Romagnolo's life stage and medium size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Lagotto Romagnolos are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Lagotto Romagnolo's lineage traces back to Italy, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Lagotto Romagnolo carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Lagotto Romagnolo sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Lagotto Romagnolos are the only purebred dogs specifically bred to find truffles.",
-  "personalityDeepDive": "Owners who live with the Lagotto Romagnolo consistently describe them as affectionate, keen and undemanding, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Lagotto Romagnolo thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Lagotto Romagnolo is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Lagotto Romagnolo has an average lifespan of 15-17 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, juvenile epilepsy, storage disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About an hour of walks, play, and nose games daily",
+  "groomingFrequency": "Brush and comb weekly; trim every 6 to 8 weeks",
+  "commonHealthIssues": "Hip dysplasia, benign familial juvenile epilepsy, lysosomal storage disease, eye problems",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Lagotti are food-motivated and prone to weight gain if overfed, so count training treats. Ask your vet about any digestive or skin issues.",
+  "trainingNotes": "Lagotti are intelligent, eager learners and respond well to positive, reward-based training. Keep sessions varied and fun, and give them jobs to do. Nose work, tracking, barn hunt, agility, and truffle hunting are excellent outlets. Socialize your puppy early with people, dogs, and new places to build confidence.",
+  "history": "The Lagotto Romagnolo is an ancient water dog from the Romagna region of northeastern Italy. Its name means roughly 'lake dog from Romagna'. For centuries, Lagotti worked as water retrievers in the marshes of the Po River delta, fetching ducks and coots for hunters.\n\nWhen the marshes were drained in the 19th century, the breed found a new job: hunting truffles. Its keen nose, compact size, and willingness to work made it ideal for finding the prized fungi in the woods, and today it is considered the only breed developed specifically for truffle hunting.\n\nBy the 1970s, crossbreeding had threatened the breed, and Italian enthusiasts began a restoration program. The Italian Kennel Club recognized the Lagotto in 1995, and the AKC recognized it in the Sporting Group in 2015.",
+  "personalityDeepDive": "Lagotti are affectionate, keen, and easy to live with. They bond closely with their families and are usually good with children and other dogs. Many are friendly with visitors once introduced, though some are reserved at first.\n\nThey are intelligent, curious, and busy, with a powerful nose that they love to use. A bored Lagotto may find its own entertainment by digging, a natural behavior from its truffle-hunting heritage.\n\nLagotti are sensitive and do best with gentle handling. They are alert and will bark to announce visitors. With exercise and mental stimulation, they are calm, adaptable companions.",
+  "livingWith": "A Lagotto Romagnolo can live in an apartment or a house if it gets daily exercise and something to do. Nose work, scent games, and puzzle toys are especially satisfying for this breed. Expect some digging in the yard; a designated dig pit can help.\n\nTheir dense, curly coat sheds little but traps dirt, burrs, and moisture, and it needs regular grooming. Lagotti love water and mud. They thrive on companionship and do not like being left alone for long periods. They generally do well with other pets if introduced properly, though small animals may trigger their hunting instinct.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and DNA tests for benign familial juvenile epilepsy (BFJE) and lagotto storage disease, a neurological condition. Hip dysplasia is the most common orthopedic concern.\n\nBFJE causes seizures in puppies that usually resolve by about four months of age, while storage disease is progressive. Responsible breeders test to avoid producing affected puppies. Lagotti can also be prone to ear infections because of their hairy ear canals. They typically live 15 to 17 years, a long lifespan for a medium-sized dog.",
   "funFact": "Lagotto Romagnolos are the only purebred dogs specifically bred to find truffles.",
-  "famousQuote": "\"Every Lagotto Romagnolo owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Italy's curly-coated truffle hunter: an affectionate, keen, nose-down worker with a teddy-bear look.",
   "popularity": 77,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 18:51:49.429",
   "funFacts": [
-   "Lagotto Romagnolos are the only purebred dogs specifically bred to find truffles.",
-   "The Lagotto Romagnolo originated in Italy, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Lagotto Romagnolo shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Lagotto Romagnolo is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Lagotto Romagnolo lifespan is 15-17 years, meaning families should plan for that full commitment when bringing one home."
+   "The Lagotto is considered the only breed developed specifically to hunt truffles.",
+   "Lagotto Romagnolo means roughly 'lake dog from Romagna'.",
+   "Lagotti originally worked as water retrievers in Italian marshes.",
+   "The plural of Lagotto is Lagotti."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. Don't assume a \"moderate energy\" label like the Lagotto Romagnolo's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Lagotto Romagnolo: their Italy origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Lagotto Romagnolo owner understands the breed's sporting-group heritage from Italy and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Lagotto Romagnolo (notably hip dysplasia and  juvenile epilepsy) and budget for the preventive care that follows.",
-  "groomingGuide": "Regular trimming of curly coat. Coat care is centered on regular trimming of curly coat. Curly coats need regular professional grooming and detangling between sessions to stay healthy. Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That the Lagotto is a Labradoodle or other designer mix. It's an ancient, purebred Italian working breed. Another misconception is that a low-shedding coat needs little care; it mats without regular grooming.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, smart, low-shedding medium-sized dog and enjoy training, nose work, or outdoor activities.",
+  "notGoodFor": "Owners who want a low-maintenance dog, people who keep a manicured garden, and homes where the dog would be alone for long hours.",
+  "groomingGuide": "The dense, woolly curly coat sheds little but mats easily. Brush and comb weekly to the skin, and trim every six to eight weeks to keep the curls about one to two inches long; the coat should not be blown out or styled like a Poodle's. Pluck or trim hair from the ear canals and check ears weekly. Bathe occasionally, rinse after swims, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Lagotto Romagnolo is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Lagotto Romagnolo a good family dog?"
+    "question": "Are Lagotto Romagnolos good family dogs?",
+    "answer": "Yes. They're affectionate, adaptable, and usually good with children and other pets."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Lagotto Romagnolos commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Lagotto Romagnolo need?"
+    "question": "Do Lagotti shed?",
+    "answer": "Very little, but their curly coat needs regular brushing and trims."
    },
    {
-    "answer": "Lagotto Romagnolos are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Lagotto Romagnolos easy to train?"
+    "question": "Are Lagotti hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Lagotto Romagnolo is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Lagotto Romagnolos shed?"
+    "question": "Do Lagotti really hunt truffles?",
+    "answer": "Yes. They're used for truffle hunting in Italy and elsewhere, and many pet Lagotti enjoy nose work."
    },
    {
-    "answer": "The typical Lagotto Romagnolo lifespan is 15-17 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, juvenile epilepsy, storage disease.",
-    "question": "What is the lifespan of a Lagotto Romagnolo?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Lagotto Romagnolos live in an apartment?"
-   },
-   {
-    "answer": "The Lagotto Romagnolo is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Lagotto Romagnolo good with other dogs?"
+    "question": "How long do Lagotto Romagnolos live?",
+    "answer": "Typically 15 to 17 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Brussels Griffon",
