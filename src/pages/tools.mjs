@@ -1,6 +1,6 @@
 import { h } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
-import { breedThumb, breedBySlug } from "../lib/data.mjs";
+import { breedThumb, breedBySlug, breeds } from "../lib/data.mjs";
 
 const POPULAR = [
   { slugs: ["labrador-retriever", "golden-retriever"], title: "Labrador vs Golden Retriever", blurb: "America's two favorite family dogs, head to head." },
@@ -104,7 +104,7 @@ export function quiz() {
   </div>
   <section class="prose mt-10">
     <h2>How the Breed Selector Works</h2>
-    <p>The quiz scores your answers on living situation, activity level, preferred size, children at home, experience, grooming time, and shedding tolerance against the profiles of all 205 AKC-recognized breeds. You get a ranked top five with a plain-English explanation of why each breed matched, links to the full breed profiles, and a one-click side-by-side comparison of your top picks. Your answers stay in your browser; nothing is sent to us.</p>
+    <p>The quiz scores your answers on living situation, activity level, preferred size, children at home, experience, grooming time, and shedding tolerance against the profiles of all ${breeds.length} breeds on this site. You get a ranked top five with a plain-English explanation of why each breed matched, links to the full breed profiles, and a one-click side-by-side comparison of your top picks. Your answers stay in your browser; nothing is sent to us.</p>
   </section>
 </div>`;
   return {

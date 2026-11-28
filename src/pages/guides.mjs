@@ -1,7 +1,7 @@
 import { h, raw } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { pageHero, checkList } from "../lib/components.mjs";
-import { rescuesBySlug } from "../lib/data.mjs";
+import { rescuesBySlug, breeds } from "../lib/data.mjs";
 
 const section = (iconName, title, content, cls = "") =>
   h`<section class="card card-pad ${cls}"><h2 class="card-title">${iconName ? icon(iconName, "ic text-primary") : ""}${title}</h2>${content}</section>`;
@@ -243,7 +243,7 @@ export function about() {
   const body = h`
 <div class="wrap-md page">
   <h1 class="page-title mb-4">About Dog Breeds &amp; Needs</h1>
-  <p class="lead mb-8">The honest, in-depth resource for choosing, raising, and living with all 205 AKC-recognized dog breeds.</p>
+  <p class="lead mb-8">The honest, in-depth resource for choosing, raising, and living with ${breeds.length} dog breeds.</p>
   <div class="stack-lg prose-cards">
     ${section("heart", "Our Mission", h`<p>Dog Breeds &amp; Needs exists to help future and current dog owners make better decisions. Choosing a breed is one of the most consequential decisions in a person's life, the wrong fit creates years of stress for both human and dog, while the right fit shapes a decade or more of partnership.</p><p>We believe every breed deserves an honest, complete profile that covers what's wonderful and what's hard. We do not write puff pieces. We do not hide the difficult traits. We treat readers as adults who can weigh tradeoffs.</p>`)}
     ${section("book", "How We Research Breed Information", h`<p>Every breed profile starts with the official AKC standard and the relevant national breed club's published material. We then layer in:</p><ul class="bullets"><li>Peer-reviewed veterinary research on breed-specific health conditions</li><li>Conversations with breed club members, working breeders, and breed-specific rescue volunteers</li><li>Health screening guidance from the Orthopedic Foundation for Animals (OFA) and breed parent clubs</li><li>Editorial review for clarity, accuracy, and practical usefulness for everyday owners</li></ul><p>Every breed profile shows when it was last updated.</p>`)}

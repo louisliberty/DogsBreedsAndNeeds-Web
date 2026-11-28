@@ -3,7 +3,7 @@ import { icon } from "../lib/icons.mjs";
 import { breedImgTag, breadcrumb, breadcrumbLd } from "../lib/components.mjs";
 import {
   breeds, relatedBreeds, productsForSize, rescuesBySlug, breedImg, breedThumb, breedAlt, fmtDate,
-  energyScore, trainScore, barkScore, groomScore, DOMAIN, SITE_NAME,
+  energyScore, trainScore, barkScore, groomScore, DOMAIN, SITE_NAME, RANK_YEAR,
 } from "../lib/data.mjs";
 
 function paws(label, value) {
@@ -59,14 +59,15 @@ function breedPage(b) {
     <div class="grow">
       <div class="title-row">
         <h1 class="page-title">${b.name}</h1>
-        <span class="badge badge-primary">#${b.popularity} Most Popular</span>
+        ${b.popularity ? h`<span class="badge badge-primary" title="AKC registration rank, ${RANK_YEAR}">#${b.popularity} Most Popular</span>` : ""}
       </div>
       <p class="muted xsmall mb-3">Last updated <time datetime="${b.lastUpdated}">${updated}</time></p>
       <div class="badges mb-3">
         <a class="badge" href="/breeds?group=${encodeURIComponent(b.breedGroup)}">${b.breedGroup} Group</a>
         <span class="badge">${b.sizeCategory}</span>
         <span class="badge">${b.originCountry}</span>
-        ${b.yearRecognized ? h`<span class="badge">AKC since ${b.yearRecognized}</span>` : ""}
+        ${b.akcRecognized && b.yearRecognized ? h`<span class="badge">AKC since ${b.yearRecognized}</span>` : ""}
+        ${b.akcRecognized ? "" : h`<span class="badge badge-secondary" title="Recorded by the AKC but not yet fully recognized">Not yet AKC-recognized</span>`}
         ${b.hypoallergenic ? h`<span class="badge badge-secondary">Hypoallergenic</span>` : ""}
       </div>
       ${b.edited ? h`<p class="tagline">${b.famousQuote}</p>` : ""}

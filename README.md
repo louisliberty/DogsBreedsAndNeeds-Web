@@ -7,7 +7,7 @@ No server, no database, no framework. It runs on any web host, including HostGat
 
 | Folder | What's in it |
 |---|---|
-| `data/` | All site content as JSON: `breeds.json` (205 breeds), `articles.json` (blog), `products.json`, `rescues.json`. Edit these to change the site. |
+| `data/` | All site content as JSON: `breeds.json` (every breed profile), `articles.json` (blog), `products.json`, `rescues.json`. Edit these to change the site. |
 | `public/` | Files copied to the site as-is: breed photos (`breeds/`), card thumbnails (`breeds/thumbs/`), product images, favicon, `.htaccess`. |
 | `src/` | The build script (`build.mjs`), page templates (`pages/`), shared helpers (`lib/`), and the one stylesheet plus small scripts (`assets/`). |
 | `tools/` | `serve.mjs` (local preview), `check.mjs` (link/SEO checks), `images.py` (regenerates thumbnails). |
@@ -30,7 +30,7 @@ node tools/serve.mjs    # preview at http://localhost:4321
 3. Upload everything **inside** `dist/`, including the hidden `.htaccess` file. (In File Manager, turn on *Settings → Show Hidden Files*.)
 
 The `.htaccess` file gives clean URLs (`/breeds/beagle` instead of `/breeds/beagle.html`), forces HTTPS without `www`,
-redirects old Replit-era URLs, and sets caching and compression.
+redirects old URLs, and sets caching and compression.
 
 ## Common edits
 
@@ -42,7 +42,7 @@ redirects old Replit-era URLs, and sets caching and compression.
 
 ## What the pages are
 
-- `/`, `/breeds`, `/breeds/<slug>` (205), `/compare`, `/dog-breed-selector` (+ `/results`), `/find-a-breeder`,
+- `/`, `/breeds`, `/breeds/<slug>` (one per breed), `/compare`, `/dog-breed-selector` (+ `/results`), `/find-a-breeder`,
   `/ethical-sourcing`, `/rescue`, `/rescue/<slug>` (21), `/blog`, `/blog/<slug>` (10), `/products`, `/products/how-we-choose`,
   `/about`, `/privacy`, `/terms`, `/sitemap`, plus `sitemap.xml`, `robots.txt` and `404.html`.
 - All content is in the HTML for search engines. JavaScript only powers search, filters, the quiz and the comparison table;

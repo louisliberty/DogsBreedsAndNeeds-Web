@@ -42,7 +42,18 @@ export const articles = load("articles.json")
   .filter((a) => a.publishedAt)
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
-export const byPopularity = [...breeds].sort((a, b) => a.popularity - b.popularity);
+// AKC popularity rank (2025 list); unranked breeds sort after ranked ones.
+export const RANK_YEAR = 2025;
+const rankOf = (b) => b.popularity ?? 9999;
+export const byPopularity = [...breeds].sort((a, b) => rankOf(a) - rankOf(b) || a.name.localeCompare(b.name));
+export const akcCount = breeds.filter((b) => b.akcRecognized).length;
+export const otherCount = breeds.length - akcCount;
+// "205 AKC-recognized breeds" once every AKC breed has a page; until then the honest count.
+export const AKC_TOTAL = 205;
+export const allAkc = akcCount >= AKC_TOTAL;
+export const breedCountPhrase = allAkc
+  ? `all ${AKC_TOTAL} AKC-recognized breeds${otherCount ? ` plus ${otherCount} rare breeds` : ""}`
+  : `${breeds.length} dog breeds, including ${akcCount} AKC-recognized breeds`;
 
 export function relatedBreeds(breed) {
   return breeds
@@ -51,13 +62,14 @@ export function relatedBreeds(breed) {
       b,
       score: (b.sizeCategory === breed.sizeCategory ? 2 : 0) + (b.energyLevel === breed.energyLevel ? 1 : 0),
     }))
-    .sort((x, y) => y.score - x.score || x.b.popularity - y.b.popularity)
+    .sort((x, y) => y.score - x.score || rankOf(x.b) - rankOf(y.b))
     .slice(0, 4)
     .map((x) => x.b);
 }
 
 export const productsForSize = (size) => products.filter((p) => p.suitableSizes.includes(size));
 
+// Breeds without their own photo yet (photo: false) use a copy of the placeholder image at the same path.
 export const breedImg = (slug) => `/breeds/${slug}.webp`;
 export const breedThumb = (slug) => `/breeds/thumbs/${slug}.webp`;
 export const breedAlt = (b) => `${b.name}, ${b.sizeCategory} ${b.breedGroup} dog breed portrait`;

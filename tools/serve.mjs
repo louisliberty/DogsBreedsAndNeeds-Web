@@ -17,7 +17,7 @@ createServer(async (req, res) => {
   const url = new URL(req.url, "http://x");
   let p = decodeURIComponent(url.pathname);
   if (p.length > 1 && p.endsWith("/")) { res.writeHead(301, { Location: p.slice(0, -1) + url.search }); return res.end(); }
-  const redirects = { "/poodle-rescue": "/rescue/poodle", "/quiz": "/dog-breed-selector" };
+  const redirects = { "/poodle-rescue": "/rescue/poodle", "/quiz": "/dog-breed-selector", "/breeds/bouviers-des-flandres": "/breeds/bouvier-des-flandres" };
   if (redirects[p]) { res.writeHead(301, { Location: redirects[p] }); return res.end(); }
   const base = path.join(DIST, path.normalize(p).replace(/^(\.\.[/\\])+/, ""));
   const candidates = p === "/" ? [path.join(DIST, "index.html")] : [base, base + ".html"];

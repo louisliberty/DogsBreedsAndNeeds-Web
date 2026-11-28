@@ -271,7 +271,7 @@ export function sitemapPage() {
   return {
     path: "/sitemap",
     title: "Sitemap: All Dog Breeds & Pages | Dog Breeds & Needs",
-    description: "View the complete sitemap for Dog Breeds & Needs. Browse all 205 AKC breed pages organized by group, plus guides, products, and tools.",
+    description: `View the complete sitemap for Dog Breeds & Needs. Browse all ${breeds.length} breed pages organized by group, plus guides, products, and tools.`,
     body,
   };
 }
@@ -282,7 +282,7 @@ export function notFound() {
     canonical: false,
     noindex: true,
     title: "Page Not Found | Dog Breeds & Needs",
-    description: "The page you're looking for doesn't exist. Return home or browse all 205 AKC dog breeds.",
+    description: `The page you're looking for doesn't exist. Return home or browse all ${breeds.length} dog breeds.`,
     body: h`<div class="wrap-sm page center not-found">
   ${icon("paw", "ic ic-404")}
   <p class="big-404">404</p>

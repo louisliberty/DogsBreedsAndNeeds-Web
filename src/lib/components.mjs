@@ -10,7 +10,7 @@ export function breedCard(b, { showEnergy = false, rank = true } = {}) {
   return h`<a href="/breeds/${b.slug}" class="card card-link breed-card">
   <div class="media-43">${breedImgTag(b)}</div>
   <div class="card-body">
-    <div class="row-between"><h3 class="breed-card-title">${b.name}</h3>${rank ? h`<span class="badge badge-secondary">#${b.popularity}</span>` : ""}</div>
+    <div class="row-between"><h3 class="breed-card-title">${b.name}</h3>${rank && b.popularity ? h`<span class="badge badge-secondary">#${b.popularity}</span>` : ""}</div>
     <div class="badges"><span class="badge">${b.breedGroup}</span><span class="badge">${b.sizeCategory}</span>${showEnergy ? h`<span class="badge">${b.energyLevel}</span>` : ""}</div>
     <p class="muted small clamp-2">${b.temperamentSummary}</p>
   </div>

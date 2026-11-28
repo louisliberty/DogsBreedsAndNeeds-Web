@@ -1,4 +1,4 @@
-/* /breeds — search, filters, and "pick up to 3 to compare". All 205 cards are already in the HTML. */
+/* /breeds — search, filters, and "pick up to 3 to compare". All breed cards are already in the HTML. */
 (function () {
   var cards = Array.prototype.slice.call(document.querySelectorAll("[data-breed-grid] > article"));
   var search = document.querySelector("[data-breed-search]");

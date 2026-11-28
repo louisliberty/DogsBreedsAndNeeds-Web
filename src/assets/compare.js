@@ -110,7 +110,7 @@
 
   function renderTable(sel) {
     var head = '<thead><tr><th scope="col">Trait</th>' + sel.map(function (b) {
-      return '<th scope="col"><a class="head" href="/breeds/' + b.s + '"><img src="/breeds/thumbs/' + b.s + '.webp" alt="" width="40" height="40"><span>' + esc(b.n) + "<small>" + b.g + " · #" + b.p + "</small></span></a></th>";
+      return '<th scope="col"><a class="head" href="/breeds/' + b.s + '"><img src="/breeds/thumbs/' + b.s + '.webp" alt="" width="40" height="40"><span>' + esc(b.n) + "<small>" + b.g + (b.p ? " · #" + b.p : "") + "</small></span></a></th>";
     }).join("") + "</tr></thead>";
     var body = "<tbody>" + ROWS.map(function (r) {
       var vals = r[2] ? sel.map(r[2]) : null;

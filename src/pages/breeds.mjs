@@ -2,7 +2,7 @@ import { h } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { breedImgTag, breadcrumb, breadcrumbLd } from "../lib/components.mjs";
 import {
-  breeds, byPopularity, rescuesBySlug, BREED_GROUPS, SIZES, ENERGY, DOMAIN,
+  breeds, byPopularity, rescuesBySlug, BREED_GROUPS, SIZES, ENERGY, DOMAIN, akcCount, otherCount, breedCountPhrase,
 } from "../lib/data.mjs";
 
 const chip = (filter, value, label, active = false) =>
@@ -13,8 +13,8 @@ export default function breedsIndex() {
   const body = h`
 <div class="wrap page">
   <div class="mb-6">
-    <h1 class="page-title">All ${breeds.length} AKC Dog Breeds</h1>
-    <p class="muted">Browse all ${breeds.length} AKC-recognized breeds. Search by name or filter by breed group, size, and energy level, then tick up to three breeds to compare side by side.</p>
+    <h1 class="page-title">All ${breeds.length} Dog Breeds</h1>
+    <p class="muted">Browse ${breedCountPhrase}. Search by name or filter by breed group, size, and energy level, then tick up to three breeds to compare side by side.</p>
   </div>
 
   <div class="toolbar">
@@ -44,7 +44,7 @@ export default function breedsIndex() {
       <a href="/breeds/${b.slug}" class="card-link-plain">
         <div class="media-43">${breedImgTag(b)}</div>
         <div class="card-body">
-          <div class="row-between"><h2 class="breed-card-title">${b.name}</h2><span class="muted xsmall">#${b.popularity}</span></div>
+          <div class="row-between"><h2 class="breed-card-title">${b.name}</h2>${b.popularity ? h`<span class="muted xsmall">#${b.popularity}</span>` : ""}</div>
           <div class="badges"><span class="badge">${b.breedGroup}</span><span class="badge">${b.sizeCategory}</span><span class="badge">${b.energyLevel}</span></div>
           <p class="muted xsmall clamp-2">${b.temperamentSummary}</p>
         </div>
@@ -69,15 +69,15 @@ export default function breedsIndex() {
   const top = byPopularity.slice(0, 50);
   return {
     path: "/breeds",
-    title: "All 205 AKC Dog Breeds: Browse, Search & Compare | Dog Breeds & Needs",
-    description: "Browse the complete list of 205 AKC-recognized dog breeds. Filter by size, energy level, and breed group to compare traits and find your ideal companion.",
+    title: `All ${breeds.length} Dog Breeds: Browse, Search & Compare | Dog Breeds & Needs`,
+    description: `Browse ${breedCountPhrase}. Filter by size, energy level, and breed group to compare traits and find your ideal companion.`,
     scripts: ["breeds"],
     jsonLd: [
       breadcrumbLd(crumbs),
       {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        name: "AKC-Recognized Dog Breeds",
+        name: "Dog Breeds",
         numberOfItems: breeds.length,
         itemListElement: top.map((b, i) => ({ "@type": "ListItem", position: i + 1, url: `${DOMAIN}/breeds/${b.slug}`, name: b.name })),
       },

@@ -1,7 +1,7 @@
 import { h, raw } from "./html.mjs";
 import { icon, spriteFor } from "./icons.mjs";
 import { toStr } from "./html.mjs";
-import { DOMAIN, SITE_NAME } from "./data.mjs";
+import { DOMAIN, SITE_NAME, breeds, breedCountPhrase } from "./data.mjs";
 
 const PRIMARY = [
   { href: "/", label: "Home" },
@@ -26,7 +26,7 @@ const LEGAL = [
   { href: "/sitemap", label: "Sitemap" },
 ];
 
-const DEFAULT_OG = { url: `${DOMAIN}/og-default.jpg`, w: 1200, h: 630, alt: "Dog Breeds & Needs - Complete Guide to All 205 AKC Dog Breeds" };
+const DEFAULT_OG = { url: `${DOMAIN}/og-default.jpg`, w: 1200, h: 630, alt: "Dog Breeds & Needs - Complete Guide to Dog Breeds" };
 
 const isActive = (href, path) => (href === "/" ? path === "/" : path === href || path.startsWith(href + "/"));
 
@@ -83,13 +83,13 @@ function footer() {
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="/" class="logo">${icon("paw", "ic logo-ic")}<span>Dog Breeds &amp; Needs</span></a>
-        <p>Your complete guide to all 205 AKC-recognized dog breeds. Find the perfect companion for your lifestyle.</p>
+        <p>Your guide to ${breedCountPhrase}. Find the perfect companion for your lifestyle.</p>
       </div>
       <div><h2>Explore</h2>${list([...PRIMARY, ...TRAILING])}</div>
       <div><h2>Get a Dog</h2>${list(GET_A_DOG)}</div>
       <div><h2>Legal</h2>${list(LEGAL)}</div>
     </div>
-    <div class="footer-bottom">© ${new Date().getFullYear()} Dog Breeds &amp; Needs · All 205 AKC-Recognized Dog Breeds</div>
+    <div class="footer-bottom">© ${new Date().getFullYear()} Dog Breeds &amp; Needs · ${breeds.length} Dog Breed Profiles</div>
   </div>
 </footer>`;
 }

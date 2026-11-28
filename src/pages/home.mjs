@@ -1,7 +1,7 @@
 import { h } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { breedCard } from "../lib/components.mjs";
-import { breeds, byPopularity, BREED_GROUPS, DOMAIN, SITE_NAME } from "../lib/data.mjs";
+import { breeds, byPopularity, BREED_GROUPS, DOMAIN, SITE_NAME, akcCount, breedCountPhrase, allAkc, RANK_YEAR } from "../lib/data.mjs";
 
 const GROUP_ICONS = { Sporting: "bird", Hound: "mountain", Working: "shield", Terrier: "shovel", Toy: "crown", "Non-Sporting": "sparkles", Herding: "compass" };
 
@@ -10,7 +10,7 @@ export default function home() {
 <section class="hero">
   <div class="wrap narrow center">
     <h1>Complete Guide to Every <span class="text-primary">Dog Breed</span></h1>
-    <p class="lead">Explore all ${breeds.length} AKC-recognized breeds. Compare traits, take our breed quiz, and find your ideal companion.</p>
+    <p class="lead">Explore ${breedCountPhrase}. Compare traits, take our breed quiz, and find your ideal companion.</p>
     <form class="hero-search" action="/breeds" method="get" role="search">
       ${icon("search", "ic search-ic")}
       <input type="search" name="search" placeholder="Search breeds..." aria-label="Search breeds">
@@ -35,7 +35,7 @@ export default function home() {
 <section class="section section-alt">
   <div class="wrap">
     <div class="row-between mb-6">
-      <div><h2 class="section-title">Popular Breeds</h2><p class="muted">The most popular AKC breeds</p></div>
+      <div><h2 class="section-title">Popular Breeds</h2><p class="muted">The AKC's most registered breeds of ${RANK_YEAR}</p></div>
       <a href="/breeds" class="btn btn-primary">View All ${icon("arrowRight")}</a>
     </div>
     <div class="grid cards-4">${byPopularity.slice(0, 12).map((b) => breedCard(b))}</div>
@@ -46,7 +46,7 @@ export default function home() {
   <div class="wrap">
     <h2 class="section-title center mb-6">Why Dog Breeds &amp; Needs?</h2>
     <div class="grid cards-3">
-      <a href="/breeds" class="card card-link card-pad center">${icon("paw", "ic ic-feature")}<h3>205 AKC Breeds</h3><p class="muted small">Complete directory of every AKC-recognized breed with detailed profiles.</p></a>
+      <a href="/breeds" class="card card-link card-pad center">${icon("paw", "ic ic-feature")}<h3>${breeds.length} Breed Profiles</h3><p class="muted small">${allAkc ? "Every AKC-recognized breed, plus rare breeds on the way to recognition." : `${akcCount} AKC-recognized breeds and more, each with a detailed profile.`}</p></a>
       <a href="/ethical-sourcing" class="card card-link card-pad center">${icon("book", "ic ic-feature")}<h3>Ethical Sourcing</h3><p class="muted small">Learn how to find responsible breeders and ethical adoption options.</p></a>
       <a href="/products" class="card card-link card-pad center">${icon("bag", "ic ic-feature")}<h3>Product Picks</h3><p class="muted small">Curated product recommendations tailored to your breed's needs.</p></a>
     </div>
@@ -55,8 +55,8 @@ export default function home() {
 
   return {
     path: "/",
-    title: "Dog Breeds & Needs: Complete Guide to All 205 AKC Dog Breeds",
-    description: "Explore all 205 AKC-recognized dog breeds with detailed profiles, temperament ratings, and care guides. Take our breed quiz to find your perfect match today!",
+    title: allAkc ? "Dog Breeds & Needs: Complete Guide to All 205 AKC Dog Breeds" : `Dog Breeds & Needs: Guide to ${breeds.length} Dog Breeds`,
+    description: `Explore ${breedCountPhrase} with detailed profiles, temperament ratings, and care guides. Take our breed quiz to find your perfect match today!`,
     jsonLd: [
       {
         "@context": "https://schema.org",
