@@ -4665,7 +4665,7 @@
   "slug": "great-pyrenees",
   "breedGroup": "Working",
   "originCountry": "France",
-  "yearRecognized": null,
+  "yearRecognized": 1933,
   "sizeCategory": "Giant",
   "weightRange": "85-100+ lbs",
   "heightRange": "25-32 in",
@@ -4683,60 +4683,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "30-60 minutes daily moderate exercise",
-  "groomingFrequency": "Brushing weekly, more during shedding",
+  "exerciseNeeds": "Daily walks of 30 to 60 minutes; patrolling a fenced yard",
+  "groomingFrequency": "Brush weekly, daily during heavy sheds",
   "commonHealthIssues": "Bloat, hip dysplasia, bone cancer",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Great Pyrenees's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Great Pyreneess are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Great Pyrenees's lineage traces back to France, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Great Pyrenees carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Great Pyrenees sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Great Pyrenees were royal dogs of France and once guarded flocks from wolves and bears.",
-  "personalityDeepDive": "Owners who live with the Great Pyrenees consistently describe them as smart, patient and calm, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are excellent with children, generally great with other dogs, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Great Pyrenees thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Great Pyrenees is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Great Pyrenees has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: bloat, hip dysplasia, bone cancer. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a giant-breed diet in measured portions. Pyrs often eat less than you'd expect for their size. Split food into two meals to reduce bloat risk.",
+  "trainingNotes": "Pyrs are intelligent but independent, so training takes patience and consistency. Use positive, reward-based methods. Focus on leash manners, recall in secure areas, and calm greetings. Socialize widely so their guarding instinct stays balanced. Don't expect quick, eager obedience.",
+  "history": "The Great Pyrenees comes from the Pyrenees Mountains along the border of France and Spain, where shepherds used large white dogs for centuries to guard sheep against wolves and bears. Unlike herding dogs, livestock guardians live with the flock, often without human direction, and decide for themselves when to confront a threat. Their white coats helped shepherds tell them apart from predators at night.\n\nIn 1675, the Dauphin of France declared the Great Pyrenees the Royal Dog of France, and nobles kept them as guardians of their estates. The breed declined in the early 20th century as wolves and bears disappeared, but enthusiasts in France and America preserved it. The AKC recognized the Great Pyrenees in 1933.",
+  "personalityDeepDive": "Great Pyrenees are calm, patient, and gentle with their families, including children and other pets they consider part of their 'flock'. They are affectionate but dignified, and many are content to lie near their people rather than demand attention.\n\nThey are also independent thinkers bred to work without commands, so they are not naturally obedient. They take guarding seriously and are wary of strangers and unfamiliar animals.\n\nPyrs are nocturnal guardians by instinct. Many patrol and bark at night at any sound, scent, or movement they think might be a threat. That barking is the breed's most common challenge in suburban homes.",
+  "livingWith": "A Great Pyrenees needs space, a tall, secure fence (they roam to expand their territory), and owners who understand guardian behavior. They do best in suburban or rural homes. Off-leash walks in open areas are rarely safe, as they may wander off on patrol.\n\nExpect a lot of shedding, especially when they blow their undercoat, and some drool. Their barking, particularly at night, can bother neighbors. They handle cold extremely well but need shade and cooling in hot weather.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results and patella evaluations on both parents. Hip dysplasia, luxating kneecaps, and osteosarcoma (bone cancer) are concerns. Bloat is a serious risk for this deep-chested breed.\n\nGreat Pyrenees have double dewclaws on their hind legs, which are part of the breed standard and should not be removed. Neuronal degeneration and some bleeding disorders also occur in the breed. Many Pyrs are sensitive to anesthesia.",
   "funFact": "Great Pyrenees were royal dogs of France and once guarded flocks from wolves and bears.",
-  "famousQuote": "\"Every Great Pyrenees owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A majestic white mountain guardian bred to protect flocks on its own: calm, devoted, independent, and loud at night.",
   "popularity": 66,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:45:23.140",
   "funFacts": [
-   "Great Pyrenees were royal dogs of France and once guarded flocks from wolves and bears.",
-   "The Great Pyrenees originated in France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Great Pyrenees shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Great Pyrenees lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "In 1675, the Great Pyrenees was named the Royal Dog of France.",
+   "Great Pyrenees have double dewclaws on their back legs.",
+   "Their white coat helped shepherds distinguish them from wolves at night.",
+   "In Europe the breed is often called the Pyrenean Mountain Dog."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Don't assume a \"moderate energy\" label like the Great Pyrenees's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Great Pyrenees: their France origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to bloat risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Families with respectful children are usually a great fit. Above all, the ideal Great Pyrenees owner understands the breed's working-group heritage from France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Great Pyrenees (notably bloat and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing weekly, more during shedding. Coat care is centered on brushing weekly, more during shedding. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Pyrs are lazy. They're often calm during the day because they're conserving energy for nighttime guarding. Another misconception is that they're easy to train like retrievers; they're independent guardians.",
+  "idealOwnerProfile": "Owners with space and secure fencing who want a calm, loyal family guardian, or farmers needing a livestock guardian.",
+  "notGoodFor": "Apartment dwellers, people with noise-sensitive neighbors, owners who want an obedient off-leash dog, and hot climates.",
+  "groomingGuide": "The weather-resistant double coat sheds dirt surprisingly well. Brush weekly with a slicker and undercoat rake, and daily during heavy sheds. Do not shave the coat. Trim nails, including the double dewclaws.",
   "faqs": [
    {
-    "answer": "Yes, the Great Pyrenees is generally an excellent family dog. With children they are excellent with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Great Pyrenees a good family dog?"
+    "question": "Are Great Pyrenees good family dogs?",
+    "answer": "Yes. They're gentle and protective of family, including children, but need space and understanding of their guardian nature."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Great Pyreneess commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Great Pyrenees need?"
+    "question": "Why do Great Pyrenees bark at night?",
+    "answer": "They're instinctive nighttime guardians who bark to warn off potential predators."
    },
    {
-    "answer": "Great Pyreneess are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Great Pyreneess easy to train?"
+    "question": "Do Great Pyrenees shed a lot?",
+    "answer": "Yes, especially when they blow their undercoat."
    },
    {
-    "answer": "Expect heavy year-round shedding from their long coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Great Pyreneess shed?"
+    "question": "Can Great Pyrenees be off leash?",
+    "answer": "Rarely safely. They tend to roam to patrol territory."
    },
    {
-    "answer": "The typical Great Pyrenees lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: bloat, hip dysplasia, bone cancer.",
-    "question": "What is the lifespan of a Great Pyrenees?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Great Pyreneess live in an apartment?"
-   },
-   {
-    "answer": "The Great Pyrenees is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Great Pyrenees good with other dogs?"
+    "question": "How long do Great Pyrenees live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Lhasa Apso",
@@ -4822,7 +4815,7 @@
   "slug": "miniature-pinscher",
   "breedGroup": "Toy",
   "originCountry": "Germany",
-  "yearRecognized": null,
+  "yearRecognized": 1925,
   "sizeCategory": "Small",
   "weightRange": "8-10 lbs",
   "heightRange": "10-12.5 in",
@@ -4840,60 +4833,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "About 30 to 45 minutes of active play and walks daily",
+  "groomingFrequency": "Wipe down weekly",
   "commonHealthIssues": "Patellar luxation, Legg-Calve-Perthes, progressive retinal atrophy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Miniature Pinscher's life stage and small size. Active Miniature Pinschers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Miniature Pinschers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Miniature Pinscher learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Miniature Pinscher's lineage traces back to Germany, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Miniature Pinscher carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Miniature Pinscher sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Despite their resemblance, Min Pins are NOT miniature Dobermans, they're an older breed.",
-  "personalityDeepDive": "Owners who live with the Miniature Pinscher consistently describe them as fearless, fun-loving and proud, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Miniature Pinscher thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Miniature Pinscher is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Miniature Pinscher has an average lifespan of 12-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, progressive retinal atrophy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "dietNotes": "Feed a quality toy-breed diet in measured portions. Min Pins are active but gain weight quickly if overfed, and extra weight strains their knees. Keep treats small and count them as part of the daily food.",
+  "trainingNotes": "Min Pins are smart but strong-willed and easily distracted, so keep training sessions short, lively, and rewarding. Socialize them early with people, dogs, and new places to curb wariness and barking. Practice recall only in secure areas, and work on door manners to prevent escapes. Agility, barn hunt, rally, and trick training are excellent outlets.",
+  "history": "The Miniature Pinscher was developed in Germany several centuries ago as a small ratter for homes, stables, and farms. Despite its looks, it is not a miniature Doberman; the Min Pin is the older breed. Its ancestors likely include the German Pinscher, Dachshund, and Italian Greyhound.\n\nIn Germany it's called the Zwergpinscher, 'dwarf pinscher'. German breeders formed a club in 1895, and the breed came to the US in the early 1900s. The AKC recognized the Min Pin in 1925, and it was placed in the Toy Group in 1930.",
+  "personalityDeepDive": "Min Pins are fearless, proud, and fun-loving. They are energetic, curious, and confident, often acting like much larger dogs. Their high-stepping 'hackney' gait reflects their lively spirit.\n\nThey are loyal to their families but can be wary of strangers and vocal. They have a strong prey drive and may chase small animals.\n\nMin Pins are clever escape artists and can be stubborn. With structure and exercise, they are entertaining, devoted companions.",
+  "livingWith": "Min Pins fit apartments and small homes, but they are busy dogs that need daily walks, games, and something to think about. They are notorious escape artists: they slip through gaps, dash out open doors, and climb or dig under fences, so check your yard carefully and teach a solid 'wait' at doors.\n\nTheir short coat and lean bodies make them sensitive to cold, so many wear sweaters in winter and burrow under blankets. They are better with older children who handle them gently, since they won't tolerate rough treatment and their legs are fine-boned. Many are vocal watchdogs, and their prey drive makes rodents, birds, and sometimes cats tempting targets.",
+  "healthCareGuide": "Ask breeders for patella evaluations and an eye exam on both parents. Luxating kneecaps and Legg-Calvé-Perthes disease, a hip condition in young small dogs, are the most common orthopedic problems. Progressive retinal atrophy occurs, and mucopolysaccharidosis type VI, a rare inherited metabolic disease, has a DNA test.\n\nDental disease is common in toy breeds, so brush teeth often and plan for regular cleanings. Hypothyroidism and heart defects are also seen. Min Pins are generally long-lived, often reaching 15 years or more.",
   "funFact": "Despite their resemblance, Min Pins are NOT miniature Dobermans, they're an older breed.",
-  "famousQuote": "\"Every Miniature Pinscher owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'King of Toys': a fearless, high-stepping little German ratter with a proud strut and lots of energy.",
   "popularity": 67,
-  "lastUpdated": "2026-05-03 01:07:05.489",
+  "lastUpdated": "2026-11-28 18:45:23.140",
   "funFacts": [
-   "Despite their resemblance, Min Pins are NOT miniature Dobermans, they're an older breed.",
-   "The Miniature Pinscher originated in Germany, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Miniature Pinscher shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Miniature Pinscher lifespan is 12-16 years, meaning families should plan for that full commitment when bringing one home."
+   "The Miniature Pinscher is older than the Doberman Pinscher.",
+   "Min Pins are nicknamed the 'King of Toys'.",
+   "Their high-stepping gait is called a hackney gait.",
+   "In Germany the breed is called the Zwergpinscher."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. A daily walk around the block is not \"exercise\" for a high-energy breed like the Miniature Pinscher. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Miniature Pinscher: their Germany origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Miniature Pinscher owner understands the breed's toy-group heritage from Germany and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Miniature Pinscher (notably patellar luxation and  legg-calve-perthes) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Min Pins are miniature Dobermans. The Min Pin is actually the older breed and was developed separately as a ratter. Another misconception is that a toy dog needs little exercise or training; Min Pins are energetic and need both.",
+  "idealOwnerProfile": "Active adults and experienced owners who enjoy a bold, energetic small dog.",
+  "notGoodFor": "Homes with toddlers, small pets, or owners who want a quiet lapdog.",
+  "groomingGuide": "The short, smooth, hard coat needs only a weekly wipe with a soft cloth or rubber mitt, and Min Pins shed lightly. Bathe occasionally. Trim nails regularly, since their small feet don't wear them down, and brush teeth several times a week.",
   "faqs": [
    {
-    "answer": "The Miniature Pinscher can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Miniature Pinscher a good family dog?"
+    "question": "Are Miniature Pinschers good with kids?",
+    "answer": "They're better with older, respectful children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Miniature Pinschers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Miniature Pinscher need?"
+    "question": "Is a Miniature Pinscher a small Doberman?",
+    "answer": "No. The Min Pin is an older, separate breed."
    },
    {
-    "answer": "Miniature Pinschers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Miniature Pinschers easy to train?"
+    "question": "Do Miniature Pinschers bark a lot?",
+    "answer": "Many do. They're alert watchdogs."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Miniature Pinschers shed?"
+    "question": "Do Miniature Pinschers shed?",
+    "answer": "Lightly. Their short coat is easy to care for."
    },
    {
-    "answer": "The typical Miniature Pinscher lifespan is 12-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, progressive retinal atrophy.",
-    "question": "What is the lifespan of a Miniature Pinscher?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Miniature Pinschers live in an apartment?"
-   },
-   {
-    "answer": "The Miniature Pinscher is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Miniature Pinscher good with other dogs?"
+    "question": "How long do Miniature Pinschers live?",
+    "answer": "Typically 12 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Cairn Terrier",
