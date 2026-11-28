@@ -5800,7 +5800,7 @@
   "slug": "english-setter",
   "breedGroup": "Sporting",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1884,
   "sizeCategory": "Large",
   "weightRange": "45-80 lbs",
   "heightRange": "23-27 in",
@@ -5818,60 +5818,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, deafness, hypothyroidism",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the English Setter's life stage and large size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "English Setters are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The English Setter's lineage traces back to England, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the English Setter carries hallmark traits of the group, visible in everything from how they move to how they read situations. The English Setter sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: English Setters are among the oldest gundog breeds, with a history dating back 400+ years.",
-  "personalityDeepDive": "Owners who live with the English Setter consistently describe them as friendly, mellow and merry, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the English Setter thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged English Setter is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The English Setter has an average lifespan of 12 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, deafness, hypothyroidism. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of exercise daily, including off-leash running in safe areas",
+  "groomingFrequency": "Brush 2 to 3 times a week; trim feathering every few weeks",
+  "commonHealthIssues": "Hip and elbow dysplasia, deafness, hypothyroidism, allergies",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. English Setters can gain weight easily as they mellow with age, so count treats.",
+  "trainingNotes": "English Setters are intelligent and eager to please but can be stubborn and easily distracted. Use gentle, positive, reward-based training in short sessions. Recall needs constant practice from puppyhood. Socialize your puppy with people, dogs, and new places. Field work, agility, rally, and therapy work suit them well.",
+  "history": "The English Setter was developed in England more than 400 years ago as a bird dog that would find game birds and 'set', or crouch, to show hunters where they were. In the 19th century, two breeders shaped the modern breed: Edward Laverack, who focused on beauty and type, and R. Purcell Llewellin, who emphasized field ability. Their bloodlines produced the show-type Laverack and the field-type Llewellin setters that still differ today.\n\nEnglish Setters were among the first breeds imported to the United States, and they were popular hunting dogs in the 1800s. The AKC recognized the breed in 1884. Field English Setters are smaller and lighter, with less feathering, while show dogs are larger with a more profuse coat.",
+  "personalityDeepDive": "English Setters are friendly, mellow, and merry. They are affectionate with their families and usually good with children, other dogs, and cats. Most are friendly with strangers, making them poor guard dogs.\n\nThey are energetic and playful as youngsters and mellow with age, though they still need daily exercise. English Setters are gentle and sensitive and respond best to positive handling. Some can be stubborn or easily distracted by scents.\n\nThey are social dogs that thrive on companionship and can become anxious if left alone for long periods.",
+  "livingWith": "English Setters need active families and daily exercise, including walks, running, and play. A securely fenced yard is helpful, as they may wander following scents. Keep them leashed in unfenced areas, because their bird-dog instincts may override recall.\n\nTheir long, silky coat collects burrs and debris on outdoor adventures. English Setters shed moderately. They are generally calm indoors once exercised. They are not well suited to apartments unless the owner is very active.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, BAER hearing tests, thyroid testing, and an eye exam. Hip and elbow dysplasia are the most common orthopedic concerns. Deafness is seen in the breed, particularly in dogs with a lot of white.\n\nOther conditions include hypothyroidism, allergies, and skin problems. English Setters typically live around 12 years.",
   "funFact": "English Setters are among the oldest gundog breeds, with a history dating back 400+ years.",
-  "famousQuote": "\"Every English Setter owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A gentle, merry bird dog with a speckled 'belton' coat and a mellow, friendly temperament.",
   "popularity": 89,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:56:02.808",
   "funFacts": [
-   "English Setters are among the oldest gundog breeds, with a history dating back 400+ years.",
-   "The English Setter originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the English Setter shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical English Setter lifespan is 12 years, meaning families should plan for that full commitment when bringing one home."
+   "The English Setter's speckled coat pattern is called 'belton'.",
+   "The term belton comes from the village of Belton in Northumberland, England.",
+   "English Setters were among the first breeds registered by the AKC.",
+   "Field-type English Setters are often called Llewellin setters."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. Don't assume a \"moderate energy\" label like the English Setter's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the English Setter: their England origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal English Setter owner understands the breed's sporting-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the English Setter (notably hip dysplasia and  deafness) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That English Setters are hyperactive. They're energetic as youngsters but mellow with age. Another misconception is that they're the same as Irish Setters; they differ in color, coat, and temperament.",
+  "idealOwnerProfile": "Active families and outdoorsy owners who want a friendly, gentle, energetic dog and enjoy running, hiking, or bird-dog sports.",
+  "notGoodFor": "Sedentary households, apartments, owners away for long hours, and anyone looking for a guard dog.",
+  "groomingGuide": "Brush the long, silky coat two or three times a week to prevent tangles, especially on the ears, chest, legs, and tail. Trim feathering and the hair on the feet every few weeks. Bathe as needed, check ears weekly for infection, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the English Setter is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the English Setter a good family dog?"
+    "question": "Are English Setters good family dogs?",
+    "answer": "Yes. They're friendly, gentle, and good with children and other pets."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised English Setters commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a English Setter need?"
+    "question": "Do English Setters shed?",
+    "answer": "Yes, moderately. Regular brushing helps."
    },
    {
-    "answer": "English Setters are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are English Setters easy to train?"
+    "question": "How much exercise does an English Setter need?",
+    "answer": "At least an hour of exercise daily."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do English Setters shed?"
+    "question": "What is a belton coat?",
+    "answer": "A speckled coat pattern, such as blue belton or orange belton."
    },
    {
-    "answer": "The typical English Setter lifespan is 12 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, deafness, hypothyroidism.",
-    "question": "What is the lifespan of a English Setter?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can English Setters live in an apartment?"
-   },
-   {
-    "answer": "The English Setter is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the English Setter good with other dogs?"
+    "question": "How long do English Setters live?",
+    "answer": "Typically around 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Afghan Hound",
@@ -6113,7 +6106,7 @@
   "slug": "anatolian-shepherd-dog",
   "breedGroup": "Working",
   "originCountry": "Turkey",
-  "yearRecognized": null,
+  "yearRecognized": 1996,
   "sizeCategory": "Giant",
   "weightRange": "80-150 lbs",
   "heightRange": "27-29 in",
@@ -6131,60 +6124,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 1,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, entropion, hypothyroidism",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Anatolian Shepherd Dog's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Anatolian Shepherd Dogs are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Anatolian Shepherd Dog's lineage traces back to Turkey, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Anatolian Shepherd Dog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Anatolian Shepherd Dog sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Anatolian Shepherds have been used to protect endangered cheetahs by guarding livestock in Africa.",
-  "personalityDeepDive": "Owners who live with the Anatolian Shepherd Dog consistently describe them as loyal, independent and reserved, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, cautious around other dogs and benefits from careful introductions, and not naturally suited to new people and requires expert handling around them; they bark occasionally, usually with reason. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Anatolian Shepherd Dog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Anatolian Shepherd Dog is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Anatolian Shepherd Dog has an average lifespan of 11-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, entropion, hypothyroidism. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus a large, securely fenced area to patrol",
+  "groomingFrequency": "Brush weekly; daily during heavy seasonal sheds",
+  "commonHealthIssues": "Hip and elbow dysplasia, entropion, hypothyroidism, anesthesia sensitivity",
+  "dietNotes": "Feed a large- or giant-breed puppy formula to support steady growth, then a quality adult diet in measured portions. Anatolians are often efficient eaters and may need less food than expected for their size. Keep them lean to protect their joints.",
+  "trainingNotes": "Anatolian Shepherds are intelligent but independent and can be stubborn. Use calm, consistent, reward-based training and start early. Socialize your puppy extensively with people, dogs, and new places. Don't expect off-leash reliability. Focus on practical manners: leash walking, greetings, and handling.",
+  "history": "The Anatolian Shepherd Dog comes from the Anatolian plateau of central Turkey, where large guardian dogs have protected sheep and goats from wolves, bears, and jackals for thousands of years. These dogs lived alongside the flocks with little human direction, making their own decisions about threats. Nomadic shepherds valued them for their toughness, speed, and ability to cover large distances.\n\nAnatolian Shepherds came to the United States in the 1950s and 1970s. Since the 1990s, the Cheetah Conservation Fund in Namibia has placed Anatolians with farmers to protect livestock from cheetahs, reducing conflicts and helping save the endangered big cats. The AKC recognized the Anatolian Shepherd Dog in the Working Group in 1996. In Turkey, closely related dogs are known as Kangals, and some consider them a separate breed.",
+  "personalityDeepDive": "Anatolian Shepherds are loyal, independent, and reserved. They are devoted and protective of their families and livestock, but they are not affectionate in an effusive way. Most are calm and watchful at home, observing their surroundings and responding to threats.\n\nThey are naturally suspicious of strangers and will warn off intruders, escalating if needed. Early, thorough socialization is essential. They are intelligent and independent, bred to work without human guidance, so they are not inclined to follow commands blindly.\n\nAnatolians can be gentle with children and animals in their family but may not tolerate unfamiliar dogs or visitors. They are best suited to experienced owners who understand guardian breeds.",
+  "livingWith": "An Anatolian Shepherd needs space and a securely fenced property; they tend to roam and expand their territory. Fences should be tall, sturdy, and reinforced, as Anatolians can climb, dig, or jump. They are not suited to apartments or small yards.\n\nThey are typically calm indoors but alert to every sound and will bark at night to warn off perceived threats. They handle heat and cold well. Their size, independence, and protectiveness mean they need confident owners who can manage visitors and introductions carefully. Many Anatolians are happiest with a job, such as guarding livestock.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results and an eye exam. Hip and elbow dysplasia are the most common orthopedic concerns. Entropion, where eyelids roll inward, is seen in the breed.\n\nAnatolians, like some other large breeds, can be sensitive to anesthesia, so make sure your vet is aware. Other conditions include hypothyroidism and skin problems. Anatolians are generally hardy and typically live 11 to 13 years.",
   "funFact": "Anatolian Shepherds have been used to protect endangered cheetahs by guarding livestock in Africa.",
-  "famousQuote": "\"Every Anatolian Shepherd Dog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An ancient Turkish livestock guardian: loyal, independent, and calmly watchful, with the size and courage to face wolves.",
   "popularity": 88,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:56:02.808",
   "funFacts": [
-   "Anatolian Shepherds have been used to protect endangered cheetahs by guarding livestock in Africa.",
-   "The Anatolian Shepherd Dog originated in Turkey, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Anatolian Shepherd Dog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Anatolian Shepherd Dog lifespan is 11-13 years, meaning families should plan for that full commitment when bringing one home."
+   "Anatolian Shepherds help protect endangered cheetahs in Namibia by guarding livestock.",
+   "Anatolians can run up to 30 miles per hour.",
+   "The breed has guarded livestock in Turkey for thousands of years.",
+   "Anatolians often have a black mask on a fawn coat."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Don't assume a \"moderate energy\" label like the Anatolian Shepherd Dog's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Anatolian Shepherd Dog: their Turkey origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Above all, the ideal Anatolian Shepherd Dog owner understands the breed's working-group heritage from Turkey and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Anyone unwilling to research the specific health risks common in the Anatolian Shepherd Dog (notably hip dysplasia and  entropion) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Anatolians are aggressive. They're protective and wary of strangers but calm and gentle with their families. Another misconception is that they're easy to train like retrievers; they're independent thinkers.",
+  "idealOwnerProfile": "Experienced owners with land, livestock, or a large fenced property who want a loyal, independent guardian.",
+  "notGoodFor": "First-time owners, apartment or suburban dwellers with small yards, homes with frequent visitors, and people who want an obedient or cuddly dog.",
+  "groomingGuide": "The short to rough double coat needs weekly brushing with an undercoat rake or slicker brush, and daily brushing during heavy seasonal sheds. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Anatolian Shepherd Dog can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Anatolian Shepherd Dog a good family dog?"
+    "question": "Are Anatolian Shepherds good family dogs?",
+    "answer": "They can be for experienced families. They're loyal and protective but independent and wary of strangers."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Anatolian Shepherd Dogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Anatolian Shepherd Dog need?"
+    "question": "Do Anatolian Shepherds shed?",
+    "answer": "Yes, moderately year-round and heavily seasonally."
    },
    {
-    "answer": "Anatolian Shepherd Dogs are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Anatolian Shepherd Dogs easy to train?"
+    "question": "Are Anatolian Shepherds good guard dogs?",
+    "answer": "Yes. They're natural livestock and property guardians."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Anatolian Shepherd Dogs shed?"
+    "question": "Can Anatolian Shepherds live in apartments?",
+    "answer": "No. They need space and a securely fenced property."
    },
    {
-    "answer": "The typical Anatolian Shepherd Dog lifespan is 11-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, entropion, hypothyroidism.",
-    "question": "What is the lifespan of a Anatolian Shepherd Dog?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Anatolian Shepherd Dogs live in an apartment?"
-   },
-   {
-    "answer": "The Anatolian Shepherd Dog is cautious around other dogs and benefits from careful introductions. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Anatolian Shepherd Dog good with other dogs?"
+    "question": "How long do Anatolian Shepherds live?",
+    "answer": "Typically 11 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Norwich Terrier",
