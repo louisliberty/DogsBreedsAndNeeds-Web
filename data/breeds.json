@@ -6283,7 +6283,7 @@
   "slug": "keeshond",
   "breedGroup": "Non-Sporting",
   "originCountry": "Netherlands",
-  "yearRecognized": null,
+  "yearRecognized": 1930,
   "sizeCategory": "Medium",
   "weightRange": "35-45 lbs",
   "heightRange": "17-18 in",
@@ -6301,60 +6301,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 5,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, patellar luxation, hypothyroidism",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Keeshond's life stage and medium size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Keeshonds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Keeshond's lineage traces back to Netherlands, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Keeshond carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Keeshond sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Keeshonden have distinctive 'spectacles', markings around their eyes that look like glasses.",
-  "personalityDeepDive": "Owners who live with the Keeshond consistently describe them as friendly, lively and outgoing, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and excellent with new people; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Keeshond thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Keeshond is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Keeshond has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, patellar luxation, hypothyroidism. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "Daily walks and play, about 45 minutes in total",
+  "groomingFrequency": "Brush 2 to 3 times a week; daily during heavy seasonal sheds",
+  "commonHealthIssues": "Hip dysplasia, patellar luxation, hypothyroidism, primary hyperparathyroidism",
+  "dietNotes": "Feed a quality diet in measured portions. Keeshonden are food-motivated and gain weight easily, so count treats and keep them lean.",
+  "trainingNotes": "Keeshonden are intelligent, eager to please, and quick to learn. Use positive, reward-based training and keep sessions fun. Teach a 'quiet' cue early. Socialize your puppy with people, dogs, and new places. Agility, obedience, rally, and therapy work suit them well.",
+  "history": "The Keeshond (pronounced 'KAYZ-hawnd'; plural Keeshonden) is a spitz-type dog from the Netherlands, related to the German Spitz, Pomeranian, Samoyed, and Norwegian Elkhound. In the 17th and 18th centuries, Keeshonden were common on the barges and farms of Holland, where they served as watchdogs and companions.\n\nIn the late 18th century, the breed became a symbol of the Dutch Patriot party, led by Cornelis (Kees) de Gyselaer, whose dog was named Kees. When the opposing Orangists won, many owners got rid of their dogs, and the breed declined. Barge dogs survived along the rivers, and in the 1920s Baroness van Hardenbroek revived the breed in the Netherlands. The AKC recognized the Keeshond in 1930.",
+  "personalityDeepDive": "Keeshonden are friendly, lively, and outgoing. They love people and want to be part of the family, following their owners everywhere and earning the nickname 'Velcro dog'. Most are good with children, other dogs, and cats.\n\nThey are intelligent and sensitive, responding best to gentle, positive handling. Keeshonden are alert watchdogs who will bark to announce visitors, but they are friendly once introduced and are not guard dogs.\n\nThey are playful and cheerful, with a clownish side. Keeshonden thrive on companionship and can become anxious or noisy if left alone for long periods.",
+  "livingWith": "Keeshonden adapt well to apartments or houses as long as they get daily exercise and companionship. They are moderately active and enjoy walks, play, and dog sports.\n\nTheir thick double coat sheds year-round and heavily twice a year, so expect fur on clothing and furniture. They handle cold well but need shade, water, and air conditioning in hot weather. Keeshonden can be barky, so teach a 'quiet' cue early. They do best in homes where someone is around much of the day.",
+  "healthCareGuide": "Ask breeders for OFA hip results, patella evaluations, an eye exam, and a DNA test for primary hyperparathyroidism, a condition that affects calcium levels and can cause bladder stones and kidney problems. Hip dysplasia and patellar luxation are the most common orthopedic concerns.\n\nOther conditions seen in the breed include hypothyroidism, epilepsy, diabetes, and heart disease. Keeshonden typically live 12 to 15 years.",
   "funFact": "Keeshonden have distinctive 'spectacles', markings around their eyes that look like glasses.",
-  "famousQuote": "\"Every Keeshond owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'Dutch Barge Dog': a fluffy, friendly companion with distinctive 'spectacles' and a bright, outgoing nature.",
   "popularity": 85,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:54:42.325",
   "funFacts": [
-   "Keeshonden have distinctive 'spectacles', markings around their eyes that look like glasses.",
-   "The Keeshond originated in Netherlands, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Keeshond shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Keeshond lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Keeshond is the national dog of the Netherlands.",
+   "Keeshonden have distinctive 'spectacles', dark markings around the eyes.",
+   "Keeshonden were known as 'Dutch Barge Dogs' because they rode on Dutch river barges.",
+   "The breed is named after Cornelis (Kees) de Gyselaer, an 18th-century Dutch patriot leader."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. Don't assume a \"moderate energy\" label like the Keeshond's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Keeshond: their Netherlands origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Keeshond owner understands the breed's non-sporting-group heritage from Netherlands and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Keeshond (notably hip dysplasia and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a Keeshond's thick coat means it should be shaved in summer. Shaving can damage the coat and remove its insulation. Another misconception is that Keeshonden are guard dogs; they bark at visitors but are friendly.",
+  "idealOwnerProfile": "Families, seniors, and singles who want a friendly, affectionate, medium-sized companion and don't mind shedding.",
+  "notGoodFor": "Owners away for long hours, people who dislike dog hair, and hot climates without air conditioning.",
+  "groomingGuide": "The thick, harsh outer coat and soft undercoat need brushing two or three times a week with a pin brush and undercoat rake, and daily brushing during heavy twice-yearly sheds. Never shave a Keeshond's coat, which protects against both cold and heat. Bathe occasionally, trim the hair on the feet, check ears, brush teeth, and trim nails.",
   "faqs": [
    {
-    "answer": "Yes, the Keeshond is generally an excellent family dog. With children they are excellent with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Keeshond a good family dog?"
+    "question": "Are Keeshonden good family dogs?",
+    "answer": "Yes. They're friendly, affectionate, and good with children and other pets."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Keeshonds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Keeshond need?"
+    "question": "Do Keeshonden shed?",
+    "answer": "Yes. They shed year-round and heavily twice a year."
    },
    {
-    "answer": "Keeshonds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Keeshonds easy to train?"
+    "question": "Do Keeshonden bark a lot?",
+    "answer": "They're alert watchdogs and can be barky, but training helps."
    },
    {
-    "answer": "Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Keeshonds shed?"
+    "question": "How do you pronounce Keeshond?",
+    "answer": "KAYZ-hawnd. The plural is Keeshonden."
    },
    {
-    "answer": "The typical Keeshond lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, patellar luxation, hypothyroidism.",
-    "question": "What is the lifespan of a Keeshond?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Keeshonds live in an apartment?"
-   },
-   {
-    "answer": "The Keeshond is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Keeshond good with other dogs?"
+    "question": "How long do Keeshonden live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Tibetan Terrier",
@@ -7343,7 +7336,7 @@
   "slug": "rat-terrier",
   "breedGroup": "Terrier",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2013,
   "sizeCategory": "Small",
   "weightRange": "10-25 lbs",
   "heightRange": "10-18 in",
@@ -7361,60 +7354,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Patellar luxation, hip dysplasia, allergies",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Rat Terrier's life stage and small size. Active Rat Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Rat Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Rat Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Rat Terrier's lineage traces back to United States, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Rat Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Rat Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: President Teddy Roosevelt is said to have named the Rat Terrier after his own terrier cleared rats from the White House.",
-  "personalityDeepDive": "Owners who live with the Rat Terrier consistently describe them as friendly, lovable and inquisitive, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Rat Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Rat Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Rat Terrier has an average lifespan of 12-18 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, hip dysplasia, allergies. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly; more during seasonal sheds",
+  "commonHealthIssues": "Patellar luxation, hip dysplasia, allergies, dental problems, primary lens luxation",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Rat Terriers are food-motivated and can gain weight if overfed, so count treats. Support dental health with daily brushing.",
+  "trainingNotes": "Rat Terriers are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions short and fun. Socialize your puppy with people, dogs, and new places. Teach a reliable recall early, though prey drive may override it. Agility, barn hunt, earthdog, rally, and lure coursing are excellent outlets.",
+  "history": "The Rat Terrier is an American breed developed in the late 1800s and early 1900s from a mix of terriers brought to the United States by British immigrants, including the Smooth Fox Terrier, Manchester Terrier, and old English White Terrier. American farmers later added Whippet and Italian Greyhound for speed and Beagle for scenting ability.\n\nRat Terriers were common on American farms, where they kept barns and grain stores free of rats and other vermin. They were reportedly so good at it that one Rat Terrier was said to have killed 2,501 rats in a barn in seven hours. President Theodore Roosevelt's hunting terriers are often credited with giving the breed its name, though the story is uncertain.\n\nRat Terriers declined after the 1950s as farm poisons replaced ratting dogs, but enthusiasts kept the breed alive. The AKC recognized the Rat Terrier in the Terrier Group in 2013. The larger, hunting-type Teddy Roosevelt Terrier developed from the same roots.",
+  "personalityDeepDive": "Rat Terriers are friendly, lovable, and inquisitive. They are affectionate with their families and usually good with children, especially if raised with them. Many are reserved with strangers at first but warm up quickly.\n\nThey are energetic, playful, and intelligent, with a strong prey drive and plenty of terrier tenacity. A Rat Terrier will chase squirrels, dig after rodents, and explore every corner of the yard.\n\nCompared with some terriers, Rat Terriers are more biddable and eager to please, and they are often easier to train. They love to snuggle after a busy day, and many burrow under blankets.",
+  "livingWith": "Rat Terriers adapt to apartments or houses if they get daily exercise and mental stimulation. A securely fenced yard is helpful, but they are skilled diggers and climbers, so check fences carefully. Keep them leashed in unfenced areas, because they will chase small animals.\n\nThey shed seasonally and are fairly easy to groom. They are sensitive to cold and may need a sweater in winter. Rat Terriers can be vocal, barking at passersby or wildlife. They are generally good with other dogs, but cats and small pets may trigger their prey drive unless raised together.",
+  "healthCareGuide": "Ask breeders for patella evaluations, OFA hip results, an eye exam, and a DNA test for primary lens luxation, an eye condition that can lead to glaucoma. Patellar luxation and hip dysplasia are the most common orthopedic concerns.\n\nOther conditions seen in the breed include allergies, dental disease, demodectic mange, and malocclusion. Rat Terriers are generally healthy and long-lived, often reaching 12 to 18 years.",
   "funFact": "President Teddy Roosevelt is said to have named the Rat Terrier after his own terrier cleared rats from the White House.",
-  "famousQuote": "\"Every Rat Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An all-American farm terrier: friendly, inquisitive, and tireless, with a sleek coat and a talent for catching vermin.",
   "popularity": 84,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-28 18:54:42.325",
   "funFacts": [
-   "President Teddy Roosevelt is said to have named the Rat Terrier after his own terrier cleared rats from the White House.",
-   "The Rat Terrier originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Rat Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Rat Terrier lifespan is 12-18 years, meaning families should plan for that full commitment when bringing one home."
+   "A Rat Terrier was reportedly once credited with killing 2,501 rats in seven hours.",
+   "Rat Terriers come in two sizes: miniature (up to 13 inches) and standard (over 13 to 18 inches).",
+   "The breed is often linked to President Theodore Roosevelt, who kept hunting terriers at the White House.",
+   "Rat Terriers can be born with a naturally short tail."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Rat Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Rat Terrier: their United States origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Rat Terrier owner understands the breed's terrier-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Rat Terrier (notably patellar luxation and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Rat Terriers are just large Chihuahuas or Jack Russell mixes. They're a distinct American breed with their own history. Another misconception is that terriers are impossible to train; Rat Terriers are among the more trainable terriers.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, trainable, energetic small dog and enjoy outdoor activities or dog sports.",
+  "notGoodFor": "Homes with small pets like hamsters or rabbits, owners who want a quiet dog, and people away for long hours.",
+  "groomingGuide": "The short, smooth coat needs weekly brushing with a rubber curry or soft brush, more often during seasonal sheds. Bathe occasionally. Trim nails regularly, check ears, and brush teeth several times a week.",
   "faqs": [
    {
-    "answer": "Yes, the Rat Terrier is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Rat Terrier a good family dog?"
+    "question": "Are Rat Terriers good family dogs?",
+    "answer": "Yes. They're friendly, affectionate, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Rat Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Rat Terrier need?"
+    "question": "Do Rat Terriers shed?",
+    "answer": "Yes, seasonally. Weekly brushing helps."
    },
    {
-    "answer": "Rat Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Rat Terriers easy to train?"
+    "question": "Are Rat Terriers easy to train?",
+    "answer": "They're among the more trainable terriers, though prey drive can be distracting."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Rat Terriers shed?"
+    "question": "How much exercise do Rat Terriers need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Rat Terrier lifespan is 12-18 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, hip dysplasia, allergies.",
-    "question": "What is the lifespan of a Rat Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Rat Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Rat Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Rat Terrier good with other dogs?"
+    "question": "How long do Rat Terriers live?",
+    "answer": "Typically 12 to 18 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "English Foxhound",
