@@ -2001,7 +2001,7 @@
   "slug": "brittany",
   "breedGroup": "Sporting",
   "originCountry": "France",
-  "yearRecognized": null,
+  "yearRecognized": 1934,
   "sizeCategory": "Medium",
   "weightRange": "30-40 lbs",
   "heightRange": "17.5-20.5 in",
@@ -2019,67 +2019,60 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "90+ minutes daily",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "At least an hour of running or field work every day",
+  "groomingFrequency": "Brush weekly; check ears and coat after outings",
   "commonHealthIssues": "Hip dysplasia, epilepsy, eye conditions",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Brittany's life stage and medium size. Active Brittanys burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Brittanys are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Brittany learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Brittany's lineage traces back to France, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Brittany carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the Brittany ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: Brittanys are often called 'the ideal pointer' and excel in both field and show competitions.",
-  "personalityDeepDive": "Owners who live with the Brittany consistently describe them as bright, fun-loving and upbeat, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Brittany thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Brittany is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Brittany has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, epilepsy, eye conditions. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet that matches activity; hunting Brittanys can need much more food in season. Measure meals to keep them lean and athletic.",
+  "trainingNotes": "Brittanys are eager, quick learners. Use positive methods, keep sessions short and fun, and exercise them first so they can focus. Recall and steadiness around birds take patience. Hunt tests, field trials, agility, nosework, and canicross are excellent outlets.",
+  "history": "The Brittany takes its name from the province of Brittany in northwestern France, where peasant hunters and poachers developed a compact, all-purpose bird dog in the 1800s. Paintings and tapestries from as early as the 1600s show similar orange-and-white dogs pointing and retrieving. In the 19th century, visiting English sportsmen who hunted woodcock in Brittany left their English Setters and Pointers with local farmers over the off-season, and crosses with the local spaniels are thought to have shaped the modern breed.\n\nThe breed was formally recognized in France in 1907. It arrived in the United States in the 1930s, and the AKC recognized it in 1934 as the Brittany Spaniel. Because the dog points like a setter rather than flushing like a spaniel, the AKC dropped 'Spaniel' from the name in 1982.",
+  "personalityDeepDive": "Brittanys are bright, upbeat, and endlessly enthusiastic. They are affectionate with their families, usually friendly with strangers, and get along well with other dogs. Their tails, often naturally short, rarely stop wagging.\n\nThey are sensitive and respond poorly to harsh corrections, but they love to please and learn quickly with fair, positive training.\n\nThe defining trait is energy. Brittanys were bred to quarter fields all day, and pet Brittanys still need a real daily outlet. Without it, they become restless, vocal, or destructive. With it, they are cheerful, cuddly companions in the evening.",
+  "livingWith": "A Brittany suits an active home with access to open space: hikers, runners, hunters, and families who spend weekends outdoors. A securely fenced yard is valuable, but it won't replace exercise with you.\n\nThey are a manageable size and easy to travel with. They have a moderate prey drive toward birds and small animals, so recall should be practiced on a long line before trusting them off leash. Many do not like being left alone for long hours.",
+  "healthCareGuide": "Ask breeders for OFA hip results and eye exams on both parents. Hip dysplasia and epilepsy are the main inherited concerns, along with hypothyroidism and some eye conditions. A small number of Brittanys carry a genetic form of complement deficiency (C3 deficiency) that weakens the immune system.\n\nActive field dogs pick up foxtails, burrs, cuts, and ticks, so check ears, feet, and coat after outings.",
   "funFact": "Brittanys are often called 'the ideal pointer' and excel in both field and show competitions.",
-  "famousQuote": "\"Every Brittany owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A compact, tireless French bird dog with a happy disposition and an engine that rarely switches off.",
   "popularity": 31,
-  "lastUpdated": "2026-05-03 01:07:05.487",
+  "lastUpdated": "2026-11-28 18:16:54.599",
   "funFacts": [
-   "Brittanys are often called 'the ideal pointer' and excel in both field and show competitions.",
-   "The Brittany originated in France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Brittany shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Brittany lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The Brittany has won more AKC dual championships, titles in both show and field, than any other breed.",
+   "The AKC removed 'Spaniel' from the breed's name in 1982 because it points like a setter.",
+   "Many Brittanys are born with naturally short tails.",
+   "The breed is named for the French province of Brittany."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Brittany. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Brittany: their France origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Brittany owner understands the breed's sporting-group heritage from France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Brittany (notably hip dysplasia and  epilepsy) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a Brittany is a spaniel. It points game like a setter or pointer, which is why 'Spaniel' was dropped from its AKC name. Another misconception is that a medium-sized dog needs moderate exercise; Brittanys need lots.",
+  "idealOwnerProfile": "Active singles and families, hunters, and dog-sport enthusiasts who want a cheerful, affectionate, mid-sized dog with lots of stamina.",
+  "notGoodFor": "Apartment dwellers without daily access to open space, sedentary owners, and people away all day.",
+  "groomingGuide": "The flat or wavy coat is fairly easy: brush weekly to remove dead hair and check for burrs. Trim the feathering lightly if desired. Clean ears regularly and trim nails.",
   "faqs": [
    {
-    "answer": "Yes, the Brittany is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Brittany a good family dog?"
+    "question": "How much exercise does a Brittany need?",
+    "answer": "At least an hour of vigorous exercise a day, such as running, hiking, or field work."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Brittanys commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Brittany need?"
+    "question": "Are Brittanys good family dogs?",
+    "answer": "Yes. They are affectionate and usually great with children and other dogs, as long as they get enough exercise."
    },
    {
-    "answer": "Brittanys are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Brittanys easy to train?"
+    "question": "Do Brittanys shed?",
+    "answer": "Moderately. Weekly brushing keeps their coat tidy."
    },
    {
-    "answer": "Their medium coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Brittanys shed?"
+    "question": "Is a Brittany a spaniel?",
+    "answer": "Not really. It was once called the Brittany Spaniel, but it hunts like a pointer, so the AKC dropped 'Spaniel' from its name."
    },
    {
-    "answer": "The typical Brittany lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, epilepsy, eye conditions.",
-    "question": "What is the lifespan of a Brittany?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Brittanys live in an apartment?"
-   },
-   {
-    "answer": "The Brittany is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Brittany good with other dogs?"
+    "question": "How long do Brittanys live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Cocker Spaniel",
   "slug": "cocker-spaniel",
   "breedGroup": "Sporting",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 1878,
   "sizeCategory": "Medium",
   "weightRange": "20-30 lbs",
   "heightRange": "13.5-15.5 in",
@@ -2097,60 +2090,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Professional grooming every 6-8 weeks",
+  "exerciseNeeds": "About 45 to 60 minutes of walks and play daily",
+  "groomingFrequency": "Brush several times a week; professional groom every 6 to 8 weeks",
   "commonHealthIssues": "Ear infections, eye problems, hip dysplasia",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Cocker Spaniel's life stage and medium size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Cocker Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Cocker Spaniel's lineage traces back to United States, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Cocker Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. Today the Cocker Spaniel ranks among the most popular breeds in America, a reflection of how well their working heritage has translated into modern family life.\n\nAn often-cited piece of breed history: A Cocker Spaniel named Brumus was the beloved pet of Robert F. Kennedy.",
-  "personalityDeepDive": "Owners who live with the Cocker Spaniel consistently describe them as gentle, smart and happy, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Cocker Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Cocker Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Cocker Spaniel has an average lifespan of 10-14 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: ear infections, eye problems, hip dysplasia. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet in measured portions and keep treats small; Cockers gain weight easily, especially after spay or neuter. If your dog has chronic ear or skin problems, ask your vet about a food trial, since food allergies can contribute.",
+  "trainingNotes": "Cockers learn quickly and want to please, but they are soft dogs that wilt under harsh handling. Short, cheerful sessions with food rewards work best. Socialize early and widely to build confidence, and get puppies used to having their ears, feet, and mouth handled so grooming and vet visits are easy. They enjoy rally, agility, and scent games.",
+  "history": "The Cocker Spaniel known in the United States descends from English cocking spaniels, small hunting dogs used to flush woodcock. American breeders in the late 1800s and early 1900s developed a smaller dog with a rounder head, shorter muzzle, and fuller coat than the English type.\n\nThe AKC first registered the breed in 1878. The American and English types were separated in 1946, when the English Cocker Spaniel was recognized as its own breed. The American Cocker Spaniel was one of the most popular breeds in the US for much of the 20th century, especially after Disney's 'Lady and the Tramp' in 1955.",
+  "personalityDeepDive": "Cocker Spaniels are gentle, cheerful, and affectionate. They love their families and usually get along with children, strangers, and other pets. They are known for their merry temperament and wagging tails.\n\nThey are sensitive and can be soft-natured, so gentle handling works best. Some Cockers from poorly bred lines can be anxious or snappy, so temperament should be a priority when choosing a breeder.\n\nThey enjoy walks, games, and learning, and are adaptable companions in city or country.",
+  "livingWith": "Cockers fit apartments and houses equally well as long as they get a couple of good walks and some play every day. They are people-focused and happiest when they can follow you around, so long days alone often lead to barking or chewing. Most are moderate barkers who alert you to the doorbell and then settle.\n\nThe practical work is in the coat and ears. Long ears drag through food bowls and collect burrs on walks, and the silky coat picks up leaves and mud. Many owners use a snood at mealtimes and keep a short clip for easy care. Cockers usually do well with children, cats, and other dogs, especially when raised with them.",
+  "healthCareGuide": "Ear infections are the most common everyday problem: the long, heavy ear flaps trap warmth and moisture. Clean and dry the ears weekly and after swimming, and see your vet for head shaking, odor, or redness. The breed is also prone to eye disease, including cataracts, glaucoma (an emergency if the eye becomes painful or cloudy), progressive retinal atrophy, and cherry eye.\n\nAsk breeders for annual eye exams, OFA hip and patella results, and DNA tests for prcd-PRA and phosphofructokinase (PFK) deficiency. Autoimmune hemolytic anemia, hypothyroidism, and seborrhea (oily, flaky skin) also occur. Temperament is inherited too, so meet the parents and choose a breeder who selects for a steady, friendly nature.",
   "funFact": "A Cocker Spaniel named Brumus was the beloved pet of Robert F. Kennedy.",
-  "famousQuote": "\"Every Cocker Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "America's merry little spaniel: gentle, affectionate, and beautiful, with a coat and ears that need real care.",
   "popularity": 33,
-  "lastUpdated": "2026-05-03 01:07:05.487",
+  "lastUpdated": "2026-11-28 18:16:54.599",
   "funFacts": [
-   "A Cocker Spaniel named Brumus was the beloved pet of Robert F. Kennedy.",
-   "The Cocker Spaniel originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Cocker Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Cocker Spaniel lifespan is 10-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Lady from Disney's 'Lady and the Tramp' is an American Cocker Spaniel.",
+   "The breed was the most popular in the US for many years in the mid-20th century.",
+   "The name comes from the woodcock, the bird the dogs were bred to flush.",
+   "Cocker colors are grouped as black, ASCOB (any solid color other than black), and parti-color."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. Don't assume a \"moderate energy\" label like the Cocker Spaniel's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Cocker Spaniel: their United States origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to ear infections risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Cocker Spaniel owner understands the breed's sporting-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Cocker Spaniel (notably ear infections and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Professional grooming every 6-8 weeks. Coat care is centered on professional grooming every 6-8 weeks. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That the American and English Cocker Spaniels are the same breed. They have been separate breeds since 1946, and the American Cocker is smaller, with a rounder head, shorter muzzle, and much fuller coat. Another misconception is that all Cockers are nervous or snappy; temperament problems are mostly linked to poor breeding, and well-bred Cockers are famously sweet.",
+  "idealOwnerProfile": "Families, seniors, and singles who want a gentle, affectionate medium-small dog and are ready for grooming and ear care.",
+  "notGoodFor": "People unwilling to groom regularly, owners away all day, and those wanting a low-maintenance coat.",
+  "groomingGuide": "Brush and comb several times a week, paying special attention to the ears, armpits, and the feathering on the legs and belly, where mats form. Most pets need a professional groom every six to eight weeks; a short 'sporting' or 'puppy' clip is far easier to maintain than a full coat. Trim the hair under the ears to improve airflow, keep paw pads trimmed, and clean ears weekly.",
   "faqs": [
    {
-    "answer": "Yes, the Cocker Spaniel is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Cocker Spaniel a good family dog?"
+    "question": "Are Cocker Spaniels good family dogs?",
+    "answer": "Yes. They are gentle and affectionate and usually great with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Cocker Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Cocker Spaniel need?"
+    "question": "Do Cocker Spaniels shed?",
+    "answer": "Moderately. Their coat needs regular brushing and grooming."
    },
    {
-    "answer": "Cocker Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Cocker Spaniels easy to train?"
+    "question": "Why do Cocker Spaniels get ear infections?",
+    "answer": "Their long, heavy ears trap moisture and debris. Weekly cleaning helps prevent infections."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Cocker Spaniels shed?"
+    "question": "What is the difference between American and English Cocker Spaniels?",
+    "answer": "American Cockers are smaller, with rounder heads and fuller coats. English Cockers are taller and more athletic."
    },
    {
-    "answer": "The typical Cocker Spaniel lifespan is 10-14 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: ear infections, eye problems, hip dysplasia.",
-    "question": "What is the lifespan of a Cocker Spaniel?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Cocker Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The Cocker Spaniel is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Cocker Spaniel good with other dogs?"
+    "question": "How long do Cocker Spaniels live?",
+    "answer": "Typically 10 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Miniature American Shepherd",
@@ -2533,7 +2519,7 @@
   "slug": "belgian-malinois",
   "breedGroup": "Herding",
   "originCountry": "Belgium",
-  "yearRecognized": null,
+  "yearRecognized": 1959,
   "sizeCategory": "Large",
   "weightRange": "40-80 lbs",
   "heightRange": "22-26 in",
@@ -2551,60 +2537,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": false,
-  "exerciseNeeds": "90+ minutes daily of intense activity",
-  "groomingFrequency": "Weekly brushing",
+  "exerciseNeeds": "Two hours or more of hard exercise and structured work daily",
+  "groomingFrequency": "Brush weekly, more during seasonal sheds",
   "commonHealthIssues": "Hip dysplasia, elbow dysplasia, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Belgian Malinois's life stage and large size. Active Belgian Malinoiss burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Belgian Malinoiss are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Belgian Malinois learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Belgian Malinois's lineage traces back to Belgium, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Belgian Malinois carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Belgian Malinois sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Belgian Malinois are the preferred breed for Navy SEALs and Secret Service.",
-  "personalityDeepDive": "Owners who live with the Belgian Malinois consistently describe them as confident, smart and hardworking, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they're vocal and quick to alert you to anything new. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Belgian Malinois thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Belgian Malinois is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Belgian Malinois has an average lifespan of 14-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, elbow dysplasia, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "dietNotes": "Feed a quality, high-protein diet suited to activity. Working dogs need more calories. Keep them lean.",
+  "trainingNotes": "Malinois learn very fast and need clear, consistent, reward-based training. Focus early on impulse control, settling, and off switches. Socialize thoroughly. Work with a trainer experienced with high-drive working breeds, and consider dog sports to give them a real job.",
+  "history": "The Belgian Malinois is one of four Belgian shepherd varieties, along with the Belgian Sheepdog (Groenendael), Tervuren, and Laekenois, developed in the late 1800s from local herding dogs. Professor Adolphe Reul of the Cureghem Veterinary School helped organize the varieties in 1891. The Malinois takes its name from the city of Malines (Mechelen), where breeders focused on the short-coated fawn dogs and bred them strictly for working ability.\n\nMalinois were used as messenger, ambulance, and guard dogs in World War I. They arrived in the United States in the early 1900s and the AKC recognized them as a separate breed in 1959. Today they are among the most widely used police and military dogs in the world.",
+  "personalityDeepDive": "Malinois are intense, driven, and extremely intelligent. They bond tightly with their handlers and want to work with them constantly. They are alert, protective, and often reserved with strangers.\n\nTheir drive is the defining trait. A well-bred Malinois will chase, bite, and work with extraordinary focus. Without a job, that drive becomes destructive: chewing, spinning, fence-running, or nipping.\n\nIn the right hands, they are loyal, capable, and affectionate partners. In the wrong home, they are overwhelming, which is why many Malinois end up in rescue.",
+  "livingWith": "A Malinois needs an owner who trains daily and enjoys working with dogs, ideally in a sport such as protection sports, obedience, agility, or tracking. Walks are not enough. They need hard exercise and focused mental work every day.\n\nThey can be reactive to fast-moving things, other dogs, and strangers if not socialized. Secure fencing and crate training are important. They shed moderately.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results and an eye exam on both parents. Malinois are generally a healthy, long-lived breed, but hip and elbow dysplasia, progressive retinal atrophy, and epilepsy occur. Their intensity means injuries from hard play or work are common, so warm them up and avoid repetitive high-impact jumping in young dogs.",
   "funFact": "Belgian Malinois are the preferred breed for Navy SEALs and Secret Service.",
-  "famousQuote": "\"Every Belgian Malinois owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An elite working dog: fast, intense, and brilliant, and far too much dog for most pet homes.",
   "popularity": 32,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:16:54.599",
   "funFacts": [
-   "Belgian Malinois are the preferred breed for Navy SEALs and Secret Service.",
-   "The Belgian Malinois originated in Belgium, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Belgian Malinois shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Belgian Malinois lifespan is 14-16 years, meaning families should plan for that full commitment when bringing one home."
+   "A Belgian Malinois named Cairo took part in the 2011 Navy SEAL raid on Osama bin Laden's compound.",
+   "The breed is named after the Belgian city of Malines, also called Mechelen.",
+   "Malinois are among the most common police and military dog breeds worldwide.",
+   "In some countries all four Belgian shepherd varieties are judged as one breed."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Belgian Malinois. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Belgian Malinois: their Belgium origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Above all, the ideal Belgian Malinois owner understands the breed's herding-group heritage from Belgium and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Belgian Malinois (notably hip dysplasia and  elbow dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That a Malinois is like a German Shepherd. They are lighter, faster, and generally more intense. Another misconception is that their popularity in movies and the military makes them good family pets; most are too high-drive for typical homes.",
+  "idealOwnerProfile": "Experienced handlers, working-dog professionals, and dedicated sport enthusiasts who train daily and want a high-performance partner.",
+  "notGoodFor": "First-time owners, families wanting a pet, apartment dwellers, and anyone who cannot commit hours a day to exercise and training.",
+  "groomingGuide": "Brush the short coat weekly and more often during seasonal sheds. Trim nails regularly and check ears.",
   "faqs": [
    {
-    "answer": "The Belgian Malinois can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Belgian Malinois a good family dog?"
+    "question": "Are Belgian Malinois good family dogs?",
+    "answer": "Usually not for typical families. They need intense daily exercise and training. In experienced homes they can be loyal companions."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Belgian Malinoiss commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Belgian Malinois need?"
+    "question": "How much exercise does a Malinois need?",
+    "answer": "Two hours or more of hard exercise and structured work every day."
    },
    {
-    "answer": "Belgian Malinoiss are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Belgian Malinoiss easy to train?"
+    "question": "Is a Malinois the same as a German Shepherd?",
+    "answer": "No. They are separate breeds. Malinois are lighter, faster, and often more intense."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Belgian Malinoiss shed?"
+    "question": "Do Belgian Malinois shed?",
+    "answer": "Yes, moderately, with heavier shedding during seasonal changes."
    },
    {
-    "answer": "The typical Belgian Malinois lifespan is 14-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, elbow dysplasia, eye problems.",
-    "question": "What is the lifespan of a Belgian Malinois?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Belgian Malinoiss live in an apartment?"
-   },
-   {
-    "answer": "The Belgian Malinois is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Belgian Malinois good with other dogs?"
+    "question": "How long do Belgian Malinois live?",
+    "answer": "Typically 14 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Chihuahua",
@@ -3153,7 +3132,7 @@
   "slug": "basset-hound",
   "breedGroup": "Hound",
   "originCountry": "France",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Medium",
   "weightRange": "40-65 lbs",
   "heightRange": "Up to 15 in",
@@ -3171,60 +3150,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Weekly brushing, ear cleaning",
+  "exerciseNeeds": "Daily walks of 30 to 60 minutes with time to sniff",
+  "groomingFrequency": "Brush weekly; clean ears and wrinkles regularly",
   "commonHealthIssues": "Ear infections, obesity, bloat",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Basset Hound's life stage and medium size. Because their energy level is low, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Basset Hounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their low energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Basset Hound's lineage traces back to France, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Basset Hound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Basset Hound sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Basset Hounds have the second-best nose in the dog world, after the Bloodhound.",
-  "personalityDeepDive": "Owners who live with the Basset Hound consistently describe them as patient, low-key and charming, a personality shaped by generations of purposeful breeding. In daily life this shows up as laid-back energy and a love of comfortable downtime, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are excellent with children, excellent with other dogs, and generally great with new people; they are highly vocal, expect baying, howling, or talkative chatter. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Basset Hound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Basset Hound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Basset Hound has an average lifespan of 12-13 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: ear infections, obesity, bloat. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Bassets love to eat and gain weight easily, which strains their backs and joints. Measure every meal, keep treats small, and use puzzle feeders to slow them down. Feeding two smaller meals a day rather than one large one may reduce bloat risk.",
+  "trainingNotes": "Bassets are intelligent but independent, and their nose usually wins over your voice. Training works best with food rewards, patience, and short sessions. Practice recall in enclosed areas and keep them leashed elsewhere. Scent work and tracking are natural fits and very satisfying for the breed. Crate training helps with house training and keeps food off limits.",
+  "history": "The Basset Hound was developed in France, where 'bas' means low. Short-legged hounds were bred so hunters on foot could follow them as they tracked rabbits and hares through dense cover. French monks are often credited with early development, and the breed became popular after the French Revolution, when hunting on foot became more common.\n\nBassets were brought to England in the 1860s and crossed with Bloodhounds, which deepened their scenting ability and added size and loose skin. The AKC recognized the Basset Hound in 1885.",
+  "personalityDeepDive": "Bassets are gentle, patient, and good-natured. They are usually excellent with children and other dogs, a legacy of hunting in packs. They are affectionate but independent.\n\nTheir nose rules their behavior. Once on a scent, they may ignore commands. They can be stubborn and slow to obey.\n\nBassets are vocal and may bay or howl, especially when bored or lonely. They are calm at home and often enjoy long naps.",
+  "livingWith": "Bassets adapt to apartments or houses, but they need daily walks where they can use their noses; a long, slow sniff walk tires them out better than a fast march. A securely fenced yard is important, because a Basset on a scent will wander off and ignore your calls. They are powerful diggers, too.\n\nIndoors they are relaxed and affectionate, and many like nothing better than a soft couch. Expect drool after drinking, ears that dip into the water bowl, and a distinctive hound odor. Their bay is loud and carries, so neighbors in shared buildings will hear a lonely Basset. Stairs and jumping off furniture are hard on their long backs, so ramps help.",
+  "healthCareGuide": "Bassets are prone to ear infections, because their long ears trap moisture and debris, and to obesity, which worsens back and joint problems. Intervertebral disc disease is a real risk for their long, low frame: sudden reluctance to move, crying out, or weakness in the hind legs needs urgent attention.\n\nAsk breeders for OFA hip and elbow results and an eye exam on both parents. Primary glaucoma occurs in the breed and can cause sudden pain and vision loss. Bloat is also a concern for this deep-chested dog, so learn the signs: a swollen belly, retching without producing anything, and restlessness.",
   "funFact": "Basset Hounds have the second-best nose in the dog world, after the Bloodhound.",
-  "famousQuote": "\"Every Basset Hound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A low-slung, long-eared scenthound with a mournful face, a booming bay, and a famously easygoing nature.",
   "popularity": 34,
-  "lastUpdated": "2026-05-03 01:07:05.488",
+  "lastUpdated": "2026-11-28 18:16:54.599",
   "funFacts": [
-   "Basset Hounds have the second-best nose in the dog world, after the Bloodhound.",
-   "The Basset Hound originated in France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Basset Hound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Basset Hound lifespan is 12-13 years, meaning families should plan for that full commitment when bringing one home."
+   "'Basset' comes from the French word 'bas', meaning low.",
+   "Bassets have one of the best noses in the dog world, second only to the Bloodhound.",
+   "Their long ears help sweep scents toward their nose.",
+   "Hush Puppies shoes made a Basset Hound their logo."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. Low energy doesn't mean zero exercise. Even calm breeds need consistent walks and mental stimulation to stay healthy and balanced. One specific point worth correcting about the Basset Hound: their France origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to ear infections risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Basset Hound owner understands the breed's hound-group heritage from France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Marathon trainers or anyone looking for a long-distance running partner. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Basset Hound (notably ear infections and  obesity) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing, ear cleaning. Coat care is centered on weekly brushing, ear cleaning. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Bassets are lazy. They are relaxed at home but have real stamina on a scent trail, and they need daily exercise. Another misconception is that their slow, droopy look means they are easy to train; they are independent hounds that make their own decisions.",
+  "idealOwnerProfile": "Relaxed families and individuals who want a gentle, sociable dog and can manage stubbornness and baying.",
+  "notGoodFor": "Owners who want an obedient off-leash dog, apartment dwellers with noise-sensitive neighbors, and people who dislike drool.",
+  "groomingGuide": "The short, dense coat needs a weekly brush with a rubber curry or hound mitt and sheds moderately. Clean the ears weekly and dry them after baths or walks in wet grass. Wipe the facial wrinkles and lips, trim nails regularly, and brush teeth. Occasional baths help control the hound smell.",
   "faqs": [
    {
-    "answer": "Yes, the Basset Hound is generally an excellent family dog. With children they are excellent with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Basset Hound a good family dog?"
+    "question": "Are Basset Hounds good family dogs?",
+    "answer": "Yes. They are gentle, patient, and great with children."
    },
    {
-    "answer": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Basset Hounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Basset Hound need?"
+    "question": "Do Basset Hounds bark a lot?",
+    "answer": "They are vocal and may bay or howl, especially when bored."
    },
    {
-    "answer": "Basset Hounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Basset Hounds easy to train?"
+    "question": "Are Basset Hounds easy to train?",
+    "answer": "They can be stubborn. Patience and food rewards help."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Basset Hounds shed?"
+    "question": "Do Basset Hounds drool?",
+    "answer": "Yes, some drool, especially after eating or drinking."
    },
    {
-    "answer": "The typical Basset Hound lifespan is 12-13 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: ear infections, obesity, bloat.",
-    "question": "What is the lifespan of a Basset Hound?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Basset Hounds live in an apartment?"
-   },
-   {
-    "answer": "The Basset Hound is excellent with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Basset Hound good with other dogs?"
+    "question": "How long do Basset Hounds live?",
+    "answer": "Typically 12 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Newfoundland",
@@ -5499,7 +5471,7 @@
   "slug": "english-cocker-spaniel",
   "breedGroup": "Sporting",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1946,
   "sizeCategory": "Medium",
   "weightRange": "26-34 lbs",
   "heightRange": "15-17 in",
@@ -5517,60 +5489,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Regular brushing and professional grooming",
+  "exerciseNeeds": "At least an hour of activity daily",
+  "groomingFrequency": "Brush several times a week; trim every 6 to 8 weeks",
   "commonHealthIssues": "Hip dysplasia, ear infections, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the English Cocker Spaniel's life stage and medium size. Active English Cocker Spaniels burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "English Cocker Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired English Cocker Spaniel learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The English Cocker Spaniel's lineage traces back to England, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the English Cocker Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. The English Cocker Spaniel sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: English Cockers and American Cockers were considered one breed until 1946.",
-  "personalityDeepDive": "Owners who live with the English Cocker Spaniel consistently describe them as energetic, merry and responsive, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the English Cocker Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged English Cocker Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The English Cocker Spaniel has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, ear infections, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "dietNotes": "Feed a quality diet matched to activity in measured portions. Working dogs need more calories than pets. Keep them lean to protect their joints.",
+  "trainingNotes": "English Cockers learn quickly with positive, reward-based training. Exercise them before sessions to help them focus. Recall, leash manners, and impulse control are the key early skills. Field work, hunt tests, agility, flyball, and scent work are excellent outlets.",
+  "history": "The English Cocker Spaniel descends from British hunting spaniels used to flush woodcock and other game birds. In the 1800s, spaniels in the same litter were divided by size, with smaller dogs called cockers and larger dogs called springers.\n\nThe Kennel Club recognized the Cocker Spaniel in 1892. In the United States, the American type developed differently, and in 1946 the AKC recognized the English Cocker Spaniel as a separate breed.",
+  "personalityDeepDive": "English Cockers are merry, affectionate, and keen to please, with a constantly wagging tail and a lot of enthusiasm. They are typically good with children, strangers, and other dogs, and they love being in the middle of family activity.\n\nThey are more athletic and driven than American Cockers. Working-bred English Cockers, common in Britain, are especially energetic and intense. Show-bred dogs tend to be calmer and more coated, though they still need regular exercise.\n\nThey are sensitive dogs that respond best to gentle, positive training. Treated fairly, they are loyal, cheerful companions.",
+  "livingWith": "English Cockers need daily exercise: walks, games of fetch, swimming, or time in a field. They can live in apartments if well exercised, but they are happiest with access to outdoor space and active owners. They love water and mud.\n\nThey may chase birds and squirrels, so practice recall before going off leash. Like most spaniels, they want to be with their people and dislike long hours alone. Their ears and feathering pick up burrs and dirt and need regular checking.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an annual eye exam, and DNA tests for progressive retinal atrophy (prcd-PRA), familial nephropathy (an inherited kidney disease), and adult-onset neuropathy. Ear infections are common because of the long, heavy ears.\n\nParti-colored dogs (those with white in the coat) have a higher risk of congenital deafness, so BAER hearing tests are useful. Hypothyroidism and hip dysplasia are also seen.",
   "funFact": "English Cockers and American Cockers were considered one breed until 1946.",
-  "famousQuote": "\"Every English Cocker Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A merry, athletic British spaniel that is happiest working a hedgerow or snuggling with its people.",
   "popularity": 35,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 18:16:54.599",
   "funFacts": [
-   "English Cockers and American Cockers were considered one breed until 1946.",
-   "The English Cocker Spaniel originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the English Cocker Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical English Cocker Spaniel lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "English Cockers were split from American Cockers by the AKC in 1946.",
+   "In the UK, the breed is simply called the Cocker Spaniel.",
+   "Working English Cockers are popular detection dogs in Britain.",
+   "Their name comes from the woodcock, a bird they were bred to flush."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the English Cocker Spaniel. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the English Cocker Spaniel: their England origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal English Cocker Spaniel owner understands the breed's sporting-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the English Cocker Spaniel (notably hip dysplasia and  ear infections) and budget for the preventive care that follows.",
-  "groomingGuide": "Regular brushing and professional grooming. Coat care is centered on regular brushing and professional grooming. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That they are the same as American Cockers. English Cockers are taller, with a longer muzzle, flatter head, and less profuse coat. Another misconception is that all English Cockers are calm lap dogs; working lines in particular are high-energy hunting dogs.",
+  "idealOwnerProfile": "Active families and outdoor enthusiasts who want a friendly, trainable spaniel.",
+  "notGoodFor": "Sedentary owners and people unwilling to groom regularly.",
+  "groomingGuide": "Brush and comb several times a week, focusing on the ears, chest, legs, and belly. Trim the feathering and hair around the feet and ears every six to eight weeks, either at home or with a groomer. Many working dogs are kept short. Clean and dry ears weekly and after swimming.",
   "faqs": [
    {
-    "answer": "Yes, the English Cocker Spaniel is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the English Cocker Spaniel a good family dog?"
+    "question": "Are English Cocker Spaniels good family dogs?",
+    "answer": "Yes. They are affectionate and usually great with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised English Cocker Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a English Cocker Spaniel need?"
+    "question": "How much exercise do English Cockers need?",
+    "answer": "At least an hour a day."
    },
    {
-    "answer": "English Cocker Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are English Cocker Spaniels easy to train?"
+    "question": "Do English Cocker Spaniels shed?",
+    "answer": "Moderately. Regular grooming helps."
    },
    {
-    "answer": "Their medium coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do English Cocker Spaniels shed?"
+    "question": "What's the difference between English and American Cockers?",
+    "answer": "English Cockers are taller, with longer muzzles and more athletic builds."
    },
    {
-    "answer": "The typical English Cocker Spaniel lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, ear infections, eye problems.",
-    "question": "What is the lifespan of a English Cocker Spaniel?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can English Cocker Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The English Cocker Spaniel is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the English Cocker Spaniel good with other dogs?"
+    "question": "How long do English Cocker Spaniels live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Chinese Crested",
