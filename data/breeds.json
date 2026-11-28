@@ -5558,7 +5558,7 @@
   "slug": "gordon-setter",
   "breedGroup": "Sporting",
   "originCountry": "Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1892,
   "sizeCategory": "Large",
   "weightRange": "45-80 lbs",
   "heightRange": "23-27 in",
@@ -5576,60 +5576,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, bloat, progressive retinal atrophy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Gordon Setter's life stage and large size. Active Gordon Setters burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Gordon Setters are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Gordon Setter learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Gordon Setter's lineage traces back to Scotland, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Gordon Setter carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Gordon Setter sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Gordon Setters are the heaviest of the setter breeds and were popularized by the Duke of Gordon.",
-  "personalityDeepDive": "Owners who live with the Gordon Setter consistently describe them as affectionate, confident and bold, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Gordon Setter thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Gordon Setter is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Gordon Setter has an average lifespan of 12-13 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, progressive retinal atrophy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, ideally running in safe areas",
+  "groomingFrequency": "Brush 2 to 3 times a week; trim feathering every few weeks",
+  "commonHealthIssues": "Hip and elbow dysplasia, bloat, hypothyroidism, progressive retinal atrophy, cerebellar cortical degeneration",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions split into two meals. Avoid exercise around mealtimes to reduce bloat risk. Keep your Gordon lean and fit.",
+  "trainingNotes": "Gordon Setters are intelligent but can be stubborn and easily distracted. Use patient, positive, reward-based training and keep sessions fun. Recall needs constant practice. Socialize your puppy with people, dogs, and new places. Field work, tracking, agility, and obedience suit them well.",
+  "history": "The Gordon Setter was developed in Scotland in the late 1700s and early 1800s, most famously at the kennels of Alexander Gordon, the 4th Duke of Gordon, at Gordon Castle. The duke bred black-and-tan setters known for their stamina, nose, and ability to work the rough Scottish moors. They were slower than English Setters but more methodical and enduring.\n\nGordon Setters were brought to the United States in 1842, when two dogs from the duke's kennel were imported by George Blunt and Daniel Webster. The breed was among the first registered by the AKC, which formally recognized it in 1892. Gordons remain less common than English or Irish Setters but are prized by hunters and fanciers.",
+  "personalityDeepDive": "Gordon Setters are affectionate, confident, and loyal. They bond closely with their families and often become devoted to one person. Unlike some setters, Gordons can be reserved or aloof with strangers, and they are more protective than English or Irish Setters.\n\nThey are energetic, bold, and determined, with a strong bird-dog instinct. Gordons are intelligent but can be stubborn and independent, especially as adolescents. They mature slowly, often acting like puppies until three years old.\n\nGordons are generally good with children and other dogs in their family. They are sensitive and respond best to positive handling.",
+  "livingWith": "A Gordon Setter needs an active family and daily vigorous exercise, including running, hiking, or field work. A securely fenced yard is helpful, as they may wander following scents or birds. Keep them leashed in unfenced areas.\n\nTheir long, silky coat collects burrs and debris on outdoor adventures. Gordons shed moderately. They dislike being left alone for long periods and may become destructive. They are not suited to apartments. Gordons tend to be counter-surfers, so keep food out of reach.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, thyroid testing, and DNA tests for progressive retinal atrophy (rcd4) and cerebellar cortical degeneration (CCD), a late-onset neurological disease. Hip and elbow dysplasia are common.\n\nBloat is a serious risk in this deep-chested breed; learn the warning signs and discuss preventive gastropexy with your vet. Hypothyroidism is also seen. Gordon Setters typically live 12 to 13 years.",
   "funFact": "Gordon Setters are the heaviest of the setter breeds and were popularized by the Duke of Gordon.",
-  "famousQuote": "\"Every Gordon Setter owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Scotland's black-and-tan bird dog: the heaviest of the setters, affectionate, confident, and a tireless hunting partner.",
   "popularity": 104,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-28 19:01:43.417",
   "funFacts": [
-   "Gordon Setters are the heaviest of the setter breeds and were popularized by the Duke of Gordon.",
-   "The Gordon Setter originated in Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Gordon Setter shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Gordon Setter lifespan is 12-13 years, meaning families should plan for that full commitment when bringing one home."
+   "The Gordon Setter is the heaviest and largest of the setter breeds.",
+   "The breed was developed at Gordon Castle in Scotland by the Duke of Gordon.",
+   "Daniel Webster helped import the first Gordon Setters to the US in 1842.",
+   "Gordon Setters are always black and tan."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Gordon Setter. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Gordon Setter: their Scotland origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Gordon Setter owner understands the breed's sporting-group heritage from Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Gordon Setter (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Gordon Setters are as outgoing as Irish Setters. Gordons are more reserved with strangers and more protective. Another misconception is that they calm down quickly; they stay energetic for years.",
+  "idealOwnerProfile": "Active families and outdoorsy owners who want a loyal, affectionate, energetic dog and enjoy hunting, running, or hiking.",
+  "notGoodFor": "Sedentary households, apartments, owners away for long hours, and people who want an off-leash companion in open areas.",
+  "groomingGuide": "Brush the long, silky coat two or three times a week to prevent tangles, especially on the ears, chest, belly, legs, and tail. Trim feathering and the hair on the feet every few weeks. Bathe as needed, check ears weekly for infection, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Gordon Setter is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Gordon Setter a good family dog?"
+    "question": "Are Gordon Setters good family dogs?",
+    "answer": "Yes, for active families. They're loyal and affectionate but energetic."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Gordon Setters commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Gordon Setter need?"
+    "question": "Do Gordon Setters shed?",
+    "answer": "Yes, moderately. Regular brushing helps."
    },
    {
-    "answer": "Gordon Setters are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Gordon Setters easy to train?"
+    "question": "How much exercise does a Gordon Setter need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Gordon Setters shed?"
+    "question": "Are Gordon Setters protective?",
+    "answer": "More so than other setters; they can be reserved with strangers."
    },
    {
-    "answer": "The typical Gordon Setter lifespan is 12-13 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, progressive retinal atrophy.",
-    "question": "What is the lifespan of a Gordon Setter?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Gordon Setters live in an apartment?"
-   },
-   {
-    "answer": "The Gordon Setter is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Gordon Setter good with other dogs?"
+    "question": "How long do Gordon Setters live?",
+    "answer": "Typically 12 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Norwegian Elkhound",
@@ -12604,7 +12597,7 @@
   "slug": "miniature-bull-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1991,
   "sizeCategory": "Small",
   "weightRange": "18-28 lbs",
   "heightRange": "10-14 in",
@@ -12622,60 +12615,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Heart disease, kidney disease, patellar luxation",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Miniature Bull Terrier's life stage and small size. Active Miniature Bull Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Miniature Bull Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Miniature Bull Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Miniature Bull Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Miniature Bull Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Miniature Bull Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Mini Bull Terriers have the same egg-shaped head as their standard counterparts, just in a compact package.",
-  "personalityDeepDive": "Owners who live with the Miniature Bull Terrier consistently describe them as upbeat, mischievous and comical, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Miniature Bull Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Miniature Bull Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Miniature Bull Terrier has an average lifespan of 11-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: heart disease, kidney disease, patellar luxation. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About 45 minutes to an hour of exercise and play daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Primary lens luxation, deafness, kidney disease, heart disease, patellar luxation",
+  "dietNotes": "Feed a quality diet in measured portions. Mini Bull Terriers can gain weight easily, so count treats. Ask your vet about diet if skin or kidney issues develop.",
+  "trainingNotes": "Mini Bull Terriers are intelligent but stubborn. Use consistent, positive, reward-based training with high-value treats, and keep sessions short and varied. Start leash manners and socialization early. Teach calm behavior around other dogs and good manners around food and toys. Agility, rally, and nose work are good outlets.",
+  "history": "The Miniature Bull Terrier shares its history with the standard Bull Terrier, developed in 19th-century England by crossing the old Bulldog with English White Terriers. From the start, Bull Terriers came in a range of sizes, and small ones were popular as ratters and companions. Very small toy Bull Terriers suffered health problems and fell out of favor in the early 1900s.\n\nBreeders later focused on a miniature size that kept the breed's sturdy build and character. The Kennel Club in England recognized the Miniature Bull Terrier as a separate breed in 1939. The AKC recognized it in 1991. The only difference between the two breeds is size: Miniatures stand 10 to 14 inches tall, while standard Bull Terriers have no height limit.",
+  "personalityDeepDive": "Miniature Bull Terriers are upbeat, mischievous, and courageous. They are affectionate with their families and love to play. Many are clownish and entertaining.\n\nThey are energetic, stubborn, and strong-willed, and they need consistent training and boundaries. Some are dog-selective, and many have a prey drive. Mini Bull Terriers can be possessive of toys or food, so early training is important.\n\nThey are generally good with older children who can handle their exuberance. Like their larger cousins, some may develop compulsive behaviors such as tail-chasing.",
+  "livingWith": "Mini Bull Terriers adapt to apartments or houses if they get daily exercise and mental stimulation. A securely fenced yard is helpful. They are strong for their size and can pull on leash, so start leash training early.\n\nTheir short coat sheds moderately and is easy to care for. They are sensitive to cold. Mini Bull Terriers dislike being left alone for long periods and may chew or dig if bored. Supervise play with other dogs.",
+  "healthCareGuide": "Ask breeders for a DNA test for primary lens luxation (PLL), a painful eye condition that can lead to blindness, as well as BAER hearing tests, cardiac screening, kidney screening (UPC), and patella evaluations. PLL is a major concern in the breed.\n\nOther conditions include deafness, especially in white dogs, hereditary nephritis, mitral valve dysplasia, and compulsive behaviors. Mini Bull Terriers typically live 11 to 13 years.",
   "funFact": "Mini Bull Terriers have the same egg-shaped head as their standard counterparts, just in a compact package.",
-  "famousQuote": "\"Every Miniature Bull Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "All the Bull Terrier's comedy and character in a compact package: upbeat, mischievous, and full of fun.",
   "popularity": 105,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-28 19:01:43.417",
   "funFacts": [
-   "Mini Bull Terriers have the same egg-shaped head as their standard counterparts, just in a compact package.",
-   "The Miniature Bull Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Miniature Bull Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Miniature Bull Terrier lifespan is 11-13 years, meaning families should plan for that full commitment when bringing one home."
+   "The only difference between the Miniature and standard Bull Terrier is size.",
+   "Mini Bull Terriers stand 10 to 14 inches tall.",
+   "The Miniature Bull Terrier was recognized by The Kennel Club in 1939.",
+   "Mini Bull Terriers share the breed's famous egg-shaped head."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Miniature Bull Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Miniature Bull Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to heart disease risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Miniature Bull Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Miniature Bull Terrier (notably heart disease and  kidney disease) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Mini Bull Terriers are calmer than standard Bull Terriers. They have the same energy and personality in a smaller size. Another misconception is that they're aggressive; they're generally friendly with people.",
+  "idealOwnerProfile": "Experienced, active owners who want a playful, affectionate, humorous small dog and can provide consistent training.",
+  "notGoodFor": "First-time owners, homes with cats or small pets, and people away for long hours.",
+  "groomingGuide": "The short, flat coat needs weekly brushing with a rubber curry or hound glove, more during seasonal sheds. Bathe occasionally. Use dog-safe sunscreen on white dogs in strong sun. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Miniature Bull Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Miniature Bull Terrier a good family dog?"
+    "question": "Are Mini Bull Terriers good family dogs?",
+    "answer": "Yes, for active families with older children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Miniature Bull Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Miniature Bull Terrier need?"
+    "question": "Do Mini Bull Terriers shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Miniature Bull Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Miniature Bull Terriers easy to train?"
+    "question": "Are Mini Bull Terriers easy to train?",
+    "answer": "They're intelligent but stubborn, so consistent training is needed."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Miniature Bull Terriers shed?"
+    "question": "What's the difference between a Mini Bull Terrier and a Bull Terrier?",
+    "answer": "Only size; Minis stand 10 to 14 inches tall."
    },
    {
-    "answer": "The typical Miniature Bull Terrier lifespan is 11-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: heart disease, kidney disease, patellar luxation.",
-    "question": "What is the lifespan of a Miniature Bull Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Miniature Bull Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Miniature Bull Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Miniature Bull Terrier good with other dogs?"
+    "question": "How long do Mini Bull Terriers live?",
+    "answer": "Typically 11 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Spanish Water Dog",
