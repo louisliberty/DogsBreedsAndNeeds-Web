@@ -1252,5 +1252,31 @@
   "pick": false,
   "query": "Coway Airmega AP-1512HH HEPA air purifier",
   "slug": "coway-airmega-ap-1512hh-hepa-air-purifier"
+ },
+ {
+  "name": "Extra Wide Walk-Through Pet Gate",
+  "brand": "Carlson",
+  "category": "beds",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "puppy",
+   "kids"
+  ],
+  "bestFor": [
+   "Homes with babies and toddlers",
+   "Puppy-proofing"
+  ],
+  "description": "Pressure-mounted walk-through gate for doorways and hallways, sold in several heights and widths. Some versions include a small pet door.",
+  "why": "A gate is the simplest way to give your dog a kid-free zone and keep toddlers and dogs apart when you can't supervise.",
+  "pick": false,
+  "query": "Carlson Extra Wide Walk-Through Pet Gate",
+  "slug": "carlson-extra-wide-walk-through-pet-gate"
  }
 ]

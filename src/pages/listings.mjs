@@ -180,6 +180,8 @@ const BREED_FILTERS = {
     && b.strangerFriendliness >= 4 && b.goodWithDogs >= 4 && ["Rare", "Occasional"].includes(b.barkingTendency),
   // Marked apartment-suitable, low or moderate energy, and rarely or occasionally barks.
   apartment: (b) => b.apartmentSuitable && ["Low", "Moderate"].includes(b.energyLevel) && ["Rare", "Occasional"].includes(b.barkingTendency),
+  // 5/5 with children, easy to train, and not Very High energy.
+  family: (b) => b.goodWithKids === 5 && b.trainability === "Easy" && b.energyLevel !== "Very High",
 };
 const TABLE_COLUMNS = {
   energy: ["Energy", (b) => b.energyLevel],
