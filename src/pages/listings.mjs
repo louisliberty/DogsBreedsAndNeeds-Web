@@ -168,8 +168,19 @@ export function blogIndex() {
  *   sources     [{ title, publisher, url }] numbered Sources list + Article.citation
  *   method      override for the "How we wrote this" note
  */
+// Grooming that is more than a weekly brush: clipping, stripping, daily care, cords, hairless skin care.
+const DEMANDING_GROOMING = /clip|strip|professional|trim|cord|daily|every day|shear|groom every|two to three|2 to 3|3-4|3 to 4|several times|few times a week|every 4|every 6|mat|hairless|moistur/i;
 const BREED_FILTERS = {
   hypoallergenic: (b) => b.hypoallergenic,
+  // Low or moderate energy, a weekly brush or less, easy or moderate to train, and rarely or occasionally barks.
+  lowMaintenance: (b) => ["Low", "Moderate"].includes(b.energyLevel) && !DEMANDING_GROOMING.test(b.groomingFrequency)
+    && ["Easy", "Moderate"].includes(b.trainability) && ["Rare", "Occasional"].includes(b.barkingTendency),
+};
+const TABLE_COLUMNS = {
+  energy: ["Energy", (b) => b.energyLevel],
+  kids: ["Kids", (b) => `${b.goodWithKids}/5`],
+  apartment: ["Apartment", (b) => (b.apartmentSuitable ? "Yes" : "No")],
+  lifespan: ["Lifespan", (b) => b.lifespan.replace(/ years?$/, " yrs")],
 };
 const SIZE_ORDER = ["Toy", "Small", "Medium", "Large", "Giant"];
 function tableBreeds(spec) {
@@ -179,11 +190,13 @@ function tableBreeds(spec) {
 }
 function breedTable(spec) {
   const list = tableBreeds(spec);
+  const cols = (spec.columns || ["energy", "kids", "apartment"]).map((k) => TABLE_COLUMNS[k]);
+  const span = cols.length + 2;
   const groups = SIZE_ORDER.map((z) => [z, list.filter((b) => b.sizeCategory === z)]).filter(([, l]) => l.length);
   return h`<div class="data-table-wrap"><table class="data-table">
   <caption>${spec.caption || ""} Ratings come from our breed profiles; select a breed for the full profile.</caption>
-  <thead><tr><th scope="col">Breed</th><th scope="col">Energy</th><th scope="col">Kids</th><th scope="col">Apartment</th><th scope="col" class="groom">Grooming</th></tr></thead>
-  ${groups.map(([z, l]) => h`<tbody><tr class="group-row"><th colspan="5" scope="colgroup" class="group-cell">${z} (${l.length})</th></tr>${l.map((b) => h`<tr><th scope="row"><a href="/breeds/${b.slug}">${b.name}</a><span class="groom-m">${b.groomingFrequency}</span></th><td>${b.energyLevel}</td><td>${b.goodWithKids}/5</td><td>${b.apartmentSuitable ? "Yes" : "No"}</td><td class="small groom">${b.groomingFrequency}</td></tr>`)}</tbody>`)}
+  <thead><tr><th scope="col">Breed</th>${cols.map(([label]) => h`<th scope="col">${label}</th>`)}<th scope="col" class="groom">Grooming</th></tr></thead>
+  ${groups.map(([z, l]) => h`<tbody><tr class="group-row"><th colspan="${span}" scope="colgroup" class="group-cell">${z} (${l.length})</th></tr>${l.map((b) => h`<tr><th scope="row"><a href="/breeds/${b.slug}">${b.name}</a><span class="groom-m">${b.groomingFrequency}</span></th>${cols.map(([, f]) => h`<td>${f(b)}</td>`)}<td class="small groom">${b.groomingFrequency}</td></tr>`)}</tbody>`)}
 </table></div>`;
 }
 function gearBlock(slugs) {

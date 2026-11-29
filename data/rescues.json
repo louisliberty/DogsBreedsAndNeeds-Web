@@ -691,5 +691,41 @@
   "description": "Rescue program of the Puget Sound Poodle Club in Washington State.",
   "phone": null,
   "email": null
+ },
+ {
+  "breedSlug": "greyhound",
+  "name": "The Greyhound Project: Adoption Agency Directory",
+  "url": "https://adopt-a-greyhound.org/adoption-agency-directory/",
+  "region": "Nationwide",
+  "description": "A long-running directory of Greyhound adoption groups, organized by state. Start here to find a group near you, and confirm details with the group directly.",
+  "phone": null,
+  "email": null
+ },
+ {
+  "breedSlug": "greyhound",
+  "name": "Southeastern Greyhound Adoption (SEGA)",
+  "url": "https://greyhoundadoption.org/adopt/",
+  "region": "Georgia and the Southeast",
+  "description": "A Greyhound Pets of America chapter with an adoption kennel in Acworth, Georgia, serving metro Atlanta and parts of nearby states. It notes that very few Greyhounds are currently available to adoption groups.",
+  "phone": null,
+  "email": null
+ },
+ {
+  "breedSlug": "greyhound",
+  "name": "Greyhound Pets of America – Minnesota",
+  "url": "https://adoptapet.com/adoption_rescue/82077-greyhound-pets-of-america-mn-minneapolis-minnesota",
+  "region": "Minneapolis, MN",
+  "description": "Greyhound adoption group in Minneapolis. This link goes to its Adopt-a-Pet profile, which lists its adoptable dogs and contact details.",
+  "phone": null,
+  "email": null
+ },
+ {
+  "breedSlug": "greyhound",
+  "name": "Greyhound Options",
+  "url": "https://www.adoptapet.com/adoption_rescue/77048.html",
+  "region": "Ware, MA",
+  "description": "Greyhound adoption group in Ware, Massachusetts. This link goes to its Adopt-a-Pet profile, which lists its adoptable dogs and contact details.",
+  "phone": null,
+  "email": null
  }
 ]
