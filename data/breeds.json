@@ -9491,7 +9491,7 @@
   "slug": "plott-hound",
   "breedGroup": "Hound",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2006,
   "sizeCategory": "Medium",
   "weightRange": "40-60 lbs",
   "heightRange": "20-25 in",
@@ -9509,60 +9509,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, bloat, ear infections",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Plott Hound's life stage and medium size. Active Plott Hounds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Plott Hounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Plott Hound learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Plott Hound's lineage traces back to United States, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Plott Hound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Plott Hound is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Plott Hounds are the state dog of North Carolina, named after the Plott family who bred them.",
-  "personalityDeepDive": "Owners who live with the Plott Hound consistently describe them as loyal, alert and intelligent, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Plott Hound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Plott Hound is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Plott Hound has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, ear infections. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus scent work",
+  "groomingFrequency": "Brush weekly; clean ears weekly",
+  "commonHealthIssues": "Hip dysplasia, bloat, ear infections, obesity",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions split into two meals. Avoid exercise around mealtimes to reduce bloat risk. Plotts gain weight easily, so count treats.",
+  "trainingNotes": "Plott Hounds are intelligent but independent and easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, coonhound events, and hunting are excellent outlets.",
+  "history": "The Plott Hound is one of the few American coonhound breeds not descended from English or French foxhounds. In 1750, Johannes Plott emigrated from Germany to North Carolina with five Hanoverian Schweisshunds, a type of German bloodhound used to track wounded game. The Plott family bred these dogs for generations in the Great Smoky Mountains, developing a tough, courageous hound for hunting bear and wild boar.\n\nThe breed was later also used for raccoon hunting. The United Kennel Club recognized the Plott in 1946, and the AKC recognized it in the Hound Group in 2006. The Plott Hound has been North Carolina's official state dog since 1989.",
+  "personalityDeepDive": "Plott Hounds are loyal, alert, and intelligent. They are affectionate with their families and usually good with children and other dogs. Some are reserved with strangers.\n\nOn the trail, they are bold, determined, and fearless, bred to stand up to bears. They have a strong prey drive and may not be safe with cats or small pets.\n\nPlotts are vocal, with a distinctive, bugle-like bay. They are generally calm at home when exercised but can be stubborn and independent in training. Many Plotts are surprisingly gentle and cuddly indoors once their exercise needs are met.",
+  "livingWith": "A Plott Hound needs an active owner, plenty of exercise, and a securely fenced yard. Keep them leashed in unfenced areas, because their nose will override recall.\n\nTheir short, smooth brindle coat is easy to care for, but they shed moderately. Their ears need regular cleaning. Their loud voice may not suit apartments or close neighbors. They are food-motivated and prone to counter-surfing.\n\nPlotts are hardy in most weather and enjoy long hikes, runs, and tracking games. They are social dogs that like being with their people, and they can become noisy or destructive if bored or left alone for long hours. Puzzle feeders and scent games are great ways to burn mental energy.",
+  "healthCareGuide": "Ask breeders for OFA hip results. Hip dysplasia is the most common orthopedic concern. Bloat is a risk in this deep-chested breed, so learn the warning signs and discuss preventive gastropexy with your vet.\n\nEar infections are common, so clean and dry ears weekly. Plotts are prone to obesity. They are generally healthy and typically live 12 to 14 years.",
   "funFact": "Plott Hounds are the state dog of North Carolina, named after the Plott family who bred them.",
-  "famousQuote": "\"Every Plott Hound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "North Carolina's state dog: a loyal, alert, brindle-coated bear hound descended from German hunting dogs.",
   "popularity": 171,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:23:38.755",
   "funFacts": [
-   "Plott Hounds are the state dog of North Carolina, named after the Plott family who bred them.",
-   "The Plott Hound originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Plott Hound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Plott Hound lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The Plott Hound is North Carolina's official state dog.",
+   "Johannes Plott brought the breed's ancestors from Germany in 1750.",
+   "Plott Hounds were bred to hunt bear and wild boar.",
+   "Plotts are almost always brindle."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Plott Hound. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Plott Hound: their United States origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Plott Hound owner understands the breed's hound-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Plott Hound (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Plotts descend from English foxhounds like most coonhounds. They descend from German Hanoverian hounds. Another misconception is that hounds are lazy; Plotts need lots of exercise.",
+  "idealOwnerProfile": "Active owners, hunters, and families with fenced yards who want a loyal, courageous hound and don't mind baying.",
+  "notGoodFor": "Apartment dwellers, close neighbors who dislike noise, homes with cats or small pets, and owners who want an off-leash dog.",
+  "groomingGuide": "The short, smooth, glossy coat needs weekly brushing with a rubber curry or hound glove. Bathe as needed. Clean and dry ears weekly. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Plott Hound is generally an excellent family dog. With children they are generally great with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Plott Hound a good family dog?"
+    "question": "Are Plott Hounds good family dogs?",
+    "answer": "Yes. They're loyal, affectionate, and usually good with children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Plott Hounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Plott Hound need?"
+    "question": "Do Plott Hounds bark a lot?",
+    "answer": "Yes. They have a loud, bugle-like bay."
    },
    {
-    "answer": "Plott Hounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Plott Hounds easy to train?"
+    "question": "Do Plott Hounds shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Plott Hounds shed?"
+    "question": "Can Plott Hounds be off-leash?",
+    "answer": "Only in securely fenced areas, because they follow scents."
    },
    {
-    "answer": "The typical Plott Hound lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, ear infections.",
-    "question": "What is the lifespan of a Plott Hound?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Plott Hounds live in an apartment?"
-   },
-   {
-    "answer": "The Plott Hound is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Plott Hound good with other dogs?"
+    "question": "How long do Plott Hounds live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Black and Tan Coonhound",
@@ -14886,9 +14879,9 @@
  {
   "name": "Danish-Swedish Farmdog",
   "slug": "danish-swedish-farmdog",
-  "breedGroup": "Non-Sporting",
+  "breedGroup": "Working",
   "originCountry": "Denmark/Sweden",
-  "yearRecognized": null,
+  "yearRecognized": 2025,
   "sizeCategory": "Small",
   "weightRange": "15-20 lbs",
   "heightRange": "12.5-14.5 in",
@@ -14906,60 +14899,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Generally healthy, some dental issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Danish-Swedish Farmdog's life stage and small size. Active Danish-Swedish Farmdogs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Danish-Swedish Farmdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Danish-Swedish Farmdog learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Danish-Swedish Farmdog's lineage traces back to Denmark/Sweden, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Danish-Swedish Farmdog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Danish-Swedish Farmdog is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Danish-Swedish Farmdogs were all-purpose farm dogs that caught rats, herded livestock, and kept watch.",
-  "personalityDeepDive": "Owners who live with the Danish-Swedish Farmdog consistently describe them as lively, attentive and friendly, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Danish-Swedish Farmdog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Danish-Swedish Farmdog is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Danish-Swedish Farmdog has an average lifespan of 11-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: generally healthy, some dental issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Generally healthy; some hip dysplasia, patellar luxation, and dental issues",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Keep your Farmdog lean, and count treats.",
+  "trainingNotes": "Danish-Swedish Farmdogs are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions fun and varied. Socialize your puppy with people, dogs, and new places. Agility, rally, barn hunt, flyball, and trick training are excellent outlets.",
+  "history": "The Danish-Swedish Farmdog is an old farm breed from the region where Denmark and Sweden meet, particularly southern Sweden and Denmark. For centuries, these small, versatile dogs lived on family farms, where they hunted rats and mice, guarded the farmyard, herded animals, and played with children. They may share ancestry with pinschers and terriers. The dogs were sometimes nicknamed 'little horses' because they were so hardy and useful.\n\nAs farming modernized in the 20th century, the breed declined. The Danish and Swedish kennel clubs jointly recognized it in 1987 and gave it its current name. Danish-Swedish Farmdogs came to the United States in the late 1990s, and the AKC recognized the breed in the Working Group on January 1, 2025.",
+  "personalityDeepDive": "Danish-Swedish Farmdogs are lively, attentive, and friendly. They are affectionate with their families and usually excellent with children, and many are outgoing with visitors. They make alert watchdogs but are not aggressive.\n\nThey are energetic, playful, and curious, with a prey drive toward rodents. Farmdogs are intelligent and eager to please, which makes them more trainable than many terrier-type dogs.\n\nThey are adaptable and enjoy being part of family activities, from hikes to dog sports. Many are calm and cuddly at home after a good day.",
+  "livingWith": "Danish-Swedish Farmdogs adapt well to apartments or houses as long as they get daily exercise and mental stimulation. A securely fenced yard is helpful. Keep them leashed in unfenced areas, because they may chase small animals.\n\nTheir short, smooth coat sheds moderately and is easy to care for. They are sensitive to cold and may need a sweater in winter. Farmdogs may not be safe with pet rodents. They dislike being left alone for long periods.\n\nFarmdogs are sturdy and athletic for their size, and they make enthusiastic companions for walks, hikes, and games of fetch. Puzzle toys and short training sessions help keep their clever minds busy on days when outdoor time is limited.",
+  "healthCareGuide": "Danish-Swedish Farmdogs are generally a healthy breed. Ask breeders for OFA hip results, patella evaluations, and an eye exam. Hip dysplasia and patellar luxation are occasionally seen.\n\nDental disease is common in small breeds, so brush teeth often and plan for regular cleanings. Farmdogs typically live 11 to 13 years, and many live longer. Keeping your Farmdog at a healthy weight protects its joints.",
   "funFact": "Danish-Swedish Farmdogs were all-purpose farm dogs that caught rats, herded livestock, and kept watch.",
-  "famousQuote": "\"Every Danish-Swedish Farmdog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A compact Scandinavian farm dog: lively, attentive, and friendly, with a terrier's spark and a family dog's heart.",
   "popularity": 170,
-  "lastUpdated": "2026-05-03 01:07:05.496",
+  "lastUpdated": "2026-11-29 00:23:38.755",
   "funFacts": [
-   "Danish-Swedish Farmdogs were all-purpose farm dogs that caught rats, herded livestock, and kept watch.",
-   "The Danish-Swedish Farmdog originated in Denmark/Sweden, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Danish-Swedish Farmdog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Danish-Swedish Farmdog lifespan is 11-13 years, meaning families should plan for that full commitment when bringing one home."
+   "Danish-Swedish Farmdogs were sometimes called 'little horses' for their hardiness.",
+   "The breed was recognized by the AKC on January 1, 2025.",
+   "Farmdogs were all-purpose farm helpers: ratting, guarding, and herding.",
+   "The breed was officially named by the Danish and Swedish kennel clubs in 1987."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. A daily walk around the block is not \"exercise\" for a high-energy breed like the Danish-Swedish Farmdog. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Danish-Swedish Farmdog: their Denmark/Sweden origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to generally healthy risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Danish-Swedish Farmdog owner understands the breed's non-sporting-group heritage from Denmark/Sweden and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Danish-Swedish Farmdog (notably generally healthy and  some dental issues) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Danish-Swedish Farmdogs are Jack Russell Terriers. They're a separate Scandinavian breed, generally calmer and more biddable. Another misconception is that they're in the Terrier Group; the AKC placed them in the Working Group.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, trainable, low-maintenance small dog and enjoy outdoor activities or dog sports.",
+  "notGoodFor": "Homes with pet rodents, owners away for long hours, and people who want a quiet lap dog.",
+  "groomingGuide": "The short, smooth, hard coat needs weekly brushing with a rubber curry or hound glove. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Danish-Swedish Farmdog is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Danish-Swedish Farmdog a good family dog?"
+    "question": "Are Danish-Swedish Farmdogs good family dogs?",
+    "answer": "Yes. They're friendly, playful, and excellent with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Danish-Swedish Farmdogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Danish-Swedish Farmdog need?"
+    "question": "Do Danish-Swedish Farmdogs shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Danish-Swedish Farmdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Danish-Swedish Farmdogs easy to train?"
+    "question": "Are Danish-Swedish Farmdogs easy to train?",
+    "answer": "Yes. They're intelligent and eager to please."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Danish-Swedish Farmdogs shed?"
+    "question": "How much exercise does a Farmdog need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Danish-Swedish Farmdog lifespan is 11-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: generally healthy, some dental issues.",
-    "question": "What is the lifespan of a Danish-Swedish Farmdog?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Danish-Swedish Farmdogs live in an apartment?"
-   },
-   {
-    "answer": "The Danish-Swedish Farmdog is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Danish-Swedish Farmdog good with other dogs?"
+    "question": "How long do Danish-Swedish Farmdogs live?",
+    "answer": "Typically 11 to 13 years, often longer."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "slug": "greater-swiss-mountain-dog",
