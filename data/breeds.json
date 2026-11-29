@@ -11808,7 +11808,7 @@
   "slug": "berger-picard",
   "breedGroup": "Herding",
   "originCountry": "France",
-  "yearRecognized": null,
+  "yearRecognized": 2015,
   "sizeCategory": "Medium",
   "weightRange": "50-70 lbs",
   "heightRange": "21.5-25.5 in",
@@ -11826,60 +11826,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Monthly brushing",
-  "commonHealthIssues": "Hip dysplasia, eye problems, bloat",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Berger Picard's life stage and medium size. Active Berger Picards burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Berger Picards are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Berger Picard learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Berger Picard's lineage traces back to France, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Berger Picard carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Berger Picard is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Berger Picards starred in the movie 'Because of Winn-Dixie.'",
-  "personalityDeepDive": "Owners who live with the Berger Picard consistently describe them as loyal, good-natured and observant, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Berger Picard thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Berger Picard is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Berger Picard has an average lifespan of 12-13 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye problems, bloat. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Brush every few weeks; bathe occasionally",
+  "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, retinal dysplasia, bloat",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions split into two meals. Avoid exercise around mealtimes to reduce bloat risk. Keep your Picard lean and fit.",
+  "trainingNotes": "Berger Picards are intelligent but independent and sensitive. Use positive, reward-based training with short, varied sessions, and avoid repetition. Socialize your puppy extensively with people, dogs, and new places. Herding, agility, obedience, tracking, and dock diving are excellent outlets.",
+  "history": "The Berger Picard (pronounced 'bare-ZHAY pee-CARR') is one of France's oldest herding breeds, from the Picardy region in the north. Its ancestors may have come with Celtic peoples who settled in the area around 400 BC. For centuries, Picards herded sheep and cattle on farms in northern France.\n\nPicardy was a battlefield in both World Wars, and the breed was nearly wiped out. A few dedicated breeders rebuilt it, but it remains rare, with only a few thousand dogs worldwide. The breed gained attention in the United States after a Berger Picard starred in the 2005 film Because of Winn-Dixie. The AKC recognized the Berger Picard in the Herding Group in 2015.",
+  "personalityDeepDive": "Berger Picards are loyal, good-natured, and observant. They are affectionate with their families and often have a sense of humor. Many are reserved with strangers at first and make alert watchdogs.\n\nThey are energetic, intelligent, and independent, bred to work alongside shepherds but make their own decisions. Picards can be stubborn and sensitive, and they respond poorly to harsh handling.\n\nThey are usually good with children and other dogs in their family, though their herding instinct may lead them to chase or nip. Picards thrive on companionship and activity.",
+  "livingWith": "A Berger Picard needs an active family, daily vigorous exercise, and a securely fenced yard. They enjoy running, hiking, herding, and dog sports. A bored Picard may become destructive or noisy.\n\nTheir harsh, shaggy coat is weather-resistant and needs surprisingly little grooming; it sheds lightly, with more shedding seasonally. Picards handle cold and wet weather well. They are not suited to apartments or homes where they would be alone for long hours.",
+  "healthCareGuide": "Ask breeders for OFA hip results and an eye exam, including a DNA test for progressive retinal atrophy. Hip dysplasia is the most common orthopedic concern, and eye problems, including PRA and retinal dysplasia, are seen in the breed.\n\nBloat can occur in this deep-chested breed; learn the warning signs and discuss preventive gastropexy with your vet. Berger Picards are generally healthy and typically live 12 to 13 years.",
   "funFact": "Berger Picards starred in the movie 'Because of Winn-Dixie.'",
-  "famousQuote": "\"Every Berger Picard owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A rare, rough-coated French sheepdog with tall, natural ears and a J-shaped tail: loyal, good-natured, and observant.",
   "popularity": 166,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:22:11.410",
   "funFacts": [
-   "Berger Picards starred in the movie 'Because of Winn-Dixie.'",
-   "The Berger Picard originated in France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Berger Picard shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Berger Picard lifespan is 12-13 years, meaning families should plan for that full commitment when bringing one home."
+   "A Berger Picard starred in the 2005 film Because of Winn-Dixie.",
+   "Berger Picards have a natural J-shaped tail and tall, upright ears.",
+   "The breed was nearly wiped out during the World Wars.",
+   "There are only a few thousand Berger Picards worldwide."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Berger Picard. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Berger Picard: their France origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Berger Picard owner understands the breed's herding-group heritage from France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Berger Picard (notably hip dysplasia and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Monthly brushing. Coat care is centered on monthly brushing. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Berger Picards are mixed-breed shelter dogs, a common confusion because of their scruffy look. They're an old, purebred French herding breed. Another misconception is that their shaggy coat needs lots of grooming; it's low-maintenance.",
+  "idealOwnerProfile": "Active, experienced owners who want a loyal, intelligent, low-grooming herding dog and enjoy training and outdoor activities.",
+  "notGoodFor": "Sedentary households, apartment dwellers, first-time owners, and people away for long hours.",
+  "groomingGuide": "The harsh, crisp, shaggy coat, about two to three inches long, needs brushing every few weeks with a pin brush or comb, more during seasonal sheds. Don't trim the coat except to tidy the ears and feet. Bathe occasionally; too much bathing softens the coat. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Berger Picard is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Berger Picard a good family dog?"
+    "question": "Are Berger Picards good family dogs?",
+    "answer": "Yes, for active families. They're loyal, affectionate, and good-natured."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Berger Picards commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Berger Picard need?"
+    "question": "Do Berger Picards shed?",
+    "answer": "Lightly, with more shedding seasonally."
    },
    {
-    "answer": "Berger Picards are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Berger Picards easy to train?"
+    "question": "How do you pronounce Berger Picard?",
+    "answer": "Bare-ZHAY pee-CARR."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Berger Picards shed?"
+    "question": "How much exercise does a Berger Picard need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Berger Picard lifespan is 12-13 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye problems, bloat.",
-    "question": "What is the lifespan of a Berger Picard?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Berger Picards live in an apartment?"
-   },
-   {
-    "answer": "The Berger Picard is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Berger Picard good with other dogs?"
+    "question": "How long do Berger Picards live?",
+    "answer": "Typically 12 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Cirneco dell'Etna",
@@ -12326,7 +12319,7 @@
   "slug": "spanish-water-dog",
   "breedGroup": "Herding",
   "originCountry": "Spain",
-  "yearRecognized": null,
+  "yearRecognized": 2015,
   "sizeCategory": "Medium",
   "weightRange": "31-49 lbs",
   "heightRange": "15.75-19.75 in",
@@ -12344,61 +12337,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Corded coat maintenance, no brushing",
-  "commonHealthIssues": "Hip dysplasia, allergies, eye conditions",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Spanish Water Dog's life stage and medium size. Active Spanish Water Dogs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Spanish Water Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Spanish Water Dog learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Spanish Water Dog's lineage traces back to Spain, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Spanish Water Dog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Spanish Water Dog is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Spanish Water Dogs have served as herders, water retrievers, and even truffle finders.",
-  "personalityDeepDive": "Owners who live with the Spanish Water Dog consistently describe them as playful, hardworking and trainable, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Spanish Water Dog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Spanish Water Dog is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Spanish Water Dog has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, allergies, eye conditions. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Never brush; shear the coat once or twice a year",
+  "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, hypothyroidism, allergies, congenital hypothyroidism with goiter",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Spanish Water Dog lean and fit, and count treats.",
+  "trainingNotes": "Spanish Water Dogs are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions varied and challenging. Socialize your puppy extensively with people, dogs, and new places. Herding, agility, obedience, dock diving, and nose work are excellent outlets.",
+  "history": "The Spanish Water Dog (Perro de Agua Español) is an old Spanish breed found mainly in Andalusia, in southern Spain. For centuries it was a versatile working dog: herding sheep and goats between pastures, retrieving waterfowl, and helping fishermen by retrieving nets and lines from the water. Its ancestors may have been brought to the Iberian Peninsula by Turkish traders or North African peoples, and it is related to other European water dogs such as the Portuguese Water Dog and Barbet.\n\nBy the 1970s, the breed was declining as farming modernized. Spanish breeders Santiago Montesinos and Antonio García Pérez worked to preserve it, and the Spanish Kennel Club recognized it in 1985. Spanish Water Dogs came to the United States in the 1990s, and the AKC recognized the breed in the Herding Group in 2015.",
+  "personalityDeepDive": "Spanish Water Dogs are playful, hardworking, and trainable. They are devoted to their families and often bond closely with one person. Many are reserved or suspicious with strangers and make alert, protective watchdogs.\n\nThey are high-energy, intelligent, and eager to work, with strong herding instincts. Spanish Water Dogs need plenty of exercise and mental stimulation and may become anxious or destructive if bored.\n\nThey are usually good with children and other pets in their family, though they may herd. Early, thorough socialization helps prevent excessive wariness.",
+  "livingWith": "A Spanish Water Dog needs an active family, daily vigorous exercise, and a securely fenced yard. They love swimming, retrieving, herding, and dog sports.\n\nTheir curly coat sheds very little and is never brushed; instead, it forms cords or curls and is sheared once or twice a year. The coat collects dirt and debris. Spanish Water Dogs dislike being left alone for long periods and do best with families who are home much of the day.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, thyroid testing, and DNA tests for progressive retinal atrophy (prcd), congenital hypothyroidism with goiter, and neuroaxonal dystrophy. Hip dysplasia is the most common orthopedic concern.\n\nOther conditions include hypothyroidism, allergies, and ear infections. Spanish Water Dogs are generally healthy and typically live 12 to 14 years.",
   "funFact": "Spanish Water Dogs have served as herders, water retrievers, and even truffle finders.",
-  "famousQuote": "\"Every Spanish Water Dog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Spain's curly-coated multitasker: a playful, hardworking, trainable herder, water dog, and watchdog in one.",
   "popularity": 167,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:22:11.410",
   "funFacts": [
-   "Spanish Water Dogs have served as herders, water retrievers, and even truffle finders.",
-   "The Spanish Water Dog originated in Spain, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Spanish Water Dog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Spanish Water Dog is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Spanish Water Dog lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Spanish Water Dogs are never brushed; their coats are sheared once or twice a year.",
+   "The breed worked as a herder, water retriever, and fisherman's helper.",
+   "Spanish Water Dogs are known as Perro de Agua Español in Spain.",
+   "The breed was recognized by the AKC in 2015."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Spanish Water Dog. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Spanish Water Dog: their Spain origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Spanish Water Dog owner understands the breed's herding-group heritage from Spain and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Spanish Water Dog (notably hip dysplasia and  allergies) and budget for the preventive care that follows.",
-  "groomingGuide": "Corded coat maintenance, no brushing. Coat care is centered on corded coat maintenance, no brushing. Curly coats need regular professional grooming and detangling between sessions to stay healthy. Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Spanish Water Dogs are Portuguese Water Dogs. They're related but separate breeds, and the SWD is in the Herding Group. Another misconception is that curly coats need brushing; the SWD's coat should never be brushed.",
+  "idealOwnerProfile": "Active, experienced owners who want a smart, versatile, low-shedding working dog and enjoy training or dog sports.",
+  "notGoodFor": "Sedentary households, apartment dwellers, owners away for long hours, and people who want a dog that's instantly friendly with strangers.",
+  "groomingGuide": "The single, curly, woolly coat should never be brushed or combed, which ruins the curls. Instead, separate any developing mats by hand, and shear the entire coat evenly once or twice a year. Bathe occasionally with a gentle shampoo and air-dry. Check ears weekly, especially after swimming. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Spanish Water Dog is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Spanish Water Dog a good family dog?"
+    "question": "Are Spanish Water Dogs good family dogs?",
+    "answer": "Yes, for active families. They're devoted and playful but wary of strangers."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Spanish Water Dogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Spanish Water Dog need?"
+    "question": "Do Spanish Water Dogs shed?",
+    "answer": "Very little. Their coat is sheared once or twice a year."
    },
    {
-    "answer": "Spanish Water Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Spanish Water Dogs easy to train?"
+    "question": "Are Spanish Water Dogs hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Spanish Water Dog is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Spanish Water Dogs shed?"
+    "question": "How much exercise does a Spanish Water Dog need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Spanish Water Dog lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, allergies, eye conditions.",
-    "question": "What is the lifespan of a Spanish Water Dog?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Spanish Water Dogs live in an apartment?"
-   },
-   {
-    "answer": "The Spanish Water Dog is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Spanish Water Dog good with other dogs?"
+    "question": "How long do Spanish Water Dogs live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Nederlandse Kooikerhondje",
