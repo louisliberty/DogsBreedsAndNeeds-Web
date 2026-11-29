@@ -11,10 +11,6 @@ export const SITE_NAME = "Dog Breeds & Needs";
 export const BREED_GROUPS = ["Sporting", "Hound", "Working", "Terrier", "Toy", "Non-Sporting", "Herding"];
 export const SIZES = ["Toy", "Small", "Medium", "Large", "Giant"];
 export const ENERGY = ["Low", "Moderate", "High", "Very High"];
-export const PRODUCT_CATEGORIES = [
-  "Food & Treats", "Toys & Enrichment", "Leashes & Harnesses", "Grooming & Coat Care",
-  "Beds & Crates", "Health & Supplements", "Cleanup",
-];
 export const ARTICLE_CATEGORIES = ["Lifestyle", "Breed Guides", "Adoption", "Training", "Health"];
 
 // Postgres "2026-05-03 01:07:05.484" (UTC, no zone) -> ISO string
@@ -67,7 +63,6 @@ export function relatedBreeds(breed) {
     .map((x) => x.b);
 }
 
-export const productsForSize = (size) => products.filter((p) => p.suitableSizes.includes(size));
 
 // Breeds without their own photo yet (photo: false) use a copy of the placeholder image at the same path.
 export const breedImg = (slug) => `/breeds/${slug}.webp`;

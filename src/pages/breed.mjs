@@ -1,8 +1,9 @@
 import { h } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
+import { gearForBreed, relFor } from "../lib/shop.mjs";
 import { breedImgTag, breadcrumb, breadcrumbLd } from "../lib/components.mjs";
 import {
-  breeds, relatedBreeds, productsForSize, rescuesBySlug, breedImg, breedThumb, breedAlt, fmtDate,
+  breeds, relatedBreeds, rescuesBySlug, breedImg, breedThumb, breedAlt, fmtDate,
   energyScore, trainScore, barkScore, groomScore, DOMAIN, SITE_NAME, RANK_YEAR,
 } from "../lib/data.mjs";
 
@@ -32,7 +33,7 @@ function breedPage(b) {
   ];
   const hasRescues = rescuesBySlug.has(b.slug);
   const related = relatedBreeds(b);
-  const prods = productsForSize(b.sizeCategory).slice(0, 6);
+  const prods = gearForBreed(b);
   const updated = fmtDate(b.lastUpdated);
 
   const body = h`
@@ -164,11 +165,12 @@ function breedPage(b) {
 
   ${prods.length ? h`
   <section class="mt-8">
-    <h2 class="h3 mb-4">Recommended Products for ${b.sizeCategory} Dogs</h2>
+    <h2 class="h3 mb-1">Gear Picks for ${b.name}s</h2>
+    <p class="muted small mb-4">Matched to a ${b.sizeCategory.toLowerCase()}, ${b.energyLevel.toLowerCase()}-energy dog with ${b.sheddingLevel.toLowerCase()} shedding. Some links may be affiliate links; <a href="/products/how-we-choose">here's how we choose</a>.</p>
     <div class="grid cards-3">
-      ${prods.map((p) => h`<div class="card card-body"><span class="badge mb-2">${p.category}</span><h3 class="small strong mb-1">${p.name}</h3><p class="muted xsmall clamp-2">${p.description}</p></div>`)}
+      ${prods.map((p) => h`<div class="card card-body col"><a class="badge mb-2" href="/products/${p.cat.slug}">${p.cat.name}</a><p class="eyebrow">${p.brand}</p><h3 class="small strong mb-1">${p.name}</h3>${p.reason ? h`<p class="xsmall text-primary strong mb-1">Why: ${p.reason}</p>` : ""}<p class="muted xsmall clamp-2 mb-3">${p.description}</p><a class="btn btn-outline btn-sm w-full mt-auto" href="${p.links[0].url}" target="_blank" rel="${relFor(p.links[0])}">Check price on ${p.links[0].retailer} ${icon("external")}</a></div>`)}
     </div>
-    <div class="center mt-4"><a href="/products" class="btn btn-outline">View All Products</a></div>
+    <div class="center mt-4"><a href="/products" class="btn btn-outline">Browse the Shop</a></div>
   </section>` : ""}
 
   <div class="share-footer">

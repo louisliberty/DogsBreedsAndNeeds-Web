@@ -1,377 +1,1231 @@
 [
  {
-  "name": "Open Farm Grass-Fed Beef Recipe",
-  "category": "Food & Treats",
-  "description": "Pasture-raised beef recipe with humanely-sourced meat, non-GMO produce, and traceable ingredients you can look up by lot number.",
-  "imageUrl": "/images/products/product_food.webp",
-  "suitableSizes": "Small,Medium,Large,Giant",
-  "whyRecommended": "One of the few dog food brands publishing full ingredient traceability. Every protein is third-party certified humane.",
-  "sponsored": false,
+  "name": "Grass-Fed Beef Dry Dog Food",
   "brand": "Open Farm",
-  "editorsNote": "If you only upgrade one thing in your dog's diet, make it the protein source. Open Farm's transparency is the gold standard.",
-  "editorsPick": true,
+  "category": "food",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
   "priceTier": "$$$",
+  "tags": [
+   "everyone"
+  ],
   "bestFor": [
    "Adult dogs",
-   "Sensitive stomachs",
    "Owners who care about sourcing"
   ],
-  "tags": [
-   "Non-GMO",
-   "Single-protein",
-   "Human-grade",
-   "Recyclable packaging"
-  ],
-  "retailers": [
-   {
-    "url": "https://openfarmpet.com/products/grass-fed-beef-dry-dog-food",
-    "retailer": "Open Farm"
-   },
-   {
-    "url": "https://www.chewy.com/s?query=Open%20Farm%20Grass-Fed%20Beef%20Dry%20Dog%20Food",
-    "retailer": "Chewy"
-   }
-  ]
+  "description": "Dry food built around grass-fed beef, from a brand that lets you trace where the ingredients in a given bag came from.",
+  "why": "Open Farm publishes ingredient sourcing in more detail than most brands, which makes it easy to know what you're feeding.",
+  "pick": true,
+  "query": "Open Farm Grass-Fed Beef Dry Dog Food",
+  "slug": "open-farm-grass-fed-beef-dry-dog-food"
  },
  {
-  "name": "The Honest Kitchen Whole Grain Chicken Clusters",
-  "category": "Food & Treats",
-  "description": "Human-grade dehydrated kibble made in a human food facility with cage-free chicken and whole grains. Just add water.",
-  "imageUrl": "/images/products/product_food.webp",
-  "suitableSizes": "Small,Medium,Large",
-  "whyRecommended": "Human-grade certification means the entire facility meets standards for human food — a much higher bar than typical pet food.",
-  "sponsored": false,
+  "name": "Whole Grain Chicken Clusters",
   "brand": "The Honest Kitchen",
-  "editorsNote": "Great middle ground for owners who want fresh-quality nutrition without the freezer footprint of frozen food.",
-  "editorsPick": true,
+  "category": "food",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
   "priceTier": "$$$",
+  "tags": [
+   "everyone"
+  ],
+  "bestFor": [
+   "Adult dogs",
+   "Picky eaters"
+  ],
+  "description": "Human-grade clusters made with chicken and whole grains, cooked in small batches and fed dry or with a splash of water.",
+  "why": "A good middle ground between kibble and fresh food: easy to store, but with recognizable ingredients.",
+  "pick": false,
+  "query": "The Honest Kitchen Whole Grain Chicken Clusters",
+  "slug": "the-honest-kitchen-whole-grain-chicken-clusters"
+ },
+ {
+  "name": "Freeze-Dried Raw Dinner Patties",
+  "brand": "Stella & Chewy's",
+  "category": "food",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$$",
+  "tags": [
+   "small",
+   "everyone"
+  ],
   "bestFor": [
    "Picky eaters",
-   "Adult dogs",
-   "Travel"
+   "Meal toppers"
   ],
-  "tags": [
-   "Human-grade",
-   "Non-GMO",
-   "Recyclable packaging"
-  ],
-  "retailers": [
-   {
-    "url": "https://www.thehonestkitchen.com/products/whole-grain-chicken-clusters",
-    "retailer": "The Honest Kitchen"
-   },
-   {
-    "url": "https://www.chewy.com/s?query=Honest%20Kitchen%20Whole%20Grain%20Chicken%20Clusters",
-    "retailer": "Chewy"
-   }
-  ]
+  "description": "Freeze-dried patties that can be served as a full meal or crumbled over kibble as a topper.",
+  "why": "Most owners use these as a topper. A little goes a long way with a picky dog. Raw diets carry handling risks, so wash up after serving.",
+  "pick": false,
+  "query": "Stella & Chewy's Freeze-Dried Raw Dinner Patties",
+  "slug": "stella-chewy-s-freeze-dried-raw-dinner-patties"
  },
  {
-  "name": "Stella & Chewy's Freeze-Dried Dinner Patties",
-  "category": "Food & Treats",
-  "description": "95% raw cage-free poultry, grass-fed beef, or wild-caught fish. Freeze-dried to lock in nutrients with no synthetic preservatives.",
-  "imageUrl": "/images/products/product_food.webp",
-  "suitableSizes": "Small,Medium,Large",
-  "whyRecommended": "Closest you can get to a true raw diet without the food-safety risk or freezer space. Excellent for transitioning off ultra-processed kibble.",
-  "sponsored": false,
-  "brand": "Stella & Chewy's",
-  "editorsNote": null,
-  "editorsPick": false,
-  "priceTier": "$$$",
-  "bestFor": [
-   "Adult dogs",
-   "Topper for picky eaters"
+  "name": "Sensitive Skin & Stomach Salmon & Rice",
+  "brand": "Purina Pro Plan",
+  "category": "food",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
   ],
-  "tags": [
-   "Single-protein",
-   "Grain-free",
-   "Limited ingredient"
-  ],
-  "retailers": [
-   {
-    "url": "https://www.chewy.com/s?query=Stella%20Chewys%20Freeze-Dried%20Dinner%20Patties",
-    "retailer": "Chewy"
-   }
-  ]
- },
- {
-  "name": "West Paw Hurley Tough Chew Toy",
-  "category": "Toys & Enrichment",
-  "description": "Recyclable, BPA-free, latex-free chew toy made in Montana from West Paw's proprietary Zogoflex material. Floats and is dishwasher-safe.",
-  "imageUrl": "/images/products/product_toys.webp",
-  "suitableSizes": "Small,Medium,Large,Giant",
-  "whyRecommended": "B-Corp certified, made in the USA, and one of the only toy manufacturers that takes back worn-out toys to recycle into new ones.",
-  "sponsored": false,
-  "brand": "West Paw",
-  "editorsNote": "Our test dog destroys plush toys in minutes; the Hurley has lasted 18 months and counting. The closed-loop recycling program is a real bonus.",
-  "editorsPick": true,
   "priceTier": "$$",
-  "bestFor": [
-   "Power chewers",
-   "Fetch",
-   "Outdoor play"
-  ],
   "tags": [
-   "Made in USA",
-   "B-Corp",
-   "BPA-free",
-   "Recyclable packaging",
-   "Recycled materials"
+   "everyone"
   ],
-  "retailers": [
-   {
-    "url": "https://www.westpaw.com/products/hurley",
-    "retailer": "West Paw"
-   },
-   {
-    "url": "https://www.amazon.com/s?k=West%20Paw%20Hurley%20dog%20chew%20toy&tag=PLACEHOLDER-AFFILIATE-ID",
-    "retailer": "Amazon"
-   }
-  ]
+  "bestFor": [
+   "Sensitive stomachs",
+   "Itchy skin"
+  ],
+  "description": "Salmon-first formula with rice and oatmeal, made for dogs whose stomachs or skin don't do well on other foods.",
+  "why": "Purina is one of the few pet food companies that employs board-certified veterinary nutritionists and runs feeding trials, which is what vets usually look for.",
+  "pick": true,
+  "query": "Purina Pro Plan Sensitive Skin & Stomach Salmon & Rice",
+  "slug": "purina-pro-plan-sensitive-skin-stomach-salmon-rice"
  },
  {
-  "name": "Planet Dog Orbee-Tuff Snoop Treat Dispenser",
-  "category": "Toys & Enrichment",
-  "description": "Flexible, treat-dispensing puzzle toy made from non-toxic, BPA-free Orbee-Tuff material. A portion of each sale funds service-dog programs.",
-  "imageUrl": "/images/products/product_toys.webp",
-  "suitableSizes": "Small,Medium,Large",
-  "whyRecommended": "Mental enrichment that's safer than hard plastic puzzles. The flexible material means it can be tossed, chewed, and slow-fed without breaking.",
-  "sponsored": false,
-  "brand": "Planet Dog",
-  "editorsNote": null,
-  "editorsPick": true,
+  "name": "Adult Large Breed Chicken & Barley",
+  "brand": "Hill's Science Diet",
+  "category": "food",
+  "sizes": [
+   "Large",
+   "Giant"
+  ],
   "priceTier": "$$",
-  "bestFor": [
-   "Bored dogs",
-   "Slow feeding",
-   "Anxious dogs"
-  ],
   "tags": [
-   "BPA-free",
-   "Phthalate-free"
+   "everyone"
   ],
-  "retailers": [
-   {
-    "url": "https://www.amazon.com/s?k=Planet%20Dog%20Orbee-Tuff%20Snoop%20treat%20dispenser&tag=PLACEHOLDER-AFFILIATE-ID",
-    "retailer": "Amazon"
-   }
-  ]
+  "bestFor": [
+   "Large and giant breeds",
+   "Joint support"
+  ],
+  "description": "Large-breed formula sized and balanced for big dogs, with added glucosamine and chondroitin.",
+  "why": "Hill's is another brand vets commonly suggest because of its in-house nutritionists and research.",
+  "pick": false,
+  "query": "Hill's Science Diet Adult Large Breed Chicken Barley",
+  "slug": "hill-s-science-diet-adult-large-breed-chicken-barley"
  },
  {
-  "name": "Wild One Harness",
-  "category": "Leashes & Harnesses",
-  "description": "Lightweight, padded step-in harness made from recycled, water-resistant materials with a no-pull front clip and reflective trim.",
-  "imageUrl": "/images/products/product_leashes.webp",
-  "suitableSizes": "Small,Medium,Large",
-  "whyRecommended": "Designed by a vet-led team, with recycled materials throughout and packaging that's plastic-free. Comfortable enough for all-day wear.",
-  "sponsored": false,
-  "brand": "Wild One",
-  "editorsNote": "The padded chest plate is genuinely better than most harnesses twice the price. Pairs beautifully with their matching leash.",
-  "editorsPick": true,
+  "name": "Size Health Nutrition Small Adult",
+  "brand": "Royal Canin",
+  "category": "food",
+  "sizes": [
+   "Toy",
+   "Small"
+  ],
   "priceTier": "$$",
-  "bestFor": [
-   "Daily walks",
-   "Pullers in training",
-   "Sensitive skin"
-  ],
   "tags": [
-   "Recycled materials",
-   "Plastic-free",
-   "Phthalate-free"
+   "small"
   ],
-  "retailers": [
-   {
-    "url": "https://www.wildone.com/products/harness",
-    "retailer": "Wild One"
-   },
-   {
-    "url": "https://www.amazon.com/s?k=Wild%20One%20dog%20harness&tag=PLACEHOLDER-AFFILIATE-ID",
-    "retailer": "Amazon"
-   }
-  ]
+  "bestFor": [
+   "Small and toy breeds",
+   "Picky eaters"
+  ],
+  "description": "Small kibble made for little mouths, formulated for the higher calorie needs of small adult dogs.",
+  "why": "Small dogs often struggle with standard kibble. This one is sized and balanced for them.",
+  "pick": false,
+  "query": "Royal Canin Small Adult dry dog food",
+  "slug": "royal-canin-size-health-nutrition-small-adult"
  },
  {
-  "name": "Found My Animal Rope Leash",
-  "category": "Leashes & Harnesses",
-  "description": "Hand-spliced cotton rope leash made in Brooklyn, NY. A portion of every sale funds shelter and rescue partners.",
-  "imageUrl": "/images/products/product_leashes.webp",
-  "suitableSizes": "Small,Medium,Large,Giant",
-  "whyRecommended": "Built to last decades, not seasons. Plant-based materials and a clear charitable model that's been running for over a decade.",
-  "sponsored": false,
-  "brand": "Found My Animal",
-  "editorsNote": null,
-  "editorsPick": false,
-  "priceTier": "$$$",
-  "bestFor": [
-   "Strong pullers",
-   "Long walks",
-   "Owners who want one leash for life"
+  "name": "Large Breed Puppy Chicken & Rice",
+  "brand": "Purina Pro Plan",
+  "category": "food",
+  "sizes": [
+   "Large",
+   "Giant"
   ],
+  "priceTier": "$$",
   "tags": [
-   "Made in USA",
-   "Plant-based",
-   "Cruelty-free"
+   "puppy"
   ],
-  "retailers": [
-   {
-    "url": "https://www.foundmyanimal.com/collections/leashes/products/rope-leash",
-    "retailer": "Found My Animal"
-   }
-  ]
+  "bestFor": [
+   "Large-breed puppies"
+  ],
+  "description": "Puppy formula with controlled calcium and calories, which matters for big breeds that grow fast.",
+  "why": "Large-breed puppies should eat a large-breed puppy food. Too much calcium while growing is linked to joint problems.",
+  "pick": false,
+  "query": "Purina Pro Plan Large Breed Puppy Chicken Rice",
+  "slug": "purina-pro-plan-large-breed-puppy-chicken-rice"
  },
  {
-  "name": "Earth Rated Compostable Poop Bags",
-  "category": "Cleanup",
-  "description": "USDA-certified plant-based, home-compostable poop bags. Leak-proof, lavender-scented or unscented options.",
-  "imageUrl": "/images/products/product_cleanup.webp",
-  "suitableSizes": "Small,Medium,Large,Giant",
-  "whyRecommended": "One of the only certified-compostable poop bag brands that actually breaks down at home (most 'biodegradable' bags don't).",
-  "sponsored": false,
-  "brand": "Earth Rated",
-  "editorsNote": "If you switch one thing for the planet this year, make it your poop bags. Earth Rated also runs a 1% for the Planet membership.",
-  "editorsPick": true,
+  "name": "Mini Naturals Training Treats",
+  "brand": "Zuke's",
+  "category": "treats",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
   "priceTier": "$",
-  "bestFor": [
-   "Daily walks",
-   "Eco-conscious owners"
-  ],
   "tags": [
-   "Plant-based",
-   "Compostable",
-   "Plastic-free",
-   "B-Corp"
+   "training",
+   "everyone"
   ],
-  "retailers": [
-   {
-    "url": "https://www.amazon.com/s?k=Earth%20Rated%20compostable%20poop%20bags&tag=PLACEHOLDER-AFFILIATE-ID",
-    "retailer": "Amazon"
-   },
-   {
-    "url": "https://www.chewy.com/s?query=Earth%20Rated%20compostable%20poop%20bags",
-    "retailer": "Chewy"
-   }
-  ]
- },
- {
-  "name": "Bocce's Bakery Training Treats",
-  "category": "Food & Treats",
-  "description": "Limited-ingredient, soft training treats baked in Brooklyn with whole foods like peanut butter, banana, and oatmeal — no preservatives.",
-  "imageUrl": "/images/products/product_food.webp",
-  "suitableSizes": "Small,Medium,Large",
-  "whyRecommended": "Most training treats are loaded with mystery ingredients. Bocce's keeps the ingredient list to under 10 recognizable items.",
-  "sponsored": false,
-  "brand": "Bocce's Bakery",
-  "editorsNote": null,
-  "editorsPick": false,
-  "priceTier": "$",
   "bestFor": [
-   "Puppies",
-   "Training sessions",
-   "Sensitive stomachs"
-  ],
-  "tags": [
-   "Limited ingredient",
-   "Made in USA",
-   "Non-GMO"
-  ],
-  "retailers": [
-   {
-    "url": "https://www.amazon.com/s?k=Bocces%20Bakery%20training%20treats&tag=PLACEHOLDER-AFFILIATE-ID",
-    "retailer": "Amazon"
-   }
-  ]
- },
- {
-  "name": "4-Legger Organic Hypoallergenic Shampoo",
-  "category": "Grooming & Coat Care",
-  "description": "USDA-certified organic dog shampoo with aloe and lemongrass. Free of synthetic detergents, parabens, and artificial fragrance.",
-  "imageUrl": "/images/products/product_grooming.webp",
-  "suitableSizes": "Small,Medium,Large,Giant",
-  "whyRecommended": "Genuinely USDA-certified organic — most 'natural' dog shampoos still contain synthetic surfactants. Safe for sensitive skin.",
-  "sponsored": false,
-  "brand": "4-Legger",
-  "editorsNote": "A go-to for owners of breeds with skin allergies. Rinses out cleanly and doesn't leave residue.",
-  "editorsPick": true,
-  "priceTier": "$$",
-  "bestFor": [
-   "Sensitive skin",
-   "Allergy-prone breeds",
+   "Training",
    "Puppies"
   ],
-  "tags": [
-   "Organic",
-   "Cruelty-free",
-   "Made in USA",
-   "Plant-based"
-  ],
-  "retailers": [
-   {
-    "url": "https://www.amazon.com/s?k=4-Legger%20organic%20hypoallergenic%20dog%20shampoo&tag=PLACEHOLDER-AFFILIATE-ID",
-    "retailer": "Amazon"
-   },
-   {
-    "url": "https://4-legger.com/products/usda-certified-organic-hypoallergenic-shampoo",
-    "retailer": "4-Legger"
-   }
-  ]
+  "description": "Pea-sized soft treats with about 3 calories each, so you can hand out lots of rewards in one session.",
+  "why": "Small and soft enough to swallow fast, which keeps training sessions moving.",
+  "pick": true,
+  "query": "Zuke's Mini Naturals Training Treats",
+  "slug": "zuke-s-mini-naturals-training-treats"
  },
  {
-  "name": "Big Barker Orthopedic Dog Bed",
-  "category": "Beds & Crates",
-  "description": "10-year warranty orthopedic bed engineered for large and giant breeds. Made in the USA from CertiPUR-US-certified foam that won't flatten.",
-  "imageUrl": "/images/products/product_beds.webp",
-  "suitableSizes": "Large,Giant",
-  "whyRecommended": "Independently studied by the University of Pennsylvania School of Veterinary Medicine and shown to improve joint comfort in large dogs.",
-  "sponsored": false,
-  "brand": "Big Barker",
-  "editorsNote": "The 10-year warranty is unheard of in pet beds. If you have a large-breed dog with hip or joint concerns, this is the bed to buy.",
-  "editorsPick": true,
-  "priceTier": "$$$",
+  "name": "Soft & Chewy Training Bites",
+  "brand": "Bocce's Bakery",
+  "category": "treats",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "training"
+  ],
   "bestFor": [
-   "Senior dogs",
-   "Large breeds",
-   "Joint issues"
+   "Training",
+   "Short ingredient lists"
   ],
-  "tags": [
-   "Made in USA"
-  ],
-  "retailers": [
-   {
-    "url": "https://bigbarker.com/products/the-big-barker-headrest-edition",
-    "retailer": "Big Barker"
-   }
-  ]
+  "description": "Soft training treats made with a short list of ingredients you'll recognize.",
+  "why": "A good choice if your dog doesn't do well with long ingredient lists.",
+  "pick": false,
+  "query": "Bocce's Bakery training bites dog treats",
+  "slug": "bocce-s-bakery-soft-chewy-training-bites"
  },
  {
-  "name": "Pet Honesty Multivitamin Soft Chews",
-  "category": "Health & Supplements",
-  "description": "10-in-1 daily multivitamin chew with glucosamine, omega-3s, probiotics, and antioxidants. NASC-certified facility.",
-  "imageUrl": "/images/products/product_health.webp",
-  "suitableSizes": "Small,Medium,Large,Giant",
-  "whyRecommended": "Made in an NASC-quality-seal facility (the National Animal Supplement Council's gold standard) with no artificial preservatives.",
-  "sponsored": false,
-  "brand": "Pet Honesty",
-  "editorsNote": null,
-  "editorsPick": false,
+  "name": "Original Dental Treats",
+  "brand": "Greenies",
+  "category": "treats",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
   "priceTier": "$$",
-  "bestFor": [
-   "Adult dogs",
-   "Senior dogs",
-   "Coat & joint support"
-  ],
   "tags": [
-   "Made in USA",
-   "Vet-formulated"
+   "everyone",
+   "small"
   ],
-  "retailers": [
-   {
-    "url": "https://www.amazon.com/s?k=Pet%20Honesty%2010-in-1%20multivitamin%20soft%20chews&tag=PLACEHOLDER-AFFILIATE-ID",
-    "retailer": "Amazon"
-   },
-   {
-    "url": "https://pethonesty.com/products/10-for-1-multivitamin-chews",
-    "retailer": "Pet Honesty"
-   }
-  ]
+  "bestFor": [
+   "Daily dental care"
+  ],
+  "description": "Daily dental chews sold in sizes from teenie to large. Pick the size by your dog's weight.",
+  "why": "Greenies carry the Veterinary Oral Health Council (VOHC) seal for reducing plaque and tartar. Brushing is still best.",
+  "pick": true,
+  "query": "Greenies Original dental dog treats",
+  "slug": "greenies-original-dental-treats"
+ },
+ {
+  "name": "Wishbone Durable Chew Toy",
+  "brand": "Benebone",
+  "category": "treats",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "chewer",
+   "high-energy"
+  ],
+  "bestFor": [
+   "Power chewers",
+   "Teething adolescents"
+  ],
+  "description": "Nylon chew with real flavor infused throughout, shaped so dogs can hold it between their paws.",
+  "why": "A long-lasting option for dogs who destroy everything. Replace it once it gets sharp edges or worn down.",
+  "pick": false,
+  "query": "Benebone Wishbone dog chew",
+  "slug": "benebone-wishbone-durable-chew-toy"
+ },
+ {
+  "name": "Classic Dog Toy",
+  "brand": "KONG",
+  "category": "toys",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "everyone",
+   "chewer",
+   "high-energy",
+   "puppy"
+  ],
+  "bestFor": [
+   "Stuffing with food",
+   "Crate time",
+   "Chewers"
+  ],
+  "description": "The hollow rubber toy you stuff with food or treats. Freeze it to make it last longer.",
+  "why": "Probably the most useful single toy you can own. A frozen stuffed KONG buys you quiet time and gives your dog something to work at.",
+  "pick": true,
+  "query": "KONG Classic dog toy",
+  "slug": "kong-classic-dog-toy"
+ },
+ {
+  "name": "Hurley Tough Chew Toy",
+  "brand": "West Paw",
+  "category": "toys",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "chewer"
+  ],
+  "bestFor": [
+   "Fetch",
+   "Strong chewers"
+  ],
+  "description": "Bone-shaped chew toy made in the USA from recyclable material. It floats and is dishwasher-safe.",
+  "why": "Durable and easy to clean, and West Paw replaces it if your dog damages it.",
+  "pick": false,
+  "query": "West Paw Hurley dog toy",
+  "slug": "west-paw-hurley-tough-chew-toy"
+ },
+ {
+  "name": "Orbee-Tuff Snoop Treat Dispenser",
+  "brand": "Planet Dog",
+  "category": "toys",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "high-energy",
+   "chewer"
+  ],
+  "bestFor": [
+   "Mental stimulation",
+   "Solo play"
+  ],
+  "description": "A bouncy treat ball your dog has to roll and nudge to get the food out.",
+  "why": "Puzzle toys like this one tire a busy dog's brain as well as its body.",
+  "pick": false,
+  "query": "Planet Dog Orbee-Tuff Snoop",
+  "slug": "planet-dog-orbee-tuff-snoop-treat-dispenser"
+ },
+ {
+  "name": "Ultra Ball",
+  "brand": "Chuckit!",
+  "category": "toys",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "high-energy",
+   "water"
+  ],
+  "bestFor": [
+   "Fetch",
+   "Swimming dogs"
+  ],
+  "description": "High-bounce rubber ball that floats and fits standard Chuckit! launchers.",
+  "why": "Easier to spot and tougher than a tennis ball, and it doesn't wear teeth down the way tennis ball fuzz can.",
+  "pick": false,
+  "query": "Chuckit Ultra Ball",
+  "slug": "chuckit-ultra-ball"
+ },
+ {
+  "name": "Dog Brick Puzzle Toy",
+  "brand": "Outward Hound",
+  "category": "toys",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "high-energy",
+   "low-energy",
+   "nose"
+  ],
+  "bestFor": [
+   "Mental stimulation",
+   "Rainy days"
+  ],
+  "description": "Nina Ottosson treat puzzle with sliders and lids your dog learns to move to find hidden treats.",
+  "why": "Ten minutes of puzzle work can tire a dog out as much as a walk, which makes it useful for older dogs and bad-weather days.",
+  "pick": false,
+  "query": "Outward Hound Nina Ottosson Dog Brick puzzle",
+  "slug": "outward-hound-dog-brick-puzzle-toy"
+ },
+ {
+  "name": "Classic Buddy Lick Mat",
+  "brand": "LickiMat",
+  "category": "toys",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "everyone",
+   "small"
+  ],
+  "bestFor": [
+   "Calming",
+   "Bath time and nail trims"
+  ],
+  "description": "Textured mat you spread with something soft like yogurt or wet food so your dog can lick it off.",
+  "why": "Licking calms dogs down. Spread one on the tub wall at bath time or on a counter during nail trims.",
+  "pick": false,
+  "query": "LickiMat Buddy",
+  "slug": "lickimat-classic-buddy-lick-mat"
+ },
+ {
+  "name": "Wooly Snuffle Mat",
+  "brand": "Paw5",
+  "category": "toys",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "high-energy",
+   "small",
+   "nose"
+  ],
+  "bestFor": [
+   "Sniffing games",
+   "Slow feeding"
+  ],
+  "description": "Fleece mat for hiding kibble so your dog has to sniff it out.",
+  "why": "Sniffing is natural work for a dog. This works especially well for scent hounds and fast eaters.",
+  "pick": false,
+  "query": "Paw5 Wooly Snuffle Mat",
+  "slug": "paw5-wooly-snuffle-mat"
+ },
+ {
+  "name": "Front Range Harness",
+  "brand": "Ruffwear",
+  "category": "leashes",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "everyone",
+   "high-energy",
+   "brachy"
+  ],
+  "bestFor": [
+   "Everyday walks",
+   "Hiking"
+  ],
+  "description": "Padded everyday harness with two leash points: one on the back, one on the chest for dogs who pull.",
+  "why": "Comfortable, adjustable, and puts no pressure on the throat, which matters for flat-faced breeds and small dogs.",
+  "pick": true,
+  "query": "Ruffwear Front Range Harness",
+  "slug": "ruffwear-front-range-harness"
+ },
+ {
+  "name": "Easy Walk No-Pull Harness",
+  "brand": "PetSafe",
+  "category": "leashes",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "puller"
+  ],
+  "bestFor": [
+   "Dogs who pull",
+   "Training loose-leash walking"
+  ],
+  "description": "Front-clip harness that steers your dog to the side when it pulls, instead of letting it lean into the leash.",
+  "why": "Inexpensive and effective while you teach loose-leash walking. Fit it so it doesn't rub behind the front legs.",
+  "pick": false,
+  "query": "PetSafe Easy Walk harness",
+  "slug": "petsafe-easy-walk-no-pull-harness"
+ },
+ {
+  "name": "Freedom No-Pull Harness",
+  "brand": "2 Hounds Design",
+  "category": "leashes",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "puller"
+  ],
+  "bestFor": [
+   "Strong pullers",
+   "Large dogs"
+  ],
+  "description": "Harness with front and back clips and a double-ended leash, so you can steer from both points.",
+  "why": "Good for big, strong dogs that still pull on a front-clip-only harness.",
+  "pick": false,
+  "query": "2 Hounds Design Freedom No-Pull Harness",
+  "slug": "2-hounds-design-freedom-no-pull-harness"
+ },
+ {
+  "name": "Harness",
+  "brand": "Wild One",
+  "category": "leashes",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "small",
+   "brachy"
+  ],
+  "bestFor": [
+   "Small and medium dogs",
+   "City walks"
+  ],
+  "description": "Padded, easy-clean harness with a front and back attachment, sold in several colors.",
+  "why": "Simple to put on and easy to wipe clean, which suits city walks.",
+  "pick": false,
+  "query": "Wild One dog harness",
+  "slug": "wild-one-harness"
+ },
+ {
+  "name": "Rope Leash",
+  "brand": "Found My Animal",
+  "category": "leashes",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "everyone"
+  ],
+  "bestFor": [
+   "Everyday walks"
+  ],
+  "description": "Rope leash with solid brass hardware, made by hand in the USA.",
+  "why": "Comfortable to hold and built to last for years.",
+  "pick": false,
+  "query": "Found My Animal rope leash",
+  "slug": "found-my-animal-rope-leash"
+ },
+ {
+  "name": "Orthopedic Dog Bed",
+  "brand": "Big Barker",
+  "category": "beds",
+  "sizes": [
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$$",
+  "tags": [
+   "senior"
+  ],
+  "bestFor": [
+   "Large and giant breeds",
+   "Older dogs",
+   "Joint problems"
+  ],
+  "description": "Thick foam bed made for big dogs, with a 10-year guarantee that the foam won't flatten.",
+  "why": "Big dogs flatten cheap beds within months. This one is built for their weight, which helps aging joints.",
+  "pick": true,
+  "query": "Big Barker orthopedic dog bed",
+  "slug": "big-barker-orthopedic-dog-bed"
+ },
+ {
+  "name": "Calming Shag Donut Bed",
+  "brand": "Best Friends by Sheri",
+  "category": "beds",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "small",
+   "low-energy"
+  ],
+  "bestFor": [
+   "Small dogs",
+   "Anxious dogs",
+   "Dogs who curl up"
+  ],
+  "description": "Round faux-fur bed with a raised rim for dogs that like to curl up and lean against something.",
+  "why": "Inexpensive, machine-washable, and dogs who curl up to sleep tend to love it.",
+  "pick": false,
+  "query": "Best Friends by Sheri calming donut dog bed",
+  "slug": "best-friends-by-sheri-calming-shag-donut-bed"
+ },
+ {
+  "name": "Chewproof Elevated Dog Bed",
+  "brand": "Kuranda",
+  "category": "beds",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$$",
+  "tags": [
+   "chewer",
+   "high-energy"
+  ],
+  "bestFor": [
+   "Bed destroyers",
+   "Hot climates",
+   "Outdoor use"
+  ],
+  "description": "Raised cot with the fabric edges tucked inside an aluminum frame, so there's nothing for a dog to grab and chew.",
+  "why": "If your dog shreds every soft bed, a raised cot like this solves it. It also keeps dogs cool.",
+  "pick": false,
+  "query": "Kuranda chewproof elevated dog bed",
+  "slug": "kuranda-chewproof-elevated-dog-bed"
+ },
+ {
+  "name": "iCrate Folding Dog Crate",
+  "brand": "MidWest",
+  "category": "beds",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "puppy",
+   "everyone"
+  ],
+  "bestFor": [
+   "Crate training",
+   "Puppies"
+  ],
+  "description": "Folding wire crate with a divider panel, so you can make the space smaller while a puppy is growing.",
+  "why": "The standard crate for training: cheap, folds flat, and the divider means you only buy one crate for a growing puppy.",
+  "pick": true,
+  "query": "MidWest iCrate dog crate with divider",
+  "slug": "midwest-icrate-folding-dog-crate"
+ },
+ {
+  "name": "Revol Dog Crate",
+  "brand": "Diggs",
+  "category": "beds",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$$",
+  "tags": [
+   "puppy"
+  ],
+  "bestFor": [
+   "Crate training",
+   "Owners who want it to look nice at home"
+  ],
+  "description": "Collapsible crate with a sliding garage-style door and better looks than a standard wire crate.",
+  "why": "Pricey, but easier to fold and nicer-looking than a standard wire crate.",
+  "pick": false,
+  "query": "Diggs Revol dog crate",
+  "slug": "diggs-revol-dog-crate"
+ },
+ {
+  "name": "deShedding Tool",
+  "brand": "FURminator",
+  "category": "grooming",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "shedder"
+  ],
+  "bestFor": [
+   "Heavy shedders",
+   "Double coats"
+  ],
+  "description": "Undercoat tool with a stainless steel edge that pulls out loose undercoat before it ends up on your floor.",
+  "why": "Works well on double coats during shedding season. Use it lightly and not on very short coats, because overdoing it irritates skin.",
+  "pick": true,
+  "query": "FURminator deShedding tool dog",
+  "slug": "furminator-deshedding-tool"
+ },
+ {
+  "name": "Self-Cleaning Slicker Brush",
+  "brand": "Hertzko",
+  "category": "grooming",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "everyone",
+   "low-shed",
+   "shedder"
+  ],
+  "bestFor": [
+   "Most coat types",
+   "Removing tangles"
+  ],
+  "description": "Slicker brush with bristles that retract at the push of a button, so the hair comes off in one go.",
+  "why": "A cheap, good everyday brush that suits most coats.",
+  "pick": false,
+  "query": "Hertzko self-cleaning slicker brush",
+  "slug": "hertzko-self-cleaning-slicker-brush"
+ },
+ {
+  "name": "Buttercomb Steel Comb",
+  "brand": "Chris Christensen",
+  "category": "grooming",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "low-shed"
+  ],
+  "bestFor": [
+   "Curly and long coats",
+   "Finding mats"
+  ],
+  "description": "Professional-grade steel comb used by groomers to find and work out mats.",
+  "why": "If your dog has a curly or silky coat, a good comb catches mats before they get bad.",
+  "pick": false,
+  "query": "Chris Christensen Buttercomb",
+  "slug": "chris-christensen-buttercomb-steel-comb"
+ },
+ {
+  "name": "PawControl Nail Grinder",
+  "brand": "Dremel",
+  "category": "grooming",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "everyone",
+   "small"
+  ],
+  "bestFor": [
+   "Nail trims",
+   "Dogs who hate clippers"
+  ],
+  "description": "Cordless rotary nail grinder with a guard, made for dogs.",
+  "why": "Grinding nails a little at a time is less scary for many dogs than clipping, and you're less likely to hit the quick.",
+  "pick": false,
+  "query": "Dremel PawControl dog nail grinder",
+  "slug": "dremel-pawcontrol-nail-grinder"
+ },
+ {
+  "name": "Oatmeal & Aloe Shampoo",
+  "brand": "earthbath",
+  "category": "grooming",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "everyone"
+  ],
+  "bestFor": [
+   "Itchy or dry skin",
+   "Routine baths"
+  ],
+  "description": "Soap-free shampoo with colloidal oatmeal and aloe, with no added dyes.",
+  "why": "Gentle enough for regular baths. Bathing too often still dries skin, so most dogs need it only occasionally.",
+  "pick": false,
+  "query": "earthbath oatmeal aloe dog shampoo",
+  "slug": "earthbath-oatmeal-aloe-shampoo"
+ },
+ {
+  "name": "Organic Hypoallergenic Shampoo",
+  "brand": "4-Legger",
+  "category": "grooming",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "small"
+  ],
+  "bestFor": [
+   "Sensitive skin",
+   "Puppies"
+  ],
+  "description": "Certified-organic shampoo made with aloe and plant oils.",
+  "why": "A good pick for dogs with sensitive skin.",
+  "pick": false,
+  "query": "4-Legger organic hypoallergenic dog shampoo",
+  "slug": "4-legger-organic-hypoallergenic-shampoo"
+ },
+ {
+  "name": "Enzymatic Toothpaste",
+  "brand": "Virbac C.E.T.",
+  "category": "grooming",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "everyone",
+   "small"
+  ],
+  "bestFor": [
+   "Daily tooth brushing",
+   "Small breeds prone to dental disease"
+  ],
+  "description": "Dog-safe enzymatic toothpaste in flavors dogs like, such as poultry.",
+  "why": "Brushing is the single best thing you can do for your dog's teeth, and small breeds especially need it. Never use human toothpaste.",
+  "pick": false,
+  "query": "Virbac CET enzymatic toothpaste dog",
+  "slug": "virbac-c-e-t-enzymatic-toothpaste"
+ },
+ {
+  "name": "FortiFlora Probiotic Supplement",
+  "brand": "Purina Pro Plan Veterinary",
+  "category": "health",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "everyone"
+  ],
+  "bestFor": [
+   "Upset stomachs",
+   "Diet changes"
+  ],
+  "description": "Probiotic powder you sprinkle on food, commonly suggested by vets during bouts of loose stool.",
+  "why": "One of the probiotics vets most often hand out, with research behind it. Talk to your vet if loose stool lasts more than a day or two.",
+  "pick": false,
+  "query": "Purina FortiFlora dog probiotic",
+  "slug": "purina-pro-plan-veterinary-fortiflora-probiotic-supplement"
+ },
+ {
+  "name": "Omega-3 Pet Fish Oil",
+  "brand": "Nordic Naturals",
+  "category": "health",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "shedder",
+   "senior"
+  ],
+  "bestFor": [
+   "Skin and coat",
+   "Older dogs"
+  ],
+  "description": "Fish oil for dogs from a brand that publishes purity testing for its products.",
+  "why": "Omega-3s can help skin, coat, and joints. Ask your vet about the right dose for your dog's weight.",
+  "pick": false,
+  "query": "Nordic Naturals Omega-3 Pet",
+  "slug": "nordic-naturals-omega-3-pet-fish-oil"
+ },
+ {
+  "name": "Dasuquin Advanced Joint Supplement",
+  "brand": "Nutramax",
+  "category": "health",
+  "sizes": [
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$$",
+  "tags": [
+   "senior"
+  ],
+  "bestFor": [
+   "Large breeds",
+   "Older dogs",
+   "Stiff joints"
+  ],
+  "description": "Joint supplement chew with glucosamine, chondroitin, and ASU, from a company that funds research on its supplements.",
+  "why": "A joint supplement brand vets often suggest for big or aging dogs. It won't replace a vet visit for a limping dog.",
+  "pick": false,
+  "query": "Dasuquin Advanced soft chews dog",
+  "slug": "nutramax-dasuquin-advanced-joint-supplement"
+ },
+ {
+  "name": "Poop Bags",
+  "brand": "Earth Rated",
+  "category": "cleanup",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "everyone"
+  ],
+  "bestFor": [
+   "Daily walks"
+  ],
+  "description": "Thick, leak-proof poop bags on rolls that fit most dispensers, available scented or unscented.",
+  "why": "Thick enough that you won't regret using them, and inexpensive in bulk.",
+  "pick": false,
+  "query": "Earth Rated poop bags",
+  "slug": "earth-rated-poop-bags"
+ },
+ {
+  "name": "Stain & Odor Eliminator",
+  "brand": "Rocco & Roxie",
+  "category": "cleanup",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "puppy",
+   "everyone"
+  ],
+  "bestFor": [
+   "Potty training accidents",
+   "Carpets"
+  ],
+  "description": "Enzyme cleaner that breaks down urine and other organic messes instead of just covering the smell.",
+  "why": "Enzyme cleaners matter during potty training. If a dog can still smell an old accident, it tends to go there again.",
+  "pick": true,
+  "query": "Rocco Roxie stain odor eliminator",
+  "slug": "rocco-roxie-stain-odor-eliminator"
+ },
+ {
+  "name": "Pet Hair Eraser Handheld Vacuum",
+  "brand": "Bissell",
+  "category": "cleanup",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "shedder"
+  ],
+  "bestFor": [
+   "Heavy shedders",
+   "Furniture and car seats"
+  ],
+  "description": "Handheld vacuum with a rubber-nub tool made for pulling dog hair out of upholstery.",
+  "why": "If your dog sheds heavily, you'll use this every day.",
+  "pick": false,
+  "query": "Bissell Pet Hair Eraser handheld vacuum",
+  "slug": "bissell-pet-hair-eraser-handheld-vacuum"
+ },
+ {
+  "name": "Float Coat Life Jacket",
+  "brand": "Ruffwear",
+  "category": "travel",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$$",
+  "tags": [
+   "water"
+  ],
+  "bestFor": [
+   "Swimming",
+   "Boating"
+  ],
+  "description": "Dog life jacket with a sturdy grab handle on the back, so you can lift your dog out of the water.",
+  "why": "Not every dog swims well, and even strong swimmers tire. A life jacket is worth it for any dog on a boat.",
+  "pick": false,
+  "query": "Ruffwear Float Coat dog life jacket",
+  "slug": "ruffwear-float-coat-life-jacket"
+ },
+ {
+  "name": "Grip Trex Dog Boots",
+  "brand": "Ruffwear",
+  "category": "travel",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$$",
+  "tags": [
+   "high-energy"
+  ],
+  "bestFor": [
+   "Hiking",
+   "Hot pavement and ice"
+  ],
+  "description": "Boots with Vibram soles that protect paws on rough trails, hot pavement, and salted winter sidewalks.",
+  "why": "Most dogs need a few short practice sessions to get used to boots. Once they do, these hold up well.",
+  "pick": false,
+  "query": "Ruffwear Grip Trex dog boots",
+  "slug": "ruffwear-grip-trex-dog-boots"
+ },
+ {
+  "name": "Clickit Sport Car Harness",
+  "brand": "Sleepypod",
+  "category": "travel",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$$",
+  "tags": [
+   "everyone"
+  ],
+  "bestFor": [
+   "Car travel"
+  ],
+  "description": "Car safety harness that has passed the Center for Pet Safety's independent crash testing.",
+  "why": "Most car harnesses have never been crash-tested by anyone independent. This one has.",
+  "pick": false,
+  "query": "Sleepypod Clickit Sport dog car harness",
+  "slug": "sleepypod-clickit-sport-car-harness"
+ },
+ {
+  "name": "Wander Hammock Seat Cover",
+  "brand": "Kurgo",
+  "category": "travel",
+  "sizes": [
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "shedder"
+  ],
+  "bestFor": [
+   "Car rides",
+   "Muddy dogs"
+  ],
+  "description": "Waterproof back-seat cover that hangs like a hammock to keep dogs off the floor and the hair off your seats.",
+  "why": "Keeps hair and mud off the seats and stops your dog sliding into the footwell.",
+  "pick": false,
+  "query": "Kurgo Wander hammock dog seat cover",
+  "slug": "kurgo-wander-hammock-seat-cover"
+ },
+ {
+  "name": "Paw Protection Wax",
+  "brand": "Musher's Secret",
+  "category": "travel",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "everyone"
+  ],
+  "bestFor": [
+   "Winter salt",
+   "Hot pavement"
+  ],
+  "description": "Wax balm you rub into paw pads before walks on salted, icy, or hot ground.",
+  "why": "Easier than boots for most dogs, and enough on most short winter walks.",
+  "pick": false,
+  "query": "Musher's Secret paw wax",
+  "slug": "musher-s-secret-paw-protection-wax"
+ },
+ {
+  "name": "Gentle Leader Headcollar",
+  "brand": "PetSafe",
+  "category": "training",
+  "sizes": [
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "puller"
+  ],
+  "bestFor": [
+   "Strong pullers"
+  ],
+  "description": "Head collar that turns your dog's head toward you when it pulls.",
+  "why": "Very effective for strong pullers, but introduce it slowly with treats. Never jerk the leash on a head collar.",
+  "pick": false,
+  "query": "PetSafe Gentle Leader headcollar",
+  "slug": "petsafe-gentle-leader-headcollar"
+ },
+ {
+  "name": "Pro Training Clicker",
+  "brand": "StarMark",
+  "category": "training",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "training",
+   "puppy",
+   "everyone"
+  ],
+  "bestFor": [
+   "Clicker training",
+   "Puppies"
+  ],
+  "description": "Box clicker that makes a clear, consistent sound to mark the exact moment your dog gets it right.",
+  "why": "A clicker is the cheapest tool there is for clearer reward-based training.",
+  "pick": false,
+  "query": "StarMark Pro Training Clicker",
+  "slug": "starmark-pro-training-clicker"
+ },
+ {
+  "name": "Treat Pouch Sport",
+  "brand": "PetSafe",
+  "category": "training",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "training",
+   "puppy"
+  ],
+  "bestFor": [
+   "Training on walks"
+  ],
+  "description": "Clip-on treat pouch with a magnetic opening you can work with one hand.",
+  "why": "Having treats ready on every walk is how training sticks.",
+  "pick": false,
+  "query": "PetSafe treat pouch sport",
+  "slug": "petsafe-treat-pouch-sport"
  }
 ]

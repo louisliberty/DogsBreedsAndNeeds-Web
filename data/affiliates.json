@@ -1,0 +1,11 @@
+{
+  "_readme": "Paste your affiliate IDs here once each program approves you, then push. Every shop link updates automatically. Leave a value empty until you have it; links still work, they just aren't tracked.",
+  "amazon": {
+    "tag": "",
+    "_help": "Amazon Associates tracking ID, e.g. dogbreedsand-20 (Associates Central > Account Settings > Manage Tracking IDs)."
+  },
+  "chewy": {
+    "linkBase": "",
+    "_help": "Chewy Affiliate Program link prefix from your Impact dashboard. Leave empty to link to Chewy search without tracking."
+  }
+}

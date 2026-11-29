@@ -274,24 +274,24 @@ export function howWeChoose() {
     "Toys with unknown plastics, undisclosed coatings, or no safety certifications",
     "Brands that won't disclose where their products are manufactured",
     "Products with active recalls or unresolved safety complaints",
-    "Anything we wouldn't use with our own dogs",
+    "Gear that works through pain or fear, such as prong, choke and shock collars",
   ];
   const body = h`
 <div class="wrap-sm page">
   <a href="/products" class="btn btn-ghost btn-sm back-link">${icon("arrowLeft")} Back to products</a>
   ${icon("shieldCheck", "ic ic-hero")}
   <h1 class="page-title mb-3">How We Choose Products</h1>
-  <p class="lead mb-8">We only recommend products we'd put in our own dogs' bowls, mouths, and beds. Here's exactly what that means.</p>
+  <p class="lead mb-8">Every product in the shop has to clear the same bar. Here's what that bar is, and how we make money.</p>
   <div class="stack">
-    <section class="card card-pad prose-cards"><h2 class="h3">Affiliate disclosure</h2><p class="muted small">Some links on our product pages are affiliate links, which means we may earn a commission if you buy something, at no extra cost to you. Affiliate revenue helps us keep this site running and keeps our breed content free.</p><p class="muted small"><strong class="fg">Affiliate status never determines what gets listed.</strong> Editorial decisions are made first; affiliate links (where they exist) are added after. If we can't find an affiliate program for a product we love, we still recommend it and link straight to the brand.</p></section>
+    <section class="card card-pad prose-cards"><h2 class="h3">Affiliate disclosure</h2><p class="muted small">Some links on our product pages are affiliate links, which means we may earn a commission if you buy something, at no extra cost to you. Affiliate revenue helps us keep this site running and keeps our breed content free.</p><p class="muted small"><strong class="fg">Affiliate status never determines what gets listed.</strong> We choose products first and add affiliate links afterward, where a program exists. Most products link to both Amazon and Chewy, so you can buy wherever you prefer.</p></section>
     <div class="grid cols-2">
       <section class="card card-pad"><h2 class="card-title">${icon("checkCircle", "ic text-primary")} What gets in</h2>${checkList(inC)}</section>
       <section class="card card-pad"><h2 class="card-title">${icon("xCircle", "ic text-bad")} What gets cut</h2>${checkList(outC, "bad")}</section>
     </div>
-    <section class="card card-pad"><h2 class="h3">Editor's Picks</h2><p class="muted small">An <strong class="fg">Editor's Pick</strong> is a product our team has personally used or rigorously vetted, and would recommend without hesitation. Picks are reviewed at least once a year, if a brand changes formulas, materials, or manufacturing, the pick can be removed.</p></section>
+    <section class="card card-pad"><h2 class="h3">Top picks and breed matches</h2><p class="muted small">A <strong class="fg">Top pick</strong> is where we suggest starting in a category, chosen against the criteria above. Breed pages match products to each breed's size, coat and energy, and say why each one fits. We review the list at least once a year and drop products that change for the worse or are discontinued.</p></section>
     <section class="card card-pad"><h2 class="h3">A note on diet &amp; health</h2><p class="muted small">Recommendations on this site are educational, not veterinary advice. Always check with your vet before changing your dog's diet or starting a supplement, especially for puppies, seniors, or dogs with existing health conditions.</p></section>
   </div>
-  <p class="muted xsmall center mt-8">Last reviewed May 2026.</p>
+  <p class="muted xsmall center mt-8">Last reviewed November 2026.</p>
 </div>`;
   return {
     path: "/products/how-we-choose",

@@ -48,7 +48,7 @@ export default function home() {
     <div class="grid cards-3">
       <a href="/breeds" class="card card-link card-pad center">${icon("paw", "ic ic-feature")}<h3>${breeds.length} Breed Profiles</h3><p class="muted small">${allAkc ? "Every AKC-recognized breed, plus rare breeds on the way to recognition." : `${akcCount} AKC-recognized breeds and more, each with a detailed profile.`}</p></a>
       <a href="/ethical-sourcing" class="card card-link card-pad center">${icon("book", "ic ic-feature")}<h3>Ethical Sourcing</h3><p class="muted small">Learn how to find responsible breeders and ethical adoption options.</p></a>
-      <a href="/products" class="card card-link card-pad center">${icon("bag", "ic ic-feature")}<h3>Product Picks</h3><p class="muted small">Curated product recommendations tailored to your breed's needs.</p></a>
+      <a href="/products" class="card card-link card-pad center">${icon("bag", "ic ic-feature")}<h3>Gear Shop</h3><p class="muted small">Food, toys, harnesses and more, matched to your breed's size, coat and energy.</p></a>
     </div>
   </div>
 </section>`;

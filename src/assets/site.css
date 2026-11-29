@@ -87,6 +87,9 @@ code { font-size: .875em; background: var(--surface); padding: .1em .35em; borde
 @media (min-width: 640px) { .cards-4, .cards-3, .cols-2 { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 768px) { .cards-4 { grid-template-columns: repeat(3, 1fr); } .cards-3, .cols-3 { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 1024px) { .cards-4 { grid-template-columns: repeat(4, 1fr); } }
+.cards-5 { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 768px) { .cards-5 { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1024px) { .cards-5 { grid-template-columns: repeat(5, 1fr); } }
 .cards-4.tight { grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 768px) { .cards-4.tight { grid-template-columns: repeat(4, 1fr); } }
 .group-grid { grid-template-columns: repeat(2, 1fr); gap: .75rem; }
@@ -424,3 +427,6 @@ ul.plain li { list-style: none; }
 .prose ul { list-style: disc; padding-left: 1.5rem; margin-bottom: 1rem; }
 .prose li + li { margin-top: .375rem; }
 .prose strong { font-weight: 600; }
+
+/* Shop cards: category icon instead of a stock photo */
+.product-ph { display: flex; align-items: center; justify-content: center; height: 7rem; background: var(--muted-bg, rgba(127,127,127,.08)); color: var(--primary); border-bottom: 1px solid var(--border); }

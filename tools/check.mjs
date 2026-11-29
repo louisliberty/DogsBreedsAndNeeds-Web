@@ -40,6 +40,7 @@ for (const file of htmlFiles) {
     if (descs.has(desc)) problems.push(`${url}: duplicate description with ${descs.get(desc)}`);
     titles.set(title, url); descs.set(desc, url);
   }
+  if (/PLACEHOLDER-AFFILIATE|tag=PLACEHOLDER/i.test(html)) problems.push(`${url}: placeholder affiliate ID in a link`);
   for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     try { JSON.parse(m[1]); } catch { problems.push(`${url}: invalid JSON-LD`); }
   }

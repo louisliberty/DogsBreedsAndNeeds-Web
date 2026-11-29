@@ -3,10 +3,11 @@ import { icon } from "../lib/icons.mjs";
 import { breadcrumb, breadcrumbLd, pageHero } from "../lib/components.mjs";
 import { markdown } from "../lib/markdown.mjs";
 import {
-  breeds, breedBySlug, rescues, rescuesBySlug, articles, products, BREED_GROUPS, PRODUCT_CATEGORIES,
+  breeds, breedBySlug, rescues, rescuesBySlug, articles, BREED_GROUPS,
   ARTICLE_CATEGORIES, breedThumb, breedAlt, fmtDate, DOMAIN, SITE_NAME,
 } from "../lib/data.mjs";
 import { raw } from "../lib/html.mjs";
+import { SHOP_CATEGORIES } from "../lib/shop.mjs";
 
 /* ---------------- Rescue ---------------- */
 
@@ -198,65 +199,13 @@ function blogPost(a) {
 
 export const blogPosts = () => articles.map(blogPost);
 
-/* ---------------- Products ---------------- */
-
-function productCard(p) {
-  const primary = p.retailers?.[0];
-  const tier = p.priceTier
-    ? h`<span class="price" title="${p.priceTier === "$" ? "Budget-friendly" : p.priceTier === "$$" ? "Mid-range" : "Premium"}"><b>${p.priceTier}</b><span>${"$$$".slice(p.priceTier.length)}</span></span>`
-    : "";
-  return h`<article class="card product" data-category="${p.category}">
-  <div class="media-43 product-img">${p.imageUrl ? h`<img src="${p.imageUrl}" alt="${p.name}" width="480" height="360" loading="lazy" decoding="async">` : icon("bag", "ic ic-hero muted")}</div>
-  <div class="card-body col">
-    <div class="row-between mb-2"><span class="badge">${p.category}</span><span class="row-start">${p.editorsPick ? h`<span class="badge badge-primary">${icon("sparkles", "ic ic-xs")} Editor's Pick</span>` : ""}${tier}</span></div>
-    ${p.brand ? h`<p class="eyebrow">${p.brand}</p>` : ""}
-    <h3 class="h4 mb-2">${p.name}</h3>
-    <p class="muted small mb-3 clamp-3">${p.description}</p>
-    ${p.bestFor?.length ? h`<p class="xsmall strong mb-1">Best for</p><div class="badges mb-3">${p.bestFor.slice(0, 3).map((b) => h`<span class="badge badge-secondary">${b}</span>`)}</div>` : ""}
-    <div class="product-foot">
-      <p class="muted xsmall"><span class="strong fg">${p.editorsPick ? "Why we picked it: " : "Why we recommend: "}</span>${p.editorsNote || p.whyRecommended}</p>
-      ${p.tags?.length ? h`<div class="badges">${p.tags.slice(0, 4).map((t) => h`<span class="tag">${icon("leaf", "ic ic-xxs")} ${t}</span>`)}</div>` : ""}
-      ${primary ? h`<a href="${primary.url}" class="btn btn-primary btn-sm w-full" target="_blank" rel="sponsored noopener">View on ${primary.retailer} ${icon("external")}</a>` : ""}
-      ${p.retailers?.length > 1 ? h`<p class="xsmall center muted">Also at ${p.retailers.slice(1).map((r, i) => h`${i ? ", " : ""}<a href="${r.url}" target="_blank" rel="sponsored noopener">${r.retailer}</a>`)}</p>` : ""}
-    </div>
-  </div>
-</article>`;
-}
-
-export function productsPage() {
-  const picks = products.filter((p) => p.editorsPick).slice(0, 6);
-  const body = h`
-<div class="wrap-lg page">
-  ${pageHero("bag", "Vet-reviewed picks. No mystery ingredients. No mystery materials.", "A small, opinionated list of dog products we'd actually buy, chosen for ingredient transparency, durable materials, and brands that stand behind what they sell.")}
-  <section class="card card-pad card-primary mb-8 row-start">
-    ${icon("shieldCheck", "ic text-primary")}
-    <p class="small"><strong>Affiliate disclosure: </strong>Some links below are affiliate links and we may earn a commission if you buy, at no extra cost to you. Editorial picks come first; affiliate status never decides what's listed. <a href="/products/how-we-choose">How we choose products →</a></p>
-  </section>
-  ${picks.length ? h`<section class="mb-10">
-    <div class="row-start wrap-row mb-4">${icon("sparkles", "ic text-primary")}<h2 class="h3">Editor's Picks</h2><span class="muted xsmall">· Things we've tested and would recommend without hesitation</span></div>
-    <div class="grid cards-3">${picks.map(productCard)}</div>
-  </section>` : ""}
-  <h2 class="h3 mb-3">Browse by category</h2>
-  <div class="chips mb-6">${["All", ...PRODUCT_CATEGORIES].map((c, i) => h`<button type="button" class="chip${i === 0 ? " is-active" : ""}" data-product-cat="${c}" aria-pressed="${i === 0}">${c}</button>`)}</div>
-  <div class="grid cards-3" data-product-grid>${products.map(productCard)}</div>
-  <div class="empty" data-product-empty hidden>${icon("help", "ic ic-hero muted")}<h3>Nothing in this category yet</h3><p class="muted small">We're adding picks slowly and only when we'd genuinely recommend them. Try another category for now.</p></div>
-</div>`;
-  return {
-    path: "/products",
-    title: "Eco-Friendly Dog Products: Vet-Reviewed Picks | Dog Breeds & Needs",
-    description: "Clean, vet-reviewed dog product picks for food, toys, leashes, grooming, beds, and supplements. Transparent ingredients, traceable materials, and an honest affiliate disclosure.",
-    scripts: ["products"],
-    body,
-  };
-}
-
 /* ---------------- Sitemap & 404 ---------------- */
 
 export function sitemapPage() {
   const main = [
     ["/", "Home"], ["/breeds", "All Breeds"], ["/compare", "Compare Breeds"], ["/dog-breed-selector", "Breed Quiz"],
     ["/ethical-sourcing", "Ethical Sourcing Guide"], ["/find-a-breeder", "Find an Ethical Breeder"], ["/rescue", "Rescue Directory"],
-    ["/blog", "Blog"], ["/products", "Products"], ["/products/how-we-choose", "How We Choose Products"], ["/about", "About"],
+    ["/blog", "Blog"], ["/products", "Shop"], ...SHOP_CATEGORIES.map((c) => [`/products/${c.slug}`, `Shop: ${c.name}`]), ["/products/how-we-choose", "How We Choose Products"], ["/about", "About"],
     ["/privacy", "Privacy Policy"], ["/terms", "Terms of Service"],
   ];
   const body = h`

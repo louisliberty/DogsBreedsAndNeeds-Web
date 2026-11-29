@@ -16,7 +16,7 @@ const GET_A_DOG = [
 ];
 const TRAILING = [
   { href: "/blog", label: "Blog" },
-  { href: "/products", label: "Products" },
+  { href: "/products", label: "Shop" },
 ];
 const LEGAL = [
   { href: "/about", label: "About" },

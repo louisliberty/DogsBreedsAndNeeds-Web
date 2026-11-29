@@ -11,7 +11,9 @@ import breedsIndex from "./pages/breeds.mjs";
 import breedPages from "./pages/breed.mjs";
 import { compare, quiz, quizResults } from "./pages/tools.mjs";
 import { ethicalSourcing, findABreeder, about, howWeChoose, privacy, terms } from "./pages/guides.mjs";
-import { rescueHub, rescueBreedPages, blogIndex, blogPosts, productsPage, sitemapPage, notFound } from "./pages/listings.mjs";
+import { shopHome, shopCategoryPages } from "./pages/shop.mjs";
+import { SHOP_CATEGORIES } from "./lib/shop.mjs";
+import { rescueHub, rescueBreedPages, blogIndex, blogPosts, sitemapPage, notFound } from "./pages/listings.mjs";
 
 const DIST = path.join(ROOT, "dist");
 const started = Date.now();
@@ -53,7 +55,7 @@ writeFileSync(path.join(DIST, "data/breeds.json"), JSON.stringify(traitData));
 const pages = [
   home(), breedsIndex(), ...breedPages(), compare(), quiz(), quizResults(),
   ethicalSourcing(), findABreeder(), rescueHub(), ...rescueBreedPages(),
-  blogIndex(), ...blogPosts(), productsPage(), howWeChoose(), about(), privacy(), terms(), sitemapPage(), notFound(),
+  blogIndex(), ...blogPosts(), shopHome(), ...shopCategoryPages(), howWeChoose(), about(), privacy(), terms(), sitemapPage(), notFound(),
 ];
 const seen = new Set();
 for (const page of pages) {
@@ -80,6 +82,7 @@ let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sit
 const url = (loc, lastmod, cf, pr, extra = "") =>
   `  <url>\n    <loc>${DOMAIN}${loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${cf}</changefreq>\n    <priority>${pr}</priority>\n${extra}  </url>\n`;
 for (const [loc, pr, cf] of STATIC) xml += url(loc, today, cf, pr);
+for (const c of SHOP_CATEGORIES) xml += url(`/products/${c.slug}`, today, "monthly", "0.6");
 for (const b of breeds) {
   xml += url(`/breeds/${b.slug}`, day(b.lastUpdated), "monthly", "0.6", b.photo === false ? "" :
     `    <image:image>\n      <image:loc>${DOMAIN}/breeds/${b.slug}.webp</image:loc>\n      <image:title>${xmlEsc(`${b.name}, ${b.sizeCategory} ${b.breedGroup} dog breed portrait`)}</image:title>\n    </image:image>\n`);
