@@ -10748,7 +10748,7 @@
   "slug": "glen-of-imaal-terrier",
   "breedGroup": "Terrier",
   "originCountry": "Ireland",
-  "yearRecognized": null,
+  "yearRecognized": 2004,
   "sizeCategory": "Small",
   "weightRange": "32-40 lbs",
   "heightRange": "12.5-14 in",
@@ -10766,60 +10766,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Brushing and stripping periodically",
-  "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, allergies",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Glen of Imaal Terrier's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Glen of Imaal Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Glen of Imaal Terrier's lineage traces back to Ireland, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Glen of Imaal Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Glen of Imaal Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Glen of Imaal Terriers were used to turn meat-cooking spits by running on a wheel.",
-  "personalityDeepDive": "Owners who live with the Glen of Imaal Terrier consistently describe them as gentle, spirited and bold, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Glen of Imaal Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Glen of Imaal Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Glen of Imaal Terrier has an average lifespan of 10-15 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, allergies. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About 45 minutes to an hour of walks and play daily",
+  "groomingFrequency": "Brush weekly; hand-strip 2 to 3 times a year",
+  "commonHealthIssues": "Progressive retinal atrophy (crd3), hip and elbow dysplasia, allergies, skin problems",
+  "dietNotes": "Feed a quality diet in measured portions. Glens are food-motivated and can gain weight, which strains their back and joints, so count treats.",
+  "trainingNotes": "Glen of Imaal Terriers are intelligent but stubborn. Use patient, positive, reward-based training with short sessions. Socialize your puppy with people, dogs, and new places. Earthdog, barn hunt, and rally are good outlets.",
+  "history": "The Glen of Imaal Terrier comes from the Glen of Imaal, a remote valley in the Wicklow Mountains of Ireland. Farmers there kept these tough, low-slung terriers to hunt badgers, foxes, and rats. They were also used as 'turnspit' dogs, running in a wheel to turn meat roasting over the fire, and some were used in dog fighting.\n\nThe breed was recognized by the Irish Kennel Club in 1934. It remained rare, and a few dedicated breeders kept it going. Glens came to the United States in the 1980s, and the AKC recognized the Glen of Imaal Terrier in 2004. It remains one of the rarer terrier breeds.",
+  "personalityDeepDive": "Glen of Imaal Terriers are gentle, spirited, and bold. They are affectionate with their families and usually good with children. Many are calmer and quieter than other terriers, often called a 'big dog on short legs'.\n\nThey still have terrier traits: tenacity, independence, and a strong prey drive. Some Glens are assertive with other dogs, particularly of the same sex.\n\nGlens are intelligent but can be stubborn. They are generally not big barkers and tend to bark only when there's a reason.",
+  "livingWith": "Glen of Imaal Terriers adapt well to apartments or houses and need moderate exercise. A securely fenced yard is helpful, but they dig. Keep them leashed in unfenced areas.\n\nTheir wiry coat sheds little and needs moderate grooming. Glens have a long back and short, bowed front legs, so discourage repeated jumping on and off furniture, especially as puppies. They may not be safe with cats or small pets unless raised together. Glens enjoy walks, short hikes, and sniffing games, and many are content to relax at home after a good outing. They do best when they're included in family life rather than left alone for long hours.",
+  "healthCareGuide": "Ask breeders for a DNA test for progressive retinal atrophy (crd3), which leads to blindness, and for OFA hip and elbow results. PRA is a key concern in the breed.\n\nOther conditions include hip and elbow dysplasia, allergies, and skin problems. Glens typically live 10 to 15 years. Keep your Glen at a healthy weight and have the eyes checked regularly as your dog ages.",
   "funFact": "Glen of Imaal Terriers were used to turn meat-cooking spits by running on a wheel.",
-  "famousQuote": "\"Every Glen of Imaal Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A rare, sturdy Irish terrier from the Wicklow Mountains: gentle, spirited, and bold, and quieter than most terriers.",
   "popularity": 165,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:21:35.061",
   "funFacts": [
-   "Glen of Imaal Terriers were used to turn meat-cooking spits by running on a wheel.",
-   "The Glen of Imaal Terrier originated in Ireland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Glen of Imaal Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Glen of Imaal Terrier lifespan is 10-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Glens were once used as 'turnspit' dogs, turning roasting meat over the fire.",
+   "The Glen of Imaal Terrier is one of the rarer terrier breeds.",
+   "Glens are often described as a 'big dog on short legs'.",
+   "The breed comes from a remote valley in Ireland's Wicklow Mountains."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. Don't assume a \"moderate energy\" label like the Glen of Imaal Terrier's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Glen of Imaal Terrier: their Ireland origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Glen of Imaal Terrier owner understands the breed's terrier-group heritage from Ireland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Glen of Imaal Terrier (notably hip dysplasia and  progressive retinal atrophy) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing and stripping periodically. Coat care is centered on brushing and stripping periodically. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Glens are as noisy and hyper as other terriers. They're generally calmer and quieter. Another misconception is that they're small dogs; they're sturdy and heavy for their height.",
+  "idealOwnerProfile": "Families and individuals who want a sturdy, gentle, quieter terrier and enjoy moderate outdoor activities.",
+  "notGoodFor": "Homes with cats or small pets, multi-dog homes with same-sex dogs, and owners who want an off-leash dog.",
+  "groomingGuide": "The medium-length, harsh outer coat and soft undercoat need weekly brushing and hand-stripping two or three times a year. Trim around the eyes and feet. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Glen of Imaal Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Glen of Imaal Terrier a good family dog?"
+    "question": "Are Glen of Imaal Terriers good family dogs?",
+    "answer": "Yes. They're gentle, affectionate, and usually good with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Glen of Imaal Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Glen of Imaal Terrier need?"
+    "question": "Do Glens shed?",
+    "answer": "Lightly. Hand-stripping removes dead hair."
    },
    {
-    "answer": "Glen of Imaal Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Glen of Imaal Terriers easy to train?"
+    "question": "Do Glen of Imaal Terriers bark a lot?",
+    "answer": "Less than most terriers; they usually bark only for a reason."
    },
    {
-    "answer": "Their medium coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Glen of Imaal Terriers shed?"
+    "question": "How much exercise does a Glen need?",
+    "answer": "About 45 minutes to an hour of walks and play daily."
    },
    {
-    "answer": "The typical Glen of Imaal Terrier lifespan is 10-15 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, allergies.",
-    "question": "What is the lifespan of a Glen of Imaal Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Glen of Imaal Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Glen of Imaal Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Glen of Imaal Terrier good with other dogs?"
+    "question": "How long do Glen of Imaal Terriers live?",
+    "answer": "Typically 10 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Kuvasz",
@@ -12042,7 +12035,7 @@
   "slug": "portuguese-podengo-pequeno",
   "breedGroup": "Hound",
   "originCountry": "Portugal",
-  "yearRecognized": null,
+  "yearRecognized": 2013,
   "sizeCategory": "Small",
   "weightRange": "9-13 lbs",
   "heightRange": "8-12 in",
@@ -12060,60 +12053,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Patellar luxation, eye problems, Legg-Calve-Perthes",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Portuguese Podengo Pequeno's life stage and small size. Active Portuguese Podengo Pequenos burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Portuguese Podengo Pequenos are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Portuguese Podengo Pequeno learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Portuguese Podengo Pequeno's lineage traces back to Portugal, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Portuguese Podengo Pequeno carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Portuguese Podengo Pequeno is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Portuguese Podengo Pequenos are the smallest of three Podengo sizes and are expert rabbit hunters.",
-  "personalityDeepDive": "Owners who live with the Portuguese Podengo Pequeno consistently describe them as charming, lively and playful, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Portuguese Podengo Pequeno thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Portuguese Podengo Pequeno is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Portuguese Podengo Pequeno has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, eye problems, legg-calve-perthes. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Patellar luxation, Legg-Calvé-Perthes disease, eye problems, dental disease",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Keep treats small and count them to avoid weight gain. Puzzle feeders and snuffle mats add mental exercise at mealtimes.",
+  "trainingNotes": "Pequenos are intelligent but independent. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Teach a reliable recall early, though prey drive may override it. Lure coursing, barn hunt, agility, and nose work are excellent outlets.",
+  "history": "The Portuguese Podengo Pequeno is the smallest of three Portuguese Podengo sizes, along with the medium (Médio) and large (Grande). Podengos are ancient, primitive hunting dogs thought to descend from hounds brought to the Iberian Peninsula by Phoenician traders more than 2,000 years ago. The Pequeno was used to hunt rabbits in rocky, brushy terrain, flushing them from dense cover and holes, while larger Podengos hunted bigger game.\n\nPodengos are also said to have sailed on Portuguese ships during the Age of Exploration, keeping rats in check. The breed is considered a national treasure in Portugal. The Portuguese Podengo Pequeno came to the United States in the 1990s, and the AKC recognized it in the Hound Group in 2013.",
+  "personalityDeepDive": "Portuguese Podengo Pequenos are charming, lively, and playful. They are affectionate with their families and often good with children who can handle their energy. Many are reserved with strangers and make alert watchdogs.\n\nAs primitive hunting dogs, they are independent, curious, and alert, with a strong prey drive. They hunt by both sight and scent, and they love to dig, chase, and explore.\n\nPequenos are intelligent and can learn quickly, but they may be stubborn. They are generally good with other dogs but may not be safe with cats or small pets. Many Pequenos are clever escape artists and problem-solvers, so they need both physical exercise and puzzles to keep them out of trouble.",
+  "livingWith": "Portuguese Podengo Pequenos adapt to apartments or houses as long as they get daily exercise and mental stimulation. A securely fenced yard is essential, since they dig, climb, and jump. Keep them leashed in unfenced areas.\n\nThey come in two coat types, smooth and wire, and both shed lightly. Pequenos are sensitive to cold and may need a sweater in winter. They can be vocal, so teach a 'quiet' cue early. They dislike being left alone for long periods and may become destructive if bored.",
+  "healthCareGuide": "Ask breeders for patella evaluations and an eye exam. Patellar luxation and Legg-Calvé-Perthes disease are the most common orthopedic concerns.\n\nDental disease is common in small breeds, so brush teeth often and plan for regular cleanings. Portuguese Podengo Pequenos are generally healthy and typically live 12 to 15 years.",
   "funFact": "Portuguese Podengo Pequenos are the smallest of three Podengo sizes and are expert rabbit hunters.",
-  "famousQuote": "\"Every Portuguese Podengo Pequeno owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Portugal's tiny rabbit hunter: a charming, lively, playful primitive hound with big ears and a smooth or wire coat.",
   "popularity": 164,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:21:35.061",
   "funFacts": [
-   "Portuguese Podengo Pequenos are the smallest of three Podengo sizes and are expert rabbit hunters.",
-   "The Portuguese Podengo Pequeno originated in Portugal, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Portuguese Podengo Pequeno shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Portuguese Podengo Pequeno lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Portuguese Podengo comes in three sizes: Pequeno, Médio, and Grande.",
+   "Podengos are thought to descend from hounds brought by Phoenician traders.",
+   "Pequenos come in smooth and wire coat types.",
+   "Podengos are said to have sailed on Portuguese ships to control rats."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Portuguese Podengo Pequeno. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Portuguese Podengo Pequeno: their Portugal origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Portuguese Podengo Pequeno owner understands the breed's hound-group heritage from Portugal and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Portuguese Podengo Pequeno (notably patellar luxation and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Pequenos are Chihuahua mixes. They're an ancient Portuguese hunting breed. Another misconception is that small dogs are lap dogs; Pequenos are energetic hunters.",
+  "idealOwnerProfile": "Active families and individuals who want a lively, playful, low-maintenance small hound and enjoy outdoor activities.",
+  "notGoodFor": "Homes with cats or small pets, owners who want an off-leash dog, and people away for long hours.",
+  "groomingGuide": "Smooth coats need weekly brushing with a soft brush or hound glove. Wire coats need weekly brushing and occasional tidying, and have a small beard. Neither should be trimmed or clipped. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Portuguese Podengo Pequeno is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Portuguese Podengo Pequeno a good family dog?"
+    "question": "Are Portuguese Podengo Pequenos good family dogs?",
+    "answer": "Yes, for active families. They're affectionate and playful."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Portuguese Podengo Pequenos commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Portuguese Podengo Pequeno need?"
+    "question": "Do Podengo Pequenos shed?",
+    "answer": "Lightly. Weekly brushing helps."
    },
    {
-    "answer": "Portuguese Podengo Pequenos are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Portuguese Podengo Pequenos easy to train?"
+    "question": "Do Podengo Pequenos bark a lot?",
+    "answer": "They're alert watchdogs and can be vocal."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Portuguese Podengo Pequenos shed?"
+    "question": "How much exercise does a Pequeno need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Portuguese Podengo Pequeno lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, eye problems, legg-calve-perthes.",
-    "question": "What is the lifespan of a Portuguese Podengo Pequeno?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Portuguese Podengo Pequenos live in an apartment?"
-   },
-   {
-    "answer": "The Portuguese Podengo Pequeno is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Portuguese Podengo Pequeno good with other dogs?"
+    "question": "How long do Podengo Pequenos live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Finnish Spitz",
