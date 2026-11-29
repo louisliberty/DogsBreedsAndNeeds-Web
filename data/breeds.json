@@ -11444,7 +11444,7 @@
   "slug": "harrier",
   "breedGroup": "Hound",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Medium",
   "weightRange": "45-60 lbs",
   "heightRange": "19-21 in",
@@ -11462,60 +11462,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 5,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, eye conditions, ear infections",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Harrier's life stage and medium size. Active Harriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Harriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Harrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Harrier's lineage traces back to England, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Harrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Harrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Harriers look like smaller versions of English Foxhounds and have hunted hare since the 1200s.",
-  "personalityDeepDive": "Owners who live with the Harrier consistently describe them as friendly, outgoing and people-oriented, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, excellent with other dogs, and excellent with new people; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Harrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Harrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Harrier has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, ear infections. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Hip dysplasia, eye problems, ear infections, epilepsy",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Harriers are food-motivated, so count treats and secure food and trash. Very active hounds may need more food; less active ones gain weight easily.",
+  "trainingNotes": "Harriers are intelligent but independent and easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, and running are excellent outlets. Start recall training early, but always keep your Harrier leashed or fenced outdoors. Short, fun sessions work best.",
+  "history": "The Harrier is an old English scenthound developed to hunt hare in packs, with hunters following on foot or on horseback. Packs of Harriers are recorded in England as early as the 13th century, making it one of the older hound breeds. Its ancestors may include the old Southern Hound, the Talbot, and the Foxhound; it's sometimes described as a smaller Foxhound.\n\nHarriers came to the American colonies in the 1700s and were used for hunting. The AKC recognized the Harrier in 1885, one of the earliest breeds registered. Today it is one of the rarest AKC breeds, with very few registered each year.",
+  "personalityDeepDive": "Harriers are friendly, outgoing, and people-oriented. They love people, including strangers, and are excellent with children and other dogs, since they were bred to hunt in packs.\n\nThey are energetic, cheerful, and driven by scent. Once on a trail, they are hard to call back. Harriers are intelligent but independent and can be stubborn.\n\nThey are vocal, with a melodious bay, and they thrive on company. A lone Harrier may become noisy or destructive. At home, a well-exercised Harrier is usually mellow, playful, and affectionate, and many love to snuggle on the couch.",
+  "livingWith": "A Harrier needs an active family, plenty of exercise, and a securely fenced yard. Keep them leashed in unfenced areas, because their nose will override recall. They are not suited to apartments or sedentary lifestyles.\n\nTheir short coat is easy to care for, but they shed moderately. Their voice may not suit close neighbors. Harriers do best with another dog for company and families who are home much of the day.\n\nThey have great stamina and enjoy running, hiking, and scent games. Puzzle feeders help keep their busy noses occupied.",
+  "healthCareGuide": "Ask breeders for OFA hip results and an eye exam. Hip dysplasia is the most common orthopedic concern.\n\nEar infections are common, so clean and dry ears weekly. Epilepsy is also seen. Harriers are generally healthy and typically live 12 to 15 years. Keep your Harrier at a healthy weight to protect its joints, and keep up with dental care.",
   "funFact": "Harriers look like smaller versions of English Foxhounds and have hunted hare since the 1200s.",
-  "famousQuote": "\"Every Harrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A friendly, outgoing, people-oriented English pack hound, sized between a Beagle and a Foxhound and bred to hunt hare.",
   "popularity": 199,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:33:16.314",
   "funFacts": [
-   "Harriers look like smaller versions of English Foxhounds and have hunted hare since the 1200s.",
-   "The Harrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Harrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Harrier lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Packs of Harriers are recorded in England as early as the 13th century.",
+   "The Harrier is sized between the Beagle and the English Foxhound.",
+   "The Harrier is one of the rarest AKC breeds.",
+   "Harriers were named for the hare they hunted."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Harrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Harrier: their England origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Harrier owner understands the breed's hound-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Harrier (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Harriers are large Beagles. They're a separate, older breed. Another misconception is that hounds are lazy; Harriers need lots of exercise.",
+  "idealOwnerProfile": "Active families with fenced yards and another dog who want a friendly, sociable hound and don't mind baying.",
+  "notGoodFor": "Apartment dwellers, close neighbors who dislike noise, sedentary households, and owners who want an off-leash dog.",
+  "groomingGuide": "The short, dense, hard coat needs weekly brushing with a rubber curry or hound glove. Bathe as needed. Clean ears weekly. Trim nails regularly and brush teeth. Check paws and coat for burrs and ticks after outdoor adventures.",
   "faqs": [
    {
-    "answer": "Yes, the Harrier is generally an excellent family dog. With children they are excellent with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Harrier a good family dog?"
+    "question": "Are Harriers good family dogs?",
+    "answer": "Yes. They're friendly, outgoing, and excellent with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Harriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Harrier need?"
+    "question": "Do Harriers shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Harriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Harriers easy to train?"
+    "question": "Do Harriers bark a lot?",
+    "answer": "Yes. They have a melodious bay."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Harriers shed?"
+    "question": "What's the difference between a Harrier and a Beagle?",
+    "answer": "Harriers are larger and a separate breed."
    },
    {
-    "answer": "The typical Harrier lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, ear infections.",
-    "question": "What is the lifespan of a Harrier?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Harriers live in an apartment?"
-   },
-   {
-    "answer": "The Harrier is excellent with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Harrier good with other dogs?"
+    "question": "How long do Harriers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "American English Coonhound",
@@ -13851,7 +13844,7 @@
   "slug": "chinook",
   "breedGroup": "Working",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2013,
   "sizeCategory": "Large",
   "weightRange": "50-90 lbs",
   "heightRange": "22-26 in",
@@ -13869,60 +13862,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, seizures, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Chinook's life stage and large size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Chinooks are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Chinook's lineage traces back to United States, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Chinook carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Chinook is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Chinooks are the state dog of New Hampshire and were bred for sled dog racing.",
-  "personalityDeepDive": "Owners who live with the Chinook consistently describe them as smart, patient and devoted, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Chinook thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Chinook is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Chinook has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, seizures, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "About an hour of exercise daily, ideally hiking, running, or pulling",
+  "groomingFrequency": "Brush weekly; daily during seasonal sheds",
+  "commonHealthIssues": "Hip dysplasia, seizures, eye problems (cataracts), cryptorchidism, allergies",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Chinook lean and fit. Working sled dogs may need more calories in winter. Count treats, since Chinooks can gain weight when less active.",
+  "trainingNotes": "Chinooks are intelligent and eager to please, but sensitive. Use gentle, positive, reward-based training with varied sessions. Socialize your puppy extensively with people, dogs, and new places to reduce shyness. Sledding, skijoring, carting, agility, and obedience are excellent outlets.",
+  "history": "The Chinook was developed in New Hampshire in the early 1900s by Arthur Walden, an adventurer and sled-dog driver. In 1917, his lead dog, Chinook, was born from a mastiff-type farm dog and a Greenland Husky. Chinook was strong, gentle, and intelligent, and Walden bred him with German and Belgian Shepherds and other breeds to create a powerful, friendly sled dog.\n\nChinooks gained fame on Admiral Richard Byrd's 1928 Antarctic expedition, where Chinook himself, then elderly, disappeared. By the 1960s, the breed was near extinction, with only a handful of dogs left; dedicated breeders saved it. The Chinook is New Hampshire's state dog, and the AKC recognized it in the Working Group in 2013.",
+  "personalityDeepDive": "Chinooks are smart, patient, and devoted. They are affectionate with their families and usually excellent with children. Many are reserved or shy with strangers at first but are not aggressive.\n\nThey are calm and gentle at home, but they enjoy outdoor activities and have plenty of stamina. Chinooks are intelligent and eager to please, but they can be sensitive and respond poorly to harsh handling.\n\nThey often get along well with other dogs. Chinooks thrive on companionship and may become anxious or destructive if left alone for long periods.",
+  "livingWith": "A Chinook needs an active family, daily exercise, and a fenced yard. They enjoy hiking, running, skijoring, carting, and sledding. They handle cold well but need shade and cooling in hot weather.\n\nTheir thick double coat sheds moderately year-round and heavily twice a year. Chinooks are generally quiet, though some 'woo' or talk. They do best with families who include them in daily activities.\n\nChinooks are gentle with children and make good family hiking partners. They are not ideal for homes where they'd be alone for long hours.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and information about family history of seizures. Hip dysplasia, seizures, and cataracts are the main concerns in the breed.\n\nOther conditions include cryptorchidism (retained testicles) and allergies. Chinooks typically live 12 to 15 years. Regular checkups and keeping your Chinook lean support healthy joints and a long life.",
   "funFact": "Chinooks are the state dog of New Hampshire and were bred for sled dog racing.",
-  "famousQuote": "\"Every Chinook owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "New Hampshire's state dog: a rare, tawny American sled dog that is smart, patient, and devoted to its family.",
   "popularity": 198,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:33:16.314",
   "funFacts": [
-   "Chinooks are the state dog of New Hampshire and were bred for sled dog racing.",
-   "The Chinook originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Chinook shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Chinook lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Chinook is New Hampshire's official state dog.",
+   "The breed is named after Arthur Walden's lead dog, Chinook, born in 1917.",
+   "Chinooks went on Admiral Byrd's 1928 Antarctic expedition.",
+   "By the 1960s, only a handful of Chinooks remained."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Don't assume a \"moderate energy\" label like the Chinook's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Chinook: their United States origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Chinook owner understands the breed's working-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Chinook (notably hip dysplasia and  seizures) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Their double coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Chinooks are Huskies or Malamutes. They're a distinct American sled dog breed. Another misconception is that sled dogs are hyperactive; Chinooks are calm at home.",
+  "idealOwnerProfile": "Active families in cooler climates who want a gentle, devoted, versatile working dog and enjoy outdoor activities.",
+  "notGoodFor": "Hot climates without air conditioning, people who dislike dog hair, owners away for long hours, and anyone wanting a guard dog.",
+  "groomingGuide": "The thick, medium-length double coat needs weekly brushing with a slicker brush and undercoat rake, and daily brushing during heavy sheds. Never shave the coat. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Chinook is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Chinook a good family dog?"
+    "question": "Are Chinooks good family dogs?",
+    "answer": "Yes. They're gentle, patient, and excellent with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Chinooks commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Chinook need?"
+    "question": "Do Chinooks shed?",
+    "answer": "Yes, moderately year-round and heavily twice a year."
    },
    {
-    "answer": "Chinooks are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Chinooks easy to train?"
+    "question": "Are Chinooks rare?",
+    "answer": "Yes. They're one of the rarer AKC breeds."
    },
    {
-    "answer": "Their double coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Chinooks shed?"
+    "question": "How much exercise does a Chinook need?",
+    "answer": "About an hour of exercise daily."
    },
    {
-    "answer": "The typical Chinook lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, seizures, eye problems.",
-    "question": "What is the lifespan of a Chinook?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Chinooks live in an apartment?"
-   },
-   {
-    "answer": "The Chinook is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Chinook good with other dogs?"
+    "question": "How long do Chinooks live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Barbet",
