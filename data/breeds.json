@@ -6687,7 +6687,7 @@
   "slug": "curly-coated-retriever",
   "breedGroup": "Sporting",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1924,
   "sizeCategory": "Large",
   "weightRange": "60-95 lbs",
   "heightRange": "23-27 in",
@@ -6705,60 +6705,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Occasional brushing, no trimming",
-  "commonHealthIssues": "Hip dysplasia, bloat, eye conditions",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Curly-Coated Retriever's life stage and large size. Active Curly-Coated Retrievers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Curly-Coated Retrievers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Curly-Coated Retriever learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Curly-Coated Retriever's lineage traces back to England, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Curly-Coated Retriever carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Curly-Coated Retriever sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Curly-Coated Retrievers are the oldest of the retriever breeds.",
-  "personalityDeepDive": "Owners who live with the Curly-Coated Retriever consistently describe them as confident, proud and wickedly smart, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Curly-Coated Retriever thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Curly-Coated Retriever is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Curly-Coated Retriever has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, eye conditions. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, ideally swimming or retrieving",
+  "groomingFrequency": "Wet down and let air-dry; occasional trimming; minimal brushing",
+  "commonHealthIssues": "Hip and elbow dysplasia, bloat, eye problems (PRA, distichiasis), follicular dysplasia (pattern baldness), exercise-induced collapse",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions split into two meals. Avoid exercise around mealtimes to reduce bloat risk. Keep your Curly lean and fit.",
+  "trainingNotes": "Curly-Coated Retrievers are intelligent but can be stubborn and easily bored. Use positive, reward-based training with varied, challenging sessions. Socialize your puppy with people, dogs, and new places. Hunting, hunt tests, dock diving, agility, and tracking are excellent outlets.",
+  "history": "The Curly-Coated Retriever is considered one of the oldest retriever breeds, developed in England by the late 1700s. Its ancestors likely include the extinct English Water Spaniel, the retrieving setter, the St. John's water dog of Newfoundland, and possibly the Poodle and Irish Water Spaniel. Gamekeepers and poachers alike valued Curlies for retrieving ducks and upland game from land and icy water.\n\nThe Curly was one of the first breeds shown in England, in 1860, and was popular with English hunters until the Labrador and Golden Retriever overtook it in the early 1900s. Curlies came to the United States in 1907, and the AKC recognized the breed in 1924. It remains relatively rare.",
+  "personalityDeepDive": "Curly-Coated Retrievers are confident, proud, and wickedly smart. They are affectionate with their families but often more reserved with strangers than other retrievers. Many have an independent streak and a sense of humor.\n\nThey are high-energy, athletic, and tireless, bred to work long days in the field. Curlies mature slowly and can stay puppyish until three years old. They are intelligent and capable but can be stubborn and easily bored by repetitive training.\n\nCurlies are generally good with children and other dogs. They are calm at home when exercised, but a bored Curly can be destructive.",
+  "livingWith": "A Curly-Coated Retriever needs an active family, daily vigorous exercise, and a fenced yard. They love swimming, retrieving, hiking, and running. They are not suited to apartments or sedentary homes.\n\nTheir tight, crisp curls shed moderately, especially seasonally, and are easy to care for; brushing actually ruins the curls. Curlies are hardy in cold, wet weather. They do best with families who include them in daily activities.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, cardiac screening, and DNA tests for exercise-induced collapse (EIC), glycogen storage disease (GSD IIIa), and progressive retinal atrophy. Hip and elbow dysplasia are common.\n\nBloat is a risk in this deep-chested breed. Follicular dysplasia, a type of patterned hair loss, is seen in some Curlies. Curly-Coated Retrievers typically live 10 to 12 years.",
   "funFact": "Curly-Coated Retrievers are the oldest of the retriever breeds.",
-  "famousQuote": "\"Every Curly-Coated Retriever owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "One of the oldest retrievers: a confident, proud, wickedly smart gundog covered in tight, water-shedding curls.",
   "popularity": 168,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-29 00:22:54.886",
   "funFacts": [
-   "Curly-Coated Retrievers are the oldest of the retriever breeds.",
-   "The Curly-Coated Retriever originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Curly-Coated Retriever shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Curly-Coated Retriever lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "The Curly-Coated Retriever is considered one of the oldest retriever breeds.",
+   "Curlies were one of the first breeds shown in England, in 1860.",
+   "A Curly's coat is made of tight, crisp curls that shed water.",
+   "Curlies are always solid black or liver."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Curly-Coated Retriever. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Curly-Coated Retriever: their England origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Curly-Coated Retriever owner understands the breed's sporting-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Curly-Coated Retriever (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Occasional brushing, no trimming. Coat care is centered on occasional brushing, no trimming. Curly coats need regular professional grooming and detangling between sessions to stay healthy. Their curly coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Curlies are Labrador–Poodle mixes. They're one of the oldest retriever breeds. Another misconception is that their curly coat needs brushing; brushing ruins it.",
+  "idealOwnerProfile": "Active, experienced owners who want a smart, confident, athletic retriever and enjoy hunting, swimming, or dog sports.",
+  "notGoodFor": "Sedentary households, apartment dwellers, owners away for long hours, and people who want a dog that's friendly with everyone.",
+  "groomingGuide": "The tight, crisp curls should not be brushed, which causes frizz. Instead, wet the coat and let it air-dry so the curls re-form. Trim occasionally to tidy the ears, tail, and feet. Bathe only when needed. Check ears weekly, especially after swimming, trim nails regularly, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Curly-Coated Retriever is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Curly-Coated Retriever a good family dog?"
+    "question": "Are Curly-Coated Retrievers good family dogs?",
+    "answer": "Yes, for active families. They're affectionate but more reserved than other retrievers."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Curly-Coated Retrievers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Curly-Coated Retriever need?"
+    "question": "Do Curly-Coated Retrievers shed?",
+    "answer": "Yes, moderately, especially seasonally."
    },
    {
-    "answer": "Curly-Coated Retrievers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Curly-Coated Retrievers easy to train?"
+    "question": "Should you brush a Curly-Coated Retriever?",
+    "answer": "No. Brushing causes frizz; wet the coat and let it air-dry instead."
    },
    {
-    "answer": "Their curly coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Curly-Coated Retrievers shed?"
+    "question": "How much exercise does a Curly need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Curly-Coated Retriever lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, eye conditions.",
-    "question": "What is the lifespan of a Curly-Coated Retriever?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Curly-Coated Retrievers live in an apartment?"
-   },
-   {
-    "answer": "The Curly-Coated Retriever is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Curly-Coated Retriever good with other dogs?"
+    "question": "How long do Curly-Coated Retrievers live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "American Staffordshire Terrier",
@@ -8987,7 +8980,7 @@
   "slug": "irish-water-spaniel",
   "breedGroup": "Sporting",
   "originCountry": "Ireland",
-  "yearRecognized": null,
+  "yearRecognized": 1884,
   "sizeCategory": "Large",
   "weightRange": "45-68 lbs",
   "heightRange": "21-24 in",
@@ -9005,61 +8998,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Regular trimming and brushing",
-  "commonHealthIssues": "Hip dysplasia, hypothyroidism, eye conditions",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Irish Water Spaniel's life stage and large size. Active Irish Water Spaniels burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Irish Water Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Irish Water Spaniel learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Irish Water Spaniel's lineage traces back to Ireland, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Irish Water Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Irish Water Spaniel is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Irish Water Spaniels have a distinctive 'rat tail', thick at the base and nearly bare at the tip.",
-  "personalityDeepDive": "Owners who live with the Irish Water Spaniel consistently describe them as playful, hardworking and brave, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Irish Water Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Irish Water Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Irish Water Spaniel has an average lifespan of 12-13 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, hypothyroidism, eye conditions. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, ideally swimming or retrieving",
+  "groomingFrequency": "Brush and comb weekly; trim every 6 to 8 weeks",
+  "commonHealthIssues": "Hip dysplasia, hypothyroidism, eye problems, ear infections, drug sensitivities",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your IWS lean and fit, and count treats.",
+  "trainingNotes": "Irish Water Spaniels are intelligent and eager to work but can be stubborn. Use positive, reward-based training with varied, fun sessions. Socialize your puppy extensively with people, dogs, and new places. Hunting, hunt tests, dock diving, agility, and obedience are excellent outlets.",
+  "history": "The Irish Water Spaniel is one of the oldest spaniel breeds, with water dogs of its type described in Ireland for centuries. The modern breed was largely developed in the 1830s by Justin McCarthy of Dublin, whose dog Boatswain is considered a foundation sire. McCarthy kept no records, so the breed's ancestry is uncertain; it may include the Poodle, Portuguese Water Dog, Barbet, and old Irish water spaniels.\n\nIrish Water Spaniels were prized by hunters for retrieving ducks in cold, rough water. The AKC recognized the breed in 1884, and an Irish Water Spaniel was among the first dogs registered. The breed is the tallest of the spaniels and remains relatively rare.",
+  "personalityDeepDive": "Irish Water Spaniels are playful, hardworking, and brave. They are affectionate and devoted to their families and often have a clownish sense of humor, which earned them the nickname 'clown of the spaniel family'. Many are reserved with strangers.\n\nThey are high-energy, intelligent, and eager to work, with a love of water. IWS can be stubborn and independent and respond best to positive, varied training.\n\nThey are generally good with children and other dogs in their family. IWS thrive on companionship and activity and may become destructive if bored.",
+  "livingWith": "An Irish Water Spaniel needs an active family, daily vigorous exercise, and a fenced yard. They love swimming, retrieving, hiking, and dog sports.\n\nTheir dense, curly coat sheds little but needs regular grooming to prevent mats, and it collects burrs and debris. IWS are hardy in cold, wet weather. They are not suited to apartments or sedentary homes. Their long ears need regular cleaning.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and thyroid testing. Hip dysplasia and hypothyroidism are the most common concerns.\n\nIrish Water Spaniels are reported to be sensitive to some drugs, including certain anesthetics and sulfa drugs, so make sure your vet is aware. Other conditions include ear infections, allergies, and follicular dysplasia. IWS typically live 12 to 13 years.",
   "funFact": "Irish Water Spaniels have a distinctive 'rat tail', thick at the base and nearly bare at the tip.",
-  "famousQuote": "\"Every Irish Water Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'clown of the spaniel family': a tall, curly, liver-colored water dog with a rat tail and a playful, brave heart.",
   "popularity": 169,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:22:54.886",
   "funFacts": [
-   "Irish Water Spaniels have a distinctive 'rat tail', thick at the base and nearly bare at the tip.",
-   "The Irish Water Spaniel originated in Ireland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Irish Water Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Irish Water Spaniel is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Irish Water Spaniel lifespan is 12-13 years, meaning families should plan for that full commitment when bringing one home."
+   "The Irish Water Spaniel is the tallest of the spaniel breeds.",
+   "IWS have a distinctive smooth 'rat tail'.",
+   "The breed is nicknamed the 'clown of the spaniel family'.",
+   "Irish Water Spaniels are always solid liver in color."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Irish Water Spaniel. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Irish Water Spaniel: their Ireland origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Irish Water Spaniel owner understands the breed's sporting-group heritage from Ireland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Irish Water Spaniel (notably hip dysplasia and  hypothyroidism) and budget for the preventive care that follows.",
-  "groomingGuide": "Regular trimming and brushing. Coat care is centered on regular trimming and brushing. Curly coats need regular professional grooming and detangling between sessions to stay healthy. Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Irish Water Spaniels are Poodles or doodles. They're an old Irish breed with a distinctive rat tail and topknot. Another misconception is that they're small like other spaniels; they're the tallest spaniel breed.",
+  "idealOwnerProfile": "Active, experienced owners who want a playful, smart, low-shedding water dog and enjoy swimming, hunting, or dog sports.",
+  "notGoodFor": "Sedentary households, apartment dwellers, owners unwilling to groom, and people away for long hours.",
+  "groomingGuide": "The dense, crisp curls need brushing and combing weekly to prevent mats, and trimming every six to eight weeks to keep the coat neat. The face and the 'rat tail' are naturally smooth. Trim around the feet and ears. Bathe occasionally. Check ears weekly, especially after swimming, trim nails regularly, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Irish Water Spaniel is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Irish Water Spaniel a good family dog?"
+    "question": "Are Irish Water Spaniels good family dogs?",
+    "answer": "Yes, for active families. They're playful and devoted but reserved with strangers."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Irish Water Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Irish Water Spaniel need?"
+    "question": "Do Irish Water Spaniels shed?",
+    "answer": "Very little, but their coat needs regular grooming."
    },
    {
-    "answer": "Irish Water Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Irish Water Spaniels easy to train?"
+    "question": "Are Irish Water Spaniels hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Irish Water Spaniel is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Irish Water Spaniels shed?"
+    "question": "How much exercise does an IWS need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Irish Water Spaniel lifespan is 12-13 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, hypothyroidism, eye conditions.",
-    "question": "What is the lifespan of a Irish Water Spaniel?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Irish Water Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The Irish Water Spaniel is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Irish Water Spaniel good with other dogs?"
+    "question": "How long do Irish Water Spaniels live?",
+    "answer": "Typically 12 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Pharaoh Hound",
