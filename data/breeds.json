@@ -12395,7 +12395,7 @@
   "slug": "pyrenean-shepherd",
   "breedGroup": "Herding",
   "originCountry": "France",
-  "yearRecognized": null,
+  "yearRecognized": 2009,
   "sizeCategory": "Small",
   "weightRange": "15-30 lbs",
   "heightRange": "15-21 in",
@@ -12413,60 +12413,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Epilepsy, hip dysplasia, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Pyrenean Shepherd's life stage and small size. Active Pyrenean Shepherds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Pyrenean Shepherds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Pyrenean Shepherd learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Pyrenean Shepherd's lineage traces back to France, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Pyrenean Shepherd carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Pyrenean Shepherd is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Pyrenean Shepherds are among the longest-lived dog breeds, often reaching 17+ years.",
-  "personalityDeepDive": "Owners who live with the Pyrenean Shepherd consistently describe them as affectionate, active and enthusiastic, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they're vocal and quick to alert you to anything new. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Pyrenean Shepherd thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Pyrenean Shepherd is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Pyrenean Shepherd has an average lifespan of 17-19 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: epilepsy, hip dysplasia, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Rough-faced: brush weekly; smooth-faced: brush every week or two",
+  "commonHealthIssues": "Epilepsy, hip dysplasia, patellar luxation, eye problems (Collie eye anomaly, PRA)",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Pyr lean and fit.",
+  "trainingNotes": "Pyrenean Shepherds are intelligent and eager to work but sensitive. Use positive, reward-based training with varied, fun sessions. Socialize your puppy extensively with people, dogs, and new places. Herding, agility, flyball, obedience, and disc dog are excellent outlets.",
+  "history": "The Pyrenean Shepherd (Berger des Pyrénées) is a small herding dog from the Pyrenees Mountains between France and Spain, where it has herded sheep for centuries alongside the large white Great Pyrenees, which guarded the flocks. The Pyrenean Shepherd's job was to move and control the sheep, often working independently over long distances in rugged terrain.\n\nDuring World War I, Pyrenean Shepherds served as messengers, search-and-rescue dogs, and sentries. The breed came to the United States in small numbers, and the AKC recognized the Pyrenean Shepherd in the Herding Group in 2009. It has two varieties: rough-faced and smooth-faced.",
+  "personalityDeepDive": "Pyrenean Shepherds are affectionate, active, and enthusiastic. They are devoted to their families and often bond closely with one person. Many are reserved or suspicious with strangers and make alert, vocal watchdogs.\n\nThey are high-energy, intelligent, and quick, with strong herding instincts. Pyrenean Shepherds learn fast and excel at dog sports, but they can be sensitive and independent.\n\nThey are usually good with children in their family, though they may herd them. Pyrs thrive on activity and companionship and may become anxious or destructive if bored.",
+  "livingWith": "A Pyrenean Shepherd needs an active family, daily vigorous exercise, and a securely fenced yard. They love herding, agility, flyball, and hiking. They are not suited to sedentary homes.\n\nTheir coat varies by variety: rough-faced dogs have a longer, harsh coat that can cord on the rear, while smooth-faced dogs have short hair on the face and a shorter body coat. Both shed moderately. Pyrs can be vocal, so teach a 'quiet' cue early.\n\nThey are small enough to travel easily and make excellent companions for active owners. Early socialization helps them accept visitors calmly.",
+  "healthCareGuide": "Ask breeders for OFA hip results, patella evaluations, and an eye exam, including DNA tests for Collie eye anomaly and progressive retinal atrophy. Epilepsy is seen in the breed, so ask about family history.\n\nPyrenean Shepherds are among the longest-lived dog breeds, typically 17 to 19 years.",
   "funFact": "Pyrenean Shepherds are among the longest-lived dog breeds, often reaching 17+ years.",
-  "famousQuote": "\"Every Pyrenean Shepherd owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A small, tireless sheepdog from the French Pyrenees: affectionate, active, enthusiastic, and one of the longest-lived breeds.",
   "popularity": 191,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:30:30.271",
   "funFacts": [
-   "Pyrenean Shepherds are among the longest-lived dog breeds, often reaching 17+ years.",
-   "The Pyrenean Shepherd originated in France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Pyrenean Shepherd shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Pyrenean Shepherd lifespan is 17-19 years, meaning families should plan for that full commitment when bringing one home."
+   "Pyrenean Shepherds are among the longest-lived dog breeds, often reaching 17 to 19 years.",
+   "Pyrenean Shepherds worked alongside Great Pyrenees, which guarded the flocks.",
+   "The breed has two varieties: rough-faced and smooth-faced.",
+   "Pyrenean Shepherds served as messengers and search dogs in World War I."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Pyrenean Shepherd. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Pyrenean Shepherd: their France origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to epilepsy risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Above all, the ideal Pyrenean Shepherd owner understands the breed's herding-group heritage from France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Pyrenean Shepherd (notably epilepsy and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Pyrenean Shepherds are small Great Pyrenees. They're a completely different herding breed. Another misconception is that small dogs need little exercise; Pyrs are very energetic.",
+  "idealOwnerProfile": "Active, experienced owners who want a smart, energetic, small herding dog and enjoy dog sports or outdoor adventures.",
+  "notGoodFor": "Sedentary households, first-time owners, close neighbors who dislike barking, and people away for long hours.",
+  "groomingGuide": "Rough-faced Pyrs need weekly brushing to prevent tangles; their coat may form loose cords on the rear. Smooth-faced Pyrs need brushing every week or two. Neither variety should be trimmed except for neatness around the feet. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Pyrenean Shepherd can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Pyrenean Shepherd a good family dog?"
+    "question": "Are Pyrenean Shepherds good family dogs?",
+    "answer": "Yes, for active families. They're devoted but may herd children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Pyrenean Shepherds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Pyrenean Shepherd need?"
+    "question": "Do Pyrenean Shepherds shed?",
+    "answer": "Yes, moderately."
    },
    {
-    "answer": "Pyrenean Shepherds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Pyrenean Shepherds easy to train?"
+    "question": "What's the difference between rough-faced and smooth-faced Pyrs?",
+    "answer": "Rough-faced Pyrs have a longer coat with facial furnishings; smooth-faced Pyrs have short hair on the face."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Pyrenean Shepherds shed?"
+    "question": "How much exercise does a Pyrenean Shepherd need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Pyrenean Shepherd lifespan is 17-19 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: epilepsy, hip dysplasia, eye problems.",
-    "question": "What is the lifespan of a Pyrenean Shepherd?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Pyrenean Shepherds live in an apartment?"
-   },
-   {
-    "answer": "The Pyrenean Shepherd is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Pyrenean Shepherd good with other dogs?"
+    "question": "How long do Pyrenean Shepherds live?",
+    "answer": "Typically 17 to 19 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Cesky Terrier",
@@ -13298,7 +13291,7 @@
   "slug": "lancashire-heeler",
   "breedGroup": "Herding",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 2024,
   "sizeCategory": "Small",
   "weightRange": "9-17 lbs",
   "heightRange": "10-12 in",
@@ -13316,60 +13309,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Eye problems, patellar luxation, Collie eye anomaly",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Lancashire Heeler's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Lancashire Heelers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Lancashire Heeler's lineage traces back to England, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Lancashire Heeler carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Lancashire Heeler is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Lancashire Heelers are one of the newest AKC-recognized breeds, joining in 2024.",
-  "personalityDeepDive": "Owners who live with the Lancashire Heeler consistently describe them as intelligent, alert and friendly, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Lancashire Heeler thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Lancashire Heeler is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Lancashire Heeler has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: eye problems, patellar luxation, collie eye anomaly. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly; more during seasonal sheds",
+  "commonHealthIssues": "Primary lens luxation, Collie eye anomaly, persistent pupillary membranes, patellar luxation",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Heelers are food-motivated and can gain weight, which strains their back, so count treats.",
+  "trainingNotes": "Lancashire Heelers are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions fun and varied. Socialize your puppy with people, dogs, and new places. Redirect heel-nipping early. Herding, agility, rally, barn hunt, and obedience are excellent outlets.",
+  "history": "The Lancashire Heeler comes from the Ormskirk area of Lancashire and the surrounding northwest of England, where small, black-and-tan dogs were used for centuries to drive cattle to market by nipping at their heels and to catch rats on farms. Its ancestors are thought to include the Welsh Corgi and the Manchester Terrier, which explains its combination of herding instinct and ratting ability.\n\nThe breed nearly disappeared in the 20th century. In the 1960s, British breeder Gwen Mackintosh began rebuilding it, and The Kennel Club in England recognized the Lancashire Heeler in 1981. It remains rare and is listed as a vulnerable native breed in Britain. The AKC recognized the Lancashire Heeler in the Herding Group in 2024.",
+  "personalityDeepDive": "Lancashire Heelers are intelligent, alert, and friendly. They are affectionate with their families and usually good with children and other dogs. Many are reserved with strangers at first and make alert watchdogs.\n\nThey are energetic, playful, and eager to please, with both herding and terrier instincts. Heelers may nip at heels, chase small animals, or dig. Some are known for a distinctive 'Heeler smile', drawing back their lips when happy.\n\nThey are adaptable and enjoy being involved in family activities, from walks to dog sports. Lancashire Heelers thrive on companionship.",
+  "livingWith": "Lancashire Heelers adapt well to apartments or houses as long as they get daily exercise and mental stimulation. A securely fenced yard is helpful. Keep them leashed in unfenced areas, because they may chase small animals.\n\nTheir short, dense coat sheds moderately and heavily seasonally. Their long back and short legs mean you should discourage repeated jumping on and off furniture. Heelers may herd children or pets by nipping, which needs gentle redirection.\n\nThey are sturdy and enjoy hikes, games, and training. Puzzle toys and short training sessions help burn mental energy.",
+  "healthCareGuide": "Ask breeders for an eye exam and DNA tests for primary lens luxation (PLL) and Collie eye anomaly (CEA). Eye problems are the main health concern in the breed, including persistent pupillary membranes.\n\nOther conditions include patellar luxation. Lancashire Heelers are generally healthy and typically live 12 to 15 years.",
   "funFact": "Lancashire Heelers are one of the newest AKC-recognized breeds, joining in 2024.",
-  "famousQuote": "\"Every Lancashire Heeler owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A small, sturdy English cattle heeler with a big smile: intelligent, alert, friendly, and happy to work or play.",
   "popularity": 190,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:30:30.271",
   "funFacts": [
-   "Lancashire Heelers are one of the newest AKC-recognized breeds, joining in 2024.",
-   "The Lancashire Heeler originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Lancashire Heeler shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Lancashire Heeler lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Lancashire Heelers are known for the 'Heeler smile', drawing back their lips when happy.",
+   "The breed's ancestors likely include the Welsh Corgi and Manchester Terrier.",
+   "Lancashire Heelers drove cattle to market and caught rats on farms.",
+   "The Lancashire Heeler became an AKC-recognized breed in 2024."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. Don't assume a \"moderate energy\" label like the Lancashire Heeler's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Lancashire Heeler: their England origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to eye problems risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Lancashire Heeler owner understands the breed's herding-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Lancashire Heeler (notably eye problems and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Lancashire Heelers are Corgi mixes or Miniature Pinschers. They're a distinct English breed. Another misconception is that small dogs need little exercise; Heelers are energetic workers.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, smart, small herding dog and enjoy training or dog sports.",
+  "notGoodFor": "Homes with small pets like hamsters or rabbits, owners away for long hours, and people who want a lap dog.",
+  "groomingGuide": "The short, dense, weatherproof coat needs weekly brushing with a rubber curry or slicker brush, more during seasonal sheds. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Lancashire Heeler is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Lancashire Heeler a good family dog?"
+    "question": "Are Lancashire Heelers good family dogs?",
+    "answer": "Yes. They're friendly, playful, and usually good with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Lancashire Heelers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Lancashire Heeler need?"
+    "question": "Do Lancashire Heelers shed?",
+    "answer": "Yes, moderately, more seasonally."
    },
    {
-    "answer": "Lancashire Heelers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Lancashire Heelers easy to train?"
+    "question": "Do Lancashire Heelers nip?",
+    "answer": "They may nip at heels as a herding instinct, which can be redirected with training."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Lancashire Heelers shed?"
+    "question": "How much exercise does a Lancashire Heeler need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Lancashire Heeler lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: eye problems, patellar luxation, collie eye anomaly.",
-    "question": "What is the lifespan of a Lancashire Heeler?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Lancashire Heelers live in an apartment?"
-   },
-   {
-    "answer": "The Lancashire Heeler is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Lancashire Heeler good with other dogs?"
+    "question": "How long do Lancashire Heelers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Tornjak",
