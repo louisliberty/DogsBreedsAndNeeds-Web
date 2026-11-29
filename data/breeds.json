@@ -9946,7 +9946,7 @@
   "slug": "sealyham-terrier",
   "breedGroup": "Terrier",
   "originCountry": "Wales",
-  "yearRecognized": null,
+  "yearRecognized": 1911,
   "sizeCategory": "Small",
   "weightRange": "23-24 lbs",
   "heightRange": "10.5 in",
@@ -9964,61 +9964,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Hand-stripping or clipping regularly",
-  "commonHealthIssues": "Retinal dysplasia, allergies, deafness",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Sealyham Terrier's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Sealyham Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Sealyham Terrier's lineage traces back to Wales, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Sealyham Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Sealyham Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Sealyham Terriers were once among the most popular breeds, owned by Hollywood stars like Humphrey Bogart.",
-  "personalityDeepDive": "Owners who live with the Sealyham Terrier consistently describe them as outgoing, sense of humor and adaptable, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Sealyham Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Sealyham Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Sealyham Terrier has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: retinal dysplasia, allergies, deafness. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About 45 minutes of walks and play daily",
+  "groomingFrequency": "Brush and comb several times a week; hand-strip or clip every 6 to 8 weeks",
+  "commonHealthIssues": "Primary lens luxation, retinal dysplasia, allergies, deafness, intervertebral disc disease",
+  "dietNotes": "Feed a quality diet in measured portions. Sealyhams can gain weight easily, which strains their back, so count treats.",
+  "trainingNotes": "Sealyham Terriers are intelligent but stubborn. Use positive, reward-based training with short, fun sessions. Socialize your puppy with people, dogs, and new places. Earthdog, barn hunt, and rally are good outlets.",
+  "history": "The Sealyham Terrier was developed between 1850 and 1891 by Captain John Edwardes at his estate, Sealyham, in Pembrokeshire, Wales. Edwardes wanted a small, fearless, white terrier that could hunt otters, badgers, and foxes alongside his hounds. He kept no written records, but the breed's ancestors are thought to include the Corgi, Dandie Dinmont, West Highland White, and Wire Fox Terrier.\n\nSealyhams became fashionable in the early 20th century and were popular with Hollywood stars and royalty, including Humphrey Bogart, Alfred Hitchcock, Elizabeth Taylor, and Princess Margaret. The AKC recognized the Sealyham Terrier in 1911. The breed's numbers have since declined sharply, and it is now considered a vulnerable native breed in Britain.",
+  "personalityDeepDive": "Sealyham Terriers are outgoing, adaptable, and blessed with a sense of humor. They are affectionate with their families and usually good with children. Many are reserved with strangers at first and make alert watchdogs, with a surprisingly deep bark.\n\nThey are generally calmer and less excitable than many terriers, but they still have terrier traits: confidence, tenacity, and a prey drive. Sealyhams can be stubborn and some are assertive with other dogs.\n\nThey are clownish and entertaining at home, and they enjoy being part of family life.",
+  "livingWith": "Sealyham Terriers adapt well to apartments or houses and need only moderate exercise. A securely fenced yard is helpful, but they dig. Keep them leashed in unfenced areas.\n\nTheir white, wiry coat sheds very little but needs frequent grooming, and their beard collects food and water. Sealyhams have a long back and short legs, so discourage repeated jumping on and off furniture. They may chase cats or small pets unless raised with them.",
+  "healthCareGuide": "Ask breeders for an eye exam and a DNA test for primary lens luxation (PLL), as well as BAER hearing tests. Retinal dysplasia and PLL are the main eye concerns.\n\nOther conditions seen in the breed include allergies, skin problems, deafness, and intervertebral disc disease. Sealyham Terriers typically live 12 to 14 years.",
   "funFact": "Sealyham Terriers were once among the most popular breeds, owned by Hollywood stars like Humphrey Bogart.",
-  "famousQuote": "\"Every Sealyham Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A sturdy white Welsh terrier with a big beard and a sense of humor: outgoing, adaptable, and surprisingly calm for a terrier.",
   "popularity": 163,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:20:52.534",
   "funFacts": [
-   "Sealyham Terriers were once among the most popular breeds, owned by Hollywood stars like Humphrey Bogart.",
-   "The Sealyham Terrier originated in Wales, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Sealyham Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Sealyham Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Sealyham Terrier lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The Sealyham Terrier was developed by Captain John Edwardes at Sealyham estate in Wales.",
+   "Alfred Hitchcock owned Sealyhams and appeared with two in his film The Birds.",
+   "Sealyhams were popular with Hollywood stars and British royalty.",
+   "The Sealyham is now considered a vulnerable native breed in Britain."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. Don't assume a \"moderate energy\" label like the Sealyham Terrier's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Sealyham Terrier: their Wales origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to retinal dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Sealyham Terrier owner understands the breed's terrier-group heritage from Wales and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Sealyham Terrier (notably retinal dysplasia and  allergies) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping or clipping regularly. Coat care is centered on hand-stripping or clipping regularly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Sealyhams are as high-strung as other terriers. They're generally calmer and more laid-back. Another misconception is that their white coat is easy to keep clean; it needs regular grooming.",
+  "idealOwnerProfile": "Families, seniors, and singles who want a sturdy, humorous, low-shedding terrier with a calmer temperament, and enjoy grooming.",
+  "notGoodFor": "Homes with cats or small pets, owners unwilling to groom, and people who want an off-leash dog.",
+  "groomingGuide": "The hard, wiry outer coat and soft undercoat need brushing and combing several times a week to prevent mats, and hand-stripping or clipping every six to eight weeks. Comb the beard and leg furnishings, and wipe the beard after meals. Bathe as needed. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Sealyham Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Sealyham Terrier a good family dog?"
+    "question": "Are Sealyham Terriers good family dogs?",
+    "answer": "Yes. They're affectionate, humorous, and usually good with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Sealyham Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Sealyham Terrier need?"
+    "question": "Do Sealyham Terriers shed?",
+    "answer": "Very little. Their coat needs regular grooming."
    },
    {
-    "answer": "Sealyham Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Sealyham Terriers easy to train?"
+    "question": "Are Sealyhams calmer than other terriers?",
+    "answer": "Generally yes, though they still have terrier traits."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Sealyham Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Sealyham Terriers shed?"
+    "question": "How much exercise does a Sealyham need?",
+    "answer": "About 45 minutes of walks and play daily."
    },
    {
-    "answer": "The typical Sealyham Terrier lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: retinal dysplasia, allergies, deafness.",
-    "question": "What is the lifespan of a Sealyham Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Sealyham Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Sealyham Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Sealyham Terrier good with other dogs?"
+    "question": "How long do Sealyham Terriers live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Redbone Coonhound",
@@ -15651,5 +15643,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-29 00:20:12.050"
+ },
+ {
+  "slug": "irish-red-and-white-setter",
+  "photo": false,
+  "name": "Irish Red and White Setter",
+  "breedGroup": "Sporting",
+  "originCountry": "Ireland",
+  "yearRecognized": 2009,
+  "sizeCategory": "Large",
+  "weightRange": "50-70 lbs",
+  "heightRange": "22.5-26 in",
+  "lifespan": "11-15 years",
+  "coatType": "Medium, flat, silky with feathering",
+  "coatColors": "Red and White (white base with solid red patches)",
+  "sheddingLevel": "Moderate",
+  "hypoallergenic": false,
+  "temperamentSummary": "Happy, Good-Natured, Athletic",
+  "energyLevel": "Very High",
+  "trainability": "Moderate",
+  "barkingTendency": "Occasional",
+  "goodWithKids": 5,
+  "goodWithDogs": 5,
+  "goodWithCats": 3,
+  "strangerFriendliness": 5,
+  "apartmentSuitable": false,
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, ideally running in safe areas",
+  "groomingFrequency": "Brush 1 to 2 times a week; trim feathering occasionally",
+  "commonHealthIssues": "Hip dysplasia, canine leukocyte adhesion deficiency (CLAD), von Willebrand's disease, posterior polar cataract, hypothyroidism",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions split into two meals. Avoid vigorous exercise right after meals. Keep your setter lean and fit.",
+  "trainingNotes": "Irish Red and White Setters are intelligent and eager to please but easily distracted. Use upbeat, positive, reward-based training with short, varied sessions. Recall needs constant practice. Socialize your puppy with people, dogs, and new places. Field work, hunt tests, agility, and rally suit them well.",
+  "history": "The Irish Red and White Setter is the older of Ireland's two setter breeds. Red-and-white setters were described in Ireland as early as the 1600s and were used to find game birds and 'set', or crouch, to show hunters where they were. Their white patches made them easy to spot in the field.\n\nIn the 1800s, breeders increasingly favored solid red setters, which became the Irish (Red) Setter, and the red-and-white type nearly disappeared. In the 1920s, Irish clergyman Rev. Noble Huston and a few others kept the breed alive, and an Irish breed club was formed in 1944. The Irish Red and White Setter was recognized as a separate breed and came to the United States in the 1960s and 1980s. The AKC recognized it in the Sporting Group in 2009.",
+  "personalityDeepDive": "Irish Red and White Setters are happy, good-natured, and athletic. They are affectionate with their families and usually excellent with children and other dogs. Most are friendly with strangers, making them poor guard dogs.\n\nThey are energetic, enthusiastic, and playful, with strong bird-dog instincts. Compared with the Irish Setter, many owners find them a bit calmer and more biddable, but they still need plenty of exercise and can be stubborn or easily distracted.\n\nThey are sensitive and respond best to positive handling. They thrive on companionship and may become destructive if left alone for long periods.",
+  "livingWith": "An Irish Red and White Setter needs an active family and daily vigorous exercise, such as running, hiking, or field work. A securely fenced yard is helpful. Keep them leashed in unfenced areas, because their bird-dog instincts may override recall.\n\nTheir silky coat sheds moderately and collects burrs on outdoor adventures. Their long ears need regular cleaning. They mature slowly and may stay puppyish for a few years. They are not suited to apartments unless the owner is very active.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, thyroid testing, and DNA tests for canine leukocyte adhesion deficiency (CLAD), an immune disorder, and von Willebrand's disease, a bleeding disorder. Posterior polar cataract is also seen in the breed.\n\nIrish Red and White Setters are generally healthy and typically live 11 to 15 years.",
+  "famousQuote": "The older, red-and-white cousin of the Irish Setter: a happy, good-natured, athletic bird dog with a love of the field.",
+  "popularity": 162,
+  "funFacts": [
+   "The Irish Red and White Setter is older than the solid-red Irish Setter.",
+   "The breed nearly disappeared in the 1800s as solid red setters became fashionable.",
+   "Its white patches made it easy for hunters to spot in the field.",
+   "The breed was recognized by the AKC in 2009."
+  ],
+  "commonMisconceptions": "That the Irish Red and White Setter is a color variety of the Irish Setter. It's a separate, older breed. Another misconception is that setters calm down quickly; they stay energetic for years.",
+  "idealOwnerProfile": "Active families and outdoorsy owners who want a happy, friendly, athletic dog and enjoy running, hiking, or bird-dog sports.",
+  "notGoodFor": "Sedentary households, apartment dwellers, owners away for long hours, and anyone looking for a guard dog.",
+  "groomingGuide": "The flat, silky coat with feathering on the ears, legs, belly, and tail needs brushing once or twice a week. Trim the feathering and the hair on the feet occasionally. The coat is less profuse than the Irish Setter's. Check ears weekly for infection, bathe as needed, trim nails regularly, and brush teeth.",
+  "faqs": [
+   {
+    "question": "Are Irish Red and White Setters good family dogs?",
+    "answer": "Yes. They're happy, friendly, and excellent with children."
+   },
+   {
+    "question": "What's the difference between an Irish Setter and an Irish Red and White Setter?",
+    "answer": "They're separate breeds; the Red and White is older and has a white coat with red patches."
+   },
+   {
+    "question": "Do Irish Red and White Setters shed?",
+    "answer": "Yes, moderately. Regular brushing helps."
+   },
+   {
+    "question": "How much exercise do they need?",
+    "answer": "At least an hour of vigorous exercise daily."
+   },
+   {
+    "question": "How long do Irish Red and White Setters live?",
+    "answer": "Typically 11 to 15 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-29 00:20:52.534"
  }
 ]
