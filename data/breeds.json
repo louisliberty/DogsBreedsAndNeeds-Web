@@ -10386,7 +10386,7 @@
   "slug": "otterhound",
   "breedGroup": "Hound",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1909,
   "sizeCategory": "Large",
   "weightRange": "80-115 lbs",
   "heightRange": "24-27 in",
@@ -10404,60 +10404,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily including swimming",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, bloat, ear infections",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Otterhound's life stage and large size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Otterhounds are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Otterhound's lineage traces back to England, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Otterhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Otterhound is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Fewer than 800 Otterhounds exist worldwide, making them rarer than giant pandas.",
-  "personalityDeepDive": "Owners who live with the Otterhound consistently describe them as amiable, boisterous and even-tempered, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they are highly vocal, expect baying, howling, or talkative chatter. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Otterhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Otterhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Otterhound has an average lifespan of 10-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, ear infections. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of exercise daily, ideally including swimming",
+  "groomingFrequency": "Brush weekly; clean the beard and ears often",
+  "commonHealthIssues": "Hip and elbow dysplasia, bloat, ear infections, Glanzmann's thrombasthenia (a bleeding disorder)",
+  "dietNotes": "Feed a large-breed puppy food to support steady growth, then a quality adult diet in measured portions. Split food into two meals and avoid exercise around mealtimes to reduce bloat risk.",
+  "trainingNotes": "Otterhounds are intelligent but independent and easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, and swimming are excellent outlets.",
+  "history": "The Otterhound is an old British breed, developed by the 1300s, when packs of hounds were used to hunt otters that preyed on fish in rivers and streams. King John of England is recorded as Master of Otterhounds in the early 1200s. Otterhounds have a rough, oily, water-resistant coat, large webbed feet, and an extraordinary nose that could follow an otter's scent across water.\n\nOtter hunting was banned in England in 1978 as otter populations declined, and the breed nearly disappeared. It is now one of the rarest breeds in the world, with only several hundred dogs worldwide. The AKC recognized the Otterhound in 1909.",
+  "personalityDeepDive": "Otterhounds are amiable, boisterous, and even-tempered. They are friendly with people, including strangers, and good with other dogs. Most are affectionate and good with children, though their size and enthusiasm can overwhelm toddlers.\n\nThey are energetic, curious, and driven by scent. Once on a trail, they are hard to call back. Otterhounds are independent and can be stubborn, but they have a cheerful, clownish personality.\n\nThey are vocal, with a deep, booming bay, and they love water.",
+  "livingWith": "An Otterhound needs space, a securely fenced yard, and an active family. They love swimming and splashing in water. Keep them leashed in unfenced areas, because their nose will override recall.\n\nTheir rough, shaggy coat sheds moderately and collects dirt and debris, and their beard drips water and food. Otterhounds are messy, boisterous dogs that may not suit tidy households. Their loud voice may not suit close neighbors.\n\nThey are generally calm at home once exercised and enjoy lounging with their families. Puzzle feeders and scent games keep their busy noses occupied.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results and a DNA test for Glanzmann's thrombasthenia, an inherited bleeding disorder. Hip and elbow dysplasia are common.\n\nBloat is a serious risk in this large breed; learn the warning signs and discuss preventive gastropexy with your vet. Ear infections are common, so clean and dry ears weekly. Otterhounds typically live 10 to 13 years.",
   "funFact": "Fewer than 800 Otterhounds exist worldwide, making them rarer than giant pandas.",
-  "famousQuote": "\"Every Otterhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A big, shaggy, web-footed English scenthound bred to hunt otters: amiable, boisterous, even-tempered, and very rare.",
   "popularity": 189,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:29:52.315",
   "funFacts": [
-   "Fewer than 800 Otterhounds exist worldwide, making them rarer than giant pandas.",
-   "The Otterhound originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Otterhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Otterhound lifespan is 10-13 years, meaning families should plan for that full commitment when bringing one home."
+   "The Otterhound is one of the rarest dog breeds in the world.",
+   "Otterhounds have large, webbed feet for swimming.",
+   "King John of England was a Master of Otterhounds in the 1200s.",
+   "An Otterhound's nose can follow a scent across water."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. Don't assume a \"moderate energy\" label like the Otterhound's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Otterhound: their England origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Families with respectful children are usually a great fit. Above all, the ideal Otterhound owner understands the breed's hound-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Otterhound (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Otterhounds are hunting otters today. Otter hunting was banned in England in 1978. Another misconception is that they're common; they're one of the world's rarest breeds.",
+  "idealOwnerProfile": "Active families with space and a fenced yard who want a friendly, boisterous, rare hound and don't mind mess or baying.",
+  "notGoodFor": "Apartment dwellers, tidy households, close neighbors who dislike noise, and owners who want an off-leash dog.",
+  "groomingGuide": "The rough, dense, oily coat needs weekly brushing to prevent mats, especially on the legs and beard. Clean the beard after meals and drinking. Bathe occasionally; too much bathing strips the coat's oils. Clean and dry ears weekly. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Otterhound is generally an excellent family dog. With children they are generally great with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Otterhound a good family dog?"
+    "question": "Are Otterhounds good family dogs?",
+    "answer": "Yes. They're friendly, amiable, and good with children, though boisterous."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Otterhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Otterhound need?"
+    "question": "Do Otterhounds shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Otterhounds are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Otterhounds easy to train?"
+    "question": "Do Otterhounds bark a lot?",
+    "answer": "Yes. They have a deep, booming bay."
    },
    {
-    "answer": "Their wiry coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Otterhounds shed?"
+    "question": "Are Otterhounds rare?",
+    "answer": "Yes. Only several hundred exist worldwide."
    },
    {
-    "answer": "The typical Otterhound lifespan is 10-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, ear infections.",
-    "question": "What is the lifespan of a Otterhound?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Otterhounds live in an apartment?"
-   },
-   {
-    "answer": "The Otterhound is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Otterhound good with other dogs?"
+    "question": "How long do Otterhounds live?",
+    "answer": "Typically 10 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Belgian Sheepdog",
@@ -10606,7 +10599,7 @@
   "slug": "american-foxhound",
   "breedGroup": "Hound",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 1886,
   "sizeCategory": "Large",
   "weightRange": "60-70 lbs",
   "heightRange": "21-25 in",
@@ -10624,60 +10617,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 5,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, thrombocytopathy, ear infections",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the American Foxhound's life stage and large size. Active American Foxhounds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "American Foxhounds are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired American Foxhound learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The American Foxhound's lineage traces back to United States, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the American Foxhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The American Foxhound is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: George Washington is considered the father of the American Foxhound breed.",
-  "personalityDeepDive": "Owners who live with the American Foxhound consistently describe them as independent, easy-going and good-natured, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are excellent with children, excellent with other dogs, and excellent with new people; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the American Foxhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged American Foxhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The American Foxhound has an average lifespan of 11-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, thrombocytopathy, ear infections. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour or two of vigorous exercise daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Hip dysplasia, thrombocytopathy (a platelet disorder), ear infections, eye problems",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. American Foxhounds are food-motivated and gain weight if underexercised, so count treats and secure food and trash.",
+  "trainingNotes": "American Foxhounds are intelligent but independent and easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, and running are excellent outlets.",
+  "history": "The American Foxhound is one of the oldest American breeds. In 1650, Robert Brooke brought a pack of English hounds to Maryland, and these became the foundation of several American hound lines. George Washington, an avid fox hunter, bred hounds at Mount Vernon and received French hounds as a gift from the Marquis de Lafayette, crossing them with his English dogs.\n\nAmerican breeders developed a lighter, faster hound than the English Foxhound, suited to rough terrain and to hunting the gray and red foxes of America. Several strains developed, including the Walker, Trigg, July, and Goodman. The AKC recognized the American Foxhound in 1886, and it is the state dog of Virginia. Despite its long history, it is one of the least registered AKC breeds.",
+  "personalityDeepDive": "American Foxhounds are independent, easygoing, and good-natured. They are friendly with people and excellent with other dogs, since they were bred to hunt in packs. Most are good with children.\n\nThey are energetic, tireless, and driven by scent, and once on a trail they are hard to call back. American Foxhounds can be stubborn and are not naturally inclined to obedience.\n\nThey are vocal, with a musical, bell-like bay. They thrive on company, and a lone Foxhound may become noisy or destructive. At home, a well-exercised Foxhound is often mellow.",
+  "livingWith": "An American Foxhound needs a very active home, plenty of exercise, and a securely fenced yard. They are not suited to apartments or sedentary lifestyles. Keep them leashed in unfenced areas, because their nose will override recall.\n\nTheir short, hard coat is easy to care for, but they shed moderately. Their loud voice may not suit close neighbors. American Foxhounds do best with another dog for company and families who are home much of the day.\n\nThey have great stamina and make excellent partners for runners and hikers once fully grown. Scent games, puzzle feeders, and tracking help satisfy their nose.",
+  "healthCareGuide": "Ask breeders for OFA hip results. Hip dysplasia is the most common orthopedic concern. Thrombocytopathy, a platelet disorder that affects blood clotting, is seen in the breed.\n\nEar infections can occur, so clean and dry ears weekly. American Foxhounds are generally hardy and typically live 11 to 13 years.",
   "funFact": "George Washington is considered the father of the American Foxhound breed.",
-  "famousQuote": "\"Every American Foxhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Virginia's state dog and George Washington's hound: an easygoing, good-natured, independent runner with a musical bay.",
   "popularity": 188,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:29:52.315",
   "funFacts": [
-   "George Washington is considered the father of the American Foxhound breed.",
-   "The American Foxhound originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the American Foxhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical American Foxhound lifespan is 11-13 years, meaning families should plan for that full commitment when bringing one home."
+   "The American Foxhound is the state dog of Virginia.",
+   "George Washington bred foxhounds at Mount Vernon.",
+   "The American Foxhound is one of the least registered AKC breeds.",
+   "American Foxhounds have a musical, bell-like bay."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the American Foxhound. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the American Foxhound: their United States origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Families with respectful children are usually a great fit. Above all, the ideal American Foxhound owner understands the breed's hound-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the American Foxhound (notably hip dysplasia and  thrombocytopathy) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That American Foxhounds are the same as English Foxhounds. American Foxhounds are lighter, faster, and longer-legged. Another misconception is that they're popular pets; most live in hunting packs.",
+  "idealOwnerProfile": "Very active owners, runners, or rural families with space and another dog who want a friendly, easygoing hound.",
+  "notGoodFor": "Apartment dwellers, close neighbors who dislike noise, sedentary households, and owners who want an off-leash or highly obedient dog.",
+  "groomingGuide": "The short, hard coat needs weekly brushing with a rubber curry or hound glove. Bathe as needed. Clean ears weekly. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the American Foxhound is generally an excellent family dog. With children they are excellent with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the American Foxhound a good family dog?"
+    "question": "Are American Foxhounds good family dogs?",
+    "answer": "Yes, for very active families. They're easygoing, friendly, and good with children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised American Foxhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a American Foxhound need?"
+    "question": "Do American Foxhounds shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "American Foxhounds are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are American Foxhounds easy to train?"
+    "question": "Do American Foxhounds bark a lot?",
+    "answer": "Yes. They have a loud, musical bay."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do American Foxhounds shed?"
+    "question": "How much exercise does an American Foxhound need?",
+    "answer": "At least an hour or two of vigorous exercise daily."
    },
    {
-    "answer": "The typical American Foxhound lifespan is 11-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, thrombocytopathy, ear infections.",
-    "question": "What is the lifespan of a American Foxhound?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can American Foxhounds live in an apartment?"
-   },
-   {
-    "answer": "The American Foxhound is excellent with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the American Foxhound good with other dogs?"
+    "question": "How long do American Foxhounds live?",
+    "answer": "Typically 11 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Glen of Imaal Terrier",
