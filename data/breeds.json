@@ -5622,7 +5622,7 @@
   "slug": "norwegian-elkhound",
   "breedGroup": "Hound",
   "originCountry": "Norway",
-  "yearRecognized": null,
+  "yearRecognized": 1913,
   "sizeCategory": "Medium",
   "weightRange": "48-55 lbs",
   "heightRange": "19.5-20.5 in",
@@ -5640,60 +5640,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, Fanconi syndrome, progressive retinal atrophy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Norwegian Elkhound's life stage and medium size. Active Norwegian Elkhounds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Norwegian Elkhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Norwegian Elkhound learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Norwegian Elkhound's lineage traces back to Norway, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Norwegian Elkhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Norwegian Elkhound sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Norwegian Elkhounds are one of the most ancient breeds, dating back to Viking times.",
-  "personalityDeepDive": "Owners who live with the Norwegian Elkhound consistently describe them as friendly, confident and dependable, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Norwegian Elkhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Norwegian Elkhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Norwegian Elkhound has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, fanconi syndrome, progressive retinal atrophy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily",
+  "groomingFrequency": "Brush 2 to 3 times a week; daily during heavy sheds",
+  "commonHealthIssues": "Hip dysplasia, Fanconi syndrome, progressive retinal atrophy, hypothyroidism, sebaceous cysts",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Elkhounds are very food-motivated and gain weight easily, so count treats and keep them lean.",
+  "trainingNotes": "Norwegian Elkhounds are intelligent but independent and can be stubborn. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Tracking, agility, rally, herding, and backpacking are good outlets.",
+  "history": "The Norwegian Elkhound is an ancient Scandinavian spitz breed. Dogs closely resembling it have been found in Viking-era graves, and the breed has hunted, guarded, and herded alongside Norwegians for thousands of years. Despite its name, it was used to hunt moose (called 'elk' in Europe), along with bear and other large game. The Norwegian name, Norsk Elghund, means 'moose dog'.\n\nAn Elkhound's job was to track a moose, sometimes for hours, then hold it at bay by barking and dodging until the hunter arrived. The breed was first shown in Norway in 1877, and its standard was written soon after. The AKC recognized the Norwegian Elkhound in 1913. It is the national dog of Norway.",
+  "personalityDeepDive": "Norwegian Elkhounds are friendly, confident, and dependable. They are affectionate with their families, often good with children, and usually friendly with visitors once introduced. They make alert, vocal watchdogs.\n\nThey are bold, independent hunters, bred to make decisions on their own, so they can be stubborn and strong-willed. Elkhounds have a strong prey drive and may chase small animals. Some are dominant with other dogs.\n\nElkhounds are energetic and need daily exercise and mental stimulation. With enough activity, they are loyal, playful, and steady companions.",
+  "livingWith": "A Norwegian Elkhound needs an active family and a securely fenced yard. They love cold weather and long hikes, but they need shade and cooling in hot climates. Keep them leashed in unfenced areas, because they may follow a scent or chase wildlife.\n\nTheir thick double coat sheds year-round and very heavily once or twice a year. Elkhounds are vocal, with a loud, distinctive bark, so they may not suit close neighbors. They are food-motivated and prone to weight gain. They dislike being left alone for long periods and may become destructive if bored.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, a DNA test for progressive retinal atrophy, and thyroid testing. Hip dysplasia is the most common orthopedic concern.\n\nFanconi syndrome, a kidney disorder causing excessive drinking and urination, is seen in the breed; regular urine glucose tests can help catch it early. Other conditions include hypothyroidism, sebaceous cysts, and chondrodysplasia. Elkhounds typically live 12 to 15 years.",
   "funFact": "Norwegian Elkhounds are one of the most ancient breeds, dating back to Viking times.",
-  "famousQuote": "\"Every Norwegian Elkhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The Vikings' hunting companion: a bold, friendly, dependable spitz that holds moose at bay with its bark.",
   "popularity": 128,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-29 00:09:00.908",
   "funFacts": [
-   "Norwegian Elkhounds are one of the most ancient breeds, dating back to Viking times.",
-   "The Norwegian Elkhound originated in Norway, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Norwegian Elkhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Norwegian Elkhound lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Norwegian Elkhound is the national dog of Norway.",
+   "Elkhound-like dogs have been found in Viking graves.",
+   "Elkhounds hold moose at bay by barking until the hunter arrives.",
+   "The Elkhound's tail curls tightly over its back."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Norwegian Elkhound. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Norwegian Elkhound: their Norway origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Norwegian Elkhound owner understands the breed's hound-group heritage from Norway and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Norwegian Elkhound (notably hip dysplasia and  fanconi syndrome) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Elkhounds hunt elk. They were bred to hunt moose, which Europeans call elk. Another misconception is that hounds are easy to train; Elkhounds are independent thinkers.",
+  "idealOwnerProfile": "Active families in cooler climates who want a friendly, confident, hardy dog and enjoy hiking or outdoor activities.",
+  "notGoodFor": "People who dislike dog hair, close neighbors who dislike barking, hot climates without air conditioning, and sedentary households.",
+  "groomingGuide": "The thick, weatherproof double coat needs brushing two or three times a week with a slicker brush and undercoat rake, and daily brushing during heavy sheds. Never shave an Elkhound's coat. The coat repels dirt well, so baths are needed only occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Norwegian Elkhound is generally an excellent family dog. With children they are generally great with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Norwegian Elkhound a good family dog?"
+    "question": "Are Norwegian Elkhounds good family dogs?",
+    "answer": "Yes. They're friendly, loyal, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Norwegian Elkhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Norwegian Elkhound need?"
+    "question": "Do Norwegian Elkhounds shed?",
+    "answer": "Yes, a lot, especially once or twice a year."
    },
    {
-    "answer": "Norwegian Elkhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Norwegian Elkhounds easy to train?"
+    "question": "Do Norwegian Elkhounds bark a lot?",
+    "answer": "Yes. They were bred to bark at game and are vocal watchdogs."
    },
    {
-    "answer": "Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Norwegian Elkhounds shed?"
+    "question": "How much exercise does an Elkhound need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Norwegian Elkhound lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, fanconi syndrome, progressive retinal atrophy.",
-    "question": "What is the lifespan of a Norwegian Elkhound?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Norwegian Elkhounds live in an apartment?"
-   },
-   {
-    "answer": "The Norwegian Elkhound is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Norwegian Elkhound good with other dogs?"
+    "question": "How long do Norwegian Elkhounds live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Standard Schnauzer",
@@ -14377,7 +14370,7 @@
   "slug": "barbet",
   "breedGroup": "Sporting",
   "originCountry": "France",
-  "yearRecognized": null,
+  "yearRecognized": 2020,
   "sizeCategory": "Medium",
   "weightRange": "35-65 lbs",
   "heightRange": "19-24.5 in",
@@ -14395,61 +14388,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Regular brushing to prevent matting",
-  "commonHealthIssues": "Hip dysplasia, eye problems, ear infections",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Barbet's life stage and medium size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Barbets are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Barbet's lineage traces back to France, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Barbet carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Barbet is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Barbets are the ancestor of many modern water dogs and their name comes from 'barbe' meaning beard.",
-  "personalityDeepDive": "Owners who live with the Barbet consistently describe them as friendly, bright and sweet-natured, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Barbet thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Barbet is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Barbet has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye problems, ear infections. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About an hour of walks, swimming, or play daily",
+  "groomingFrequency": "Brush and comb weekly; trim every 6 to 8 weeks",
+  "commonHealthIssues": "Hip and elbow dysplasia, ear infections, eye problems (PRA, cataracts), epilepsy",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Barbets can gain weight easily, so count treats.",
+  "trainingNotes": "Barbets are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions fun and varied. Socialize your puppy with people, dogs, and new places. Retrieving, dock diving, agility, obedience, and hunt tests suit them well.",
+  "history": "The Barbet (pronounced 'bar-BAY') is an old French water dog whose name comes from 'barbe', French for beard. Dogs of this type appear in European art and writing from the 16th century. Barbets retrieved waterfowl from marshes and rivers and also worked as general farm dogs. The breed is related to the Poodle, Briard, Newfoundland, and other European water dogs, and is often considered an ancestor of several of them.\n\nThe Barbet nearly disappeared after the World Wars. French breeders, especially Dr. Josephine Vallet in the 1970s and 1980s, worked to revive it. Barbets came to North America in the 1990s and remain rare. The AKC recognized the Barbet in the Sporting Group in 2020.",
+  "personalityDeepDive": "Barbets are friendly, bright, and sweet-natured. They are affectionate with their families and usually excellent with children, other dogs, and cats. Most are friendly or politely reserved with strangers.\n\nThey are intelligent and eager to please, and they learn quickly. Barbets are playful and goofy but generally calm indoors when exercised. They love water and mud.\n\nBarbets are sensitive and do best with positive handling. They are social dogs that thrive on companionship and may become anxious if left alone for long periods.",
+  "livingWith": "Barbets adapt to houses or apartments if they get daily exercise and mental stimulation. A fenced yard is helpful. They love swimming, retrieving, and outdoor adventures.\n\nTheir dense, curly coat sheds little but traps dirt, burrs, and water, and their beards drip after drinking. The coat needs regular brushing and trimming to prevent mats. Barbets are prone to ear infections because of their hairy, floppy ears, so ear care is important.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and DNA tests for progressive retinal atrophy and other conditions found in the breed. Hip and elbow dysplasia are the most common orthopedic concerns.\n\nEar infections are common, so check and clean ears regularly, especially after swimming. Other conditions include epilepsy, cataracts, and allergies. Barbets typically live 12 to 14 years.",
   "funFact": "Barbets are the ancestor of many modern water dogs and their name comes from 'barbe' meaning beard.",
-  "famousQuote": "\"Every Barbet owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "France's shaggy water dog: a friendly, bright, sweet-natured retriever with a curly coat and a beard.",
   "popularity": 129,
-  "lastUpdated": "2026-05-03 01:07:05.496",
+  "lastUpdated": "2026-11-29 00:09:00.908",
   "funFacts": [
-   "Barbets are the ancestor of many modern water dogs and their name comes from 'barbe' meaning beard.",
-   "The Barbet originated in France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Barbet shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Barbet is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Barbet lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Barbet comes from the French word 'barbe', meaning beard.",
+   "The Barbet is thought to be an ancestor of the Poodle and other water dogs.",
+   "Barbets were nearly extinct after World War II.",
+   "The Barbet was recognized by the AKC in 2020."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. Don't assume a \"moderate energy\" label like the Barbet's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Barbet: their France origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Barbet owner understands the breed's sporting-group heritage from France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Barbet (notably hip dysplasia and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Regular brushing to prevent matting. Coat care is centered on regular brushing to prevent matting. Curly coats need regular professional grooming and detangling between sessions to stay healthy. Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Barbets are doodle mixes. They're an old purebred French water dog. Another misconception is that low-shedding means low-maintenance; their coat mats without regular care.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, smart, low-shedding medium-sized dog and enjoy swimming or outdoor activities.",
+  "notGoodFor": "Owners unwilling to groom, people who dislike wet, muddy dogs, and homes where the dog would be alone for long hours.",
+  "groomingGuide": "The dense, woolly, curly coat needs brushing and combing to the skin weekly to prevent mats, and trimming every six to eight weeks. Trim around the eyes, ears, and feet. Clean the beard after meals. Pluck or trim hair from the ear canals and check ears weekly. Bathe occasionally, rinse after swims, and trim nails regularly.",
   "faqs": [
    {
-    "answer": "Yes, the Barbet is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Barbet a good family dog?"
+    "question": "Are Barbets good family dogs?",
+    "answer": "Yes. They're friendly, sweet-natured, and excellent with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Barbets commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Barbet need?"
+    "question": "Do Barbets shed?",
+    "answer": "Very little, but their coat needs regular grooming."
    },
    {
-    "answer": "Barbets are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Barbets easy to train?"
+    "question": "Are Barbets hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Barbet is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Barbets shed?"
+    "question": "How do you pronounce Barbet?",
+    "answer": "Bar-BAY."
    },
    {
-    "answer": "The typical Barbet lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye problems, ear infections.",
-    "question": "What is the lifespan of a Barbet?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Barbets live in an apartment?"
-   },
-   {
-    "answer": "The Barbet is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Barbet good with other dogs?"
+    "question": "How long do Barbets live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Braque du Bourbonnais",
