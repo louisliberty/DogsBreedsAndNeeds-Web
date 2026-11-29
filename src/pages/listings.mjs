@@ -115,6 +115,12 @@ export const rescueBreedPages = () => [...rescuesBySlug.entries()].filter(([s]) 
 
 /* ---------------- Blog ---------------- */
 
+// A post counts as revised once it has been rewritten with sources; it then shows its updated date.
+const isRevised = (a) => Boolean(a.updatedAt && a.sources?.length && a.updatedAt.slice(0, 10) !== a.publishedAt.slice(0, 10));
+const postDate = (a) => isRevised(a)
+  ? h`Updated <time datetime="${a.updatedAt}">${fmtDate(a.updatedAt)}</time>`
+  : h`<time datetime="${a.publishedAt}">${fmtDate(a.publishedAt)}</time>`;
+
 export function blogIndex() {
   const crumbs = [{ href: "/", label: "Home" }, { href: "/blog", label: "Blog" }];
   const body = h`
@@ -125,7 +131,7 @@ export function blogIndex() {
   <div class="chips mb-6">${["All", ...ARTICLE_CATEGORIES].map((c, i) => h`<button type="button" class="chip${i === 0 ? " is-active" : ""}" data-blog-cat="${c}" aria-pressed="${i === 0}">${c}</button>`)}</div>
   <div class="grid cols-2">
     ${articles.map((a) => h`<a href="/blog/${a.slug}" class="card card-link card-pad" data-article data-category="${a.category}" data-text="${(a.title + " " + a.metaDescription + " " + a.tags.join(" ")).toLowerCase()}">
-      <div class="row-start mb-2 wrap-row"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} ${fmtDate(a.publishedAt)}</span></div>
+      <div class="row-start mb-2 wrap-row"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} ${postDate(a)}</span></div>
       <h2 class="h4 mb-2">${a.title}</h2>
       <p class="muted small clamp-3">${a.metaDescription}</p>
     </a>`)}
@@ -198,7 +204,6 @@ function blogPost(a) {
   const fb = a.featuredBreed ? breedBySlug.get(a.featuredBreed) : null;
   if (a.featuredBreed && !fb) throw new Error(`Unknown featuredBreed ${a.featuredBreed}`);
   const image = fb ? breedImg(fb.slug) : a.featuredImage;
-  const revised = a.updatedAt && a.updatedAt.slice(0, 10) !== a.publishedAt.slice(0, 10) && Boolean(a.sources?.length);
   const parts = (a.content || "").split(/^\[\[(breed-table|gear)\]\]$/m);
   const content = parts.map((p, i) => (i % 2 === 0 ? raw(markdown(p)) : p === "breed-table" ? breedTable(a.breedTable) : gearBlock(a.products || [])));
   const tableList = a.breedTable ? tableBreeds(a.breedTable) : [];
@@ -206,7 +211,7 @@ function blogPost(a) {
 <article class="wrap-sm page">
   <a href="/blog" class="btn btn-ghost btn-sm back-link">${icon("arrowLeft")} All Articles</a>
   ${breadcrumb(crumbs)}
-  <div class="row-start wrap-row mb-3"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} ${revised ? h`Updated <time datetime="${a.updatedAt}">${fmtDate(a.updatedAt)}</time>` : h`<time datetime="${a.publishedAt}">${fmtDate(a.publishedAt)}</time>`}</span><span class="muted xsmall row-start">${icon("user", "ic ic-xs")} ${a.author}</span></div>
+  <div class="row-start wrap-row mb-3"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} ${postDate(a)}</span><span class="muted xsmall row-start">${icon("user", "ic ic-xs")} ${a.author}</span></div>
   <h1 class="page-title mb-3">${a.title}</h1>
   <p class="lead mb-6">${a.summary || a.metaDescription}</p>
   ${fb ? h`<figure class="mb-6"><img src="${image}" alt="${breedAlt(fb)}" width="1280" height="896" class="rounded" fetchpriority="high" decoding="async"><figcaption class="muted xsmall mt-2">${fb.name}</figcaption></figure>` : a.featuredImage ? h`<img src="${a.featuredImage}" alt="${a.title}" class="rounded mb-6">` : ""}
@@ -215,7 +220,6 @@ function blogPost(a) {
   ${a.faq?.length ? h`<section class="prose faq mt-8"><h2>Frequently asked questions</h2>${a.faq.map((f) => h`<h3>${f.q}</h3><p>${raw(markdownInline(f.a))}</p>`)}</section>` : ""}
   ${a.sources?.length ? h`<section class="card card-pad mt-8 prose-cards"><h2 class="h4 mb-2">${icon("book", "ic ic-sm")} How we wrote this</h2><p class="muted small">${a.method || DEFAULT_METHOD}</p><p class="muted small">Last reviewed ${fmtDate(a.updatedAt)}. Spotted an error? Email <a href="mailto:editorial@dogbreedsandneeds.com">editorial@dogbreedsandneeds.com</a>.</p></section>
   <section class="mt-6 sources"><h2 class="h4 mb-2">Sources</h2><ol class="small muted">${a.sources.map((s) => h`<li><a href="${s.url}" target="_blank" rel="noopener">${s.title}</a>${s.publisher ? h`. ${s.publisher}` : ""}</li>`)}</ol></section>` : ""}
-  ${a.tags.length ? h`<div class="row-start wrap-row tags mt-6">${icon("tag", "ic ic-sm muted")}${a.tags.map((t) => h`<span class="badge">${t}</span>`)}</div>` : ""}
   <div class="btn-row mt-8 pt-6 border-t">
     <a href="/blog" class="btn btn-outline">${icon("arrowLeft")} More Articles</a>
     <a href="/dog-breed-selector" class="btn btn-primary">Take the Breed Quiz</a>
