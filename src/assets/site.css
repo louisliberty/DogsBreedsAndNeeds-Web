@@ -430,3 +430,28 @@ ul.plain li { list-style: none; }
 
 /* Shop cards: category icon instead of a stock photo */
 .product-ph { display: flex; align-items: center; justify-content: center; height: 7rem; background: var(--muted-bg, rgba(127,127,127,.08)); color: var(--primary); border-bottom: 1px solid var(--border); }
+
+/* Blog: breed tables, gear asides, sources */
+.data-table-wrap { overflow-x: auto; margin: 1.25rem 0 1.5rem; border: 1px solid var(--border); border-radius: .75rem; }
+.data-table { width: 100%; border-collapse: collapse; font-size: .875rem; line-height: 1.45; }
+.data-table caption { caption-side: bottom; text-align: left; padding: .625rem .875rem; font-size: .75rem; color: var(--muted); }
+.data-table th, .data-table td { text-align: left; padding: .5rem .875rem; border-top: 1px solid var(--border); vertical-align: top; }
+.data-table thead th { border-top: 0; font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); white-space: nowrap; }
+.data-table tbody th { font-weight: 600; }
+.data-table .group-row th { background: color-mix(in srgb, var(--primary) 8%, transparent); font-size: .8125rem; }
+.data-table td.small { min-width: 9rem; }
+.groom-m { display: none; }
+@media (max-width: 640px) {
+  .data-table th, .data-table td { padding: .5rem .625rem; }
+  .data-table .groom { display: none; }
+  .groom-m { display: block; font-weight: 400; font-size: .75rem; color: var(--muted); margin-top: .125rem; }
+}
+.gear-aside { margin: 1.5rem 0; }
+.gear-list { list-style: none !important; padding: 0 !important; margin: .5rem 0 .75rem !important; }
+.gear-list li { display: flex; gap: 1rem; align-items: center; justify-content: space-between; padding: .625rem 0; border-top: 1px solid var(--border); }
+.gear-list li:first-child { border-top: 0; }
+.gear-list .btn { flex-shrink: 0; }
+.sources ol { list-style: decimal; padding-left: 1.25rem; }
+.sources li + li { margin-top: .375rem; }
+.sources a { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+figure figcaption { text-align: center; }

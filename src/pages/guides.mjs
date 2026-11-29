@@ -237,7 +237,6 @@ export function findABreeder() {
 export function about() {
   const team = [
     ["Dog Breeds & Needs Editorial Team", "Lead Editors", "10+ years writing about dogs", "Our editorial team has spent more than a decade researching, writing, and reviewing breed information for owners, breeders, and rescues across the United States."],
-    ["Veterinary Review Panel", "Health & Care Reviewers", "DVM-credentialed reviewers", "Selected breed and care content is reviewed by licensed veterinarians for medical accuracy."],
     ["Breed Specialists & Rescuers", "Contributors", "Breed club members and rescue volunteers", "We work with breed club members and breed-specific rescue volunteers across the country to capture nuance about temperament, training, and what life with each breed actually looks like."],
   ];
   const body = h`

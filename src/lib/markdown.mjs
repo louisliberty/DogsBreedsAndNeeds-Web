@@ -15,6 +15,8 @@ function inline(s) {
   return v;
 }
 
+export const markdownInline = (s) => inline(s);
+
 export function markdown(md) {
   const out = [];
   let para = [];

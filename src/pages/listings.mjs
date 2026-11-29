@@ -1,13 +1,13 @@
 import { h } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { breadcrumb, breadcrumbLd, pageHero } from "../lib/components.mjs";
-import { markdown } from "../lib/markdown.mjs";
+import { markdown, markdownInline } from "../lib/markdown.mjs";
 import {
   breeds, breedBySlug, rescues, rescuesBySlug, articles, BREED_GROUPS,
-  ARTICLE_CATEGORIES, breedThumb, breedAlt, fmtDate, DOMAIN, SITE_NAME,
+  ARTICLE_CATEGORIES, breedThumb, breedImg, breedAlt, fmtDate, DOMAIN, SITE_NAME,
 } from "../lib/data.mjs";
 import { raw } from "../lib/html.mjs";
-import { SHOP_CATEGORIES } from "../lib/shop.mjs";
+import { SHOP_CATEGORIES, shopProducts, relFor } from "../lib/shop.mjs";
 
 /* ---------------- Rescue ---------------- */
 
@@ -151,30 +151,83 @@ export function blogIndex() {
   };
 }
 
+/* Optional article fields (all used by the rewritten posts):
+ *   seoTitle    <title> text when it should differ from the H1 (no site suffix added)
+ *   summary     answer-first lead paragraph shown under the H1
+ *   featuredBreed  slug of a breed whose photo heads the post
+ *   takeaways   ["..."]                     Key takeaways box
+ *   breedTable  { filter, caption }        table built from breeds.json, placed at [[breed-table]]
+ *   products    ["product-slug", ...]       shop picks, placed at [[gear]]
+ *   faq         [{ q, a }]                  FAQ section + FAQPage schema (a may use inline markdown)
+ *   sources     [{ title, publisher, url }] numbered Sources list + Article.citation
+ *   method      override for the "How we wrote this" note
+ */
+const BREED_FILTERS = {
+  hypoallergenic: (b) => b.hypoallergenic,
+};
+const SIZE_ORDER = ["Toy", "Small", "Medium", "Large", "Giant"];
+function tableBreeds(spec) {
+  const f = BREED_FILTERS[spec.filter];
+  if (!f) throw new Error(`Unknown breedTable filter ${spec.filter}`);
+  return breeds.filter(f).sort((x, y) => SIZE_ORDER.indexOf(x.sizeCategory) - SIZE_ORDER.indexOf(y.sizeCategory) || (x.popularity ?? 999) - (y.popularity ?? 999) || x.name.localeCompare(y.name));
+}
+function breedTable(spec) {
+  const list = tableBreeds(spec);
+  const groups = SIZE_ORDER.map((z) => [z, list.filter((b) => b.sizeCategory === z)]).filter(([, l]) => l.length);
+  return h`<div class="data-table-wrap"><table class="data-table">
+  <caption>${spec.caption || ""} Ratings come from our breed profiles; select a breed for the full profile.</caption>
+  <thead><tr><th scope="col">Breed</th><th scope="col">Energy</th><th scope="col">Kids</th><th scope="col">Apartment</th><th scope="col" class="groom">Grooming</th></tr></thead>
+  ${groups.map(([z, l]) => h`<tbody><tr class="group-row"><th colspan="5" scope="colgroup" class="group-cell">${z} (${l.length})</th></tr>${l.map((b) => h`<tr><th scope="row"><a href="/breeds/${b.slug}">${b.name}</a><span class="groom-m">${b.groomingFrequency}</span></th><td>${b.energyLevel}</td><td>${b.goodWithKids}/5</td><td>${b.apartmentSuitable ? "Yes" : "No"}</td><td class="small groom">${b.groomingFrequency}</td></tr>`)}</tbody>`)}
+</table></div>`;
+}
+function gearBlock(slugs) {
+  const items = slugs.map((sl) => {
+    const p = shopProducts.find((x) => x.slug === sl);
+    if (!p) throw new Error(`Unknown product ${sl}`);
+    return p;
+  });
+  return h`<aside class="card card-pad gear-aside"><p class="eyebrow">${icon("bag", "ic ic-xs")} Gear that helps</p>
+  <ul class="gear-list">${items.map((p) => h`<li><div><a href="/products/${p.cat.slug}" class="strong">${p.brand} ${p.name}</a><p class="muted xsmall">${p.why}</p></div><a class="btn btn-outline btn-sm" href="${p.links[0].url}" target="_blank" rel="${relFor(p.links[0])}">${p.links[0].retailer} ${icon("external")}</a></li>`)}</ul>
+  <p class="muted xsmall">Some links may be affiliate links. <a href="/products/how-we-choose">How we choose products</a>.</p></aside>`;
+}
+const DEFAULT_METHOD = "Written by the Dog Breeds & Needs editorial team from the research and organizations cited below, plus the ratings in our own breed profiles. We are not veterinarians or allergists, and nothing here is medical advice. If health is a concern, talk to your doctor or vet.";
+
 function blogPost(a) {
   const crumbs = [{ href: "/", label: "Home" }, { href: "/blog", label: "Blog" }, { href: `/blog/${a.slug}`, label: a.title }];
   const url = `${DOMAIN}/blog/${a.slug}`;
+  const fb = a.featuredBreed ? breedBySlug.get(a.featuredBreed) : null;
+  if (a.featuredBreed && !fb) throw new Error(`Unknown featuredBreed ${a.featuredBreed}`);
+  const image = fb ? breedImg(fb.slug) : a.featuredImage;
+  const revised = a.updatedAt && a.updatedAt.slice(0, 10) !== a.publishedAt.slice(0, 10) && Boolean(a.sources?.length);
+  const parts = (a.content || "").split(/^\[\[(breed-table|gear)\]\]$/m);
+  const content = parts.map((p, i) => (i % 2 === 0 ? raw(markdown(p)) : p === "breed-table" ? breedTable(a.breedTable) : gearBlock(a.products || [])));
+  const tableList = a.breedTable ? tableBreeds(a.breedTable) : [];
   const body = h`
 <article class="wrap-sm page">
   <a href="/blog" class="btn btn-ghost btn-sm back-link">${icon("arrowLeft")} All Articles</a>
   ${breadcrumb(crumbs)}
-  <div class="row-start wrap-row mb-3"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} <time datetime="${a.publishedAt}">${fmtDate(a.publishedAt)}</time></span><span class="muted xsmall row-start">${icon("user", "ic ic-xs")} ${a.author}</span></div>
+  <div class="row-start wrap-row mb-3"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} ${revised ? h`Updated <time datetime="${a.updatedAt}">${fmtDate(a.updatedAt)}</time>` : h`<time datetime="${a.publishedAt}">${fmtDate(a.publishedAt)}</time>`}</span><span class="muted xsmall row-start">${icon("user", "ic ic-xs")} ${a.author}</span></div>
   <h1 class="page-title mb-3">${a.title}</h1>
-  <p class="lead mb-6">${a.metaDescription}</p>
-  ${a.featuredImage ? h`<img src="${a.featuredImage}" alt="${a.title}" class="rounded mb-6">` : ""}
-  <div class="prose">${raw(markdown(a.content))}</div>
-  ${a.tags.length ? h`<div class="row-start wrap-row tags">${icon("tag", "ic ic-sm muted")}${a.tags.map((t) => h`<span class="badge">${t}</span>`)}</div>` : ""}
+  <p class="lead mb-6">${a.summary || a.metaDescription}</p>
+  ${fb ? h`<figure class="mb-6"><img src="${image}" alt="${breedAlt(fb)}" width="1280" height="896" class="rounded" fetchpriority="high" decoding="async"><figcaption class="muted xsmall mt-2">${fb.name}</figcaption></figure>` : a.featuredImage ? h`<img src="${a.featuredImage}" alt="${a.title}" class="rounded mb-6">` : ""}
+  ${a.takeaways?.length ? h`<section class="card card-pad card-primary mb-8"><h2 class="h4 mb-2">Key takeaways</h2><ul class="bullets">${a.takeaways.map((t) => h`<li>${raw(markdownInline(t))}</li>`)}</ul></section>` : ""}
+  <div class="prose">${content}</div>
+  ${a.faq?.length ? h`<section class="prose faq mt-8"><h2>Frequently asked questions</h2>${a.faq.map((f) => h`<h3>${f.q}</h3><p>${raw(markdownInline(f.a))}</p>`)}</section>` : ""}
+  ${a.sources?.length ? h`<section class="card card-pad mt-8 prose-cards"><h2 class="h4 mb-2">${icon("book", "ic ic-sm")} How we wrote this</h2><p class="muted small">${a.method || DEFAULT_METHOD}</p><p class="muted small">Last reviewed ${fmtDate(a.updatedAt)}. Spotted an error? Email <a href="mailto:editorial@dogbreedsandneeds.com">editorial@dogbreedsandneeds.com</a>.</p></section>
+  <section class="mt-6 sources"><h2 class="h4 mb-2">Sources</h2><ol class="small muted">${a.sources.map((s) => h`<li><a href="${s.url}" target="_blank" rel="noopener">${s.title}</a>${s.publisher ? h`. ${s.publisher}` : ""}</li>`)}</ol></section>` : ""}
+  ${a.tags.length ? h`<div class="row-start wrap-row tags mt-6">${icon("tag", "ic ic-sm muted")}${a.tags.map((t) => h`<span class="badge">${t}</span>`)}</div>` : ""}
   <div class="btn-row mt-8 pt-6 border-t">
     <a href="/blog" class="btn btn-outline">${icon("arrowLeft")} More Articles</a>
     <a href="/dog-breed-selector" class="btn btn-primary">Take the Breed Quiz</a>
   </div>
 </article>`;
+  const strip = (t) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*?([^*]+)\*\*?/g, "$1");
   return {
     path: `/blog/${a.slug}`,
-    title: `${a.title} | Dog Breeds & Needs`,
+    title: a.seoTitle || `${a.title} | Dog Breeds & Needs`,
     description: a.metaDescription,
     ogType: "article",
-    ...(a.featuredImage ? { ogImage: a.featuredImage, ogImageAlt: a.title } : {}),
+    ...(image ? { ogImage: image, ogImageAlt: fb ? breedAlt(fb) : a.title } : {}),
     jsonLd: [
       breadcrumbLd(crumbs),
       {
@@ -186,12 +239,22 @@ function blogPost(a) {
         mainEntityOfPage: url,
         datePublished: a.publishedAt,
         dateModified: a.updatedAt,
-        author: { "@type": "Organization", name: a.author },
+        author: { "@type": "Organization", name: a.author, url: `${DOMAIN}/about` },
         publisher: { "@type": "Organization", name: SITE_NAME, url: DOMAIN },
         articleSection: a.category,
         keywords: a.tags.join(", "),
-        ...(a.featuredImage ? { image: a.featuredImage } : {}),
+        ...(image ? { image: DOMAIN + image } : {}),
+        ...(a.sources?.length ? { citation: a.sources.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url, ...(s.publisher ? { publisher: s.publisher } : {}) })) } : {}),
+        ...(tableList.length ? { about: tableList.map((b) => ({ "@type": "Thing", name: b.name, url: `${DOMAIN}/breeds/${b.slug}` })) } : {}),
       },
+      ...(a.faq?.length ? [{
+        "@context": "https://schema.org", "@type": "FAQPage",
+        mainEntity: a.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: strip(f.a) } })),
+      }] : []),
+      ...(tableList.length ? [{
+        "@context": "https://schema.org", "@type": "ItemList", name: a.breedTable.caption || a.title, numberOfItems: tableList.length,
+        itemListElement: tableList.map((b, i) => ({ "@type": "ListItem", position: i + 1, name: b.name, url: `${DOMAIN}/breeds/${b.slug}` })),
+      }] : []),
     ],
     body,
   };

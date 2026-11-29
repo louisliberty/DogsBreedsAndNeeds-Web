@@ -1227,5 +1227,30 @@
   "pick": false,
   "query": "PetSafe treat pouch sport",
   "slug": "petsafe-treat-pouch-sport"
+ },
+ {
+  "name": "Airmega AP-1512HH HEPA Air Purifier",
+  "brand": "Coway",
+  "category": "cleanup",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$$",
+  "tags": [
+   "allergy"
+  ],
+  "bestFor": [
+   "Allergy sufferers",
+   "Bedrooms and living rooms"
+  ],
+  "description": "Long-selling room air purifier with a true HEPA filter, sized for a bedroom or medium living room.",
+  "why": "Research has found HEPA air cleaners cut airborne dog allergen sharply. Put it in the room where you spend the most time, often the bedroom.",
+  "pick": false,
+  "query": "Coway Airmega AP-1512HH HEPA air purifier",
+  "slug": "coway-airmega-ap-1512hh-hepa-air-purifier"
  }
 ]
