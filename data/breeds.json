@@ -10774,7 +10774,7 @@
   "slug": "norfolk-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1979,
   "sizeCategory": "Small",
   "weightRange": "11-12 lbs",
   "heightRange": "9-10 in",
@@ -10792,60 +10792,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Hand-stripping twice yearly",
-  "commonHealthIssues": "Mitral valve disease, hip dysplasia, patellar luxation",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Norfolk Terrier's life stage and small size. Active Norfolk Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Norfolk Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Norfolk Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Norfolk Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Norfolk Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Norfolk Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Norfolk Terriers have drop ears, distinguishing them from their prick-eared Norwich Terrier cousins.",
-  "personalityDeepDive": "Owners who live with the Norfolk Terrier consistently describe them as fearless, alert and fun-loving, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Norfolk Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Norfolk Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Norfolk Terrier has an average lifespan of 12-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: mitral valve disease, hip dysplasia, patellar luxation. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly; hand-strip 2 to 3 times a year",
+  "commonHealthIssues": "Mitral valve disease, hip dysplasia, patellar luxation, epilepsy, difficult births",
+  "dietNotes": "Feed a quality diet in measured portions. Norfolks are food-motivated and can gain weight easily, so count treats.",
+  "trainingNotes": "Norfolk Terriers are intelligent but can be stubborn. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Recall is unreliable around prey, so train in safe areas. Earthdog, barn hunt, agility, and rally are excellent outlets.",
+  "history": "The Norfolk Terrier shares its history with the Norwich Terrier. Both developed in East Anglia, England, in the late 1800s as small, tough ratters and fox bolters, and for decades they were considered one breed with two ear types: prick ears and drop ears. Breeders generally preferred one or the other, and crossing them produced unpredictable ears.\n\nIn 1964, The Kennel Club in England recognized the drop-eared dogs as a separate breed, the Norfolk Terrier. The AKC followed in 1979, separating the Norfolk from the Norwich, which it had recognized in 1936. Apart from their ears, the two breeds remain very similar in size, coat, and character.",
+  "personalityDeepDive": "Norfolk Terriers are fearless, alert, and fun-loving. They are affectionate with their families and usually friendly with strangers and other dogs, making them more sociable than many terriers.\n\nThey have true terrier spirit: energetic, curious, and tenacious, with a strong prey drive. Norfolks love to dig, chase, and explore, and they should not be trusted off-leash in unfenced areas.\n\nNorfolks are intelligent and can be stubborn, but they are generally eager to please. They are adaptable, cheerful companions that do well in many homes, and many are good with respectful children.",
+  "livingWith": "Norfolk Terriers adapt to apartments or houses as long as they get daily exercise and mental stimulation. A securely fenced yard is helpful, but they dig, so check fences carefully. Keep them leashed in unfenced areas.\n\nTheir wiry coat sheds little and needs only occasional grooming. Norfolks are generally good with other dogs but may chase cats or small pets. They dislike being left alone for long periods and may become destructive or barky. They are sturdy for their size and enjoy hiking and outdoor adventures.",
+  "healthCareGuide": "Ask breeders for cardiac screening, OFA hip results, patella evaluations, and an eye exam. Mitral valve disease, a heart condition, is a significant concern in the breed, so have your Norfolk's heart checked regularly.\n\nOther conditions seen in the breed include hip dysplasia, patellar luxation, epilepsy, allergies, and difficult births; many female Norfolks need cesarean deliveries. Norfolk Terriers typically live 12 to 16 years.",
   "funFact": "Norfolk Terriers have drop ears, distinguishing them from their prick-eared Norwich Terrier cousins.",
-  "famousQuote": "\"Every Norfolk Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The drop-eared cousin of the Norwich: a fearless, alert, fun-loving little terrier with a weatherproof coat.",
   "popularity": 126,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:08:23.024",
   "funFacts": [
-   "Norfolk Terriers have drop ears, distinguishing them from their prick-eared Norwich Terrier cousins.",
-   "The Norfolk Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Norfolk Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Norfolk Terrier lifespan is 12-16 years, meaning families should plan for that full commitment when bringing one home."
+   "Norfolk Terriers have drop ears; the prick-eared Norwich was once the same breed.",
+   "The AKC separated the Norfolk from the Norwich in 1979.",
+   "Norfolk Terriers are among the smallest working terriers.",
+   "Norfolk Terriers once hunted in packs, so they tend to be friendlier with other dogs than many terriers."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Norfolk Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Norfolk Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to mitral valve disease risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Norfolk Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Norfolk Terrier (notably mitral valve disease and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping twice yearly. Coat care is centered on hand-stripping twice yearly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Norfolk and Norwich Terriers are the same breed. They're separate breeds, distinguished by ear type: Norfolks have drop ears, Norwich have prick ears. Another misconception is that small terriers aren't sociable; Norfolks are usually friendly.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, sociable, sturdy small terrier and enjoy outdoor activities.",
+  "notGoodFor": "Homes with small pets like hamsters or rabbits, owners who want an off-leash dog, and people away for long hours.",
+  "groomingGuide": "The hard, wiry outer coat and soft undercoat need weekly brushing and hand-stripping two or three times a year to remove dead hair. Clipping softens the coat and reduces its weather resistance. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Norfolk Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Norfolk Terrier a good family dog?"
+    "question": "Are Norfolk Terriers good family dogs?",
+    "answer": "Yes. They're friendly, affectionate, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Norfolk Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Norfolk Terrier need?"
+    "question": "Do Norfolk Terriers shed?",
+    "answer": "Lightly. Hand-stripping removes dead hair."
    },
    {
-    "answer": "Norfolk Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Norfolk Terriers easy to train?"
+    "question": "What's the difference between a Norfolk and a Norwich Terrier?",
+    "answer": "Norfolks have drop ears; Norwich have prick ears."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Norfolk Terriers shed?"
+    "question": "How much exercise does a Norfolk Terrier need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Norfolk Terrier lifespan is 12-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: mitral valve disease, hip dysplasia, patellar luxation.",
-    "question": "What is the lifespan of a Norfolk Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Norfolk Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Norfolk Terrier is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Norfolk Terrier good with other dogs?"
+    "question": "How long do Norfolk Terriers live?",
+    "answer": "Typically 12 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "American Foxhound",
@@ -12409,7 +12402,7 @@
   "slug": "finnish-lapphund",
   "breedGroup": "Herding",
   "originCountry": "Finland",
-  "yearRecognized": null,
+  "yearRecognized": 2011,
   "sizeCategory": "Medium",
   "weightRange": "33-53 lbs",
   "heightRange": "16-21 in",
@@ -12427,60 +12420,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, cataracts",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Finnish Lapphund's life stage and medium size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Finnish Lapphunds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Finnish Lapphund's lineage traces back to Finland, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Finnish Lapphund carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Finnish Lapphund is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Finnish Lapphunds were originally bred by the Sami people of Lapland to herd reindeer.",
-  "personalityDeepDive": "Owners who live with the Finnish Lapphund consistently describe them as friendly, alert and agile, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Finnish Lapphund thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Finnish Lapphund is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Finnish Lapphund has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, cataracts. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush 1 to 2 times a week; daily during seasonal sheds",
+  "commonHealthIssues": "Hip and elbow dysplasia, progressive retinal atrophy, cataracts, Pompe disease",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Lappies can gain weight easily, so count treats.",
+  "trainingNotes": "Finnish Lapphunds are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions fun and varied. Socialize your puppy with people, dogs, and new places. Teach a 'quiet' cue early. Herding, agility, obedience, rally, and therapy work suit them well.",
+  "history": "The Finnish Lapphund comes from Lapland, the Arctic region spanning northern Finland, Sweden, Norway, and Russia. For centuries, the Sámi people used spitz-type dogs to herd reindeer, guard camps, and keep them company. These dogs needed thick coats to survive extreme cold and the intelligence to work semi-independently.\n\nIn the 20th century, snowmobiles replaced dogs for much reindeer herding, and Finnish breeders began preserving the breed. The Finnish Kennel Club recognized the Lapphund in the 1940s, at first together with the Swedish Lapphund and later separately. The breed is now one of the most popular in Finland. The AKC recognized the Finnish Lapphund in the Herding Group in 2011.",
+  "personalityDeepDive": "Finnish Lapphunds are friendly, alert, and agile. They are affectionate with their families and usually good with children, other dogs, and cats. Many are friendly with strangers once introduced, though some are initially reserved.\n\nThey are intelligent, eager to please, and calm indoors when exercised. Like many herding breeds, they may try to herd children or pets. Lappies are alert and vocal watchdogs, and they bark to announce visitors.\n\nThey are generally gentle, sensitive dogs that respond best to positive handling, and they thrive on companionship.",
+  "livingWith": "Finnish Lapphunds adapt to houses or apartments if they get daily exercise and mental stimulation. A fenced yard is helpful. They love cold weather and snow, and they need shade and cooling in hot climates.\n\nTheir thick double coat sheds year-round and heavily once or twice a year. Lappies can be barky, so teach a 'quiet' cue early. They dislike being left alone for long periods. Their herding instinct may lead them to chase bikes or cars, so keep them leashed in unfenced areas.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and DNA tests for progressive retinal atrophy (prcd-PRA) and Pompe disease (glycogen storage disease type II), a fatal inherited condition. Hip dysplasia and cataracts are also seen.\n\nFinnish Lapphunds are generally healthy and typically live 12 to 15 years.",
   "funFact": "Finnish Lapphunds were originally bred by the Sami people of Lapland to herd reindeer.",
-  "famousQuote": "\"Every Finnish Lapphund owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A friendly, agile reindeer herder from the Arctic north, with a thick coat and a soft, gentle expression.",
   "popularity": 127,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:08:23.024",
   "funFacts": [
-   "Finnish Lapphunds were originally bred by the Sami people of Lapland to herd reindeer.",
-   "The Finnish Lapphund originated in Finland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Finnish Lapphund shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Finnish Lapphund lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Finnish Lapphunds were bred by the Sámi people to herd reindeer.",
+   "The Finnish Lapphund is one of the most popular breeds in Finland.",
+   "Lapphunds herd with their voices, using barking to move reindeer.",
+   "Finnish Lapphunds come in almost every color."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. Don't assume a \"moderate energy\" label like the Finnish Lapphund's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Finnish Lapphund: their Finland origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Finnish Lapphund owner understands the breed's herding-group heritage from Finland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Finnish Lapphund (notably hip dysplasia and  progressive retinal atrophy) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Finnish Lapphunds are just small Huskies. They're herding dogs, not sled dogs, and are generally more biddable. Another misconception is that their thick coat means they should be shaved in summer.",
+  "idealOwnerProfile": "Families and individuals in cooler climates who want a friendly, gentle, trainable medium-sized dog and don't mind shedding.",
+  "notGoodFor": "People who dislike dog hair, hot climates without air conditioning, owners who want a quiet dog, and people away for long hours.",
+  "groomingGuide": "The long, thick double coat needs brushing once or twice a week with a slicker brush and undercoat rake, and daily brushing during heavy sheds. Never shave a Lapphund's coat. Trim the hair on the feet. Bathe occasionally and dry thoroughly. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Finnish Lapphund is generally an excellent family dog. With children they are excellent with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Finnish Lapphund a good family dog?"
+    "question": "Are Finnish Lapphunds good family dogs?",
+    "answer": "Yes. They're friendly, gentle, and usually good with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Finnish Lapphunds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Finnish Lapphund need?"
+    "question": "Do Finnish Lapphunds shed?",
+    "answer": "Yes, a lot, especially seasonally."
    },
    {
-    "answer": "Finnish Lapphunds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Finnish Lapphunds easy to train?"
+    "question": "Do Finnish Lapphunds bark a lot?",
+    "answer": "They're vocal watchdogs, so training helps."
    },
    {
-    "answer": "Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Finnish Lapphunds shed?"
+    "question": "How much exercise does a Finnish Lapphund need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Finnish Lapphund lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, cataracts.",
-    "question": "What is the lifespan of a Finnish Lapphund?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Finnish Lapphunds live in an apartment?"
-   },
-   {
-    "answer": "The Finnish Lapphund is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Finnish Lapphund good with other dogs?"
+    "question": "How long do Finnish Lapphunds live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Miniature Bull Terrier",
