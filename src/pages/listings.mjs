@@ -175,6 +175,9 @@ const BREED_FILTERS = {
   // Low or moderate energy, a weekly brush or less, easy or moderate to train, and rarely or occasionally barks.
   lowMaintenance: (b) => ["Low", "Moderate"].includes(b.energyLevel) && !DEMANDING_GROOMING.test(b.groomingFrequency)
     && ["Easy", "Moderate"].includes(b.trainability) && ["Rare", "Occasional"].includes(b.barkingTendency),
+  // Easy to train, not Very High energy, 4+/5 with kids, strangers and other dogs, and rarely or occasionally barks.
+  beginner: (b) => b.trainability === "Easy" && b.energyLevel !== "Very High" && b.goodWithKids >= 4
+    && b.strangerFriendliness >= 4 && b.goodWithDogs >= 4 && ["Rare", "Occasional"].includes(b.barkingTendency),
 };
 const TABLE_COLUMNS = {
   energy: ["Energy", (b) => b.energyLevel],
