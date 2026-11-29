@@ -178,12 +178,16 @@ const BREED_FILTERS = {
   // Easy to train, not Very High energy, 4+/5 with kids, strangers and other dogs, and rarely or occasionally barks.
   beginner: (b) => b.trainability === "Easy" && b.energyLevel !== "Very High" && b.goodWithKids >= 4
     && b.strangerFriendliness >= 4 && b.goodWithDogs >= 4 && ["Rare", "Occasional"].includes(b.barkingTendency),
+  // Marked apartment-suitable, low or moderate energy, and rarely or occasionally barks.
+  apartment: (b) => b.apartmentSuitable && ["Low", "Moderate"].includes(b.energyLevel) && ["Rare", "Occasional"].includes(b.barkingTendency),
 };
 const TABLE_COLUMNS = {
   energy: ["Energy", (b) => b.energyLevel],
   kids: ["Kids", (b) => `${b.goodWithKids}/5`],
   apartment: ["Apartment", (b) => (b.apartmentSuitable ? "Yes" : "No")],
   lifespan: ["Lifespan", (b) => b.lifespan.replace(/ years?$/, " yrs")],
+  weight: ["Weight", (b) => b.weightRange],
+  barking: ["Barking", (b) => b.barkingTendency],
 };
 const SIZE_ORDER = ["Toy", "Small", "Medium", "Large", "Giant"];
 function tableBreeds(spec) {
