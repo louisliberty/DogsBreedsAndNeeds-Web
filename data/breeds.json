@@ -7654,7 +7654,7 @@
   "slug": "clumber-spaniel",
   "breedGroup": "Sporting",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1878,
   "sizeCategory": "Medium",
   "weightRange": "55-85 lbs",
   "heightRange": "17-20 in",
@@ -7672,60 +7672,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, eye conditions, intervertebral disc disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Clumber Spaniel's life stage and medium size. Because their energy level is low, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Clumber Spaniels are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their low energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Clumber Spaniel's lineage traces back to England, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Clumber Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Clumber Spaniel is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Clumber Spaniels were favorites of British royalty, including King Edward VII.",
-  "personalityDeepDive": "Owners who live with the Clumber Spaniel consistently describe them as mellow, amusing and gentle, a personality shaped by generations of purposeful breeding. In daily life this shows up as laid-back energy and a love of comfortable downtime, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they rarely bark, a quiet companion in most households. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Clumber Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Clumber Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and generally great with cats. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Clumber Spaniel has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, intervertebral disc disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "Moderate daily walks and play, about 45 minutes in total",
+  "groomingFrequency": "Brush 2 to 3 times a week; clean ears and eyes regularly",
+  "commonHealthIssues": "Hip and elbow dysplasia, entropion and ectropion, intervertebral disc disease, PDP1 deficiency, obesity",
+  "dietNotes": "Feed a quality diet in measured portions. Clumbers are very food-motivated and gain weight easily, so count treats and keep them lean to protect their back and joints.",
+  "trainingNotes": "Clumber Spaniels are intelligent but can be stubborn. Use patient, positive, reward-based training with food rewards. Socialize your puppy with people, dogs, and new places. Hunt tests, tracking, rally, and therapy work suit them well.",
+  "history": "The Clumber Spaniel takes its name from Clumber Park, the estate of the Duke of Newcastle in Nottinghamshire, England, where it was developed in the 18th and 19th centuries. A popular story says the Duc de Noailles of France sent his spaniels to the duke for safekeeping during the French Revolution, though the breed's true origins are uncertain; Basset Hound and old Alpine Spaniel ancestry have been suggested.\n\nClumbers were favored by British nobility for slow, methodical hunting in heavy cover, and Prince Albert and King Edward VII and King George V kept them. The breed came to North America in the 1840s, and the AKC recognized it in 1878, making it one of the first nine breeds registered. Clumbers remain relatively rare.",
+  "personalityDeepDive": "Clumber Spaniels are mellow, amusing, and gentle. They are affectionate and loyal with their families and usually excellent with children and other pets. Some are reserved with strangers but not unfriendly.\n\nThey are calm and easygoing at home, sometimes called the 'retired gentleman's sporting dog'. Clumbers still enjoy outdoor activities and have a good nose and retrieving instinct.\n\nThey can be stubborn and independent, and they are known for 'carrying' things around the house, often proudly presenting shoes or toys. Clumbers thrive on companionship.",
+  "livingWith": "Clumber Spaniels adapt to houses or apartments if they get daily walks and play. They are moderate in energy but should not be left to become couch potatoes, since they gain weight easily.\n\nThey shed heavily and drool, especially after drinking. Clumbers snore and may track water and mud around the house. Their long, low build means you should discourage jumping on and off furniture. They are sensitive to heat and should be kept cool in summer.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and a DNA test for pyruvate dehydrogenase phosphatase 1 (PDP1) deficiency, which causes exercise intolerance. Hip dysplasia is common.\n\nEntropion and ectropion are seen because of the breed's loose facial skin. Intervertebral disc disease can occur because of the long back. Clumbers are prone to obesity and ear infections. They typically live 10 to 12 years.",
   "funFact": "Clumber Spaniels were favorites of British royalty, including King Edward VII.",
-  "famousQuote": "\"Every Clumber Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'retired gentleman's spaniel': a heavy, mellow, gentle bird dog with a white coat and a sense of humor.",
   "popularity": 133,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:10:26.279",
   "funFacts": [
-   "Clumber Spaniels were favorites of British royalty, including King Edward VII.",
-   "The Clumber Spaniel originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Clumber Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Clumber Spaniel lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "The Clumber Spaniel is the heaviest of the spaniel breeds.",
+   "The breed is named after Clumber Park in Nottinghamshire, England.",
+   "Clumbers were among the first nine breeds registered by the AKC.",
+   "Clumbers often carry shoes or toys around the house as 'trophies'."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. Low energy doesn't mean zero exercise. Even calm breeds need consistent walks and mental stimulation to stay healthy and balanced. One specific point worth correcting about the Clumber Spaniel: their England origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Clumber Spaniel owner understands the breed's sporting-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Marathon trainers or anyone looking for a long-distance running partner. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Clumber Spaniel (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Clumbers are lazy. They're mellow but still enjoy walks, hunting, and play. Another misconception is that all spaniels are small and energetic; Clumbers are the heaviest spaniel and calm.",
+  "idealOwnerProfile": "Families, seniors, and owners who want a gentle, mellow, affectionate dog and don't mind shedding and drool.",
+  "notGoodFor": "Neat freaks, people who dislike shedding or drool, hot climates without air conditioning, and owners who want a high-energy running partner.",
+  "groomingGuide": "The dense, straight white coat needs brushing two or three times a week, and more during seasonal sheds. Trim feathering and the hair on the feet. Clean around the eyes and wipe the mouth after drinking. Check ears weekly for infection. Bathe as needed, trim nails regularly, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Clumber Spaniel is generally an excellent family dog. With children they are excellent with children, and they rarely bark, a quiet companion in most households. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Clumber Spaniel a good family dog?"
+    "question": "Are Clumber Spaniels good family dogs?",
+    "answer": "Yes. They're gentle, mellow, and excellent with children."
    },
    {
-    "answer": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Clumber Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Clumber Spaniel need?"
+    "question": "Do Clumber Spaniels shed?",
+    "answer": "Yes, heavily."
    },
    {
-    "answer": "Clumber Spaniels are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Clumber Spaniels easy to train?"
+    "question": "Do Clumber Spaniels drool?",
+    "answer": "Yes, especially after drinking."
    },
    {
-    "answer": "Their medium coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Clumber Spaniels shed?"
+    "question": "How much exercise does a Clumber need?",
+    "answer": "Moderate daily walks and play, about 45 minutes."
    },
    {
-    "answer": "The typical Clumber Spaniel lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, intervertebral disc disease.",
-    "question": "What is the lifespan of a Clumber Spaniel?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Clumber Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The Clumber Spaniel is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Clumber Spaniel good with other dogs?"
+    "question": "How long do Clumber Spaniels live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "American Water Spaniel",
@@ -9913,7 +9906,7 @@
   "slug": "bluetick-coonhound",
   "breedGroup": "Hound",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2009,
   "sizeCategory": "Large",
   "weightRange": "45-80 lbs",
   "heightRange": "21-27 in",
@@ -9931,60 +9924,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, bloat, ear infections",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Bluetick Coonhound's life stage and large size. Active Bluetick Coonhounds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Bluetick Coonhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Bluetick Coonhound learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Bluetick Coonhound's lineage traces back to United States, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Bluetick Coonhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Bluetick Coonhound is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Bluetick Coonhounds have been known to tree mountain lions and bears.",
-  "personalityDeepDive": "Owners who live with the Bluetick Coonhound consistently describe them as smart, devoted and tenacious, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, excellent with other dogs, and generally great with new people; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Bluetick Coonhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Bluetick Coonhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Bluetick Coonhound has an average lifespan of 11-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, ear infections. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus scent work",
+  "groomingFrequency": "Brush weekly; clean ears weekly",
+  "commonHealthIssues": "Hip dysplasia, bloat, ear infections, eye problems, obesity",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions split into two meals. Blueticks are very food-motivated and gain weight easily, so count treats and secure food and trash.",
+  "trainingNotes": "Bluetick Coonhounds are intelligent but independent and easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, coonhound events, and hunting are excellent outlets.",
+  "history": "The Bluetick Coonhound was developed in the American South, particularly Louisiana, from crosses of English Foxhounds, French Grand Bleu de Gascogne hounds, and other scenthounds. Hunters wanted a cold-nosed hound that could follow an old trail, tree a raccoon at night, and keep it there by baying until the hunter arrived.\n\nBlueticks were originally registered as English Coonhounds, but in 1945 breeders split off to emphasize their slower, colder-nosed hunting style and distinctive blue ticking. The United Kennel Club recognized the Bluetick as a separate breed in 1946. The AKC recognized the Bluetick Coonhound in the Hound Group in 2009. A Bluetick named Smokey is the mascot of the University of Tennessee.",
+  "personalityDeepDive": "Bluetick Coonhounds are smart, devoted, and tenacious. They are affectionate and gentle with their families and usually good with children and other dogs, since they were bred to hunt in packs. Most are friendly with strangers.\n\nOn the trail, they are single-minded and determined, and once they catch a scent, little else matters. They have a strong prey drive and may not be safe with cats or small pets.\n\nBlueticks are vocal, with a loud, bawling bark and bay. They are generally laid-back at home when exercised, but they can be stubborn and independent in training.",
+  "livingWith": "A Bluetick Coonhound needs an active owner, plenty of exercise, and a securely fenced yard. Fences should be tall and sturdy, since Blueticks can climb, dig, or jump when following a scent. Keep them leashed in unfenced areas, because their nose will override recall.\n\nTheir short coat is easy to care for, but they shed moderately and have a typical hound odor. Blueticks drool somewhat and have long ears that need regular cleaning. Their loud voice may not suit apartments or close neighbors. They are food-motivated and prone to counter-surfing.",
+  "healthCareGuide": "Ask breeders for OFA hip results and an eye exam. Hip dysplasia is the most common orthopedic concern. Bloat is a risk in this deep-chested breed, so learn the warning signs and discuss preventive gastropexy with your vet.\n\nEar infections are common because of the long, drooping ears; clean and dry them weekly. Blueticks are prone to obesity, which worsens joint problems. They typically live 11 to 12 years.",
   "funFact": "Bluetick Coonhounds have been known to tree mountain lions and bears.",
-  "famousQuote": "\"Every Bluetick Coonhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A smart, devoted, tenacious American night hunter with a mottled blue coat and a big, bawling bark.",
   "popularity": 132,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:10:26.279",
   "funFacts": [
-   "Bluetick Coonhounds have been known to tree mountain lions and bears.",
-   "The Bluetick Coonhound originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Bluetick Coonhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Bluetick Coonhound lifespan is 11-12 years, meaning families should plan for that full commitment when bringing one home."
+   "A Bluetick Coonhound named Smokey is the University of Tennessee's mascot.",
+   "Blueticks were once registered as English Coonhounds.",
+   "Bluetick puppies are born almost white and develop their ticking as they grow.",
+   "Blueticks have a loud, bawling bay used to signal a treed raccoon."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Bluetick Coonhound. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Bluetick Coonhound: their United States origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Bluetick Coonhound owner understands the breed's hound-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Bluetick Coonhound (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Blueticks are blue. Their coat is white, densely mottled or 'ticked' with black, which gives a blue appearance. Another misconception is that hounds are lazy; Blueticks need lots of exercise.",
+  "idealOwnerProfile": "Active owners, hunters, and families with fenced yards who want a friendly, devoted hound and don't mind baying.",
+  "notGoodFor": "Apartment dwellers, close neighbors who dislike noise, homes with cats or small pets, and owners who want an off-leash dog.",
+  "groomingGuide": "The short, glossy coat needs weekly brushing with a rubber curry or hound glove. Bathe as needed to control hound odor. Clean and dry ears weekly. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Bluetick Coonhound is generally an excellent family dog. With children they are generally great with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Bluetick Coonhound a good family dog?"
+    "question": "Are Bluetick Coonhounds good family dogs?",
+    "answer": "Yes. They're affectionate, gentle, and usually good with children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Bluetick Coonhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Bluetick Coonhound need?"
+    "question": "Do Bluetick Coonhounds bark a lot?",
+    "answer": "Yes. They're vocal, with a loud bark and bay."
    },
    {
-    "answer": "Bluetick Coonhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Bluetick Coonhounds easy to train?"
+    "question": "Do Bluetick Coonhounds shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Bluetick Coonhounds shed?"
+    "question": "Can Bluetick Coonhounds be off-leash?",
+    "answer": "Only in securely fenced areas, because they follow scents."
    },
    {
-    "answer": "The typical Bluetick Coonhound lifespan is 11-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, ear infections.",
-    "question": "What is the lifespan of a Bluetick Coonhound?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Bluetick Coonhounds live in an apartment?"
-   },
-   {
-    "answer": "The Bluetick Coonhound is excellent with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Bluetick Coonhound good with other dogs?"
+    "question": "How long do Bluetick Coonhounds live?",
+    "answer": "Typically 11 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "German Pinscher",
