@@ -10308,7 +10308,7 @@
   "slug": "canaan-dog",
   "breedGroup": "Herding",
   "originCountry": "Israel",
-  "yearRecognized": null,
+  "yearRecognized": 1997,
   "sizeCategory": "Medium",
   "weightRange": "35-55 lbs",
   "heightRange": "19-24 in",
@@ -10326,60 +10326,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, hypothyroidism, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Canaan Dog's life stage and medium size. Active Canaan Dogs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Canaan Dogs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Canaan Dog learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Canaan Dog's lineage traces back to Israel, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Canaan Dog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Canaan Dog is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Canaan Dogs are the national dog of Israel and one of the oldest breeds in continuous existence.",
-  "personalityDeepDive": "Owners who live with the Canaan Dog consistently describe them as confident, alert and vigilant, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they're vocal and quick to alert you to anything new. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Canaan Dog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Canaan Dog is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Canaan Dog has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, hypothyroidism, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About an hour of exercise daily, plus training or a job",
+  "groomingFrequency": "Brush weekly; daily during the once- or twice-yearly shed",
+  "commonHealthIssues": "Hip dysplasia, hypothyroidism, eye problems, epilepsy",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Canaan Dogs are naturally lean and efficient eaters.",
+  "trainingNotes": "Canaan Dogs are intelligent but independent and sensitive. Use positive, reward-based training with short, varied sessions, and avoid repetition. Socialize your puppy extensively with people, dogs, and new places. Herding, agility, obedience, tracking, and nose work are excellent outlets.",
+  "history": "The Canaan Dog is one of the oldest breeds, descended from free-living pariah dogs of the Middle East. Dogs resembling it appear in ancient Egyptian tomb drawings, and some lived as semi-wild dogs in the deserts of the region for thousands of years. Bedouin and Druze people used them as guard and herding dogs.\n\nIn the 1930s, Israeli breeder Dr. Rudolphina Menzel began domesticating and breeding these dogs as guards and messengers for Jewish settlements, and later for the Israeli army. Canaan Dogs were used as mine detectors and sentries during World War II. The breed came to the United States in 1965, and the AKC recognized the Canaan Dog in the Herding Group in 1997. It is the national dog of Israel.",
+  "personalityDeepDive": "Canaan Dogs are confident, alert, and vigilant. They are devoted to their families but naturally wary of strangers, a survival trait from their semi-wild ancestry. Most make excellent watchdogs and will bark to warn of anything unusual.\n\nThey are intelligent, independent, and quick to learn, but they can be stubborn and sensitive. Canaan Dogs are territorial and may be assertive with unfamiliar dogs.\n\nThey are usually good with children in their family, though early socialization is essential. Canaan Dogs are clean and somewhat cat-like at home.",
+  "livingWith": "A Canaan Dog needs an active family, daily exercise, and a securely fenced yard; they can dig and climb. They enjoy herding, agility, and hiking.\n\nTheir short to medium double coat sheds heavily once or twice a year and lightly otherwise. Canaan Dogs are vocal watchdogs, so teach a 'quiet' cue early; they may not suit close neighbors. They are adaptable to hot and cold climates.\n\nCanaan Dogs are clean, with little odor, and fairly easy to house-train. Visitors should be introduced calmly, and early socialization helps them accept new people.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and thyroid testing. Hip dysplasia and hypothyroidism are the most common concerns.\n\nOther conditions seen in the breed include epilepsy and eye problems. Canaan Dogs are generally healthy and hardy, typically living 12 to 15 years.",
   "funFact": "Canaan Dogs are the national dog of Israel and one of the oldest breeds in continuous existence.",
-  "famousQuote": "\"Every Canaan Dog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Israel's national dog: an ancient, confident, alert, and vigilant desert pariah dog that guards with its voice.",
   "popularity": 193,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:31:10.340",
   "funFacts": [
-   "Canaan Dogs are the national dog of Israel and one of the oldest breeds in continuous existence.",
-   "The Canaan Dog originated in Israel, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Canaan Dog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Canaan Dog lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Canaan Dog is the national dog of Israel.",
+   "Dogs resembling the Canaan Dog appear in ancient Egyptian tomb drawings.",
+   "Canaan Dogs were used as mine detectors during World War II.",
+   "Some Canaan Dogs still live semi-wild in the deserts of the Middle East."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Canaan Dog. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Canaan Dog: their Israel origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Above all, the ideal Canaan Dog owner understands the breed's herding-group heritage from Israel and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Canaan Dog (notably hip dysplasia and  hypothyroidism) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Their double coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Canaan Dogs are mixed breeds. They're an ancient, purebred breed descended from desert pariah dogs. Another misconception is that they're aggressive; they're wary but not aggressive when well socialized.",
+  "idealOwnerProfile": "Experienced, active owners who want a loyal, intelligent, alert watchdog and enjoy training or dog sports.",
+  "notGoodFor": "First-time owners, homes with frequent visitors, close neighbors who dislike barking, and people who want a dog that's friendly with everyone.",
+  "groomingGuide": "The short to medium, harsh double coat needs weekly brushing with a slicker brush and undercoat rake, and daily brushing during heavy sheds. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Canaan Dog can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Canaan Dog a good family dog?"
+    "question": "Are Canaan Dogs good family dogs?",
+    "answer": "Yes, for experienced families. They're devoted but wary of strangers."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Canaan Dogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Canaan Dog need?"
+    "question": "Do Canaan Dogs shed?",
+    "answer": "Yes, heavily once or twice a year, lightly otherwise."
    },
    {
-    "answer": "Canaan Dogs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Canaan Dogs easy to train?"
+    "question": "Do Canaan Dogs bark a lot?",
+    "answer": "Yes. They're vocal watchdogs."
    },
    {
-    "answer": "Their double coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Canaan Dogs shed?"
+    "question": "How much exercise does a Canaan Dog need?",
+    "answer": "About an hour of exercise daily."
    },
    {
-    "answer": "The typical Canaan Dog lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, hypothyroidism, eye problems.",
-    "question": "What is the lifespan of a Canaan Dog?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Canaan Dogs live in an apartment?"
-   },
-   {
-    "answer": "The Canaan Dog is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Canaan Dog good with other dogs?"
+    "question": "How long do Canaan Dogs live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Otterhound",
@@ -15513,5 +15506,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-29 00:20:52.534"
+ },
+ {
+  "slug": "polish-lowland-sheepdog",
+  "photo": false,
+  "name": "Polish Lowland Sheepdog",
+  "breedGroup": "Herding",
+  "originCountry": "Poland",
+  "yearRecognized": 2001,
+  "sizeCategory": "Medium",
+  "weightRange": "30-50 lbs",
+  "heightRange": "17-20 in",
+  "lifespan": "12-14 years",
+  "coatType": "Long, shaggy double coat",
+  "coatColors": "All colors and patterns, commonly White with Gray, Black, or Tan patches",
+  "sheddingLevel": "Moderate",
+  "hypoallergenic": false,
+  "temperamentSummary": "Confident, Clever, Lively",
+  "energyLevel": "High",
+  "trainability": "Moderate",
+  "barkingTendency": "Frequent",
+  "goodWithKids": 4,
+  "goodWithDogs": 3,
+  "goodWithCats": 3,
+  "strangerFriendliness": 2,
+  "apartmentSuitable": false,
+  "exerciseNeeds": "About an hour of exercise daily, plus training or a job",
+  "groomingFrequency": "Brush thoroughly at least weekly",
+  "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, neuronal ceroid lipofuscinosis, hypothyroidism",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. PONs are efficient eaters and can gain weight easily, so count treats.",
+  "trainingNotes": "PONs are intelligent but strong-willed and independent. Use consistent, positive, reward-based training with varied sessions. Socialize your puppy extensively with people, dogs, and new places. Herding, agility, obedience, rally, and nose work are excellent outlets.",
+  "history": "The Polish Lowland Sheepdog, known as the Polski Owczarek Nizinny or 'PON', is an old herding breed from the plains of Poland. Its ancestors may include Hungarian Puli-type dogs and Asian herding dogs brought by traders. PONs herded and guarded sheep, working independently and managing flocks with their quick thinking.\n\nIn 1514, a Polish merchant reportedly traded six PONs to a Scottish shepherd, and the dogs are thought to have contributed to the development of the Bearded Collie. The breed was nearly destroyed during World War II, when only about 150 dogs survived. Polish veterinarian Dr. Danuta Hryniewicz rebuilt it, largely from a dog named Smok. PONs came to the United States in the 1980s, and the AKC recognized the breed in the Herding Group in 2001.",
+  "personalityDeepDive": "Polish Lowland Sheepdogs are confident, clever, and lively. They are devoted to their families and often playful and affectionate. Many are reserved or suspicious with strangers and make alert, vocal watchdogs.\n\nThey are intelligent and independent, bred to make decisions while working with sheep. PONs can be strong-willed and may try to take charge of the household if they lack consistent guidance.\n\nThey are usually good with children in their family, though they may herd them. PONs have excellent memories and thrive on activity and companionship.",
+  "livingWith": "A Polish Lowland Sheepdog needs an active family, daily exercise, and a fenced yard. They enjoy herding, agility, hiking, and other dog sports. A bored PON may become noisy or destructive.\n\nTheir long, shaggy double coat sheds moderately but needs thorough brushing to prevent mats, and it collects dirt and debris. Hair falls over the eyes, which is part of the breed's look. PONs handle cold well but need shade and cooling in hot weather. They are vocal, so teach a 'quiet' cue early.\n\nPONs are medium-sized and sturdy, so they travel well and make good companions for active families. Early socialization helps them accept visitors calmly.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, thyroid testing, and DNA tests for progressive retinal atrophy and neuronal ceroid lipofuscinosis (NCL), a fatal neurological disease. Hip dysplasia is the most common orthopedic concern.\n\nPolish Lowland Sheepdogs are generally healthy and typically live 12 to 14 years.",
+  "famousQuote": "A shaggy, medium-sized Polish herder (the 'PON'): confident, clever, lively, and convinced it should be in charge.",
+  "popularity": 192,
+  "funFacts": [
+   "Polish Lowland Sheepdogs are often called 'PONs', from their Polish name, Polski Owczarek Nizinny.",
+   "Six PONs traded to a Scottish shepherd in 1514 may have contributed to the Bearded Collie.",
+   "Only about 150 PONs survived World War II.",
+   "Much of the modern breed descends from a dog named Smok."
+  ],
+  "commonMisconceptions": "That PONs are small Old English Sheepdogs. They're a separate Polish breed. Another misconception is that their shaggy coat is low-maintenance; it needs thorough weekly grooming.",
+  "idealOwnerProfile": "Active, experienced owners who want a clever, lively, devoted herding dog and are willing to commit to training and grooming.",
+  "notGoodFor": "First-time owners, close neighbors who dislike barking, owners unwilling to groom, and people away for long hours.",
+  "groomingGuide": "The long, dense, shaggy double coat needs thorough brushing to the skin at least once a week, misting lightly first to prevent breakage. Trim the hair on the feet and keep the rear clean. Bathe as needed and dry thoroughly. Trim nails regularly, check ears, and brush teeth.",
+  "faqs": [
+   {
+    "question": "Are Polish Lowland Sheepdogs good family dogs?",
+    "answer": "Yes, for experienced, active families. They're devoted and playful but strong-willed."
+   },
+   {
+    "question": "Do PONs shed?",
+    "answer": "Moderately, but their coat needs thorough weekly brushing."
+   },
+   {
+    "question": "Do PONs bark a lot?",
+    "answer": "They're vocal watchdogs, so training helps."
+   },
+   {
+    "question": "How much exercise does a PON need?",
+    "answer": "About an hour of exercise daily, plus mental stimulation."
+   },
+   {
+    "question": "How long do Polish Lowland Sheepdogs live?",
+    "answer": "Typically 12 to 14 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-29 00:31:10.340"
  }
 ]
