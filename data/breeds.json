@@ -15506,5 +15506,147 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-29 00:31:10.340"
+ },
+ {
+  "slug": "russian-tsvetnaya-bolonka",
+  "photo": false,
+  "name": "Russian Tsvetnaya Bolonka",
+  "breedGroup": "Toy",
+  "originCountry": "Russia",
+  "yearRecognized": 2026,
+  "sizeCategory": "Small",
+  "weightRange": "5-10 lbs",
+  "heightRange": "9-10 in",
+  "lifespan": "12-16 years",
+  "coatType": "Long, wavy to curly",
+  "coatColors": "Any solid color except white, including Black, Brown, Gray, Red, Fawn, and Cream",
+  "sheddingLevel": "Low",
+  "hypoallergenic": false,
+  "temperamentSummary": "Cheerful, Affectionate, Gentle",
+  "energyLevel": "Moderate",
+  "trainability": "Easy",
+  "barkingTendency": "Occasional",
+  "goodWithKids": 4,
+  "goodWithDogs": 4,
+  "goodWithCats": 4,
+  "strangerFriendliness": 4,
+  "apartmentSuitable": true,
+  "exerciseNeeds": "Short daily walks and indoor play, about 30 minutes",
+  "groomingFrequency": "Brush every 1 to 2 days; trim every 6 to 8 weeks if kept short",
+  "commonHealthIssues": "Patellar luxation, eye problems (progressive retinal atrophy), dental disease",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured portions. Keep treats small and count them to avoid weight gain.",
+  "trainingNotes": "Bolonkas are intelligent and eager to please, and they respond well to gentle, positive, reward-based training. Keep sessions short and fun. House-training may take patience. Socialize your puppy with people, dogs, and new places. Many enjoy trick training, rally, and therapy work.",
+  "history": "The Russian Tsvetnaya Bolonka, whose name means 'colored lapdog', was developed in the Soviet Union, mainly around Moscow and Leningrad, in the 1950s and 1960s. Breeders crossed small Bichon-type dogs, including the French Bolonka, Shih Tzu, Lhasa Apso, and others, aiming for a cheerful companion in a variety of colors, since white lapdogs were then common and colored ones were rare.\n\nDuring the Soviet era, imports of foreign breeds were limited, and the Bolonka became a popular apartment companion. The breed was standardized in Russia in the 1960s and came to the United States in the early 2000s. The AKC recognized the Russian Tsvetnaya Bolonka in the Toy Group on January 1, 2026, along with the Teddy Roosevelt Terrier and the Basset Fauve de Bretagne.",
+  "personalityDeepDive": "Russian Tsvetnaya Bolonkas are cheerful, affectionate, and gentle. They love their families and usually get along well with children, other dogs, and cats. Most are friendly with visitors once introduced.\n\nThey are playful and lively but not hyperactive, and they are happy to snuggle after a short walk or game. Bolonkas are intelligent and eager to please, making them relatively easy to train.\n\nThey thrive on companionship and may become anxious if left alone for long periods. Bolonkas are generally not big barkers, though they will alert you to visitors.",
+  "livingWith": "Russian Tsvetnaya Bolonkas are excellent apartment dogs and need only light daily exercise. Their small size means they can be injured by falls or rough handling, so supervise young children.\n\nTheir long, soft, wavy coat sheds very little but needs frequent brushing to prevent mats. Many pet owners keep a shorter trim. Bolonkas are adaptable to city or country life and do best with someone home much of the day.\n\nThey are sturdy for a toy breed and enjoy walks, play, and trick training. Use a harness rather than a collar for walks.",
+  "healthCareGuide": "Ask breeders for patella evaluations and an eye exam, including screening for progressive retinal atrophy. Patellar luxation is the most common orthopedic concern.\n\nDental disease is common in small breeds, so brush teeth daily and plan for regular cleanings. Russian Tsvetnaya Bolonkas are generally healthy and typically live 12 to 16 years.",
+  "famousQuote": "Russia's 'colored lapdog': a cheerful, affectionate little companion with a soft, wavy coat in every color but white.",
+  "popularity": null,
+  "funFacts": [
+   "Tsvetnaya Bolonka means 'colored lapdog' in Russian.",
+   "Bolonkas can be any solid color except white.",
+   "The breed was developed in the Soviet Union in the 1950s and 1960s.",
+   "The Bolonka became an AKC-recognized breed on January 1, 2026."
+  ],
+  "commonMisconceptions": "That Bolonkas are Havanese or Bichons. They're a separate Russian breed. Another misconception is that low-shedding means low-maintenance; their coat needs frequent brushing.",
+  "idealOwnerProfile": "Apartment dwellers, seniors, and families with gentle children who want a cheerful, affectionate, low-shedding companion and enjoy grooming.",
+  "notGoodFor": "Owners away for long hours, families with rough young children, and people unwilling to groom.",
+  "groomingGuide": "The long, soft, wavy to curly coat needs brushing every day or two, right down to the skin, to prevent mats. Many pet owners keep a shorter trim every six to eight weeks. Keep hair out of the eyes and clean around the eyes and mouth. Bathe every few weeks. Trim nails regularly, check ears, and brush teeth.",
+  "faqs": [
+   {
+    "question": "Are Russian Tsvetnaya Bolonkas good family dogs?",
+    "answer": "Yes. They're cheerful, gentle, and good with children and other pets."
+   },
+   {
+    "question": "Do Bolonkas shed?",
+    "answer": "Very little, but their coat needs frequent brushing."
+   },
+   {
+    "question": "Are Bolonkas hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
+   },
+   {
+    "question": "How much exercise does a Bolonka need?",
+    "answer": "About 30 minutes of walks and play daily."
+   },
+   {
+    "question": "How long do Russian Tsvetnaya Bolonkas live?",
+    "answer": "Typically 12 to 16 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-29 00:36:02.852"
+ },
+ {
+  "slug": "basset-fauve-de-bretagne",
+  "photo": false,
+  "name": "Basset Fauve de Bretagne",
+  "breedGroup": "Hound",
+  "originCountry": "France",
+  "yearRecognized": 2026,
+  "sizeCategory": "Small",
+  "weightRange": "27-35 lbs",
+  "heightRange": "12.5-15.5 in",
+  "lifespan": "11-14 years",
+  "coatType": "Harsh, wiry",
+  "coatColors": "Fawn, Golden Wheaten, Red Wheaten",
+  "sheddingLevel": "Low",
+  "hypoallergenic": false,
+  "temperamentSummary": "Friendly, Lively, Determined",
+  "energyLevel": "High",
+  "trainability": "Moderate",
+  "barkingTendency": "Frequent",
+  "goodWithKids": 5,
+  "goodWithDogs": 5,
+  "goodWithCats": 3,
+  "strangerFriendliness": 4,
+  "apartmentSuitable": false,
+  "exerciseNeeds": "About an hour of walks, play, and sniffing daily",
+  "groomingFrequency": "Brush weekly; hand-strip a few times a year",
+  "commonHealthIssues": "Ear infections, eye problems, epilepsy, back problems",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Basset Fauves are food-motivated, so count treats and secure food and trash. Keeping them lean protects their back.",
+  "trainingNotes": "Basset Fauves are intelligent but independent and easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, rally, and agility are good outlets.",
+  "history": "The Basset Fauve de Bretagne comes from Brittany in northwestern France. It descends from the Grand Fauve de Bretagne, a large, fawn-colored hound used to hunt wolves and wild boar that became extinct in the early 20th century. Short-legged bassets were developed from these hounds for hunters on foot, who used them in packs to hunt rabbits and hare in Brittany's dense brush. 'Fauve' means fawn or tawny, describing the coat.\n\nThe breed declined during and after the World Wars, and breeders crossed in Wire-Haired Dachshunds and Petit Basset Griffon Vendéens to revive it. It became popular in Britain from the 1980s. The AKC recognized the Basset Fauve de Bretagne in the Hound Group on January 1, 2026, along with the Russian Tsvetnaya Bolonka and the Teddy Roosevelt Terrier.",
+  "personalityDeepDive": "Basset Fauves de Bretagne are friendly, lively, and determined. They are affectionate with their families and usually excellent with children and other dogs, since they were bred to hunt in packs. Most are friendly with strangers.\n\nThey are energetic, curious, and driven by scent, and once on a trail they are hard to call back. They can be stubborn and independent in training, but they are generally eager to please their families.\n\nThey are vocal, with a loud hound bark, and they thrive on companionship. A bored Basset Fauve may become noisy or destructive.",
+  "livingWith": "A Basset Fauve de Bretagne needs an active family, daily exercise, and a securely fenced yard; they dig and follow scents. Keep them leashed in unfenced areas.\n\nTheir harsh, wiry coat sheds little and is fairly easy to care for. Their ears need regular cleaning. Their long back and short legs mean you should discourage repeated jumping on and off furniture. Their voice may not suit close neighbors.\n\nThey are more active than Basset Hounds and enjoy long walks, hikes, and scent games. They do best with families who are home much of the day or with another dog for company.",
+  "healthCareGuide": "Ask breeders for an eye exam and information about family health. The breed is generally healthy, but ear infections, eye problems, and epilepsy are seen.\n\nBack problems can occur because of the breed's long body, so keep your dog lean and discourage jumping. Basset Fauves de Bretagne typically live 11 to 14 years.",
+  "famousQuote": "A short-legged, rough-coated French hound from Brittany: friendly, lively, determined, and always following its nose.",
+  "popularity": null,
+  "funFacts": [
+   "'Fauve' means fawn or tawny in French, describing the breed's coat.",
+   "The breed descends from the extinct Grand Fauve de Bretagne, a wolf-hunting hound.",
+   "Basset Fauves were bred to hunt rabbits and hare in packs.",
+   "The Basset Fauve de Bretagne became an AKC-recognized breed on January 1, 2026."
+  ],
+  "commonMisconceptions": "That Basset Fauves are Basset Hounds with wiry coats. They're a separate, more active French breed. Another misconception is that small hounds need little exercise; Basset Fauves are energetic.",
+  "idealOwnerProfile": "Active families with fenced yards who want a friendly, lively, sturdy small hound and don't mind barking.",
+  "notGoodFor": "Close neighbors who dislike noise, owners who want an off-leash or highly obedient dog, and people away for long hours.",
+  "groomingGuide": "The harsh, wiry coat needs weekly brushing and hand-stripping a few times a year to remove dead hair. Don't clip the coat. Clean and dry ears weekly. Bathe occasionally. Trim nails regularly and brush teeth.",
+  "faqs": [
+   {
+    "question": "Are Basset Fauves de Bretagne good family dogs?",
+    "answer": "Yes. They're friendly, lively, and excellent with children."
+   },
+   {
+    "question": "Do Basset Fauves shed?",
+    "answer": "Lightly. Hand-stripping removes dead hair."
+   },
+   {
+    "question": "Do Basset Fauves bark a lot?",
+    "answer": "They can be vocal hounds."
+   },
+   {
+    "question": "How much exercise does a Basset Fauve need?",
+    "answer": "About an hour of walks, play, and sniffing daily."
+   },
+   {
+    "question": "How long do Basset Fauves de Bretagne live?",
+    "answer": "Typically 11 to 14 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-29 00:36:02.852"
  }
 ]
