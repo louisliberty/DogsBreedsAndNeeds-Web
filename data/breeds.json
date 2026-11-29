@@ -9281,7 +9281,7 @@
   "slug": "welsh-springer-spaniel",
   "breedGroup": "Sporting",
   "originCountry": "Wales",
-  "yearRecognized": null,
+  "yearRecognized": 1914,
   "sizeCategory": "Medium",
   "weightRange": "35-55 lbs",
   "heightRange": "17-19 in",
@@ -9299,60 +9299,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, eye conditions, epilepsy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Welsh Springer Spaniel's life stage and medium size. Active Welsh Springer Spaniels burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Welsh Springer Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Welsh Springer Spaniel learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Welsh Springer Spaniel's lineage traces back to Wales, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Welsh Springer Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Welsh Springer Spaniel is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Welsh Springer Spaniels are one of the oldest sporting breeds, with origins dating to 7000 BC.",
-  "personalityDeepDive": "Owners who live with the Welsh Springer Spaniel consistently describe them as happy, reserved and active, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Welsh Springer Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Welsh Springer Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Welsh Springer Spaniel has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, epilepsy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of exercise daily, ideally hunting, hiking, or swimming",
+  "groomingFrequency": "Brush 2 to 3 times a week; trim feathering occasionally",
+  "commonHealthIssues": "Hip dysplasia, eye problems (glaucoma, cataracts), epilepsy, hypothyroidism, ear infections",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Welsh Springers can gain weight if underexercised, so count treats.",
+  "trainingNotes": "Welsh Springer Spaniels are intelligent and eager to please but sensitive. Use gentle, positive, reward-based training with short, fun sessions. Socialize your puppy extensively with people, dogs, and new places to reduce reserve with strangers. Hunting, hunt tests, agility, obedience, and tracking suit them well.",
+  "history": "The Welsh Springer Spaniel is one of the oldest spaniel breeds. Red-and-white spaniels of its type appear in Welsh records and art going back centuries, and Welsh hunters used them to 'spring', or flush, game birds for falcons, nets, and later guns. The breed was known for its stamina, working ability in rough country, and loyalty to its handler.\n\nThe Welsh Springer was recognized as a separate breed from the English Springer Spaniel by The Kennel Club in England in 1902. The AKC recognized the breed in 1914. After World War II, Welsh Springers had almost disappeared in the United States, and the breed was re-established with new imports from Britain in the late 1940s and 1950s. It remains less common than the English Springer.",
+  "personalityDeepDive": "Welsh Springer Spaniels are happy, active, and devoted. They form strong bonds with their families and are often called 'Velcro dogs' because they want to be close to their people. Most are good with children and other dogs.\n\nUnlike the outgoing English Springer, Welsh Springers tend to be reserved with strangers, though not aggressive. They are energetic and enjoy outdoor activities, but they are generally calm indoors when exercised.\n\nWelsh Springers are sensitive and intelligent and respond best to gentle, positive handling. They may become anxious if left alone for long periods.",
+  "livingWith": "A Welsh Springer Spaniel needs an active family and daily exercise, such as hiking, swimming, retrieving, or hunting. A fenced yard is helpful. Keep them leashed in unfenced areas, because their hunting instinct may override recall.\n\nTheir silky, red-and-white coat sheds moderately and collects burrs and debris on outdoor adventures. Their ears need regular cleaning. Welsh Springers thrive on companionship and do best with families who are home much of the day. They are not well suited to apartments unless the owner is very active.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam (including gonioscopy for glaucoma), and thyroid testing. Hip dysplasia is the most common orthopedic concern. Glaucoma is a known concern in the breed.\n\nOther conditions seen in Welsh Springers include epilepsy, hypothyroidism, cataracts, and ear infections. They typically live 12 to 15 years.",
   "funFact": "Welsh Springer Spaniels are one of the oldest sporting breeds, with origins dating to 7000 BC.",
-  "famousQuote": "\"Every Welsh Springer Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An ancient Welsh flushing spaniel in rich red and white: happy, active, devoted to family, and reserved with strangers.",
   "popularity": 141,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:13:05.088",
   "funFacts": [
-   "Welsh Springer Spaniels are one of the oldest sporting breeds, with origins dating to 7000 BC.",
-   "The Welsh Springer Spaniel originated in Wales, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Welsh Springer Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Welsh Springer Spaniel lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Welsh Springer Spaniels are always red and white.",
+   "The breed is one of the oldest spaniel breeds.",
+   "Welsh Springers were nearly extinct in the US after World War II.",
+   "Welsh Springers are known as 'Velcro dogs' for staying close to their people."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Welsh Springer Spaniel. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Welsh Springer Spaniel: their Wales origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Welsh Springer Spaniel owner understands the breed's sporting-group heritage from Wales and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Welsh Springer Spaniel (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Welsh Springers are just red-and-white English Springers. They're a separate, older breed, slightly smaller, and more reserved. Another misconception is that spaniels are always outgoing; Welsh Springers can be wary of strangers.",
+  "idealOwnerProfile": "Active families and outdoorsy owners who want a loyal, affectionate, energetic spaniel and are home much of the day.",
+  "notGoodFor": "Sedentary households, apartment dwellers, owners away for long hours, and people who want a dog that's friendly with everyone.",
+  "groomingGuide": "The flat, silky coat needs brushing two or three times a week, especially on the feathering of the ears, legs, chest, and belly. Trim the feathering and the hair on the feet occasionally. Bathe as needed. Check ears weekly for infection, trim nails regularly, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Welsh Springer Spaniel is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Welsh Springer Spaniel a good family dog?"
+    "question": "Are Welsh Springer Spaniels good family dogs?",
+    "answer": "Yes. They're loyal, affectionate, and good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Welsh Springer Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Welsh Springer Spaniel need?"
+    "question": "Do Welsh Springers shed?",
+    "answer": "Yes, moderately. Regular brushing helps."
    },
    {
-    "answer": "Welsh Springer Spaniels are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Welsh Springer Spaniels easy to train?"
+    "question": "What's the difference between a Welsh and an English Springer?",
+    "answer": "Welsh Springers are always red and white, slightly smaller, and more reserved with strangers."
    },
    {
-    "answer": "Their medium coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Welsh Springer Spaniels shed?"
+    "question": "How much exercise does a Welsh Springer need?",
+    "answer": "At least an hour of exercise daily."
    },
    {
-    "answer": "The typical Welsh Springer Spaniel lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, epilepsy.",
-    "question": "What is the lifespan of a Welsh Springer Spaniel?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Welsh Springer Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The Welsh Springer Spaniel is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Welsh Springer Spaniel good with other dogs?"
+    "question": "How long do Welsh Springer Spaniels live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Tibetan Mastiff",
@@ -15500,5 +15493,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-28 19:07:05.158"
+ },
+ {
+  "slug": "bearded-collie",
+  "photo": false,
+  "name": "Bearded Collie",
+  "breedGroup": "Herding",
+  "originCountry": "Scotland",
+  "yearRecognized": 1983,
+  "sizeCategory": "Medium",
+  "weightRange": "45-55 lbs",
+  "heightRange": "20-22 in",
+  "lifespan": "12-14 years",
+  "coatType": "Long double coat",
+  "coatColors": "Black, Blue, Brown, Fawn, with or without white markings",
+  "sheddingLevel": "Moderate",
+  "hypoallergenic": false,
+  "temperamentSummary": "Smart, Bouncy, Charismatic",
+  "energyLevel": "High",
+  "trainability": "Moderate",
+  "barkingTendency": "Frequent",
+  "goodWithKids": 5,
+  "goodWithDogs": 4,
+  "goodWithCats": 4,
+  "strangerFriendliness": 4,
+  "apartmentSuitable": false,
+  "exerciseNeeds": "At least an hour of vigorous exercise daily",
+  "groomingFrequency": "Brush thoroughly once or twice a week; more during the adolescent coat change",
+  "commonHealthIssues": "Hip dysplasia, hypothyroidism, Addison's disease, autoimmune disease, eye problems",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Beardie lean and fit.",
+  "trainingNotes": "Bearded Collies are intelligent but independent and can be stubborn. Use positive, reward-based training with short, fun, varied sessions. Socialize your puppy with people, dogs, and new places. Teach a 'quiet' cue and a reliable recall early. Herding, agility, obedience, rally, and flyball are excellent outlets.",
+  "history": "The Bearded Collie is one of Britain's oldest herding breeds, developed in Scotland to herd sheep and drive cattle in rugged highland terrain and harsh weather. It probably descends from Polish Lowland Sheepdogs brought to Scotland by traders in the 1500s, crossed with local herding dogs. Beardies worked independently, using their voices and bouncing movement to move stock.\n\nAfter World War II the breed was rare. In 1944, Mrs. G. Olive Willison of England acquired a Beardie named Jeannie by mistake, when she had ordered a Shetland Sheepdog, and then found a mate for her named Bailie. Their descendants founded the modern breed. The Kennel Club in England recognized the Bearded Collie in 1959, and the AKC recognized it in 1977, with entry into the Herding Group in 1983.",
+  "personalityDeepDive": "Bearded Collies are smart, bouncy, and charismatic. They are cheerful, affectionate, and usually excellent with children, other dogs, and visitors. Many have a clownish sense of humor and an exuberant 'Beardie bounce'.\n\nThey are energetic and enthusiastic, bred to work all day in the Scottish hills. Beardies are intelligent but independent thinkers, and they can be stubborn or creative in interpreting commands.\n\nThey thrive on companionship and activity and may become noisy or destructive if bored or left alone for long periods. Beardies are not guard dogs, though they will bark to announce visitors.",
+  "livingWith": "A Bearded Collie needs an active family, daily vigorous exercise, and a fenced yard. They enjoy hiking, running, herding, and dog sports. Their herding instinct may lead them to circle or bump children and pets.\n\nTheir long, shaggy coat collects dirt, leaves, and snow, and needs regular brushing to prevent mats, especially during the adolescent coat change between about 9 and 18 months. Beardies handle cold and wet weather well. They can be vocal, so teach a 'quiet' cue early. They are not well suited to apartments.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and thyroid testing. Hip dysplasia is the most common orthopedic concern.\n\nAutoimmune conditions are a concern in the breed, including hypothyroidism, Addison's disease, and symmetrical lupoid onychodystrophy, which affects the nails. Other conditions include progressive retinal atrophy and allergies. Beardies are generally healthy and typically live 12 to 14 years.",
+  "famousQuote": "A shaggy, bouncy Scottish herding dog with a merry disposition, an expressive face, and boundless enthusiasm.",
+  "popularity": 140,
+  "funFacts": [
+   "Bearded Collies are known for the 'Beardie bounce', jumping straight up to see over sheep or tall grass.",
+   "The modern breed was founded from Jeannie, a Beardie sent by mistake in 1944 instead of a Sheltie.",
+   "Beardie puppies are born dark, and their coats often lighten as they mature.",
+   "Bearded Collies are one of Britain's oldest herding breeds."
+  ],
+  "commonMisconceptions": "That Bearded Collies are small Old English Sheepdogs. They're a separate, lighter herding breed with a long tail. Another misconception is that their coat needs daily grooming; weekly thorough brushing is usually enough outside the coat change.",
+  "idealOwnerProfile": "Active families who want a cheerful, affectionate, energetic herding dog and are willing to commit to grooming.",
+  "notGoodFor": "Apartment dwellers, sedentary households, owners unwilling to groom, and people away for long hours.",
+  "groomingGuide": "The long, harsh outer coat and soft undercoat need thorough brushing to the skin once or twice a week, misting the coat lightly with water first to prevent breakage. Expect more frequent brushing during the adolescent coat change. Trim the hair between the paw pads. Bathe as needed and dry thoroughly. Trim nails regularly, check ears, and brush teeth.",
+  "faqs": [
+   {
+    "question": "Are Bearded Collies good family dogs?",
+    "answer": "Yes. They're cheerful, affectionate, and excellent with children."
+   },
+   {
+    "question": "Do Bearded Collies shed?",
+    "answer": "Moderately, with a lot of coat that needs regular brushing."
+   },
+   {
+    "question": "How much exercise does a Bearded Collie need?",
+    "answer": "At least an hour of vigorous exercise daily."
+   },
+   {
+    "question": "Do Bearded Collies bark a lot?",
+    "answer": "They can be vocal, so training helps."
+   },
+   {
+    "question": "How long do Bearded Collies live?",
+    "answer": "Typically 12 to 14 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-29 00:13:05.088"
  }
 ]
