@@ -9129,7 +9129,7 @@
   "slug": "briard",
   "breedGroup": "Herding",
   "originCountry": "France",
-  "yearRecognized": null,
+  "yearRecognized": 1928,
   "sizeCategory": "Large",
   "weightRange": "55-100 lbs",
   "heightRange": "22-27 in",
@@ -9147,60 +9147,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 2,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Daily brushing to prevent matting",
-  "commonHealthIssues": "Hip dysplasia, bloat, progressive retinal atrophy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Briard's life stage and large size. Active Briards burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Briards are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Briard learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Briard's lineage traces back to France, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Briard carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Briard is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Briards served as sentry dogs, messengers, and search-and-rescue dogs in both World Wars.",
-  "personalityDeepDive": "Owners who live with the Briard consistently describe them as confident, smart and faithful, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Briard thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Briard is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Briard has an average lifespan of 12 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, progressive retinal atrophy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Brush thoroughly 2 to 3 times a week (1 to 2 hours weekly)",
+  "commonHealthIssues": "Hip dysplasia, bloat, congenital stationary night blindness, progressive retinal atrophy, hypothyroidism",
+  "dietNotes": "Feed a large-breed puppy food to support steady growth, then a quality adult diet in measured portions. Split food into two meals and avoid exercise around mealtimes to reduce bloat risk. Keep your Briard lean and fit.",
+  "trainingNotes": "Briards are intelligent but independent and can be strong-willed. Use consistent, positive, reward-based training and start early. Socialize your puppy extensively with people, dogs, and new places. Herding, obedience, agility, tracking, and carting are excellent outlets.",
+  "history": "The Briard (pronounced 'bree-ARD') is an old French herding breed, named after the Brie region east of Paris, though it probably developed across northern France. Dogs resembling it appear in French art and tapestries from the 8th century onward. Briards were versatile farm dogs that herded sheep, guarded flocks against wolves and thieves, and protected the farm.\n\nBriards served the French army in World War I as sentries, messengers, and search dogs that located wounded soldiers; they were said to find the wounded who were most likely to survive. Thomas Jefferson and the Marquis de Lafayette are both credited with bringing early Briards to America. The AKC recognized the Briard in 1928.",
+  "personalityDeepDive": "Briards are confident, smart, and faithful. They are devoted to their families and often described as 'a heart wrapped in fur'. Many are protective and reserved or suspicious with strangers, reflecting their guardian heritage.\n\nThey are intelligent and quick to learn but independent and can be strong-willed. Briards need consistent leadership and early socialization to prevent excessive wariness or protectiveness.\n\nThey are usually good with children in their family, though their herding instinct may lead them to herd or bump them. Some can be assertive with other dogs. Briards thrive on companionship and activity.",
+  "livingWith": "A Briard needs an active family, daily vigorous exercise, and a securely fenced yard. They enjoy herding, hiking, obedience, and other dog sports. A bored Briard may become destructive or overly protective.\n\nTheir long, wavy coat sheds little but needs significant grooming, about one to two hours a week, to prevent mats. Briards handle cold well but need shade and cooling in hot weather. They are not suited to apartments or homes where they would be alone for long hours.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, thyroid testing, and a DNA test for congenital stationary night blindness (CSNB), an inherited eye condition the breed is known for. Hip dysplasia is the most common orthopedic concern.\n\nBloat is a serious risk in this deep-chested breed; learn the warning signs and discuss preventive gastropexy with your vet. Other conditions include progressive retinal atrophy and hypothyroidism. Briards typically live around 12 years.",
   "funFact": "Briards served as sentry dogs, messengers, and search-and-rescue dogs in both World Wars.",
-  "famousQuote": "\"Every Briard owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "'A heart wrapped in fur': a confident, smart, faithful French herding dog with a long, wavy coat and double dewclaws.",
   "popularity": 172,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:24:31.503",
   "funFacts": [
-   "Briards served as sentry dogs, messengers, and search-and-rescue dogs in both World Wars.",
-   "The Briard originated in France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Briard shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Briard lifespan is 12 years, meaning families should plan for that full commitment when bringing one home."
+   "Briards are described as 'a heart wrapped in fur'.",
+   "Briards have double dewclaws on their hind legs, required by the breed standard.",
+   "Briards served as sentries and search dogs for the French army in World War I.",
+   "Thomas Jefferson is credited with bringing some of the first Briards to America."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Briard. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Briard: their France origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Briard owner understands the breed's herding-group heritage from France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Briard (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Daily brushing to prevent matting. Coat care is centered on daily brushing to prevent matting. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Briards are low-maintenance because they shed little. Their coat needs significant grooming. Another misconception is that they're always friendly; they're protective and wary of strangers.",
+  "idealOwnerProfile": "Experienced, active owners who want a loyal, protective, intelligent herding dog and are willing to commit to grooming.",
+  "notGoodFor": "First-time owners, apartment dwellers, homes with frequent visitors, and people unwilling to groom.",
+  "groomingGuide": "The long, coarse, slightly wavy double coat needs thorough brushing to the skin two or three times a week, about one to two hours in total. Trim the hair on the feet and keep the beard clean. Briards have double dewclaws on the hind legs, so trim all nails regularly. Bathe occasionally and dry thoroughly. Check ears and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Briard is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Briard a good family dog?"
+    "question": "Are Briards good family dogs?",
+    "answer": "Yes, for experienced families. They're devoted and protective."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Briards commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Briard need?"
+    "question": "Do Briards shed?",
+    "answer": "Very little, but their coat needs significant grooming."
    },
    {
-    "answer": "Briards are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Briards easy to train?"
+    "question": "Are Briards good guard dogs?",
+    "answer": "Yes. They're protective and wary of strangers."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Briards shed?"
+    "question": "How much exercise does a Briard need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Briard lifespan is 12 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, progressive retinal atrophy.",
-    "question": "What is the lifespan of a Briard?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Briards live in an apartment?"
-   },
-   {
-    "answer": "The Briard is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Briard good with other dogs?"
+    "question": "How long do Briards live?",
+    "answer": "Typically around 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Welsh Springer Spaniel",
@@ -12816,7 +12809,7 @@
   "slug": "norwegian-buhund",
   "breedGroup": "Herding",
   "originCountry": "Norway",
-  "yearRecognized": null,
+  "yearRecognized": 2009,
   "sizeCategory": "Medium",
   "weightRange": "26-40 lbs",
   "heightRange": "16-18.5 in",
@@ -12834,60 +12827,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, eye problems, Von Willebrand's disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Norwegian Buhund's life stage and medium size. Active Norwegian Buhunds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Norwegian Buhunds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Norwegian Buhund learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Norwegian Buhund's lineage traces back to Norway, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Norwegian Buhund carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Norwegian Buhund is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Norwegian Buhunds have been found in Viking graves dating back to 900 AD.",
-  "personalityDeepDive": "Owners who live with the Norwegian Buhund consistently describe them as confident, alert and friendly, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Norwegian Buhund thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Norwegian Buhund is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Norwegian Buhund has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye problems, von willebrand's disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Brush weekly; daily during seasonal sheds",
+  "commonHealthIssues": "Hip dysplasia, eye problems (cataracts), von Willebrand's disease",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Buhund lean and fit, and count treats. Very active or working dogs may need a little more food.",
+  "trainingNotes": "Norwegian Buhunds are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions fun and varied. Socialize your puppy with people, dogs, and new places. Teach a 'quiet' cue early. Herding, agility, obedience, rally, and flyball are excellent outlets.",
+  "history": "The Norwegian Buhund is an ancient spitz-type breed from Norway. Dogs resembling it have been found in Viking graves dating to around 900 AD, and Vikings are believed to have taken them on voyages to Iceland, Greenland, and elsewhere. The name comes from the Norwegian word 'bu', meaning homestead or mountain hut, where these dogs lived with farmers.\n\nBuhunds were all-purpose farm dogs that herded sheep, cattle, and reindeer, guarded farms, and kept their families company. The breed was formally recognized in Norway in the 1920s. Buhunds came to the United States in the 1980s, and the AKC recognized the Norwegian Buhund in the Herding Group in 2009.",
+  "personalityDeepDive": "Norwegian Buhunds are confident, alert, and friendly. They love people, including children and visitors, and usually get along with other dogs. They make alert, vocal watchdogs but are not aggressive.\n\nThey are high-energy, intelligent, and eager to please, with strong herding instincts. Buhunds learn quickly and enjoy having a job; a bored Buhund may bark excessively or become destructive.\n\nThey are sensitive and respond best to positive handling. Buhunds thrive on companionship and dislike being left alone for long periods.",
+  "livingWith": "A Norwegian Buhund needs an active family, daily vigorous exercise, and a fenced yard. They love herding, agility, hiking, and other dog sports.\n\nTheir thick double coat sheds year-round and heavily twice a year. Buhunds handle cold well but need shade and cooling in hot weather. They are very vocal, so teach a 'quiet' cue early; they may not suit close neighbors. They are not well suited to sedentary homes.\n\nBuhunds are agile and athletic, and many enjoy running, hiking, and playing fetch with their families. Puzzle toys, scent games, and short training sessions help burn mental energy. They want to be involved in whatever their people are doing.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and a test for von Willebrand's disease, a bleeding disorder. Hip dysplasia and cataracts are the most common concerns.\n\nNorwegian Buhunds are generally healthy and typically live 12 to 15 years. Regular checkups, dental care, and keeping your Buhund at a healthy weight support a long, active life.",
   "funFact": "Norwegian Buhunds have been found in Viking graves dating back to 900 AD.",
-  "famousQuote": "\"Every Norwegian Buhund owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A Viking farm dog from Norway: a confident, alert, friendly spitz-type herder with a curled tail and boundless energy.",
   "popularity": 173,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:24:31.503",
   "funFacts": [
-   "Norwegian Buhunds have been found in Viking graves dating back to 900 AD.",
-   "The Norwegian Buhund originated in Norway, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Norwegian Buhund shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Norwegian Buhund lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Dogs resembling the Buhund have been found in Viking graves.",
+   "The name comes from 'bu', Norwegian for homestead or mountain hut.",
+   "A Buhund's tail curls tightly over its back, a classic spitz trait.",
+   "Norwegian Buhunds come in wheaten or black."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Norwegian Buhund. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Norwegian Buhund: their Norway origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Norwegian Buhund owner understands the breed's herding-group heritage from Norway and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Norwegian Buhund (notably hip dysplasia and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Buhunds are small Huskies or Elkhounds. They're a separate herding breed. Another misconception is that medium-sized dogs need little exercise; Buhunds are very energetic.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, smart, energetic herding dog and don't mind shedding or barking.",
+  "notGoodFor": "Sedentary households, people who dislike dog hair, close neighbors who dislike barking, and owners away for long hours.",
+  "groomingGuide": "The thick, harsh outer coat and soft undercoat need weekly brushing with a slicker brush and undercoat rake, and daily brushing during heavy twice-yearly sheds. Never shave the coat. The coat repels dirt well, so baths are needed only occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Norwegian Buhund is generally an excellent family dog. With children they are excellent with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Norwegian Buhund a good family dog?"
+    "question": "Are Norwegian Buhunds good family dogs?",
+    "answer": "Yes. They're friendly, playful, and excellent with children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Norwegian Buhunds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Norwegian Buhund need?"
+    "question": "Do Norwegian Buhunds shed?",
+    "answer": "Yes, a lot, especially twice a year."
    },
    {
-    "answer": "Norwegian Buhunds are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Norwegian Buhunds easy to train?"
+    "question": "Do Norwegian Buhunds bark a lot?",
+    "answer": "Yes. They're vocal watchdogs, so training helps."
    },
    {
-    "answer": "Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Norwegian Buhunds shed?"
+    "question": "How much exercise does a Buhund need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Norwegian Buhund lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye problems, von willebrand's disease.",
-    "question": "What is the lifespan of a Norwegian Buhund?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Norwegian Buhunds live in an apartment?"
-   },
-   {
-    "answer": "The Norwegian Buhund is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Norwegian Buhund good with other dogs?"
+    "question": "How long do Norwegian Buhunds live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Grand Basset Griffon Vendeen",
