@@ -85,9 +85,9 @@ function footer() {
         <a href="/" class="logo">${icon("paw", "ic logo-ic")}<span>Dog Breeds &amp; Needs</span></a>
         <p>Your guide to ${breedCountPhrase}. Find the perfect companion for your lifestyle.</p>
       </div>
-      <div><h2>Explore</h2>${list([...PRIMARY, ...TRAILING])}</div>
-      <div><h2>Get a Dog</h2>${list(GET_A_DOG)}</div>
-      <div><h2>Legal</h2>${list(LEGAL)}</div>
+      <nav aria-label="Explore"><p class="footer-title">Explore</p>${list([...PRIMARY, ...TRAILING])}</nav>
+      <nav aria-label="Get a Dog"><p class="footer-title">Get a Dog</p>${list(GET_A_DOG)}</nav>
+      <nav aria-label="Legal"><p class="footer-title">Legal</p>${list(LEGAL)}</nav>
     </div>
     <div class="footer-bottom">© ${new Date().getFullYear()} Dog Breeds &amp; Needs · ${breeds.length} Dog Breed Profiles</div>
   </div>

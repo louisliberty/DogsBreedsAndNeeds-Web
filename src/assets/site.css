@@ -252,7 +252,7 @@ input[type="search"]::-webkit-search-cancel-button { display: none; }
 .footer-brand { grid-column: span 2; }
 .footer-brand p { color: var(--muted); font-size: .875rem; max-width: 28rem; margin-top: .75rem; }
 @media (min-width: 768px) { .footer-grid { grid-template-columns: 5fr 3fr 2fr 2fr; } .footer-brand { grid-column: auto; } }
-.site-footer h2 { font-size: .875rem; font-weight: 600; margin-bottom: .75rem; }
+.site-footer .footer-title { font-size: .875rem; font-weight: 600; margin-bottom: .75rem; color: var(--fg); }
 .site-footer li + li { margin-top: .5rem; }
 .site-footer li a { color: var(--muted); font-size: .875rem; text-decoration: none; }
 .site-footer li a:hover { color: var(--primary); }
