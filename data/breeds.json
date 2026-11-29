@@ -7255,7 +7255,7 @@
   "slug": "english-foxhound",
   "breedGroup": "Hound",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1909,
   "sizeCategory": "Large",
   "weightRange": "60-75 lbs",
   "heightRange": "24 in",
@@ -7273,60 +7273,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 5,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, kidney disease, epilepsy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the English Foxhound's life stage and large size. Active English Foxhounds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "English Foxhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired English Foxhound learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The English Foxhound's lineage traces back to England, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the English Foxhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The English Foxhound is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: English Foxhounds are one of the rarest AKC breeds in America.",
-  "personalityDeepDive": "Owners who live with the English Foxhound consistently describe them as affectionate, gentle and sociable, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are excellent with children, excellent with other dogs, and excellent with new people; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the English Foxhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged English Foxhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The English Foxhound has an average lifespan of 10-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, kidney disease, epilepsy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour or two of vigorous exercise daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Hip dysplasia, kidney disease, epilepsy, ear infections",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. English Foxhounds are food-motivated, so count treats and secure food and trash. Working or very active hounds may need more calories; others gain weight easily.",
+  "trainingNotes": "English Foxhounds are intelligent but independent and easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, and running are excellent outlets. Start recall training early, but always keep your Foxhound leashed or fenced outdoors.",
+  "history": "The English Foxhound was developed in England from the 16th century onward for formal fox hunting on horseback. Wealthy estates and hunts kept large packs and recorded pedigrees carefully; some Masters of Foxhounds kept records dating back to the 1700s. Breeders selected for stamina, speed, a keen nose, and the ability to work in packs.\n\nEnglish Foxhounds came to America in the colonial era and contributed to the American Foxhound and several coonhound breeds. George Washington kept foxhounds at Mount Vernon. The AKC recognized the English Foxhound in 1909. Most English Foxhounds still live in hunt packs rather than as companions, and the breed is rare as a pet.",
+  "personalityDeepDive": "English Foxhounds are affectionate, gentle, and sociable. They are friendly with people, including strangers, and excellent with other dogs, since they were bred to live and hunt in packs. They are usually good with children.\n\nThey are energetic, tireless, and driven by scent. Once on a trail, they are hard to call back. English Foxhounds are not naturally inclined to obedience and can be stubborn.\n\nThey are vocal, with a melodious bay, and they thrive on company. A lone Foxhound may become noisy or destructive. At home, a well-exercised Foxhound is often mellow and affectionate, happy to lounge with its family.",
+  "livingWith": "An English Foxhound needs a very active home, lots of exercise, and a securely fenced yard. They are not suited to apartments or sedentary lifestyles. Keep them leashed in unfenced areas, because their nose will override recall.\n\nTheir short coat is easy to care for, but they shed moderately. Their loud voice may not suit close neighbors. English Foxhounds do best with another dog for company and families who are home much of the day.\n\nThey have tremendous stamina, so they make good partners for runners and hikers once fully grown. Puzzle feeders and scent games help satisfy their nose at home.",
+  "healthCareGuide": "Ask breeders for OFA hip results. Hip dysplasia is the most common orthopedic concern. Kidney disease and epilepsy are also seen.\n\nEar infections can occur, so clean and dry ears weekly. English Foxhounds are generally hardy and typically live 10 to 13 years. Regular checkups, dental care, and keeping your hound lean support a long, active life.",
   "funFact": "English Foxhounds are one of the rarest AKC breeds in America.",
-  "famousQuote": "\"Every English Foxhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The classic English pack hound: an affectionate, gentle, sociable athlete bred to run with horses all day.",
   "popularity": 187,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:29:16.717",
   "funFacts": [
-   "English Foxhounds are one of the rarest AKC breeds in America.",
-   "The English Foxhound originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the English Foxhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical English Foxhound lifespan is 10-13 years, meaning families should plan for that full commitment when bringing one home."
+   "Some English Foxhound packs have pedigree records dating back to the 1700s.",
+   "George Washington kept foxhounds at Mount Vernon.",
+   "Most English Foxhounds live in hunt packs rather than as pets.",
+   "English Foxhounds contributed to the American Foxhound and several coonhound breeds."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the English Foxhound. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the English Foxhound: their England origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal English Foxhound owner understands the breed's hound-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the English Foxhound (notably hip dysplasia and  kidney disease) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That English Foxhounds are Beagles. They're much larger pack hounds. Another misconception is that they adapt easily to apartment life; they need lots of exercise and space.",
+  "idealOwnerProfile": "Very active owners, runners, or rural families with space and another dog who want a friendly, sociable hound.",
+  "notGoodFor": "Apartment dwellers, close neighbors who dislike noise, sedentary households, and owners who want an off-leash or highly obedient dog.",
+  "groomingGuide": "The short, dense, hard coat needs weekly brushing with a rubber curry or hound glove. Bathe as needed. Clean ears weekly. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the English Foxhound is generally an excellent family dog. With children they are excellent with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the English Foxhound a good family dog?"
+    "question": "Are English Foxhounds good family dogs?",
+    "answer": "Yes, for very active families. They're gentle, sociable, and good with children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised English Foxhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a English Foxhound need?"
+    "question": "Do English Foxhounds shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "English Foxhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are English Foxhounds easy to train?"
+    "question": "Do English Foxhounds bark a lot?",
+    "answer": "Yes. They have a loud, melodious bay."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do English Foxhounds shed?"
+    "question": "How much exercise does an English Foxhound need?",
+    "answer": "At least an hour or two of vigorous exercise daily."
    },
    {
-    "answer": "The typical English Foxhound lifespan is 10-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, kidney disease, epilepsy.",
-    "question": "What is the lifespan of a English Foxhound?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can English Foxhounds live in an apartment?"
-   },
-   {
-    "answer": "The English Foxhound is excellent with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the English Foxhound good with other dogs?"
+    "question": "How long do English Foxhounds live?",
+    "answer": "Typically 10 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Black Russian Terrier",
@@ -10975,7 +10968,7 @@
   "slug": "dandie-dinmont-terrier",
   "breedGroup": "Terrier",
   "originCountry": "Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1886,
   "sizeCategory": "Small",
   "weightRange": "18-24 lbs",
   "heightRange": "8-11 in",
@@ -10993,61 +10986,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Intervertebral disc disease, glaucoma, epilepsy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Dandie Dinmont Terrier's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Dandie Dinmont Terriers are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Dandie Dinmont Terrier's lineage traces back to Scotland, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Dandie Dinmont Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Dandie Dinmont Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Dandie Dinmonts are the only breed named after a fictional character, from a Sir Walter Scott novel.",
-  "personalityDeepDive": "Owners who live with the Dandie Dinmont Terrier consistently describe them as independent, smart and proud, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Dandie Dinmont Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Dandie Dinmont Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Dandie Dinmont Terrier has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: intervertebral disc disease, glaucoma, epilepsy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About 45 minutes of walks and play daily",
+  "groomingFrequency": "Brush and comb 2 to 3 times a week; hand-strip or trim every few months",
+  "commonHealthIssues": "Intervertebral disc disease, glaucoma, hypothyroidism, epilepsy, Cushing's disease",
+  "dietNotes": "Feed a quality diet in measured portions. Keep your Dandie lean to protect its back, and count treats.",
+  "trainingNotes": "Dandie Dinmonts are intelligent but independent and stubborn. Use patient, positive, reward-based training with short sessions. Socialize your puppy with people, dogs, and new places. Earthdog, barn hunt, and rally are good outlets.",
+  "history": "The Dandie Dinmont Terrier was developed in the Border country between Scotland and England in the 1700s, where farmers and gypsies used these small, tough terriers to hunt otters, badgers, and foxes. The breed takes its name from Dandie Dinmont, a farmer character in Sir Walter Scott's 1815 novel Guy Mannering, who kept a pack of these terriers named 'Pepper' and 'Mustard'. The breed's two colors are still called pepper and mustard today.\n\nThe Dandie Dinmont Terrier Club was formed in 1875, one of the oldest breed clubs in the world. The AKC recognized the breed in 1886. It is now one of the rarest terrier breeds and is listed as a vulnerable native breed in Britain.",
+  "personalityDeepDive": "Dandie Dinmonts are independent, smart, and proud. They are affectionate and devoted to their families and often calmer and more dignified than many terriers. Many are reserved with strangers and make alert watchdogs, with a surprisingly deep bark.\n\nThey still have terrier traits: tenacity, independence, and a prey drive. Dandies can be stubborn, and some are assertive with other dogs.\n\nThey are generally good with older children who respect them. Dandies are adaptable and enjoy being part of family life.",
+  "livingWith": "Dandie Dinmonts adapt well to apartments or houses and need moderate daily exercise. Their long back and short legs mean you should discourage repeated jumping on and off furniture and stairs.\n\nTheir distinctive coat, a mix of hard and soft hair with a silky topknot, sheds little but needs regular grooming. Dandies may chase cats or small pets unless raised with them. They thrive on companionship.\n\nDandies are sturdy and enjoy walks and outdoor exploring, but they are content to relax at home afterward. Their deep bark makes them effective watchdogs.",
+  "healthCareGuide": "Ask breeders for an eye exam, including screening for glaucoma, and thyroid testing. Intervertebral disc disease is a significant concern because of the long back. Glaucoma is also seen in the breed.\n\nOther conditions include hypothyroidism, epilepsy, Cushing's disease, and some cancers. Dandie Dinmonts typically live 12 to 15 years.",
   "funFact": "Dandie Dinmonts are the only breed named after a fictional character, from a Sir Walter Scott novel.",
-  "famousQuote": "\"Every Dandie Dinmont Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The only breed named after a fictional character: a long, low Scottish terrier with a silky topknot and a proud, independent spirit.",
   "popularity": 186,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:29:16.717",
   "funFacts": [
-   "Dandie Dinmonts are the only breed named after a fictional character, from a Sir Walter Scott novel.",
-   "The Dandie Dinmont Terrier originated in Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Dandie Dinmont Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Dandie Dinmont Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Dandie Dinmont Terrier lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Dandie Dinmont is the only dog breed named after a fictional character.",
+   "The breed's two colors are called pepper and mustard.",
+   "The Dandie Dinmont Terrier Club, founded in 1875, is one of the world's oldest breed clubs.",
+   "Dandies have a distinctive curved, 'banana-shaped' topline."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. Don't assume a \"moderate energy\" label like the Dandie Dinmont Terrier's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Dandie Dinmont Terrier: their Scotland origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to intervertebral disc disease risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Dandie Dinmont Terrier owner understands the breed's terrier-group heritage from Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Anyone unwilling to research the specific health risks common in the Dandie Dinmont Terrier (notably intervertebral disc disease and  glaucoma) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Dandie Dinmonts are delicate because of their topknot. They're sturdy working terriers. Another misconception is that they're common; they're one of the rarest terrier breeds.",
+  "idealOwnerProfile": "Adults and families with older children who want a calm, devoted, distinctive terrier and enjoy grooming.",
+  "notGoodFor": "Homes with cats or small pets, families with young children, and owners unwilling to groom.",
+  "groomingGuide": "The coat is a mix of hard and soft hair, about two inches long, with a soft, silky topknot. Brush and comb two or three times a week, and hand-strip or trim every few months to maintain the breed's shape. Trim around the eyes and feet. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Dandie Dinmont Terrier can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Dandie Dinmont Terrier a good family dog?"
+    "question": "Are Dandie Dinmont Terriers good family dogs?",
+    "answer": "Yes, for families with older children. They're devoted and calm."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Dandie Dinmont Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Dandie Dinmont Terrier need?"
+    "question": "Do Dandie Dinmonts shed?",
+    "answer": "Very little, but their coat needs regular grooming."
    },
    {
-    "answer": "Dandie Dinmont Terriers are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Dandie Dinmont Terriers easy to train?"
+    "question": "Why is the breed called Dandie Dinmont?",
+    "answer": "It's named after a character in Sir Walter Scott's 1815 novel Guy Mannering."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Dandie Dinmont Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Dandie Dinmont Terriers shed?"
+    "question": "Are Dandie Dinmonts rare?",
+    "answer": "Yes. They're one of the rarest terrier breeds."
    },
    {
-    "answer": "The typical Dandie Dinmont Terrier lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: intervertebral disc disease, glaucoma, epilepsy.",
-    "question": "What is the lifespan of a Dandie Dinmont Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Dandie Dinmont Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Dandie Dinmont Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Dandie Dinmont Terrier good with other dogs?"
+    "question": "How long do Dandie Dinmonts live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Wirehaired Vizsla",
