@@ -10833,7 +10833,7 @@
   "slug": "komondor",
   "breedGroup": "Working",
   "originCountry": "Hungary",
-  "yearRecognized": null,
+  "yearRecognized": 1937,
   "sizeCategory": "Giant",
   "weightRange": "80-100+ lbs",
   "heightRange": "25.5-27.5+ in",
@@ -10851,60 +10851,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 1,
   "apartmentSuitable": false,
-  "exerciseNeeds": "30-60 minutes daily",
-  "groomingFrequency": "Cord maintenance (no brushing)",
-  "commonHealthIssues": "Hip dysplasia, bloat, entropion",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Komondor's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Komondors are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Komondor's lineage traces back to Hungary, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Komondor carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Komondor is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Komondors have corded coats that can reach the ground, resembling a giant mop.",
-  "personalityDeepDive": "Owners who live with the Komondor consistently describe them as loyal, dignified and brave, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, cautious around other dogs and benefits from careful introductions, and not naturally suited to new people and requires expert handling around them; they're vocal and quick to alert you to anything new. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Komondor thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Komondor is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Komondor has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, bloat, entropion. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus a large, securely fenced area to patrol",
+  "groomingFrequency": "Separate cords regularly; bathing takes a day or more to dry",
+  "commonHealthIssues": "Hip dysplasia, bloat, entropion, skin problems under the cords",
+  "dietNotes": "Feed a large-breed puppy food to support slow, steady growth, then a quality adult diet in measured portions. Komondorok often eat less than expected for their size. Split food into two meals and avoid exercise around mealtimes to reduce bloat risk.",
+  "trainingNotes": "Komondorok are intelligent but independent and stubborn. Use calm, consistent, reward-based training and start early, while your puppy is small. Socialize your puppy extensively with people, dogs, and new places. Focus on practical manners and reliable handling.",
+  "history": "The Komondor (pronounced 'KOM-on-dor'; plural Komondorok) is an ancient Hungarian livestock guardian whose ancestors are thought to have come to Hungary with the Cumans, nomadic people who settled there in the 12th and 13th centuries. For centuries, Komondorok guarded sheep and cattle against wolves, bears, and thieves, living with the flocks. Their heavy white cords helped them blend in with sheep and protected them from bites and harsh weather.\n\nThe breed was nearly wiped out during World War II, when many dogs died defending their homes. Hungarian and American breeders rebuilt it. The AKC recognized the Komondor in 1937. It is considered a national treasure of Hungary.",
+  "personalityDeepDive": "Komondorok are loyal, dignified, and brave. They are devoted to their families and gentle with children and animals they know. Most are calm and quiet at home, watching over their territory.\n\nAs livestock guardians, they are naturally suspicious of strangers and very protective of their home and family. Early, extensive socialization is essential. Komondorok are independent and bred to make their own decisions, so they are not inclined to obey blindly.\n\nSome are dog-aggressive, especially with unfamiliar dogs. Komondorok are best suited to experienced owners who understand guardian breeds.",
+  "livingWith": "A Komondor needs space, a securely fenced property, and experienced owners. They are calm indoors but need room to patrol. They are not suited to apartments or small yards.\n\nTheir heavy, corded white coat is a major commitment. Cords must be separated by hand regularly, and bathing can take a day or more to dry completely; damp cords can mildew. Komondorok handle cold well but need shade and cooling in hot weather. They may bark at night to warn off perceived threats.\n\nVisitors must be introduced carefully, and many owners keep guests separated from the dog until it accepts them. Komondorok are happiest with a family, farm, or flock to guard.",
+  "healthCareGuide": "Ask breeders for OFA hip results and an eye exam. Hip dysplasia is the most common orthopedic concern. Bloat is a serious risk in this large breed; learn the warning signs and discuss preventive gastropexy with your vet.\n\nEntropion is seen in the breed. Skin problems can develop under the cords if the coat isn't kept clean and dry. Komondorok typically live 10 to 12 years.",
   "funFact": "Komondors have corded coats that can reach the ground, resembling a giant mop.",
-  "famousQuote": "\"Every Komondor owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Hungary's corded 'king of livestock guardians': a loyal, dignified, brave dog whose heavy white cords help it blend with sheep.",
   "popularity": 185,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:28:34.778",
   "funFacts": [
-   "Komondors have corded coats that can reach the ground, resembling a giant mop.",
-   "The Komondor originated in Hungary, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Komondor shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Komondor lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "A Komondor's cords help it blend in with a flock of sheep.",
+   "An adult Komondor's coat can weigh 15 pounds or more.",
+   "Komondor puppies don't start forming cords until about eight months old.",
+   "The plural of Komondor is Komondorok."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Don't assume a \"moderate energy\" label like the Komondor's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Komondor: their Hungary origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Above all, the ideal Komondor owner understands the breed's working-group heritage from Hungary and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Komondor (notably hip dysplasia and  bloat) and budget for the preventive care that follows.",
-  "groomingGuide": "Cord maintenance (no brushing). Coat care is centered on cord maintenance (no brushing). Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Komondorok are gentle, mop-like pets. They're serious guardians, wary of strangers. Another misconception is that their cords are artificially created; they form naturally.",
+  "idealOwnerProfile": "Experienced owners with land, livestock, or a large fenced property who want a loyal, independent guardian and can manage a corded coat.",
+  "notGoodFor": "First-time owners, apartment or suburban dwellers, homes with frequent visitors, and people unwilling to manage cords.",
+  "groomingGuide": "Komondor puppies have soft, fluffy white coats that begin to cord at around eight months to a year. Separate developing cords by hand regularly so they don't mat together. Bathe a corded Komondor thoroughly and dry it completely, which can take a day or more. Many pet owners clip the coat short for easier care. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Komondor can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Komondor a good family dog?"
+    "question": "Are Komondorok good family dogs?",
+    "answer": "They can be for experienced families. They're loyal and gentle with family but protective."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Komondors commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Komondor need?"
+    "question": "Do Komondorok shed?",
+    "answer": "Very little, but their corded coat needs significant care."
    },
    {
-    "answer": "Komondors are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Komondors easy to train?"
+    "question": "Are Komondorok good guard dogs?",
+    "answer": "Yes. They're natural livestock and family guardians."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Komondors shed?"
+    "question": "How do Komondor cords form?",
+    "answer": "Naturally, as the coat tangles, usually starting around eight months."
    },
    {
-    "answer": "The typical Komondor lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, bloat, entropion.",
-    "question": "What is the lifespan of a Komondor?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Komondors live in an apartment?"
-   },
-   {
-    "answer": "The Komondor is cautious around other dogs and benefits from careful introductions. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Komondor good with other dogs?"
+    "question": "How long do Komondorok live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Puli",
@@ -11778,7 +11771,7 @@
   "slug": "cirneco-dell-etna",
   "breedGroup": "Hound",
   "originCountry": "Italy (Sicily)",
-  "yearRecognized": null,
+  "yearRecognized": 2015,
   "sizeCategory": "Small",
   "weightRange": "17-26 lbs",
   "heightRange": "16.5-19.5 in",
@@ -11796,60 +11789,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45 minutes daily",
-  "groomingFrequency": "Occasional brushing",
-  "commonHealthIssues": "Generally healthy, some joint issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Cirneco dell'Etna's life stage and small size. Active Cirneco dell'Etnas burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Cirneco dell'Etnas are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Cirneco dell'Etna learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Cirneco dell'Etna's lineage traces back to Italy (Sicily), where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Cirneco dell'Etna carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Cirneco dell'Etna is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Cirneco dell'Etna dogs have hunted rabbits on the slopes of Mount Etna for over 2,500 years.",
-  "personalityDeepDive": "Owners who live with the Cirneco dell'Etna consistently describe them as affectionate, friendly and independent, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they rarely bark, a quiet companion in most households. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Cirneco dell'Etna thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Cirneco dell'Etna is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Cirneco dell'Etna has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: generally healthy, some joint issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of exercise daily, including secure off-leash running",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Generally healthy; occasional joint problems, allergies, anesthesia sensitivity",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Cirnechi are naturally lean. Ribs and hip bones may be faintly visible in a fit dog, which is normal for the breed. Count training treats to avoid weight gain.",
+  "trainingNotes": "Cirnechi are intelligent but independent and sensitive. Use gentle, positive, reward-based training with short, varied sessions. Don't expect off-leash reliability. Socialize your puppy with people, dogs, and new places. Lure coursing, agility, and barn hunt are excellent outlets. Keep training upbeat; Cirnechi lose interest quickly if sessions get repetitive.",
+  "history": "The Cirneco dell'Etna (pronounced 'cheer-NEH-koh dell ET-nah') is an ancient hunting breed from Sicily, named after Mount Etna, the volcano on whose slopes it has hunted rabbits for centuries. Dogs resembling it appear on Sicilian coins from the 3rd and 5th centuries BC, and it is related to the Pharaoh Hound and Ibizan Hound. Cirnechi hunt by scent, sight, and hearing, working tirelessly over rough, lava-strewn terrain.\n\nThe breed declined in the early 20th century. In the 1930s, Sicilian veterinarian Maurizio Migneco and Baroness Agata Paternò Castello worked to preserve it, and the Italian Kennel Club recognized it in 1939. The Cirneco came to the United States in the 1990s, and the AKC recognized it in the Hound Group in 2015.",
+  "personalityDeepDive": "Cirnechi are affectionate, friendly, and independent. They bond closely with their families and are usually good with children and other dogs. Many are reserved with strangers at first.\n\nThey are energetic, curious, and alert, with a strong prey drive. Cirnechi love to hunt and explore, using their keen senses. They are intelligent but can be stubborn and sensitive.\n\nThey are generally quiet, clean, and calm indoors when exercised. Cirnechi thrive on companionship and may become anxious if left alone for long periods. Many are playful and a little mischievous, and they enjoy games of chase and fetch with their families.",
+  "livingWith": "A Cirneco needs an active family, daily exercise, and a securely fenced yard; they are agile jumpers and climbers. They should not be off-leash in unfenced areas, because their prey drive will override recall.\n\nTheir short, sleek coat sheds lightly and is easy to care for, but they are sensitive to cold and may need a coat in winter. Cirnechi may not be safe with cats or small pets. They adapt to apartments if well exercised.\n\nCirnechi are clean, with little doggy odor, and many like to curl up in blankets. They enjoy being included in family activities and outings.",
+  "healthCareGuide": "The Cirneco dell'Etna is generally a healthy breed. Ask breeders for OFA hip results, patella evaluations, and an eye exam. Occasional joint problems and allergies are seen.\n\nLike other sighthound-type breeds, Cirnechi may be sensitive to some anesthetics, so make sure your vet is aware. They typically live 12 to 14 years. Regular checkups, dental care, and keeping your Cirneco lean support a long, healthy life.",
   "funFact": "Cirneco dell'Etna dogs have hunted rabbits on the slopes of Mount Etna for over 2,500 years.",
-  "famousQuote": "\"Every Cirneco dell'Etna owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A sleek Sicilian rabbit hound from the slopes of Mount Etna: affectionate, friendly, and independent, with tall, upright ears.",
   "popularity": 184,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:28:34.778",
   "funFacts": [
-   "Cirneco dell'Etna dogs have hunted rabbits on the slopes of Mount Etna for over 2,500 years.",
-   "The Cirneco dell'Etna originated in Italy (Sicily), where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Cirneco dell'Etna shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Cirneco dell'Etna lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The Cirneco dell'Etna is named after Mount Etna in Sicily.",
+   "Dogs resembling the Cirneco appear on ancient Sicilian coins.",
+   "Cirnechi hunt by scent, sight, and hearing.",
+   "The plural of Cirneco is Cirnechi."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Cirneco dell'Etna. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Cirneco dell'Etna: their Italy (Sicily) origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to generally healthy risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Cirneco dell'Etna owner understands the breed's hound-group heritage from Italy (Sicily) and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Cirneco dell'Etna (notably generally healthy and  some joint issues) and budget for the preventive care that follows.",
-  "groomingGuide": "Occasional brushing. Coat care is centered on occasional brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Cirnechi are small Pharaoh Hounds. They're related but a separate Sicilian breed. Another misconception is that small hounds need little exercise; Cirnechi are energetic hunters.",
+  "idealOwnerProfile": "Active families with secure fencing who want an affectionate, clean, low-maintenance hound and enjoy outdoor activities.",
+  "notGoodFor": "Homes with cats or small pets, owners who want an off-leash dog, and cold climates without coats.",
+  "groomingGuide": "The short, sleek coat needs weekly brushing with a soft brush or hound glove. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Cirneco dell'Etna is generally an excellent family dog. With children they are generally great with children, and they rarely bark, a quiet companion in most households. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Cirneco dell'Etna a good family dog?"
+    "question": "Are Cirnechi good family dogs?",
+    "answer": "Yes. They're affectionate, friendly, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Cirneco dell'Etnas commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Cirneco dell'Etna need?"
+    "question": "Do Cirnechi shed?",
+    "answer": "Lightly. Weekly brushing helps."
    },
    {
-    "answer": "Cirneco dell'Etnas are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Cirneco dell'Etnas easy to train?"
+    "question": "How do you pronounce Cirneco dell'Etna?",
+    "answer": "Cheer-NEH-koh dell ET-nah."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Cirneco dell'Etnas shed?"
+    "question": "Can Cirnechi be off-leash?",
+    "answer": "Only in securely fenced areas, because of their prey drive."
    },
    {
-    "answer": "The typical Cirneco dell'Etna lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: generally healthy, some joint issues.",
-    "question": "What is the lifespan of a Cirneco dell'Etna?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Cirneco dell'Etnas live in an apartment?"
-   },
-   {
-    "answer": "The Cirneco dell'Etna is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Cirneco dell'Etna good with other dogs?"
+    "question": "How long do Cirnechi live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Coton de Tulear",
