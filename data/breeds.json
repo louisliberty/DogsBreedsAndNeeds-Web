@@ -10316,10 +10316,10 @@
   "slug": "lakeland-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1934,
   "sizeCategory": "Small",
-  "weightRange": "17 lbs",
-  "heightRange": "14.5 in",
+  "weightRange": "About 17 lbs",
+  "heightRange": "13.5-15 in",
   "lifespan": "12-15 years",
   "coatType": "Wiry",
   "coatColors": "Black, Blue, Liver, Red, Wheaten",
@@ -10334,61 +10334,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45 minutes daily",
-  "groomingFrequency": "Hand-stripping regularly",
-  "commonHealthIssues": "Legg-Calve-Perthes, eye problems, von Willebrand's",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Lakeland Terrier's life stage and small size. Active Lakeland Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Lakeland Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Lakeland Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Lakeland Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Lakeland Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Lakeland Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Lakeland Terriers were bred in England's Lake District to protect sheep from foxes.",
-  "personalityDeepDive": "Owners who live with the Lakeland Terrier consistently describe them as bold, friendly and confident, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Lakeland Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Lakeland Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Lakeland Terrier has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: legg-calve-perthes, eye problems, von willebrand's. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly; hand-strip or clip every 6 to 8 weeks",
+  "commonHealthIssues": "Legg-Calvé-Perthes disease, eye problems (lens luxation, cataracts), von Willebrand's disease, allergies",
+  "dietNotes": "Feed a quality diet in measured portions. Lakelands are usually lean and active, but count treats to prevent weight gain.",
+  "trainingNotes": "Lakeland Terriers are intelligent but stubborn and easily bored. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Earthdog, barn hunt, agility, and rally are excellent outlets.",
+  "history": "The Lakeland Terrier comes from the Lake District of northern England, a rugged, mountainous region where sheep farmers needed tough terriers to kill or drive off foxes that preyed on lambs. These dogs ran with hounds over steep, rocky terrain and went to ground after foxes in rocky dens. The Lakeland is one of the oldest working terrier breeds still in existence, probably sharing ancestry with the Bedlington, Border, and old Black and Tan terriers.\n\nThe breed was standardized in the 1920s and recognized by The Kennel Club in England in 1928. The AKC recognized the Lakeland Terrier in 1934. A Lakeland named Ch. Stingray of Derryabah won Best in Show at both Crufts (1967) and Westminster (1968).",
+  "personalityDeepDive": "Lakeland Terriers are bold, friendly, and confident. They are affectionate with their families and usually good with children and visitors. Many are cheerful and playful, with a mischievous streak.\n\nThey have true terrier traits: energetic, curious, and tenacious, with a strong prey drive. Lakelands love to dig and chase, and some are assertive with other dogs.\n\nThey are intelligent but independent and can be stubborn. Lakelands are alert watchdogs and will bark at visitors, but they are generally less yappy than many terriers.",
+  "livingWith": "Lakeland Terriers adapt well to apartments or houses as long as they get daily exercise and mental stimulation. A securely fenced yard is helpful, but they dig. Keep them leashed in unfenced areas, because they will chase small animals.\n\nTheir wiry coat sheds very little but needs regular grooming. Lakelands may not be safe with cats or small pets unless raised together. They dislike being left alone for long periods and may become destructive if bored.",
+  "healthCareGuide": "Ask breeders for an eye exam, a DNA test for primary lens luxation, and a test for von Willebrand's disease, a bleeding disorder. Legg-Calvé-Perthes disease is the most common orthopedic concern.\n\nOther conditions seen in the breed include cataracts, allergies, and dental disease. Lakeland Terriers are generally healthy and typically live 12 to 15 years.",
   "funFact": "Lakeland Terriers were bred in England's Lake District to protect sheep from foxes.",
-  "famousQuote": "\"Every Lakeland Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A bold, friendly, confident terrier from England's Lake District, bred to protect sheep from foxes in rugged fells.",
   "popularity": 157,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:18:51.930",
   "funFacts": [
-   "Lakeland Terriers were bred in England's Lake District to protect sheep from foxes.",
-   "The Lakeland Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Lakeland Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Lakeland Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Lakeland Terrier lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Lakeland Terrier comes from England's Lake District.",
+   "Lakelands were bred to protect sheep from foxes.",
+   "A Lakeland named Stingray won Best in Show at both Crufts and Westminster.",
+   "The Lakeland is one of the oldest working terrier breeds still in existence."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Lakeland Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Lakeland Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to legg-calve-perthes risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Lakeland Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Lakeland Terrier (notably legg-calve-perthes and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping regularly. Coat care is centered on hand-stripping regularly. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Lakelands are small Airedales or Welsh Terriers. They're a separate, older working breed. Another misconception is that their low-shedding coat is low-maintenance; it needs regular grooming.",
+  "idealOwnerProfile": "Active families and individuals who want a bold, friendly, low-shedding small terrier and enjoy outdoor activities.",
+  "notGoodFor": "Homes with cats or small pets, owners who want a quiet, obedient dog, and people unwilling to groom.",
+  "groomingGuide": "The hard, wiry outer coat and soft undercoat need weekly brushing and hand-stripping or clipping every six to eight weeks. Hand-stripping maintains the coat's texture and color; clipping softens it. Comb the beard and leg furnishings. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Lakeland Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Lakeland Terrier a good family dog?"
+    "question": "Are Lakeland Terriers good family dogs?",
+    "answer": "Yes. They're friendly, playful, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Lakeland Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Lakeland Terrier need?"
+    "question": "Do Lakeland Terriers shed?",
+    "answer": "Very little. Their wiry coat needs regular grooming."
    },
    {
-    "answer": "Lakeland Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Lakeland Terriers easy to train?"
+    "question": "Are Lakeland Terriers hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Lakeland Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Lakeland Terriers shed?"
+    "question": "How much exercise does a Lakeland need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Lakeland Terrier lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: legg-calve-perthes, eye problems, von willebrand's.",
-    "question": "What is the lifespan of a Lakeland Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Lakeland Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Lakeland Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Lakeland Terrier good with other dogs?"
+    "question": "How long do Lakeland Terriers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Canaan Dog",
@@ -11312,7 +11304,7 @@
   "slug": "scottish-deerhound",
   "breedGroup": "Hound",
   "originCountry": "Scotland",
-  "yearRecognized": null,
+  "yearRecognized": 1886,
   "sizeCategory": "Giant",
   "weightRange": "75-110 lbs",
   "heightRange": "28-32 in",
@@ -11330,60 +11322,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily with sprinting",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Bloat, heart disease, osteosarcoma",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Scottish Deerhound's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Scottish Deerhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Scottish Deerhound's lineage traces back to Scotland, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Scottish Deerhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Scottish Deerhound is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Scottish Deerhounds were once so prized that no one below the rank of earl could own one.",
-  "personalityDeepDive": "Owners who live with the Scottish Deerhound consistently describe them as gentle, dignified and polite, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they rarely bark, a quiet companion in most households. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Scottish Deerhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Scottish Deerhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.",
-  "healthCareGuide": "The Scottish Deerhound has an average lifespan of 8-11 years, which is their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring.\n\nBreed-specific concerns to discuss with your vet include: bloat, heart disease, osteosarcoma. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus regular chances to run in a safe, fenced area",
+  "groomingFrequency": "Brush weekly; tidy the coat by hand occasionally",
+  "commonHealthIssues": "Dilated cardiomyopathy, bloat, osteosarcoma, cystinuria, factor VII deficiency",
+  "dietNotes": "Feed a giant-breed puppy food to support slow, steady growth, then a quality adult diet in measured portions, split into two meals. Avoid exercise around mealtimes to reduce bloat risk. Deerhounds are naturally lean.",
+  "trainingNotes": "Scottish Deerhounds are intelligent but independent and sensitive. Use gentle, positive, reward-based training with short sessions. Don't expect off-leash reliability. Socialize your puppy with people, dogs, and new places. Lure coursing and racing are excellent outlets once the dog is fully grown.",
+  "history": "The Scottish Deerhound is an ancient sighthound used in Scotland to hunt wild red deer by sight and speed. In medieval times, Deerhounds were so prized by Highland chieftains that no one below the rank of earl was allowed to own one, earning them the name 'Royal Dog of Scotland'. They are closely related to the Irish Wolfhound and the Greyhound.\n\nThe breed declined with the collapse of the clan system after 1745 and the spread of firearms, which made coursing less necessary. In the 1800s, Archibald and Duncan McNeill and others worked to preserve it, and Sir Walter Scott, who owned a Deerhound named Maida, called it 'the most perfect creature of Heaven'. The AKC recognized the Scottish Deerhound in 1886. In 2011, a Deerhound named Hickory won Best in Show at Westminster.",
+  "personalityDeepDive": "Scottish Deerhounds are gentle, dignified, and polite. They are affectionate with their families and usually friendly with strangers and other dogs. Most are quiet and calm indoors, content to lounge on a soft bed.\n\nAs sighthounds, they have a powerful chase instinct and may pursue anything that runs, including cats and small animals. Deerhounds are sensitive and respond poorly to harsh handling.\n\nThey are generally good with respectful children, though puppies can be clumsy. Deerhounds make poor guard dogs, since they're friendly with nearly everyone.",
+  "livingWith": "A Scottish Deerhound needs space and a securely fenced yard where it can run. Fences should be tall, since Deerhounds can jump. They should never be off-leash in unfenced areas; their chase instinct will override recall. Invisible fencing is not suitable.\n\nDeerhounds are calm indoors but take up a lot of space, and they need large, soft beds to protect their bony frames. Their wiry coat sheds moderately and needs little grooming. Puppies need controlled exercise to protect growing joints. Their size means higher costs for food and vet care.",
+  "healthCareGuide": "Ask breeders for cardiac screening, a bile acid test for liver shunt in puppies, and DNA tests for cystinuria and factor VII deficiency, a bleeding disorder. Dilated cardiomyopathy is a significant concern.\n\nBloat and osteosarcoma (bone cancer) are serious risks in this giant breed; learn the warning signs of bloat and discuss preventive gastropexy with your vet. Deerhounds, like other sighthounds, are sensitive to some anesthetics. They typically live 8 to 11 years.",
   "funFact": "Scottish Deerhounds were once so prized that no one below the rank of earl could own one.",
-  "famousQuote": "\"Every Scottish Deerhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'Royal Dog of Scotland': a tall, rough-coated sighthound bred to course red deer, gentle, dignified, and polite at home.",
   "popularity": 156,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:18:51.930",
   "funFacts": [
-   "Scottish Deerhounds were once so prized that no one below the rank of earl could own one.",
-   "The Scottish Deerhound originated in Scotland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Scottish Deerhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Scottish Deerhound lifespan is 8-11 years, meaning families should plan for that full commitment when bringing one home."
+   "In medieval Scotland, only nobles of earl rank or higher could own Scottish Deerhounds.",
+   "Sir Walter Scott's Deerhound Maida was one of the most famous dogs of his time.",
+   "A Deerhound named Hickory won Best in Show at Westminster in 2011.",
+   "Deerhounds hunt by sight and speed rather than scent."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. Don't assume a \"moderate energy\" label like the Scottish Deerhound's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Scottish Deerhound: their Scotland origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to bloat risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Scottish Deerhound owner understands the breed's hound-group heritage from Scotland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Scottish Deerhound (notably bloat and  heart disease) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Deerhounds are Irish Wolfhounds. They're related but separate breeds; Deerhounds are lighter and more Greyhound-like. Another misconception is that they need constant exercise; they're calm at home.",
+  "idealOwnerProfile": "Experienced owners with space and secure fencing who want a gentle, dignified, quiet companion.",
+  "notGoodFor": "Apartment dwellers, homes with cats or small pets, owners who want an off-leash or guard dog, and people unable to afford giant-breed care.",
+  "groomingGuide": "The harsh, wiry coat, about three to four inches long, needs weekly brushing and combing. Pluck or trim long hairs occasionally for neatness. Bathe occasionally. Trim nails regularly, since long nails affect a giant dog's gait, and check ears and teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Scottish Deerhound is generally an excellent family dog. With children they are generally great with children, and they rarely bark, a quiet companion in most households. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Scottish Deerhound a good family dog?"
+    "question": "Are Scottish Deerhounds good family dogs?",
+    "answer": "Yes. They're gentle, polite, and affectionate."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Scottish Deerhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Scottish Deerhound need?"
+    "question": "Do Scottish Deerhounds shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Scottish Deerhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Scottish Deerhounds easy to train?"
+    "question": "Can Scottish Deerhounds be off-leash?",
+    "answer": "Only in securely fenced areas, because of their chase instinct."
    },
    {
-    "answer": "Their wiry coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Scottish Deerhounds shed?"
+    "question": "What's the difference between a Deerhound and an Irish Wolfhound?",
+    "answer": "Deerhounds are lighter and more Greyhound-like; Wolfhounds are heavier."
    },
    {
-    "answer": "The typical Scottish Deerhound lifespan is 8-11 years. Their relatively short lifespan means owners should commit to making every year count and budget for early-onset health monitoring. Common breed-specific health concerns to discuss with your vet include: bloat, heart disease, osteosarcoma.",
-    "question": "What is the lifespan of a Scottish Deerhound?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Scottish Deerhounds live in an apartment?"
-   },
-   {
-    "answer": "The Scottish Deerhound is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Scottish Deerhound good with other dogs?"
+    "question": "How long do Scottish Deerhounds live?",
+    "answer": "Typically 8 to 11 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Bergamasco Sheepdog",
