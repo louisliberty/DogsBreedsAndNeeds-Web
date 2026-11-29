@@ -8499,7 +8499,7 @@
   "slug": "bedlington-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1886,
   "sizeCategory": "Small",
   "weightRange": "17-23 lbs",
   "heightRange": "15-17.5 in",
@@ -8517,61 +8517,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45 minutes daily",
-  "groomingFrequency": "Professional grooming every 6-8 weeks",
-  "commonHealthIssues": "Copper toxicosis, patellar luxation, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Bedlington Terrier's life stage and small size. Active Bedlington Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Bedlington Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Bedlington Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Bedlington Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Bedlington Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Bedlington Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Bedlington Terriers look like lambs but were bred to hunt vermin in mines.",
-  "personalityDeepDive": "Owners who live with the Bedlington Terrier consistently describe them as loyal, charming and frolicksome, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and generally great with new people; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Bedlington Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Bedlington Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Bedlington Terrier has an average lifespan of 11-16 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: copper toxicosis, patellar luxation, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush and comb weekly; clip every 6 to 8 weeks",
+  "commonHealthIssues": "Copper toxicosis, patellar luxation, eye problems (retinal dysplasia, cataracts), kidney disease",
+  "dietNotes": "Feed a quality diet in measured portions. Because of the breed's risk of copper toxicosis, ask your vet about diets lower in copper, especially for dogs that are carriers or affected, and avoid copper-rich treats such as liver and organ meats.",
+  "trainingNotes": "Bedlington Terriers are intelligent and fairly eager to please but can be stubborn. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Teach a reliable recall early, though prey drive may override it. Agility, lure coursing, earthdog, and rally are excellent outlets.",
+  "history": "The Bedlington Terrier was developed in the mining town of Bedlington, in Northumberland, England, in the late 1700s and early 1800s. Miners and nail makers used these terriers to hunt rats, rabbits, badgers, and other vermin, and for dog racing and fighting. The breed was also popular with poachers, who valued its speed and quietness; it was sometimes called the 'Gypsy dog'. Its ancestors probably include the Whippet, Dandie Dinmont Terrier, and Otterhound.\n\nThe first Bedlington Terrier Club was formed in 1875, and the AKC recognized the breed in 1886. Its lamb-like appearance, achieved through careful grooming, made it fashionable as a companion.",
+  "personalityDeepDive": "Bedlington Terriers are loyal, charming, and frolicsome. They are affectionate with their families and usually good with children. Many are mild-mannered and gentle at home.\n\nBeneath the lamb-like look is a true terrier: alert, energetic, and with a strong prey drive. Bedlingtons can be fast and tenacious hunters, and some are assertive with unfamiliar dogs.\n\nThey are intelligent and fairly eager to please, making them more trainable than many terriers. Bedlingtons enjoy being the center of attention and thrive on companionship.",
+  "livingWith": "Bedlington Terriers adapt well to apartments or houses as long as they get daily exercise and mental stimulation. They are fast runners, thanks to their Whippet ancestry, so a securely fenced area for running is ideal. Keep them leashed in unfenced areas.\n\nTheir curly coat sheds very little but needs regular grooming. Bedlingtons may chase cats or small pets unless raised with them. They dislike being left alone for long periods.",
+  "healthCareGuide": "Copper toxicosis, an inherited liver disease in which copper builds up in the liver, is a major concern in the breed. Ask breeders for a DNA test (COMMD1), and discuss diet and monitoring with your vet.\n\nAlso ask for an eye exam, patella evaluations, and kidney screening. Other conditions seen in the breed include retinal dysplasia, cataracts, distichiasis, and renal cortical hypoplasia. Bedlington Terriers typically live 11 to 16 years.",
   "funFact": "Bedlington Terriers look like lambs but were bred to hunt vermin in mines.",
-  "famousQuote": "\"Every Bedlington Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A lamb in looks but a lion at heart: a loyal, charming, frolicsome terrier with a curly coat and a pear-shaped head.",
   "popularity": 147,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:15:23.874",
   "funFacts": [
-   "Bedlington Terriers look like lambs but were bred to hunt vermin in mines.",
-   "The Bedlington Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Bedlington Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Bedlington Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Bedlington Terrier lifespan is 11-16 years, meaning families should plan for that full commitment when bringing one home."
+   "Bedlington Terriers are often said to look like lambs.",
+   "Bedlingtons are fast runners, thanks to their Whippet ancestry.",
+   "Bedlington puppies are born dark, and their coats lighten as they mature.",
+   "The breed was popular with poachers, earning the nickname 'Gypsy dog'."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Bedlington Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Bedlington Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to copper toxicosis risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Bedlington Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Bedlington Terrier (notably copper toxicosis and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Professional grooming every 6-8 weeks. Coat care is centered on professional grooming every 6-8 weeks. Curly coats need regular professional grooming and detangling between sessions to stay healthy. Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Bedlingtons are gentle lambs. They're terriers with a strong prey drive and speed. Another misconception is that their low-shedding coat is low-maintenance; it needs regular grooming.",
+  "idealOwnerProfile": "Families and individuals who want a gentle, loyal, low-shedding terrier and are willing to commit to grooming.",
+  "notGoodFor": "Homes with cats or small pets, owners unwilling to groom, and people away for long hours.",
+  "groomingGuide": "The soft, curly, linty coat sheds very little but needs brushing and combing weekly to prevent mats, and clipping every six to eight weeks to maintain the lamb-like look. Many pet owners keep a shorter trim. Bathe as needed. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Bedlington Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Bedlington Terrier a good family dog?"
+    "question": "Are Bedlington Terriers good family dogs?",
+    "answer": "Yes. They're gentle, loyal, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Bedlington Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Bedlington Terrier need?"
+    "question": "Do Bedlington Terriers shed?",
+    "answer": "Very little. Their curly coat needs regular grooming."
    },
    {
-    "answer": "Bedlington Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Bedlington Terriers easy to train?"
+    "question": "Are Bedlington Terriers hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their curly coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Bedlington Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Bedlington Terriers shed?"
+    "question": "What is copper toxicosis?",
+    "answer": "An inherited liver disease in which copper builds up; a DNA test helps breeders avoid it."
    },
    {
-    "answer": "The typical Bedlington Terrier lifespan is 11-16 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: copper toxicosis, patellar luxation, eye problems.",
-    "question": "What is the lifespan of a Bedlington Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Bedlington Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Bedlington Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Bedlington Terrier good with other dogs?"
+    "question": "How long do Bedlington Terriers live?",
+    "answer": "Typically 11 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Borzoi",
@@ -10085,7 +10077,7 @@
   "slug": "redbone-coonhound",
   "breedGroup": "Hound",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2009,
   "sizeCategory": "Large",
   "weightRange": "45-70 lbs",
   "heightRange": "21-27 in",
@@ -10103,60 +10095,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 5,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, ear infections, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Redbone Coonhound's life stage and large size. Active Redbone Coonhounds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Redbone Coonhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Redbone Coonhound learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Redbone Coonhound's lineage traces back to United States, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Redbone Coonhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Redbone Coonhound is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Redbone Coonhounds were featured in the novel and movie 'Where the Red Fern Grows.'",
-  "personalityDeepDive": "Owners who live with the Redbone Coonhound consistently describe them as even-tempered, amiable and eager to please, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are excellent with children, excellent with other dogs, and excellent with new people; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Redbone Coonhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Redbone Coonhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Redbone Coonhound has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, ear infections, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus scent work",
+  "groomingFrequency": "Brush weekly; clean ears weekly",
+  "commonHealthIssues": "Hip dysplasia, ear infections, eye problems, obesity, coonhound paralysis",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Redbones are food-motivated and gain weight easily, so count treats and secure food and trash.",
+  "trainingNotes": "Redbone Coonhounds are intelligent and fairly eager to please but easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, coonhound events, and hunting are excellent outlets.",
+  "history": "The Redbone Coonhound was developed in the American South in the late 1700s and 1800s from red foxhounds brought by Scottish immigrants and, later, Irish hounds. Georgia hunters, and in particular a breeder named Peter Redbone of Tennessee, are often credited with refining the breed, though the name may also simply describe the color. Early Redbones often had black saddles; breeders selected for solid red dogs by the early 1900s.\n\nHunters wanted a fast, hot-nosed hound that could tree raccoons, cougars, and bears, and handle swamps and mountains alike. The United Kennel Club recognized the Redbone in 1904, making it one of the first coonhounds registered there. The AKC recognized the Redbone Coonhound in the Hound Group in 2009. The breed is famous from the 1961 novel Where the Red Fern Grows, about two Redbones named Old Dan and Little Ann.",
+  "personalityDeepDive": "Redbone Coonhounds are even-tempered, amiable, and eager to please. They are affectionate and gentle with their families and usually excellent with children and other dogs. Most are friendly with strangers.\n\nOn the trail, they are fast, determined, and surefooted. At home, they are often laid-back and happy to lounge when exercised. They have a strong prey drive and may not be safe with cats or small pets.\n\nRedbones are generally more biddable than some coonhounds, but they can still be stubborn and distracted by scents. They have a sweet, melodious bay.",
+  "livingWith": "A Redbone Coonhound needs an active owner, plenty of exercise, and a securely fenced yard. Keep them leashed in unfenced areas, because their nose will override recall. They love water and are good swimmers.\n\nTheir short, smooth coat is easy to care for, but they shed moderately and have a typical hound odor. Their long ears need regular cleaning. Their voice may not suit apartments or close neighbors. They are food-motivated and prone to counter-surfing.",
+  "healthCareGuide": "Ask breeders for OFA hip results and an eye exam. Hip dysplasia is the most common orthopedic concern. Ear infections are common, so clean and dry ears weekly.\n\nCoonhound paralysis (polyradiculoneuritis), which can follow contact with raccoon saliva, is seen in hunting coonhounds. Redbones are prone to obesity. They are generally healthy and typically live 12 to 15 years.",
   "funFact": "Redbone Coonhounds were featured in the novel and movie 'Where the Red Fern Grows.'",
-  "famousQuote": "\"Every Redbone Coonhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A sleek, solid-red American coonhound: even-tempered, amiable, and eager to please, with a sweet, melodious bay.",
   "popularity": 146,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:15:23.874",
   "funFacts": [
-   "Redbone Coonhounds were featured in the novel and movie 'Where the Red Fern Grows.'",
-   "The Redbone Coonhound originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Redbone Coonhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Redbone Coonhound lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The 1961 novel Where the Red Fern Grows features two Redbone Coonhounds, Old Dan and Little Ann.",
+   "Redbones are good swimmers and surefooted in rough terrain.",
+   "Early Redbones often had black saddles, which breeders bred out.",
+   "A small amount of white on the chest and feet is allowed."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Redbone Coonhound. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Redbone Coonhound: their United States origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Redbone Coonhound owner understands the breed's hound-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Redbone Coonhound (notably hip dysplasia and  ear infections) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Redbones are hyperactive. They're energetic on the trail but laid-back at home. Another misconception is that they're Vizslas or Irish Setters; they're American coonhounds.",
+  "idealOwnerProfile": "Active owners, hunters, and families with fenced yards who want a friendly, gentle hound and don't mind baying.",
+  "notGoodFor": "Apartment dwellers, close neighbors who dislike noise, homes with cats or small pets, and owners who want an off-leash dog.",
+  "groomingGuide": "The short, smooth, glossy coat needs weekly brushing with a rubber curry or hound glove. Bathe as needed to control hound odor. Clean and dry ears weekly. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Redbone Coonhound is generally an excellent family dog. With children they are excellent with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Redbone Coonhound a good family dog?"
+    "question": "Are Redbone Coonhounds good family dogs?",
+    "answer": "Yes. They're friendly, gentle, and excellent with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Redbone Coonhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Redbone Coonhound need?"
+    "question": "Do Redbone Coonhounds bark a lot?",
+    "answer": "They bay and bark, though their voice is often described as sweet."
    },
    {
-    "answer": "Redbone Coonhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Redbone Coonhounds easy to train?"
+    "question": "Do Redbones shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Redbone Coonhounds shed?"
+    "question": "Can Redbone Coonhounds be off-leash?",
+    "answer": "Only in securely fenced areas, because they follow scents."
    },
    {
-    "answer": "The typical Redbone Coonhound lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, ear infections, eye problems.",
-    "question": "What is the lifespan of a Redbone Coonhound?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Redbone Coonhounds live in an apartment?"
-   },
-   {
-    "answer": "The Redbone Coonhound is excellent with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Redbone Coonhound good with other dogs?"
+    "question": "How long do Redbone Coonhounds live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Belgian Tervuren",
