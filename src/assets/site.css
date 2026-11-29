@@ -454,4 +454,6 @@ ul.plain li { list-style: none; }
 .sources ol { list-style: decimal; padding-left: 1.25rem; }
 .sources li + li { margin-top: .375rem; }
 .sources a { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
-figure figcaption { text-align: center; }
+/* Post hero photo: a short banner crop so the article starts sooner */
+.post-hero { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 30%; }
+@media (max-width: 640px) { .post-hero { aspect-ratio: 16 / 10; } }

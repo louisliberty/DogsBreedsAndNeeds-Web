@@ -214,7 +214,7 @@ function blogPost(a) {
   <div class="row-start wrap-row mb-3"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} ${postDate(a)}</span><span class="muted xsmall row-start">${icon("user", "ic ic-xs")} ${a.author}</span></div>
   <h1 class="page-title mb-3">${a.title}</h1>
   <p class="lead mb-6">${a.summary || a.metaDescription}</p>
-  ${fb ? h`<figure class="mb-6"><img src="${image}" alt="${breedAlt(fb)}" width="1280" height="896" class="rounded" fetchpriority="high" decoding="async"><figcaption class="muted xsmall mt-2">${fb.name}</figcaption></figure>` : a.featuredImage ? h`<img src="${a.featuredImage}" alt="${a.title}" class="rounded mb-6">` : ""}
+  ${fb ? h`<img src="${image}" alt="${breedAlt(fb)}" width="1280" height="896" class="rounded post-hero mb-6" fetchpriority="high" decoding="async">` : a.featuredImage ? h`<img src="${a.featuredImage}" alt="${a.title}" class="rounded mb-6">` : ""}
   ${a.takeaways?.length ? h`<section class="card card-pad card-primary mb-8"><h2 class="h4 mb-2">Key takeaways</h2><ul class="bullets">${a.takeaways.map((t) => h`<li>${raw(markdownInline(t))}</li>`)}</ul></section>` : ""}
   <div class="prose">${content}</div>
   ${a.faq?.length ? h`<section class="prose faq mt-8"><h2>Frequently asked questions</h2>${a.faq.map((f) => h`<h3>${f.q}</h3><p>${raw(markdownInline(f.a))}</p>`)}</section>` : ""}
