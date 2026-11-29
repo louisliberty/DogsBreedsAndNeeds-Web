@@ -8171,8 +8171,8 @@
   "name": "American Eskimo Dog",
   "slug": "american-eskimo-dog",
   "breedGroup": "Non-Sporting",
-  "originCountry": "Germany/United States",
-  "yearRecognized": null,
+  "originCountry": "United States (from German Spitz)",
+  "yearRecognized": 1995,
   "sizeCategory": "Small",
   "weightRange": "6-35 lbs",
   "heightRange": "9-19 in",
@@ -8190,60 +8190,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, progressive retinal atrophy, diabetes",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the American Eskimo Dog's life stage and small size. Active American Eskimo Dogs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "American Eskimo Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired American Eskimo Dog learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The American Eskimo Dog's lineage traces back to Germany/United States, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the American Eskimo Dog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The American Eskimo Dog is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Despite the name, American Eskimo Dogs are of German origin and were popular circus performers.",
-  "personalityDeepDive": "Owners who live with the American Eskimo Dog consistently describe them as playful, perky and smart, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the American Eskimo Dog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged American Eskimo Dog is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The American Eskimo Dog has an average lifespan of 13-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, diabetes. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About 45 minutes to an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush 2 to 3 times a week; daily during seasonal sheds",
+  "commonHealthIssues": "Progressive retinal atrophy, hip dysplasia, patellar luxation, diabetes, allergies",
+  "dietNotes": "Feed a quality diet sized to your Eskie's variety, in measured portions. Eskies are prone to weight gain and diabetes, so keep them lean and count treats.",
+  "trainingNotes": "Eskies are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions fun and varied. Socialize your puppy with people, dogs, and new places to reduce wariness. Teach a 'quiet' cue early. Agility, obedience, rally, trick training, and therapy work are excellent outlets.",
+  "history": "The American Eskimo Dog descends from the white German Spitz dogs brought to the United States by German immigrants in the 19th century. Despite the name, it has no connection to Eskimo or Inuit people; the breed was renamed 'American Eskimo' during the anti-German sentiment around World War I, reportedly after a kennel of the same name.\n\nIn the early 20th century, Eskies became famous as circus performers. Traveling circuses featured them walking tightropes and doing tricks, and many families bought puppies after the show, spreading the breed across the country. The United Kennel Club recognized the breed in 1919. The AKC recognized the American Eskimo Dog in the Non-Sporting Group in 1995, in three sizes: toy, miniature, and standard.",
+  "personalityDeepDive": "American Eskimo Dogs are playful, perky, and smart. They are devoted to their families and want to be involved in everything. Many are reserved or wary with strangers and make alert, vocal watchdogs.\n\nThey are energetic, intelligent, and eager to please, and they learn quickly, a trait that made them circus stars. Eskies need mental stimulation and activity; a bored Eskie may bark, dig, or chew.\n\nThey are generally good with children and other pets in their family. Eskies are sensitive and thrive on companionship, and many become anxious if left alone for long periods.",
+  "livingWith": "Eskies come in three sizes: toy (9 to 12 inches), miniature (12 to 15 inches), and standard (15 to 19 inches). Toys and minis adapt well to apartments with daily exercise, while standards do best with a yard. All need daily walks and play.\n\nTheir thick white double coat sheds year-round and heavily twice a year, so expect white fur on clothes and furniture. Despite its color, the coat stays fairly clean and resists dirt. Eskies are vocal, so teach a 'quiet' cue early. They handle cold well but need shade and cooling in hot weather.",
+  "healthCareGuide": "Ask breeders for an eye exam, a DNA test for progressive retinal atrophy (prcd-PRA), OFA hip results, and patella evaluations. PRA, which leads to blindness, is a known concern in the breed.\n\nOther conditions seen in Eskies include diabetes, allergies, dental disease, Legg-Calvé-Perthes disease in smaller dogs, and tear staining. American Eskimo Dogs are generally healthy and long-lived, typically 13 to 15 years.",
   "funFact": "Despite the name, American Eskimo Dogs are of German origin and were popular circus performers.",
-  "famousQuote": "\"Every American Eskimo Dog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A dazzling white spitz in three sizes: playful, perky, and smart, and once a star of the American circus.",
   "popularity": 124,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:07:41.800",
   "funFacts": [
-   "Despite the name, American Eskimo Dogs are of German origin and were popular circus performers.",
-   "The American Eskimo Dog originated in Germany/United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the American Eskimo Dog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical American Eskimo Dog lifespan is 13-15 years, meaning families should plan for that full commitment when bringing one home."
+   "American Eskimo Dogs were famous circus performers in the early 1900s.",
+   "An Eskie named Stout's Pal Pierre is said to have been the first dog to walk a tightrope.",
+   "The breed was renamed from German Spitz to American Eskimo during World War I.",
+   "Eskies come in three sizes: toy, miniature, and standard."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. A daily walk around the block is not \"exercise\" for a high-energy breed like the American Eskimo Dog. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the American Eskimo Dog: their Germany/United States origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal American Eskimo Dog owner understands the breed's non-sporting-group heritage from Germany/United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the American Eskimo Dog (notably hip dysplasia and  progressive retinal atrophy) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That American Eskimo Dogs come from the Arctic. They descend from German Spitz dogs and were renamed during World War I. Another misconception is that their white coat is hard to keep clean; it naturally sheds dirt.",
+  "idealOwnerProfile": "Active families and individuals who want a smart, playful, trainable companion and don't mind shedding or barking.",
+  "notGoodFor": "People who dislike dog hair, owners who want a quiet dog, and homes where the dog would be alone for long hours.",
+  "groomingGuide": "The thick, white double coat needs brushing two or three times a week with a slicker brush and undercoat rake, and daily brushing during heavy twice-yearly sheds. Never shave an Eskie's coat. Bathe occasionally; the coat repels dirt well. Wipe tear stains, trim nails, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the American Eskimo Dog is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the American Eskimo Dog a good family dog?"
+    "question": "Are American Eskimo Dogs good family dogs?",
+    "answer": "Yes. They're devoted, playful, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised American Eskimo Dogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a American Eskimo Dog need?"
+    "question": "Do American Eskimo Dogs shed?",
+    "answer": "Yes, a lot, especially twice a year."
    },
    {
-    "answer": "American Eskimo Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are American Eskimo Dogs easy to train?"
+    "question": "Are Eskies easy to train?",
+    "answer": "Yes. They're intelligent and eager to please."
    },
    {
-    "answer": "Expect heavy year-round shedding from their double coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do American Eskimo Dogs shed?"
+    "question": "Do American Eskimo Dogs bark a lot?",
+    "answer": "They're vocal watchdogs, so training helps."
    },
    {
-    "answer": "The typical American Eskimo Dog lifespan is 13-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, progressive retinal atrophy, diabetes.",
-    "question": "What is the lifespan of a American Eskimo Dog?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can American Eskimo Dogs live in an apartment?"
-   },
-   {
-    "answer": "The American Eskimo Dog is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the American Eskimo Dog good with other dogs?"
+    "question": "How long do American Eskimo Dogs live?",
+    "answer": "Typically 13 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Japanese Chin",
@@ -13646,7 +13639,7 @@
   "slug": "mudi",
   "breedGroup": "Herding",
   "originCountry": "Hungary",
-  "yearRecognized": null,
+  "yearRecognized": 2022,
   "sizeCategory": "Medium",
   "weightRange": "18-29 lbs",
   "heightRange": "15-18.5 in",
@@ -13664,60 +13657,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, epilepsy, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Mudi's life stage and medium size. Active Mudis burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Mudis are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Mudi learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Mudi's lineage traces back to Hungary, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Mudi carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Mudi is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Mudis are incredibly rare, there are estimated to be only a few thousand worldwide.",
-  "personalityDeepDive": "Owners who live with the Mudi consistently describe them as intelligent, alert and versatile, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Mudi thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Mudi is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Mudi has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, epilepsy, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Brush weekly; occasional baths",
+  "commonHealthIssues": "Hip and elbow dysplasia, epilepsy, eye problems (cataracts), patellar luxation",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Mudi lean and fit. Working or very active dogs may need more calories.",
+  "trainingNotes": "Mudik are highly intelligent and eager to please, and they respond very well to positive, reward-based training. Keep sessions varied and challenging. Socialize your puppy extensively with people, dogs, and new places. Herding, agility, flyball, obedience, nose work, and disc dog are excellent outlets.",
+  "history": "The Mudi (pronounced 'MOO-dee'; plural Mudik) is a Hungarian herding breed that developed naturally on farms over centuries, probably from crosses between the Puli, Pumi, and German spitz-type dogs. Unlike its cousins, it was not deliberately bred until the 1930s, when Hungarian museum director Dr. Dezső Fényesi identified it as a distinct type and began selecting for it. The Mudi was a do-everything farm dog: herding sheep and cattle, guarding, and hunting rodents and even wild boar.\n\nThe breed suffered heavy losses during World War II and remained rare afterward. The FCI recognized the Mudi in 1966. Mudik came to the United States in the 2000s, and the AKC recognized the breed in the Herding Group in January 2022, making it one of the AKC's newest breeds.",
+  "personalityDeepDive": "Mudik are intelligent, alert, and versatile. They are devoted to their families and often bond closely with one person. Most are reserved with strangers and make vocal, effective watchdogs.\n\nThey are high-energy, quick, and eager to work, with strong herding instincts. Mudik learn very quickly and excel at nearly every dog sport, but they need a job; a bored Mudi may bark, chase, or invent its own projects.\n\nMudik are usually good with children and pets in their family, though they may try to herd them. Early socialization helps them stay confident rather than overly suspicious.",
+  "livingWith": "A Mudi needs an active owner and daily vigorous exercise and mental stimulation, such as running, hiking, herding, agility, or training games. A securely fenced yard is helpful. Their medium size makes them practical travel companions.\n\nTheir wavy to curly coat sheds moderately and is fairly easy to care for, as it tends to repel dirt. Mudik can be vocal, so teach a 'quiet' cue early. They are not well suited to sedentary homes or long hours alone.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, patella evaluations, and an eye exam. Hip dysplasia and elbow dysplasia are seen in the breed, and epilepsy is a concern, so ask about family history.\n\nOther conditions include cataracts and other eye problems. Mudik are generally healthy and typically live 12 to 14 years.",
   "funFact": "Mudis are incredibly rare, there are estimated to be only a few thousand worldwide.",
-  "famousQuote": "\"Every Mudi owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Hungary's versatile farm dog: an intelligent, alert, wavy-coated herder that can do almost any job you give it.",
   "popularity": 125,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:07:41.800",
   "funFacts": [
-   "Mudis are incredibly rare, there are estimated to be only a few thousand worldwide.",
-   "The Mudi originated in Hungary, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Mudi shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Mudi lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The plural of Mudi is Mudik.",
+   "Mudik can be born with a naturally short tail.",
+   "The Mudi became AKC-recognized in 2022.",
+   "Mudik come in several colors, including merle and a rare ash gray."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Mudi. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Mudi: their Hungary origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Mudi owner understands the breed's herding-group heritage from Hungary and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Mudi (notably hip dysplasia and  epilepsy) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Curly coats need regular professional grooming and detangling between sessions to stay healthy. Their curly coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That the Mudi is a mix or a variety of the Puli or Pumi. It's a distinct Hungarian breed. Another misconception is that herding dogs are content as couch potatoes; Mudik need a job.",
+  "idealOwnerProfile": "Active, experienced owners who want a smart, versatile, trainable herding dog and enjoy dog sports or farm work.",
+  "notGoodFor": "Sedentary households, owners away for long hours, and people who want a quiet dog.",
+  "groomingGuide": "The wavy to curly coat is short on the face and legs and longer on the body. Brush weekly to remove loose hair and prevent tangles, especially behind the ears and on the legs. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Mudi is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Mudi a good family dog?"
+    "question": "Are Mudik good family dogs?",
+    "answer": "Yes, for active families. They're devoted but may try to herd children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Mudis commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Mudi need?"
+    "question": "Do Mudik shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Mudis are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Mudis easy to train?"
+    "question": "How do you pronounce Mudi?",
+    "answer": "MOO-dee."
    },
    {
-    "answer": "Their curly coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Mudis shed?"
+    "question": "How much exercise does a Mudi need?",
+    "answer": "At least an hour of vigorous exercise daily, plus mental stimulation."
    },
    {
-    "answer": "The typical Mudi lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, epilepsy, eye problems.",
-    "question": "What is the lifespan of a Mudi?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Mudis live in an apartment?"
-   },
-   {
-    "answer": "The Mudi is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Mudi good with other dogs?"
+    "question": "How long do Mudik live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Lancashire Heeler",
