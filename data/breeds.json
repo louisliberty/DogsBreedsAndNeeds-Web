@@ -8286,7 +8286,7 @@
   "slug": "smooth-fox-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1885,
   "sizeCategory": "Small",
   "weightRange": "15-18 lbs",
   "heightRange": "15.5 in max",
@@ -8304,60 +8304,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Patellar luxation, Legg-Calve-Perthes, deafness",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Smooth Fox Terrier's life stage and small size. Active Smooth Fox Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Smooth Fox Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Smooth Fox Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Smooth Fox Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Smooth Fox Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Smooth Fox Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Smooth Fox Terriers were the first breed in the Fox Terrier family to be recognized by the AKC.",
-  "personalityDeepDive": "Owners who live with the Smooth Fox Terrier consistently describe them as friendly, alert and independent, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and generally great with new people; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Smooth Fox Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Smooth Fox Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Smooth Fox Terrier has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, deafness. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "At least an hour of vigorous exercise and play daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Primary lens luxation, patellar luxation, Legg-Calvé-Perthes disease, deafness, allergies",
+  "dietNotes": "Feed a quality diet in measured portions. Smooth Fox Terriers are usually lean and active, but count treats to prevent weight gain.",
+  "trainingNotes": "Smooth Fox Terriers are intelligent but stubborn and easily bored. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Teach a reliable recall early, though prey drive may override it. Agility, earthdog, barn hunt, and rally are excellent outlets.",
+  "history": "The Smooth Fox Terrier was developed in England in the 18th and 19th centuries to bolt foxes from their dens during hunts, running with the hounds and going to ground when the fox did. Its predominantly white coat helped hunters tell it apart from the fox. Its ancestors likely include the old smooth-coated Black and Tan Terrier, Bull Terrier, Greyhound, and Beagle.\n\nThe Smooth Fox Terrier was one of the first terrier breeds shown in England, in 1862. The AKC recognized the Fox Terrier in 1885, as one breed with two coat varieties, smooth and wire. In 1985, the AKC separated them into two breeds. Smooth Fox Terriers have won Best in Show at Westminster several times.",
+  "personalityDeepDive": "Smooth Fox Terriers are friendly, alert, and independent. They are affectionate with their families and usually good with children who can keep up with their energy. Many are outgoing with strangers.\n\nThey are high-energy, curious, and tenacious, with a strong prey drive. Smooth Fox Terriers love to dig, chase, and explore, and they can be stubborn. Some are scrappy with other dogs.\n\nThey are intelligent and quick, but easily bored. With enough exercise and mental stimulation, Smooth Fox Terriers are lively, entertaining companions.",
+  "livingWith": "Smooth Fox Terriers need active owners and plenty of daily exercise. A securely fenced yard is helpful, but they dig, climb, and jump, so check fences carefully. Keep them leashed in unfenced areas, because they will chase small animals.\n\nThey can live in apartments if well exercised, but they can be vocal. Their short coat sheds moderately and is easy to care for. Smooth Fox Terriers may not be safe with cats or small pets unless raised together, and they can be destructive if bored or left alone for long periods.",
+  "healthCareGuide": "Ask breeders for a DNA test for primary lens luxation (PLL), patella evaluations, an eye exam, BAER hearing tests, and cardiac screening. PLL can cause painful glaucoma and blindness if untreated.\n\nOther conditions seen in the breed include Legg-Calvé-Perthes disease, deafness, allergies, and some heart conditions. Smooth Fox Terriers typically live 12 to 15 years.",
   "funFact": "Smooth Fox Terriers were the first breed in the Fox Terrier family to be recognized by the AKC.",
-  "famousQuote": "\"Every Smooth Fox Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The sleek, smooth-coated foxhunting terrier: friendly, alert, independent, and always ready for action.",
   "popularity": 144,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:14:38.934",
   "funFacts": [
-   "Smooth Fox Terriers were the first breed in the Fox Terrier family to be recognized by the AKC.",
-   "The Smooth Fox Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Smooth Fox Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Smooth Fox Terrier lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Smooth Fox Terriers were among the first terrier breeds shown in England, in 1862.",
+   "Nipper, the dog in the RCA Victor 'His Master's Voice' logo, is often described as a Smooth Fox Terrier mix.",
+   "The AKC split the Smooth and Wire Fox Terriers into separate breeds in 1985.",
+   "Their mostly white coat helped hunters tell them apart from the fox."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Smooth Fox Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Smooth Fox Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Smooth Fox Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Smooth Fox Terrier (notably patellar luxation and  legg-calve-perthes) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Smooth and Wire Fox Terriers are the same breed. They were once varieties of one breed but are now separate. Another misconception is that small dogs need little exercise; Smooth Fox Terriers are very energetic.",
+  "idealOwnerProfile": "Active families and experienced owners who want a spirited, playful, low-maintenance terrier and enjoy training and outdoor activities.",
+  "notGoodFor": "Sedentary households, homes with cats or small pets, owners who want a quiet dog, and people away for long hours.",
+  "groomingGuide": "The short, flat, dense coat needs weekly brushing with a rubber curry or hound glove, and more during seasonal sheds. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Smooth Fox Terrier is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Smooth Fox Terrier a good family dog?"
+    "question": "Are Smooth Fox Terriers good family dogs?",
+    "answer": "Yes, for active families with children who can keep up."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Smooth Fox Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Smooth Fox Terrier need?"
+    "question": "Do Smooth Fox Terriers shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Smooth Fox Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Smooth Fox Terriers easy to train?"
+    "question": "What's the difference between a Smooth and Wire Fox Terrier?",
+    "answer": "Coat type; they're now separate breeds."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Smooth Fox Terriers shed?"
+    "question": "How much exercise does a Smooth Fox Terrier need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Smooth Fox Terrier lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, deafness.",
-    "question": "What is the lifespan of a Smooth Fox Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Smooth Fox Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Smooth Fox Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Smooth Fox Terrier good with other dogs?"
+    "question": "How long do Smooth Fox Terriers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Xoloitzcuintli",
@@ -15550,5 +15543,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-29 00:13:05.088"
+ },
+ {
+  "slug": "russian-toy",
+  "photo": false,
+  "name": "Russian Toy",
+  "breedGroup": "Toy",
+  "originCountry": "Russia",
+  "yearRecognized": 2022,
+  "sizeCategory": "Small",
+  "weightRange": "Up to 6.5 lbs",
+  "heightRange": "8-11 in",
+  "lifespan": "12-14 years",
+  "coatType": "Smooth or long",
+  "coatColors": "Black and Tan, Blue and Tan, Brown and Tan, Red, Red Sable, Fawn",
+  "sheddingLevel": "Low",
+  "hypoallergenic": false,
+  "temperamentSummary": "Lively, Affectionate, Alert",
+  "energyLevel": "High",
+  "trainability": "Moderate",
+  "barkingTendency": "Frequent",
+  "goodWithKids": 2,
+  "goodWithDogs": 3,
+  "goodWithCats": 3,
+  "strangerFriendliness": 2,
+  "apartmentSuitable": true,
+  "exerciseNeeds": "Short daily walks and indoor play, about 30 minutes",
+  "groomingFrequency": "Smooth: brush weekly; long-coated: brush 2 to 3 times a week",
+  "commonHealthIssues": "Patellar luxation, dental problems (retained baby teeth), bone fractures, Legg-Calvé-Perthes disease",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured meals. Young puppies should eat several times a day to prevent low blood sugar. Keep treats tiny and count them, as even small amounts add up for a dog this size.",
+  "trainingNotes": "Russian Toys are intelligent and quick but can be stubborn and sensitive. Use gentle, positive, reward-based training with short sessions and tiny treats. House-training needs patience and consistency; some owners use indoor potty areas. Socialize your puppy carefully with people, dogs, and new places to reduce wariness.",
+  "history": "The Russian Toy descends from the English Toy Terrier, which was very popular with the Russian aristocracy in the late 1800s and early 1900s. After the 1917 revolution, toy dogs fell out of favor, and the English Toy Terrier nearly disappeared from Russia. In the 1950s, Soviet breeders began rebuilding a toy terrier from the remaining dogs, without imports from abroad.\n\nIn 1958, a smooth-coated pair produced a puppy with long fringes on its ears and legs. Breeder Evgenia Zharova developed this long-coated type, known for a time as the Moscow Long-Haired Toy Terrier. The smooth and long-coated dogs were combined into one breed, the Russian Toy. The FCI recognized it in 2006, and the AKC recognized the Russian Toy in the Toy Group in January 2022, alongside the Mudi.",
+  "personalityDeepDive": "Russian Toys are lively, affectionate, and alert. They are devoted to their families and often bond closely with one person, wanting to be near them constantly. Many are reserved or wary with strangers.\n\nThey are energetic, playful, and quick, with a terrier-like curiosity, and many love to run and play in short bursts. Russian Toys are alert watchdogs and will bark at unusual sounds or visitors.\n\nThey are intelligent and can learn quickly but may be stubborn or sensitive. Their fine bones make them fragile, so they do best with adults or families with older, gentle children.",
+  "livingWith": "Russian Toys are well suited to apartments and need only modest exercise: short walks and indoor play. Their fine-boned legs can break from falls or jumps, so discourage leaping from furniture and supervise interactions with children and larger dogs. Use a harness rather than a collar.\n\nThey are sensitive to cold and may need a sweater in winter. Long-coated Russian Toys have fringes on the ears, legs, and tail that need regular combing. Russian Toys can be vocal, so teach a 'quiet' cue early. They dislike being left alone for long periods.",
+  "healthCareGuide": "Ask breeders for patella evaluations and an eye exam. Patellar luxation is the most common orthopedic concern, and Legg-Calvé-Perthes disease is also seen.\n\nRetained baby teeth are very common in the breed and often need to be removed under anesthesia; daily tooth brushing and regular dental care are important. Bone fractures, especially of the front legs, are a risk in this fine-boned breed. Russian Toys typically live 12 to 14 years.",
+  "famousQuote": "A tiny, elegant Russian companion with long legs, big ears, and a lively, devoted personality, in smooth or long coats.",
+  "popularity": 145,
+  "funFacts": [
+   "The Russian Toy descends from the English Toy Terrier, once popular with Russian aristocrats.",
+   "The long-coated type began with a single fringed puppy born in 1958.",
+   "Russian Toys come in two coat types: smooth and long.",
+   "The Russian Toy became an AKC-recognized breed in 2022."
+  ],
+  "commonMisconceptions": "That Russian Toys are Chihuahuas. They're a separate breed with a longer-legged, more terrier-like build. Another misconception is that tiny dogs need no training; Russian Toys benefit from socialization and house-training.",
+  "idealOwnerProfile": "Adults, seniors, and apartment dwellers who want a devoted, lively, very small companion and are home much of the day.",
+  "notGoodFor": "Families with young children, homes with large, rough dogs, and owners away for long hours.",
+  "groomingGuide": "Smooth-coated Russian Toys need only weekly brushing with a soft brush. Long-coated dogs need brushing and combing two or three times a week, especially the fringes on the ears, legs, and tail. Bathe occasionally. Trim nails regularly, check ears, and brush teeth daily.",
+  "faqs": [
+   {
+    "question": "Are Russian Toys good family dogs?",
+    "answer": "They're best with adults or families with older, gentle children, because they're very small and fragile."
+   },
+   {
+    "question": "Do Russian Toys shed?",
+    "answer": "Lightly. Weekly brushing is enough for smooth coats."
+   },
+   {
+    "question": "Are Russian Toys Chihuahuas?",
+    "answer": "No. They're a separate Russian breed with a longer-legged build."
+   },
+   {
+    "question": "Do Russian Toys bark a lot?",
+    "answer": "They're alert watchdogs and can be vocal."
+   },
+   {
+    "question": "How long do Russian Toys live?",
+    "answer": "Typically 12 to 14 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-29 00:14:38.934"
  }
 ]
