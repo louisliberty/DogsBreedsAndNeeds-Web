@@ -8902,7 +8902,7 @@
   "slug": "sussex-spaniel",
   "breedGroup": "Sporting",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1878,
   "sizeCategory": "Medium",
   "weightRange": "35-45 lbs",
   "heightRange": "13-15 in",
@@ -8920,60 +8920,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, heart conditions, ear infections",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Sussex Spaniel's life stage and medium size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Sussex Spaniels are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Sussex Spaniel's lineage traces back to England, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Sussex Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Sussex Spaniel is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Sussex Spaniels are one of the rarest AKC breeds, with fewer than 100 born per year.",
-  "personalityDeepDive": "Owners who live with the Sussex Spaniel consistently describe them as friendly, merry and even-tempered, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they are highly vocal, expect baying, howling, or talkative chatter. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Sussex Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Sussex Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Sussex Spaniel has an average lifespan of 13-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, heart conditions, ear infections. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About 45 minutes to an hour of walks and play daily",
+  "groomingFrequency": "Brush 2 to 3 times a week; trim feathering occasionally",
+  "commonHealthIssues": "Hip dysplasia, heart conditions, ear infections, intervertebral disc disease, PDP1 deficiency",
+  "dietNotes": "Feed a quality diet in measured portions. Sussex Spaniels gain weight easily, which strains their back, so count treats. Puzzle feeders can slow eating and add mental exercise.",
+  "trainingNotes": "Sussex Spaniels are intelligent but can be stubborn. Use patient, positive, reward-based training with food rewards and short sessions. Socialize your puppy with people, dogs, and new places. Hunting, hunt tests, tracking, rally, and therapy work suit them well.",
+  "history": "The Sussex Spaniel was developed in Sussex, England, in the late 1700s, most famously by Augustus Fuller of Rosehill Park. Fuller bred a slow, methodical, low-to-the-ground spaniel that could work through dense undergrowth and bark, or 'give tongue', to let hunters know where it was. The breed's rich golden-liver color is unique among spaniels.\n\nThe Sussex Spaniel was one of the first breeds recognized by The Kennel Club in England and by the AKC, which recognized it in 1878. The breed nearly died out during World War II, when British breeder Joy Freer kept a handful of dogs alive. It remains one of the rarest AKC breeds.",
+  "personalityDeepDive": "Sussex Spaniels are friendly, merry, and even-tempered. They are affectionate with their families and usually good with children and other pets. Many are calm and easygoing indoors, with a serious, frowning expression that hides a playful personality.\n\nThey are slower and more deliberate than other spaniels but still enjoy outdoor activities. Sussex Spaniels are known for being vocal, a trait from their hunting heritage.\n\nThey can be stubborn and independent, and they respond best to patient, positive training. Sussex Spaniels thrive on companionship.",
+  "livingWith": "Sussex Spaniels adapt well to houses or apartments and need moderate daily exercise. Their long, low body and short legs mean you should discourage repeated jumping on and off furniture.\n\nTheir silky coat sheds moderately and collects burrs and debris. Their long ears need regular cleaning. Sussex Spaniels can be vocal, so teach a 'quiet' cue early. They are slow to mature and may stay puppyish for a few years.\n\nThey enjoy leisurely walks, sniffing games, and time with their families, and many are content to snooze at home afterward. Sussex Spaniels dislike being left alone for long hours and do best with someone around much of the day.",
+  "healthCareGuide": "Ask breeders for OFA hip results, cardiac screening, and a DNA test for pyruvate dehydrogenase phosphatase 1 (PDP1) deficiency, which causes exercise intolerance. Hip dysplasia and heart conditions are seen in the breed.\n\nIntervertebral disc disease can occur because of the long back. Ear infections are common. Sussex Spaniels typically live 13 to 15 years.",
   "funFact": "Sussex Spaniels are one of the rarest AKC breeds, with fewer than 100 born per year.",
-  "famousQuote": "\"Every Sussex Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A rare, low-slung golden-liver spaniel from Sussex: friendly, merry, even-tempered, and famously vocal on the hunt.",
   "popularity": 175,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:25:13.414",
   "funFacts": [
-   "Sussex Spaniels are one of the rarest AKC breeds, with fewer than 100 born per year.",
-   "The Sussex Spaniel originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Sussex Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Sussex Spaniel lifespan is 13-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Sussex Spaniel's golden-liver color is unique among spaniels.",
+   "Sussex Spaniels 'give tongue', barking while hunting to signal their location.",
+   "The breed was among the first recognized by the AKC, in 1878.",
+   "The Sussex Spaniel nearly died out during World War II."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. Don't assume a \"moderate energy\" label like the Sussex Spaniel's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Sussex Spaniel: their England origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Sussex Spaniel owner understands the breed's sporting-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Sussex Spaniel (notably hip dysplasia and  heart conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Sussex Spaniels are serious or grumpy because of their frowning expression. They're merry and friendly. Another misconception is that all spaniels are high-energy; Sussex Spaniels are calm.",
+  "idealOwnerProfile": "Families, seniors, and owners who want a calm, affectionate, rare spaniel and enjoy moderate outdoor activities.",
+  "notGoodFor": "Close neighbors who dislike barking, owners who want a high-energy running partner, and people away for long hours.",
+  "groomingGuide": "The flat or slightly wavy, silky coat needs brushing two or three times a week, especially on the feathering of the ears, chest, legs, and belly. Trim the hair on the feet occasionally. Bathe as needed. Check ears weekly for infection, trim nails regularly, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Sussex Spaniel is generally an excellent family dog. With children they are generally great with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Sussex Spaniel a good family dog?"
+    "question": "Are Sussex Spaniels good family dogs?",
+    "answer": "Yes. They're friendly, calm, and good with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Sussex Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Sussex Spaniel need?"
+    "question": "Do Sussex Spaniels shed?",
+    "answer": "Yes, moderately. Regular brushing helps."
    },
    {
-    "answer": "Sussex Spaniels are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Sussex Spaniels easy to train?"
+    "question": "Do Sussex Spaniels bark a lot?",
+    "answer": "They can be vocal, a trait from their hunting heritage."
    },
    {
-    "answer": "Their medium coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Sussex Spaniels shed?"
+    "question": "Are Sussex Spaniels rare?",
+    "answer": "Yes. They're one of the rarest AKC breeds."
    },
    {
-    "answer": "The typical Sussex Spaniel lifespan is 13-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, heart conditions, ear infections.",
-    "question": "What is the lifespan of a Sussex Spaniel?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Sussex Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The Sussex Spaniel is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Sussex Spaniel good with other dogs?"
+    "question": "How long do Sussex Spaniels live?",
+    "answer": "Typically 13 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Irish Water Spaniel",
@@ -9697,7 +9690,7 @@
   "slug": "ibizan-hound",
   "breedGroup": "Hound",
   "originCountry": "Spain",
-  "yearRecognized": null,
+  "yearRecognized": 1979,
   "sizeCategory": "Large",
   "weightRange": "45-50 lbs",
   "heightRange": "22.5-27.5 in",
@@ -9715,60 +9708,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, eye conditions, deafness",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Ibizan Hound's life stage and large size. Active Ibizan Hounds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Ibizan Hounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Ibizan Hound learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Ibizan Hound's lineage traces back to Spain, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Ibizan Hound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Ibizan Hound is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Ibizan Hounds resemble dogs depicted in ancient Egyptian tombs and can jump 5 feet from a standstill.",
-  "personalityDeepDive": "Owners who live with the Ibizan Hound consistently describe them as family-oriented, even-tempered and polite, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Ibizan Hound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Ibizan Hound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Ibizan Hound has an average lifespan of 11-14 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, deafness. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of exercise daily, including secure off-leash running",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Hip dysplasia, eye problems (cataracts, retinal dysplasia), deafness, allergies, anesthesia sensitivity",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Ibizans are naturally lean. Secure food, since they are excellent counter-surfers thanks to their jumping ability. Ribs and hip bones may be faintly visible in a fit Ibizan.",
+  "trainingNotes": "Ibizan Hounds are intelligent but independent and sensitive. Use gentle, positive, reward-based training with short, varied sessions. Don't expect off-leash reliability. Socialize your puppy with people, dogs, and new places. Lure coursing, agility, and racing are excellent outlets.",
+  "history": "The Ibizan Hound comes from the Balearic Islands off the coast of Spain, particularly Ibiza. It is thought to descend from hounds brought to the islands by Phoenician traders around 800 BC, and dogs resembling it appear in ancient Egyptian art, though DNA studies suggest the modern breed is not as ancient as once believed. On the rocky islands, Ibizan Hounds hunted rabbits and hare in packs, using sight, scent, and their large ears to locate prey.\n\nThe breed came to the United States in 1956, when Colonel and Mrs. Seoane brought two dogs from Spain. The AKC recognized the Ibizan Hound in the Hound Group in 1979.",
+  "personalityDeepDive": "Ibizan Hounds are family-oriented, even-tempered, and polite. They are affectionate and loyal with their families and usually good with children and other dogs. Many are reserved with strangers.\n\nThey are energetic, athletic, and playful, with a strong prey drive. Ibizans are known for their incredible jumping ability; some can clear a five-foot fence from a standstill.\n\nIbizans are intelligent but independent and sensitive, and they respond poorly to harsh handling. They are generally calm and clean indoors when exercised. Many Ibizans are playful clowns at home and enjoy games of chase with their families.",
+  "livingWith": "An Ibizan Hound needs an active family, daily exercise, and a very securely fenced yard; fences should be at least six feet tall, since Ibizans are excellent jumpers. They should never be off-leash in unfenced areas, because their prey drive will override recall.\n\nThey come in smooth and wire coat types, and both shed lightly. Ibizans are sensitive to cold and may need a coat in winter. They may not be safe with cats or small pets. They are clean dogs with little odor.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and BAER hearing tests. Hip dysplasia, cataracts, retinal dysplasia, and deafness are seen in the breed.\n\nIbizan Hounds, like other sighthounds, can be sensitive to some anesthetics, so make sure your vet is aware. Allergies and seizures are also seen. Ibizans are generally healthy and typically live 11 to 14 years.",
   "funFact": "Ibizan Hounds resemble dogs depicted in ancient Egyptian tombs and can jump 5 feet from a standstill.",
-  "famousQuote": "\"Every Ibizan Hound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An ancient Mediterranean hunting hound with huge upright ears and a deer-like grace: family-oriented, even-tempered, and polite.",
   "popularity": 174,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:25:13.414",
   "funFacts": [
-   "Ibizan Hounds resemble dogs depicted in ancient Egyptian tombs and can jump 5 feet from a standstill.",
-   "The Ibizan Hound originated in Spain, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Ibizan Hound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Ibizan Hound lifespan is 11-14 years, meaning families should plan for that full commitment when bringing one home."
+   "Ibizan Hounds can jump five feet or more from a standstill.",
+   "The breed comes from the Balearic island of Ibiza, off Spain.",
+   "Ibizan Hounds come in smooth and wire coat types.",
+   "Ibizans hunt using sight, scent, and hearing."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Ibizan Hound. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Ibizan Hound: their Spain origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Ibizan Hound owner understands the breed's hound-group heritage from Spain and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Ibizan Hound (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Ibizans are Pharaoh Hounds. They're related but separate breeds; Ibizans are taller and often red and white. Another misconception is that they need constant exercise; they're calm at home when exercised.",
+  "idealOwnerProfile": "Active families with very secure fencing who want an affectionate, graceful, clean hound and enjoy running or lure coursing.",
+  "notGoodFor": "Homes with cats or small pets, owners without tall fencing, people who want an off-leash dog, and cold climates without coats.",
+  "groomingGuide": "Smooth-coated Ibizans need weekly brushing with a soft brush or hound glove. Wire-coated Ibizans need weekly brushing and occasional tidying. Bathe occasionally. Trim nails regularly, check the large ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Ibizan Hound is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Ibizan Hound a good family dog?"
+    "question": "Are Ibizan Hounds good family dogs?",
+    "answer": "Yes. They're affectionate, even-tempered, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Ibizan Hounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Ibizan Hound need?"
+    "question": "Do Ibizan Hounds shed?",
+    "answer": "Lightly. Weekly brushing helps."
    },
    {
-    "answer": "Ibizan Hounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Ibizan Hounds easy to train?"
+    "question": "How high can an Ibizan Hound jump?",
+    "answer": "Five feet or more from a standstill, so fences should be at least six feet."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Ibizan Hounds shed?"
+    "question": "Can Ibizan Hounds be off-leash?",
+    "answer": "Only in securely fenced areas, because of their prey drive."
    },
    {
-    "answer": "The typical Ibizan Hound lifespan is 11-14 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, deafness.",
-    "question": "What is the lifespan of a Ibizan Hound?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Ibizan Hounds live in an apartment?"
-   },
-   {
-    "answer": "The Ibizan Hound is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Ibizan Hound good with other dogs?"
+    "question": "How long do Ibizan Hounds live?",
+    "answer": "Typically 11 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Bluetick Coonhound",
