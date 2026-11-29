@@ -9670,7 +9670,7 @@
   "slug": "affenpinscher",
   "breedGroup": "Toy",
   "originCountry": "Germany",
-  "yearRecognized": null,
+  "yearRecognized": 1936,
   "sizeCategory": "Small",
   "weightRange": "7-10 lbs",
   "heightRange": "9-11.5 in",
@@ -9688,61 +9688,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Patellar luxation, hip dysplasia, heart murmurs",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Affenpinscher's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Affenpinschers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Affenpinscher's lineage traces back to Germany, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the Affenpinscher carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Affenpinscher is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Affenpinscher means 'monkey terrier' in German, they're known for their comical expressions.",
-  "personalityDeepDive": "Owners who live with the Affenpinscher consistently describe them as confident, famously funny and fearless, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are cautious around children and benefits from careful introductions, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Affenpinscher thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Affenpinscher is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is cautious around kids and benefits from careful introductions and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Affenpinscher has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, hip dysplasia, heart murmurs. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Short daily walks and indoor play, about 30 minutes",
+  "groomingFrequency": "Brush and comb weekly; hand-strip or trim every few months",
+  "commonHealthIssues": "Patellar luxation, hip dysplasia, Legg-Calvé-Perthes disease, heart murmurs, eye problems",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured portions. Keep treats small and count them to avoid weight gain.",
+  "trainingNotes": "Affenpinschers are intelligent but stubborn. Use patient, positive, reward-based training with short sessions. House-training needs a consistent routine. Socialize your puppy with people, dogs, and new places. Teach good manners around food and toys. Many enjoy agility, rally, and trick training.",
+  "history": "The Affenpinscher was developed in Germany in the 17th century, where small terriers were kept in stables and homes to catch rats and mice. Over time, breeders made the dogs smaller, and they became companions as well as ratters. The name means 'monkey terrier' in German, describing the breed's simian expression.\n\nThe Affenpinscher is thought to have contributed to the development of the Brussels Griffon and possibly the Miniature Schnauzer. The AKC recognized the breed in 1936. In 2013, an Affenpinscher named Banana Joe won Best in Show at the Westminster Kennel Club Dog Show, bringing the breed new attention.",
+  "personalityDeepDive": "Affenpinschers are confident, famously funny, and fearless. They are affectionate and loyal with their families, and many have a comical, mischievous streak. They are alert watchdogs and will bark to announce visitors.\n\nDespite their size, Affens are bold and may challenge much larger dogs. They can be stubborn and independent, with a terrier-like determination. Some are possessive of toys or food.\n\nAffenpinschers do best with adults or families with older children who respect their space, since they may snap if teased or handled roughly.",
+  "livingWith": "Affenpinschers are well suited to apartments and need only moderate exercise. Their small size means they can be injured by falls or rough handling, and they should be supervised around larger dogs. Their short muzzle makes them somewhat sensitive to heat.\n\nTheir wiry coat sheds little but needs regular grooming. Affens may chase small pets like hamsters or birds. House-training can take patience. They are best for adults or families with older children.\n\nThey are playful and curious, and they enjoy short walks, games of chase, and puzzle toys. Affens like to be with their people and do best in homes where someone is around for much of the day. A harness is safer than a collar for walks.",
+  "healthCareGuide": "Ask breeders for patella evaluations, OFA hip results, cardiac screening, and an eye exam. Patellar luxation, hip dysplasia, and Legg-Calvé-Perthes disease are the most common orthopedic concerns.\n\nOther conditions seen in the breed include heart murmurs, cataracts, and dental disease. Affenpinschers are generally healthy and typically live 12 to 15 years. Daily tooth brushing and regular dental cleanings are especially important for small breeds.",
   "funFact": "Affenpinscher means 'monkey terrier' in German, they're known for their comical expressions.",
-  "famousQuote": "\"Every Affenpinscher owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'monkey terrier': a confident, famously funny, fearless toy dog with a wiry coat and a comical face.",
   "popularity": 153,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:17:36.562",
   "funFacts": [
-   "Affenpinscher means 'monkey terrier' in German, they're known for their comical expressions.",
-   "The Affenpinscher originated in Germany, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the Affenpinscher shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Affenpinscher is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Affenpinscher lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Affenpinscher means 'monkey terrier' in German.",
+   "An Affenpinscher named Banana Joe won Best in Show at Westminster in 2013.",
+   "The French call the Affenpinscher 'diablotin moustachu', meaning 'little mustached devil'.",
+   "Affenpinschers were originally bred to catch rats in stables."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Don't assume a \"moderate energy\" label like the Affenpinscher's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Affenpinscher: their Germany origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Affenpinscher owner understands the breed's toy-group heritage from Germany and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Households with very young or unsupervised children. Anyone unwilling to research the specific health risks common in the Affenpinscher (notably patellar luxation and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Affenpinschers are fragile lap dogs. They're bold, sturdy little terriers. Another misconception is that they're Brussels Griffons; they're a separate German breed.",
+  "idealOwnerProfile": "Adults, seniors, and apartment dwellers who want a confident, entertaining, low-shedding toy dog.",
+  "notGoodFor": "Families with young children, homes with small pets like hamsters or birds, and owners who want a quiet dog.",
+  "groomingGuide": "The wiry, shaggy coat needs brushing and combing weekly to prevent tangles, and hand-stripping or trimming every few months to maintain the breed's tousled look. Trim around the eyes and the feet. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Affenpinscher can work in the right family, but they are cautious around children and benefits from careful introductions. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Affenpinscher a good family dog?"
+    "question": "Are Affenpinschers good family dogs?",
+    "answer": "They're best with adults or families with older children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Affenpinschers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Affenpinscher need?"
+    "question": "Do Affenpinschers shed?",
+    "answer": "Very little. Their wiry coat needs regular grooming."
    },
    {
-    "answer": "Affenpinschers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Affenpinschers easy to train?"
+    "question": "Are Affenpinschers hypoallergenic?",
+    "answer": "They're often better for allergy sufferers because they shed little, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Affenpinscher is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Affenpinschers shed?"
+    "question": "Do Affenpinschers bark a lot?",
+    "answer": "They're alert watchdogs and will bark at visitors."
    },
    {
-    "answer": "The typical Affenpinscher lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, hip dysplasia, heart murmurs.",
-    "question": "What is the lifespan of a Affenpinscher?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Affenpinschers live in an apartment?"
-   },
-   {
-    "answer": "The Affenpinscher is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Affenpinscher good with other dogs?"
+    "question": "How long do Affenpinschers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Ibizan Hound",
@@ -15570,5 +15562,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-29 00:14:38.934"
+ },
+ {
+  "slug": "swedish-vallhund",
+  "photo": false,
+  "name": "Swedish Vallhund",
+  "breedGroup": "Herding",
+  "originCountry": "Sweden",
+  "yearRecognized": 2007,
+  "sizeCategory": "Small",
+  "weightRange": "20-35 lbs",
+  "heightRange": "11.5-13.5 in",
+  "lifespan": "12-15 years",
+  "coatType": "Medium double coat",
+  "coatColors": "Gray, Grayish Brown, Grayish Yellow, Reddish Yellow, Reddish Brown (sable pattern)",
+  "sheddingLevel": "High",
+  "hypoallergenic": false,
+  "temperamentSummary": "Friendly, Energetic, Watchful",
+  "energyLevel": "High",
+  "trainability": "Easy",
+  "barkingTendency": "Frequent",
+  "goodWithKids": 4,
+  "goodWithDogs": 4,
+  "goodWithCats": 3,
+  "strangerFriendliness": 3,
+  "apartmentSuitable": true,
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly; more during seasonal sheds",
+  "commonHealthIssues": "Hip dysplasia, Swedish Vallhund retinopathy, intervertebral disc disease, patellar luxation",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Vallhunds are food-motivated and can gain weight easily, which strains their back, so count treats.",
+  "trainingNotes": "Swedish Vallhunds are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions fun and varied. Socialize your puppy with people, dogs, and new places. Redirect heel-nipping early. Herding, agility, obedience, rally, and flyball are excellent outlets.",
+  "history": "The Swedish Vallhund, or Västgötaspets, is an ancient Swedish herding breed thought to date back more than 1,000 years, to the time of the Vikings. Farmers in the province of Västergötland used these small, sturdy dogs to drive cattle by nipping at their heels, to catch vermin, and to guard the farm. The breed's resemblance to the Pembroke Welsh Corgi has led to theories that the two are related, perhaps through Viking raids and trade, but its exact origins are unknown.\n\nBy the 1940s, the Vallhund was nearly extinct. Swedish nobleman Count Björn von Rosen and breeder K. G. Zettersten found a few remaining dogs and revived the breed, and the Swedish Kennel Club recognized it in 1943. Vallhunds came to the United States in the 1980s, and the AKC recognized the Swedish Vallhund in the Herding Group in 2007.",
+  "personalityDeepDive": "Swedish Vallhunds are friendly, energetic, and watchful. They are affectionate with their families and usually good with children and other dogs. Most are friendly or politely reserved with strangers and make alert watchdogs.\n\nThey are intelligent, eager to please, and quick to learn, and they love having a job. As heelers, they may nip at heels or herd children and pets, which needs gentle redirection.\n\nVallhunds are vocal, and many 'talk' with yodels and barks. They are confident and playful, with a big-dog personality in a compact body.",
+  "livingWith": "Swedish Vallhunds adapt to apartments or houses as long as they get daily exercise and mental stimulation. A fenced yard is helpful. They are hardy in cold weather but need shade and cooling in hot climates.\n\nTheir medium-length double coat sheds moderately year-round and heavily twice a year. Vallhunds can be vocal, so teach a 'quiet' cue early. Their long back and short legs mean you should discourage repeated jumping on and off furniture. They dislike being left alone for long periods.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, and a DNA test for Swedish Vallhund retinopathy, a progressive eye disease seen in the breed. Hip dysplasia is the most common orthopedic concern.\n\nOther conditions include intervertebral disc disease, linked to the breed's long back, and patellar luxation. Some Vallhunds are born with naturally short or bobbed tails. Vallhunds are generally healthy and typically live 12 to 15 years.",
+  "famousQuote": "The 'Viking dog': a sturdy, low-set Swedish cattle herder with a wolf-like coat and a friendly, energetic spirit.",
+  "popularity": 152,
+  "funFacts": [
+   "The Swedish Vallhund is nicknamed the 'Viking dog'.",
+   "Vallhunds can be born with long tails, stub tails, or no tail.",
+   "The breed was nearly extinct in the 1940s before being revived.",
+   "Vallhunds are known for 'talking' with yodels and barks."
+  ],
+  "commonMisconceptions": "That Swedish Vallhunds are Corgi mixes. They're an ancient Swedish breed with their own history, though they may share ancestry with Corgis. Another misconception is that small dogs need little exercise; Vallhunds are energetic workers.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, smart, trainable small herding dog and enjoy training or dog sports.",
+  "notGoodFor": "People who dislike dog hair, owners who want a quiet dog, and homes where the dog would be alone for long hours.",
+  "groomingGuide": "The harsh, medium-length outer coat and soft undercoat need weekly brushing with a slicker brush and undercoat rake, and more frequent brushing during heavy twice-yearly sheds. Never shave the coat. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
+  "faqs": [
+   {
+    "question": "Are Swedish Vallhunds good family dogs?",
+    "answer": "Yes. They're friendly, playful, and usually good with children, though they may herd."
+   },
+   {
+    "question": "Do Swedish Vallhunds shed?",
+    "answer": "Yes, moderately year-round and heavily twice a year."
+   },
+   {
+    "question": "Are Swedish Vallhunds related to Corgis?",
+    "answer": "Possibly. They look similar, but their exact relationship is unknown."
+   },
+   {
+    "question": "How much exercise does a Swedish Vallhund need?",
+    "answer": "About an hour of walks, play, and games daily."
+   },
+   {
+    "question": "How long do Swedish Vallhunds live?",
+    "answer": "Typically 12 to 15 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-29 00:17:36.562"
  }
 ]
