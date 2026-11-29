@@ -6631,7 +6631,7 @@
   "slug": "tibetan-spaniel",
   "breedGroup": "Non-Sporting",
   "originCountry": "Tibet",
-  "yearRecognized": null,
+  "yearRecognized": 1983,
   "sizeCategory": "Small",
   "weightRange": "9-15 lbs",
   "heightRange": "10 in",
@@ -6649,60 +6649,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Patellar luxation, cherry eye, respiratory issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Tibetan Spaniel's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Tibetan Spaniels are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Tibetan Spaniel's lineage traces back to Tibet, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Tibetan Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Tibetan Spaniel sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Tibetan Spaniels served as watchdogs in Tibetan monasteries, perching on high walls to spot intruders.",
-  "personalityDeepDive": "Owners who live with the Tibetan Spaniel consistently describe them as playful, assertive and smart, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Tibetan Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Tibetan Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Tibetan Spaniel has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, cherry eye, respiratory issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Daily walks and play, about 30 minutes in total",
+  "groomingFrequency": "Brush 1 to 2 times a week; more during seasonal sheds",
+  "commonHealthIssues": "Patellar luxation, progressive retinal atrophy, cherry eye, portosystemic liver shunt, brachycephalic airway problems",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Tibbies can gain weight easily, which strains joints and breathing, so count treats.",
+  "trainingNotes": "Tibetan Spaniels are intelligent but independent and can be stubborn. Use gentle, positive, reward-based training with short, fun sessions. House-training may take patience. Socialize your puppy with people, dogs, and new places to reduce wariness. Many Tibbies enjoy rally, agility, and therapy work.",
+  "history": "The Tibetan Spaniel is an ancient breed from the monasteries of Tibet, where it was kept by Buddhist monks for well over a thousand years. Tibetans called these small dogs 'little lions', a sacred symbol in Buddhism. Tibbies are said to have sat on monastery walls, watching the surrounding countryside and barking to alert the monks to strangers, and they also kept monks warm on cold nights.\n\nLike the Lhasa Apso and Tibetan Terrier, Tibbies were not sold but given as gifts, often traded between monasteries and to the Chinese imperial court; the breed is likely related to the Pekingese and Japanese Chin. Tibetan Spaniels reached England in the late 1800s and became established there after World War II. The first litter in the United States was born in 1966, and the AKC recognized the breed in the Non-Sporting Group in 1983. Despite the name, the Tibetan Spaniel is not a spaniel.",
+  "personalityDeepDive": "Tibetan Spaniels are playful, assertive, and smart. They are affectionate and devoted to their families, often following their people from room to room. Many are reserved or aloof with strangers, reflecting their history as monastery watchdogs.\n\nThey have a cat-like streak: independent, clean, and fond of high places such as the backs of sofas, where they can survey their surroundings. Tibbies are alert and will bark to announce visitors, but they are not usually yappy.\n\nThey are sensitive and can be stubborn, and they do best with gentle, patient handling. Most get along well with other dogs and cats, and they are good with respectful children.",
+  "livingWith": "Tibetan Spaniels are excellent apartment dogs and need only moderate daily exercise. They are adaptable and happy in city or country homes, as long as they get companionship. They dislike being left alone for long periods.\n\nTheir short muzzle makes them somewhat sensitive to heat, so exercise them in cool hours and keep them comfortable in hot weather. Their double coat sheds moderately, with heavier seasonal sheds. Many Tibbies are escape artists and climbers, so check fences and keep them leashed outside. They do best with older children who handle them gently.",
+  "healthCareGuide": "Ask breeders for an eye exam, including a DNA test for progressive retinal atrophy (PRA3), patella evaluations, and screening for portosystemic liver shunt, which can be checked with a bile acid test. Patellar luxation is the most common orthopedic concern.\n\nOther conditions seen in the breed include cherry eye, cataracts, allergies, and mild brachycephalic airway problems. Tibetan Spaniels are generally healthy and long-lived, typically 12 to 15 years.",
   "funFact": "Tibetan Spaniels served as watchdogs in Tibetan monasteries, perching on high walls to spot intruders.",
-  "famousQuote": "\"Every Tibetan Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'little lion' of Tibetan monasteries: a playful, assertive, smart companion that loves a high perch with a view.",
   "popularity": 122,
-  "lastUpdated": "2026-05-03 01:07:05.49",
+  "lastUpdated": "2026-11-29 00:06:55.375",
   "funFacts": [
-   "Tibetan Spaniels served as watchdogs in Tibetan monasteries, perching on high walls to spot intruders.",
-   "The Tibetan Spaniel originated in Tibet, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Tibetan Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Tibetan Spaniel lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Tibetan Spaniels are nicknamed 'little lions'.",
+   "Tibbies are said to have watched from monastery walls and barked at approaching strangers.",
+   "Despite the name, the Tibetan Spaniel isn't a spaniel.",
+   "Many Tibbies love to perch on the backs of sofas, like cats."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. Don't assume a \"moderate energy\" label like the Tibetan Spaniel's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Tibetan Spaniel: their Tibet origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Tibetan Spaniel owner understands the breed's non-sporting-group heritage from Tibet and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Tibetan Spaniel (notably patellar luxation and  cherry eye) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Their medium coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Tibetan Spaniels are spaniels. They're not; they were companion and watch dogs, not hunting dogs. Another misconception is that they're delicate lap dogs; they're sturdy and confident for their size.",
+  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older children who want an affectionate, clever, low-exercise small dog.",
+  "notGoodFor": "Families with toddlers, owners away for long hours, and people who want an eager-to-please, highly obedient dog.",
+  "groomingGuide": "The silky double coat is moderate in length, with a mane, feathered ears, and a plumed tail. Brush once or twice a week, and more often during seasonal sheds. Trim the hair between the paw pads. Bathe occasionally. Trim nails regularly, check ears and eyes, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Tibetan Spaniel is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Tibetan Spaniel a good family dog?"
+    "question": "Are Tibetan Spaniels good family dogs?",
+    "answer": "Yes, for families with older, gentle children. They're affectionate and playful."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Tibetan Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Tibetan Spaniel need?"
+    "question": "Do Tibetan Spaniels shed?",
+    "answer": "Yes, moderately, with heavier seasonal sheds."
    },
    {
-    "answer": "Tibetan Spaniels are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Tibetan Spaniels easy to train?"
+    "question": "Do Tibetan Spaniels bark a lot?",
+    "answer": "They're alert watchdogs but usually not yappy."
    },
    {
-    "answer": "Their medium coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Tibetan Spaniels shed?"
+    "question": "Are Tibetan Spaniels easy to train?",
+    "answer": "They're smart but independent, so training takes patience."
    },
    {
-    "answer": "The typical Tibetan Spaniel lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: patellar luxation, cherry eye, respiratory issues.",
-    "question": "What is the lifespan of a Tibetan Spaniel?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Tibetan Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The Tibetan Spaniel is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Tibetan Spaniel good with other dogs?"
+    "question": "How long do Tibetan Spaniels live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Curly-Coated Retriever",
@@ -8406,7 +8399,7 @@
   "slug": "xoloitzcuintli",
   "breedGroup": "Non-Sporting",
   "originCountry": "Mexico",
-  "yearRecognized": null,
+  "yearRecognized": 2011,
   "sizeCategory": "Medium",
   "weightRange": "10-55 lbs",
   "heightRange": "10-23 in",
@@ -8424,61 +8417,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 2,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Skin care for hairless, brushing for coated",
-  "commonHealthIssues": "Skin issues, dental problems, patellar luxation",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Xoloitzcuintli's life stage and medium size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Xoloitzcuintlis are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Xoloitzcuintli's lineage traces back to Mexico, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Xoloitzcuintli carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Xoloitzcuintli is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Xolos are over 3,000 years old and were considered sacred by the Aztecs.",
-  "personalityDeepDive": "Owners who live with the Xoloitzcuintli consistently describe them as loyal, alert and calm, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Xoloitzcuintli thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Xoloitzcuintli is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Xoloitzcuintli has an average lifespan of 13-18 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: skin issues, dental problems, patellar luxation. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "Daily walks and play, about 30 to 60 minutes depending on size",
+  "groomingFrequency": "Hairless: bathe and moisturize every week or two, sunscreen outdoors; coated: brush weekly",
+  "commonHealthIssues": "Skin problems (acne, sunburn), missing or irregular teeth, patellar luxation, allergies",
+  "dietNotes": "Feed a quality diet sized to your Xolo's variety, in measured portions. Hairless dogs with missing teeth may prefer smaller kibble or softened food. Keep your Xolo lean.",
+  "trainingNotes": "Xolos are intelligent and learn quickly but can be stubborn and sensitive. Use gentle, positive, reward-based training with short sessions. Socialize your puppy extensively with people, dogs, and new places to prevent shyness. Agility, rally, and obedience are good outlets.",
+  "history": "The Xoloitzcuintli (pronounced 'show-low-eets-KWEENT-lee', often shortened to Xolo) is one of the oldest dog breeds in the Americas, with roots going back more than 3,000 years. Its name combines Xolotl, the Aztec god of lightning and death, and 'itzcuintli', meaning dog. The Aztecs believed Xolos guided the souls of the dead through the underworld, and also valued them as healers, bed warmers, and, sometimes, food. Clay figures of Xolos have been found in ancient tombs in western Mexico.\n\nAfter the Spanish conquest, the breed declined and survived mainly in remote villages. Mexican and international enthusiasts revived it in the 1950s, and Mexico declared the Xolo its national dog. The AKC recognized it from 1887 until the 1950s, when it was dropped for lack of numbers, and recognized it again in the Non-Sporting Group in 2011.",
+  "personalityDeepDive": "Xolos are loyal, alert, and calm. They bond deeply with their families and are often affectionate and cuddly at home. Many are wary of strangers and make excellent watchdogs, though they are not aggressive when well socialized.\n\nAs puppies and adolescents they are energetic and mischievous, but adult Xolos are generally calm and quiet indoors. They are intelligent and sensitive and respond best to gentle, positive handling.\n\nXolos are usually good with children and pets in their own family. Early socialization helps prevent shyness or excessive wariness with new people.",
+  "livingWith": "Xolos come in three sizes: toy (10 to 14 inches), miniature (14 to 18 inches), and standard (18 to 23 inches). All adapt well to apartments or houses with daily walks and play. Many are skilled climbers and jumpers, so check fences.\n\nHairless Xolos need protection from the elements: sunscreen or a shirt in strong sun, and a sweater in cold weather. Their skin feels warm to the touch, and many owners love them as cuddlers. Coated Xolos, born in the same litters, have a short, flat coat. Xolos dislike being left alone for long periods and do best with someone home much of the day.",
+  "healthCareGuide": "Ask breeders for patella evaluations and OFA hip results. Hairless Xolos often have missing or irregular teeth, especially premolars, which is linked to the hairless gene and is normal for the breed; good dental care is still important.\n\nHairless dogs can develop acne, blackheads, sunburn, and contact allergies, so use gentle skin-care products and dog-safe sunscreen. Xolos are generally healthy and long-lived, typically 13 to 18 years.",
   "funFact": "Xolos are over 3,000 years old and were considered sacred by the Aztecs.",
-  "famousQuote": "\"Every Xoloitzcuintli owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Mexico's ancient hairless dog, revered by the Aztecs: loyal, alert, and calm, in three sizes and two coat types.",
   "popularity": 123,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:06:55.375",
   "funFacts": [
-   "Xolos are over 3,000 years old and were considered sacred by the Aztecs.",
-   "The Xoloitzcuintli originated in Mexico, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Xoloitzcuintli shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Xoloitzcuintli is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Xoloitzcuintli lifespan is 13-18 years, meaning families should plan for that full commitment when bringing one home."
+   "The Xoloitzcuintli is the national dog of Mexico.",
+   "The Aztecs believed Xolos guided souls through the underworld.",
+   "Dante, the dog in Pixar's film Coco, is a Xoloitzcuintli.",
+   "Frida Kahlo and Diego Rivera kept Xolos and featured them in their art."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. Don't assume a \"moderate energy\" label like the Xoloitzcuintli's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Xoloitzcuintli: their Mexico origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to skin issues risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Xoloitzcuintli owner understands the breed's non-sporting-group heritage from Mexico and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Xoloitzcuintli (notably skin issues and  dental problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Skin care for hairless, brushing for coated. Coat care is centered on skin care for hairless, brushing for coated. Hairless breeds need diligent skin care, sunscreen, moisturizer, and protection from temperature extremes. Their hairless coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That all Xolos are hairless. Coated Xolos are born in the same litters and are part of the breed. Another misconception is that hairless dogs need no grooming; they need regular skin care and sun protection.",
+  "idealOwnerProfile": "Families and individuals who want a loyal, calm, affectionate dog with low shedding, and are home much of the day.",
+  "notGoodFor": "Owners who want a dog to live outdoors, people unwilling to manage skin care, and homes where the dog would be alone for long hours.",
+  "groomingGuide": "Hairless Xolos need a bath every week or two with a gentle shampoo, moisturizer if the skin becomes dry, and dog-safe sunscreen before outdoor activity. Avoid heavy lotions that clog pores. Coated Xolos need only weekly brushing. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Xoloitzcuintli can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Xoloitzcuintli a good family dog?"
+    "question": "Are Xolos good family dogs?",
+    "answer": "Yes. They're loyal and affectionate with their families, though wary of strangers."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Xoloitzcuintlis commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Xoloitzcuintli need?"
+    "question": "How do you pronounce Xoloitzcuintli?",
+    "answer": "Show-low-eets-KWEENT-lee. Most people say 'Xolo' (SHOW-low)."
    },
    {
-    "answer": "Xoloitzcuintlis are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Xoloitzcuintlis easy to train?"
+    "question": "Are Xolos hypoallergenic?",
+    "answer": "Hairless Xolos are often better for allergy sufferers, but no dog is fully hypoallergenic."
    },
    {
-    "answer": "Their hairless coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Xoloitzcuintli is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Xoloitzcuintlis shed?"
+    "question": "Do hairless Xolos need sunscreen?",
+    "answer": "Yes. Use a dog-safe sunscreen or a shirt in strong sun."
    },
    {
-    "answer": "The typical Xoloitzcuintli lifespan is 13-18 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: skin issues, dental problems, patellar luxation.",
-    "question": "What is the lifespan of a Xoloitzcuintli?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Xoloitzcuintlis live in an apartment?"
-   },
-   {
-    "answer": "The Xoloitzcuintli is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Xoloitzcuintli good with other dogs?"
+    "question": "How long do Xolos live?",
+    "answer": "Typically 13 to 18 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Manchester Terrier",
