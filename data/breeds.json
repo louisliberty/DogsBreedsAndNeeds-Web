@@ -8838,7 +8838,7 @@
   "slug": "petit-basset-griffon-vendeen",
   "breedGroup": "Hound",
   "originCountry": "France",
-  "yearRecognized": null,
+  "yearRecognized": 1990,
   "sizeCategory": "Small",
   "weightRange": "25-40 lbs",
   "heightRange": "13-15 in",
@@ -8856,60 +8856,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Eye problems, hip dysplasia, epilepsy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Petit Basset Griffon Vendeen's life stage and small size. Active Petit Basset Griffon Vendeens burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Petit Basset Griffon Vendeens are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Petit Basset Griffon Vendeen learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Petit Basset Griffon Vendeen's lineage traces back to France, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Petit Basset Griffon Vendeen carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Petit Basset Griffon Vendeen is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: PBGVs won Best in Show at Westminster in 2023, surprising many dog show fans.",
-  "personalityDeepDive": "Owners who live with the Petit Basset Griffon Vendeen consistently describe them as alert, happy and vivacious, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and generally great with new people; they are highly vocal, expect baying, howling, or talkative chatter. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Petit Basset Griffon Vendeen thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Petit Basset Griffon Vendeen is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Petit Basset Griffon Vendeen has an average lifespan of 14-16 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: eye problems, hip dysplasia, epilepsy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and sniffing daily",
+  "groomingFrequency": "Brush weekly; occasional hand-stripping",
+  "commonHealthIssues": "Eye problems (POAG glaucoma, persistent pupillary membrane), hip dysplasia, intervertebral disc disease, epilepsy, hypothyroidism",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. PBGVs are food-motivated and can gain weight, which strains their back, so count treats and secure food and trash.",
+  "trainingNotes": "PBGVs are intelligent but independent and easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, rally, and agility are good outlets.",
+  "history": "The Petit Basset Griffon Vendéen (PBGV) comes from the Vendée region on the west coast of France, where it has hunted rabbits and hare in rough, brambly terrain since the 1500s or earlier. The name describes the breed: 'petit' (small), 'basset' (low to the ground), 'griffon' (rough-coated), and 'Vendéen' (from the Vendée). PBGVs work in packs, following scent through dense undergrowth.\n\nThe PBGV and the larger Grand Basset Griffon Vendéen were long considered one breed and were separated in France in the 1950s. PBGVs came to the United States in the 1980s, and the AKC recognized the breed in 1990. In 2023, a PBGV named Buddy Holly won Best in Show at Westminster.",
+  "personalityDeepDive": "PBGVs are alert, happy, and vivacious. They are friendly with people, including strangers, and usually excellent with children and other dogs, since they were bred to hunt in packs. Many have a clownish, mischievous streak.\n\nThey are energetic, curious, and independent, with a powerful nose. Once on a scent, a PBGV can be hard to call back. They can be stubborn in training.\n\nPBGVs are vocal, with a loud, musical bay, and they love to 'talk'. They thrive on companionship and may become noisy or destructive if left alone for long periods.",
+  "livingWith": "PBGVs adapt to houses or apartments if they get daily exercise and mental stimulation. A securely fenced yard is essential, since they dig and follow scents. Keep them leashed in unfenced areas.\n\nTheir rough, tousled coat sheds moderately and collects debris. Their beards collect water and food. PBGVs are vocal, which may not suit close neighbors. They are known counter-surfers and garbage raiders, so keep food out of reach.",
+  "healthCareGuide": "Ask breeders for an eye exam and a DNA test for primary open-angle glaucoma (POAG), as well as OFA hip results and thyroid testing. Eye problems, including glaucoma and persistent pupillary membranes, are a key concern.\n\nOther conditions include intervertebral disc disease (linked to the breed's long back), epilepsy, hypothyroidism, and ear infections. PBGVs are generally healthy and long-lived, typically 14 to 16 years.",
   "funFact": "PBGVs won Best in Show at Westminster in 2023, surprising many dog show fans.",
-  "famousQuote": "\"Every Petit Basset Griffon Vendeen owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'happy breed' from France's Vendée: a rough-coated, short-legged hound that is alert, happy, and vivacious.",
   "popularity": 161,
-  "lastUpdated": "2026-05-03 01:07:05.492",
+  "lastUpdated": "2026-11-29 00:20:12.050",
   "funFacts": [
-   "PBGVs won Best in Show at Westminster in 2023, surprising many dog show fans.",
-   "The Petit Basset Griffon Vendeen originated in France, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Petit Basset Griffon Vendeen shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Petit Basset Griffon Vendeen lifespan is 14-16 years, meaning families should plan for that full commitment when bringing one home."
+   "PBGVs are nicknamed 'the happy breed'.",
+   "A PBGV named Buddy Holly won Best in Show at Westminster in 2023.",
+   "The breed's name describes it: small, low, rough-coated, from the Vendée.",
+   "PBGVs were bred to hunt rabbits in packs through dense brambles."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Petit Basset Griffon Vendeen. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Petit Basset Griffon Vendeen: their France origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to eye problems risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Petit Basset Griffon Vendeen owner understands the breed's hound-group heritage from France and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Petit Basset Griffon Vendeen (notably eye problems and  hip dysplasia) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That PBGVs are wire-haired Basset Hounds. They're a separate French breed, more active and agile. Another misconception is that small hounds need little exercise; PBGVs are energetic.",
+  "idealOwnerProfile": "Active families with fenced yards who want a happy, friendly, sturdy hound and don't mind baying or mischief.",
+  "notGoodFor": "Close neighbors who dislike noise, owners who want an off-leash or highly obedient dog, and people away for long hours.",
+  "groomingGuide": "The rough, harsh outer coat and soft undercoat need weekly brushing and occasional hand-stripping to remove dead hair. The coat is meant to look natural and tousled, not sculpted. Comb the beard and wipe it after meals. Clean ears weekly. Bathe occasionally. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Petit Basset Griffon Vendeen is generally an excellent family dog. With children they are generally great with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Petit Basset Griffon Vendeen a good family dog?"
+    "question": "Are PBGVs good family dogs?",
+    "answer": "Yes. They're friendly, happy, and excellent with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Petit Basset Griffon Vendeens commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Petit Basset Griffon Vendeen need?"
+    "question": "Do PBGVs bark a lot?",
+    "answer": "Yes. They're vocal hounds with a loud bay."
    },
    {
-    "answer": "Petit Basset Griffon Vendeens are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Petit Basset Griffon Vendeens easy to train?"
+    "question": "Do PBGVs shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Their wiry coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Petit Basset Griffon Vendeens shed?"
+    "question": "Can PBGVs be off-leash?",
+    "answer": "Only in securely fenced areas, because they follow scents."
    },
    {
-    "answer": "The typical Petit Basset Griffon Vendeen lifespan is 14-16 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: eye problems, hip dysplasia, epilepsy.",
-    "question": "What is the lifespan of a Petit Basset Griffon Vendeen?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Petit Basset Griffon Vendeens live in an apartment?"
-   },
-   {
-    "answer": "The Petit Basset Griffon Vendeen is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Petit Basset Griffon Vendeen good with other dogs?"
+    "question": "How long do PBGVs live?",
+    "answer": "Typically 14 to 16 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Sussex Spaniel",
@@ -12457,7 +12450,7 @@
   "commonHealthIssues": "Von Willebrand's disease, hereditary necrotizing myelopathy, patellar luxation, eye problems (cataracts), epilepsy",
   "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Kooiker lean and fit, and count treats.",
   "trainingNotes": "Kooikerhondjes are intelligent and eager to please but sensitive. Use gentle, positive, reward-based training with short, fun sessions. Socialize your puppy extensively and gently with people, dogs, and new places. Agility, obedience, rally, flyball, and hunt tests suit them well.",
-  "history": "The Nederlandse Kooikerhondje (pronounced 'KOY-ker-hund-yeh') is a Dutch breed dating back at least to the 16th century, when similar dogs appear in paintings by Dutch masters such as Jan Steen and Rembrandt. Kooikerhondjes worked with duck hunters at 'eendenkooi', or duck decoys: a system of ponds and netted canals. The dog would wave its feathery white tail to lure curious ducks into the traps, then disappear behind screens. A legend credits a Kooiker named Kuntze with saving William of Orange from an assassin in 1572 by barking a warning.\n\nBy World War II, the breed was nearly extinct. Baroness van Hardenbroek van Ammerstol searched the Dutch countryside for the remaining dogs and revived the breed from a few individuals, including a female named Tommy. The Dutch Kennel Club recognized it in 1971, and the AKC recognized the Nederlandse Kooikerhondje in the Sporting Group in 2018.",
+  "history": "The Nederlandse Kooikerhondje (pronounced 'KOY-ker-hund-yeh') is a Dutch breed dating back at least to the 16th century, when similar dogs appear in paintings by Dutch masters such as Jan Steen and Rembrandt. Kooikerhondjes worked with duck hunters at 'eendenkooi', or duck decoys: a system of ponds and netted canals. The dog would wave its feathery white tail to lure curious ducks into the traps, then disappear behind screens. One legend credits a small dog, said by some to be a Kooiker, with saving William of Orange from an assassin in 1572 by barking a warning.\n\nBy World War II, the breed was nearly extinct. Baroness van Hardenbroek van Ammerstol searched the Dutch countryside for the remaining dogs and revived the breed from a few individuals, including a female named Tommy. The Dutch Kennel Club recognized it in 1971, and the AKC recognized the Nederlandse Kooikerhondje in the Sporting Group in 2018.",
   "personalityDeepDive": "Kooikerhondjes are friendly, alert, and adaptable. They are affectionate with their families and usually good with children and other dogs. Many are reserved or cautious with strangers and need time to warm up.\n\nThey are intelligent, eager to please, and quick to learn, and they enjoy activities with their people. Kooikers are sensitive and do best with gentle, positive handling; harsh training or loud homes can make them fearful.\n\nThey are energetic outdoors but usually calm indoors when exercised. Early, gentle socialization helps them become confident.",
   "livingWith": "Kooikerhondjes adapt well to houses or apartments as long as they get daily exercise and mental stimulation. A fenced yard is helpful. Keep them leashed in unfenced areas, because they may chase birds or small animals.\n\nTheir medium-length coat sheds moderately and heavily seasonally. Kooikers are sensitive to noise and change, so a calm, predictable home suits them best. They thrive on companionship and may become anxious if left alone for long periods.",
   "healthCareGuide": "Ask breeders for DNA tests for von Willebrand's disease (a bleeding disorder) and hereditary necrotizing myelopathy (a progressive neurological disease), along with an eye exam and patella evaluations. These conditions are well documented in the breed, and testing helps breeders avoid them.\n\nOther conditions include epilepsy, cataracts, and kidney disease. Kooikerhondjes typically live 12 to 15 years.",
@@ -15587,5 +15580,76 @@
   "akcRecognized": true,
   "edited": true,
   "lastUpdated": "2026-11-29 00:17:36.562"
+ },
+ {
+  "slug": "pumi",
+  "photo": false,
+  "name": "Pumi",
+  "breedGroup": "Herding",
+  "originCountry": "Hungary",
+  "yearRecognized": 2016,
+  "sizeCategory": "Medium",
+  "weightRange": "22-29 lbs",
+  "heightRange": "15-18.5 in",
+  "lifespan": "12-13 years",
+  "coatType": "Curly",
+  "coatColors": "Gray (born black), Black, White, Fawn",
+  "sheddingLevel": "Low",
+  "hypoallergenic": false,
+  "temperamentSummary": "Lively, Intelligent, Alert",
+  "energyLevel": "Very High",
+  "trainability": "Easy",
+  "barkingTendency": "Frequent",
+  "goodWithKids": 4,
+  "goodWithDogs": 3,
+  "goodWithCats": 3,
+  "strangerFriendliness": 2,
+  "apartmentSuitable": false,
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Comb every 3 to 6 weeks; trim every few months",
+  "commonHealthIssues": "Hip dysplasia, patellar luxation, degenerative myelopathy, primary lens luxation",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Pumi lean and fit. Very active dogs may need more calories.",
+  "trainingNotes": "Pumik are highly intelligent and eager to work, and they respond very well to positive, reward-based training. Keep sessions varied and challenging. Socialize your puppy extensively with people, dogs, and new places. Herding, agility, obedience, rally, nose work, and flyball are excellent outlets.",
+  "history": "The Pumi (pronounced 'POO-mee'; plural Pumik) is a Hungarian herding breed developed in the 17th and 18th centuries in the Transdanubian region of western Hungary. It probably resulted from crossing the older Hungarian Puli with German and French herding dogs and terriers brought in by sheep traders. Pumik were used to drive cattle, sheep, and pigs on small farms and pastures, and also to catch rodents.\n\nThe Pumi was recognized as a separate breed from the Puli in the early 1920s, and Hungarian breeder Dr. Emil Raitsits wrote its first standard. The FCI recognized the Pumi in 1966. Pumik came to the United States in the 1990s, and the AKC recognized the breed in the Herding Group in 2016.",
+  "personalityDeepDive": "Pumik are lively, intelligent, and alert. They are devoted to their families and often playful and affectionate. Many are reserved or suspicious with strangers and make vocal, effective watchdogs.\n\nThey are high-energy and quick, with strong herding instincts and a terrier-like boldness. Pumik learn very fast and excel at many dog sports, but they need a job. A bored Pumi may bark excessively, chase, or invent its own projects.\n\nThey are usually good with children and other pets in their family, though they may herd them. Early socialization helps them stay confident rather than overly suspicious.",
+  "livingWith": "A Pumi needs an active owner, daily vigorous exercise, and plenty of mental stimulation. A securely fenced yard is helpful. They thrive on herding, agility, nose work, and training games.\n\nTheir curly coat sheds very little and does not need daily brushing, but it should be combed out every few weeks and trimmed occasionally. Pumik are vocal, so teach a 'quiet' cue early; they may not suit close neighbors. They are not suited to sedentary homes or long hours alone.",
+  "healthCareGuide": "Ask breeders for OFA hip results, patella evaluations, an eye exam, and DNA tests for degenerative myelopathy and primary lens luxation. Hip dysplasia and patellar luxation are the most common orthopedic concerns.\n\nPumik are generally healthy and typically live 12 to 13 years.",
+  "famousQuote": "A curly-coated Hungarian herding dog with whimsical, upright ears: lively, intelligent, alert, and always ready to work.",
+  "popularity": 160,
+  "funFacts": [
+   "The plural of Pumi is Pumik.",
+   "Pumik have distinctive upright ears with tips that fold forward.",
+   "Pumi puppies born gray are usually black at birth and lighten as they mature.",
+   "The Pumi became an AKC-recognized breed in 2016."
+  ],
+  "commonMisconceptions": "That the Pumi is a small Puli. It's a separate breed with a different coat and a terrier-like build. Another misconception is that curly coats need daily brushing; brushing ruins the Pumi's curls.",
+  "idealOwnerProfile": "Active, experienced owners who want a smart, energetic, trainable herding dog and enjoy dog sports or farm work.",
+  "notGoodFor": "Sedentary households, owners away for long hours, close neighbors who dislike barking, and people who want a quiet dog.",
+  "groomingGuide": "The curly, medium-length coat of mixed harsh and soft hair forms ringlets. Don't brush it daily; instead, comb it out every three to six weeks, then wet it and let it air-dry so the curls re-form. Trim every few months to maintain the breed's outline and tidy the ear tips. Trim nails regularly, check ears, and brush teeth.",
+  "faqs": [
+   {
+    "question": "Are Pumik good family dogs?",
+    "answer": "Yes, for active families. They're devoted and playful but may herd children."
+   },
+   {
+    "question": "Do Pumik shed?",
+    "answer": "Very little. Their curly coat needs occasional combing and trimming."
+   },
+   {
+    "question": "How do you pronounce Pumi?",
+    "answer": "POO-mee."
+   },
+   {
+    "question": "Do Pumik bark a lot?",
+    "answer": "Yes. They're vocal watchdogs, so training helps."
+   },
+   {
+    "question": "How long do Pumik live?",
+    "answer": "Typically 12 to 13 years."
+   }
+  ],
+  "akcRecognized": true,
+  "edited": true,
+  "lastUpdated": "2026-11-29 00:20:12.050"
  }
 ]
