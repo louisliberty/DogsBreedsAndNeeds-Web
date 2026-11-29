@@ -8774,8 +8774,8 @@
   "name": "Greyhound",
   "slug": "greyhound",
   "breedGroup": "Hound",
-  "originCountry": "England/Egypt",
-  "yearRecognized": null,
+  "originCountry": "Ancient Middle East; developed in England",
+  "yearRecognized": 1885,
   "sizeCategory": "Large",
   "weightRange": "60-70 lbs",
   "heightRange": "27-30 in",
@@ -8793,60 +8793,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily with sprinting",
-  "groomingFrequency": "Occasional brushing",
-  "commonHealthIssues": "Bloat, osteosarcoma, neuropathy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Greyhound's life stage and large size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Greyhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Greyhound's lineage traces back to England/Egypt, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Greyhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Greyhound is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Greyhounds can reach speeds of 45 mph, making them the fastest dog breed.",
-  "personalityDeepDive": "Owners who live with the Greyhound consistently describe them as gentle, independent and noble, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they rarely bark, a quiet companion in most households. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Greyhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Greyhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Greyhound has an average lifespan of 10-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: bloat, osteosarcoma, neuropathy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus occasional sprints in a safe, fenced area",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Bloat, osteosarcoma, anesthesia sensitivity, dental disease, corns on paw pads",
+  "dietNotes": "Feed a quality diet in measured portions, split into two meals. Avoid exercise around mealtimes to reduce bloat risk. Greyhounds are naturally lean; hip bones and a few ribs may be visible in a fit dog.",
+  "trainingNotes": "Greyhounds are intelligent but independent and sensitive. Use gentle, positive, reward-based training with short sessions. Don't expect off-leash reliability. Teach basic manners and leash skills. Lure coursing and racing are excellent outlets.",
+  "history": "Greyhound-type sighthounds have existed for thousands of years; dogs resembling them appear in ancient Egyptian and Middle Eastern art. Greyhounds were prized in ancient Greece and Rome and later by European nobility, who used them to course hare, deer, and fox. In medieval England, laws restricted Greyhound ownership to the nobility. The modern breed was largely developed in Britain.\n\nGreyhounds came to America in the colonial period, and the AKC recognized the breed in 1885. In the 20th century, Greyhound racing became popular, and thousands of retired racing Greyhounds are now adopted as pets each year. Racing has since declined sharply in the United States. Show-bred and racing (NGA) Greyhounds differ somewhat in build.",
+  "personalityDeepDive": "Greyhounds are gentle, independent, and noble. They are affectionate with their families and usually quiet and calm indoors; many are happy to sleep much of the day. Most are friendly or politely reserved with strangers.\n\nAs sighthounds, they have a powerful chase instinct and may pursue anything that runs, including cats and small dogs. Some Greyhounds can learn to live with cats, but this depends on the individual.\n\nGreyhounds are sensitive and respond poorly to harsh handling. Retired racers may need time to adjust to home life, including stairs, windows, and household noises.",
+  "livingWith": "Greyhounds adapt surprisingly well to apartments or houses, since they are calm indoors and need only moderate daily exercise. A securely fenced area for occasional sprints is ideal. They should never be off-leash in unfenced areas, because they can reach 45 miles per hour and will not come back once chasing. Invisible fencing is not suitable.\n\nGreyhounds have thin skin and little body fat, so they need soft bedding and a coat in cold weather. Their short coat sheds lightly. They rarely bark. Some retired racers have never lived in a house and need patience with house-training and new experiences.",
+  "healthCareGuide": "Bloat is a serious risk in this deep-chested breed; learn the warning signs and discuss preventive gastropexy with your vet. Osteosarcoma (bone cancer) is a significant concern in older Greyhounds.\n\nGreyhounds, like other sighthounds, are sensitive to some anesthetics, and their normal blood values differ from other breeds, so choose a vet familiar with them. Dental disease is common, so brush teeth often. Corns on the paw pads are also seen. Greyhounds typically live 10 to 13 years.",
   "funFact": "Greyhounds can reach speeds of 45 mph, making them the fastest dog breed.",
-  "famousQuote": "\"Every Greyhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 45-mph couch potato: the fastest dog breed, ancient and noble, and surprisingly gentle and lazy at home.",
   "popularity": 151,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:16:47.926",
   "funFacts": [
-   "Greyhounds can reach speeds of 45 mph, making them the fastest dog breed.",
-   "The Greyhound originated in England/Egypt, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Greyhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Greyhound lifespan is 10-13 years, meaning families should plan for that full commitment when bringing one home."
+   "Greyhounds can reach speeds of about 45 miles per hour, the fastest of any dog breed.",
+   "Greyhounds are the only dog breed mentioned by name in the Bible (in some translations).",
+   "Greyhounds are nicknamed '45-mph couch potatoes'.",
+   "Thousands of retired racing Greyhounds are adopted as pets every year."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. Don't assume a \"moderate energy\" label like the Greyhound's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Greyhound: their England/Egypt origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to bloat risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Greyhound owner understands the breed's hound-group heritage from England/Egypt and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Greyhound (notably bloat and  osteosarcoma) and budget for the preventive care that follows.",
-  "groomingGuide": "Occasional brushing. Coat care is centered on occasional brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Greyhounds need huge amounts of exercise. They're sprinters, not marathoners, and are calm at home. Another misconception is that all retired racers are hyperactive; most adjust well to relaxed home life.",
+  "idealOwnerProfile": "Calm households, apartment dwellers, and seniors who want a gentle, quiet, low-maintenance companion, including adopters of retired racers.",
+  "notGoodFor": "Homes with cats or small pets (unless the dog is cat-tested), owners who want an off-leash dog, and cold climates without coats and soft bedding.",
+  "groomingGuide": "The short, smooth coat needs weekly brushing with a soft brush or hound glove. Greyhounds have little doggy odor. Bathe occasionally. Trim nails regularly and brush teeth often.",
   "faqs": [
    {
-    "answer": "Yes, the Greyhound is generally an excellent family dog. With children they are generally great with children, and they rarely bark, a quiet companion in most households. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Greyhound a good family dog?"
+    "question": "Are Greyhounds good family dogs?",
+    "answer": "Yes. They're gentle, calm, and affectionate."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Greyhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Greyhound need?"
+    "question": "Do Greyhounds need a lot of exercise?",
+    "answer": "No. Daily walks and occasional sprints are enough."
    },
    {
-    "answer": "Greyhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Greyhounds easy to train?"
+    "question": "Can Greyhounds live with cats?",
+    "answer": "Some can, especially if cat-tested, but many have a strong chase instinct."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Greyhounds shed?"
+    "question": "Are Greyhounds good apartment dogs?",
+    "answer": "Yes. They're calm and quiet indoors."
    },
    {
-    "answer": "The typical Greyhound lifespan is 10-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: bloat, osteosarcoma, neuropathy.",
-    "question": "What is the lifespan of a Greyhound?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Greyhounds live in an apartment?"
-   },
-   {
-    "answer": "The Greyhound is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Greyhound good with other dogs?"
+    "question": "How long do Greyhounds live?",
+    "answer": "Typically 10 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Petit Basset Griffon Vendeen",
@@ -9457,7 +9450,7 @@
   "slug": "australian-terrier",
   "breedGroup": "Terrier",
   "originCountry": "Australia",
-  "yearRecognized": null,
+  "yearRecognized": 1960,
   "sizeCategory": "Small",
   "weightRange": "15-20 lbs",
   "heightRange": "10-11 in",
@@ -9475,60 +9468,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Weekly brushing and occasional trimming",
-  "commonHealthIssues": "Patellar luxation, Legg-Calve-Perthes, diabetes",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Australian Terrier's life stage and small size. Active Australian Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Australian Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Australian Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Australian Terrier's lineage traces back to Australia, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Australian Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Australian Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Australian Terriers were the first breed developed and recognized in Australia.",
-  "personalityDeepDive": "Owners who live with the Australian Terrier consistently describe them as affectionate, courageous and spirited, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Australian Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Australian Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Australian Terrier has an average lifespan of 11-15 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, diabetes. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About 45 minutes to an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly; hand-strip a few times a year",
+  "commonHealthIssues": "Patellar luxation, Legg-Calvé-Perthes disease, diabetes, allergies, hypothyroidism",
+  "dietNotes": "Feed a quality small-breed diet in measured portions. Keep your Aussie lean, since obesity raises diabetes risk, and count treats. Puzzle feeders can slow fast eaters and add mental exercise.",
+  "trainingNotes": "Australian Terriers are intelligent and eager to please but can be stubborn. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Earthdog, barn hunt, agility, and rally are excellent outlets.",
+  "history": "The Australian Terrier was developed in Australia in the 19th century from rough-coated terriers brought by British settlers, likely including the Cairn, Dandie Dinmont, Skye, Yorkshire, and Norwich terriers. Settlers needed a small, tough, all-purpose dog to kill rats and snakes, guard the homestead, and tend sheep in the harsh Outback.\n\nThe breed was first shown in Melbourne in 1868 as the 'Broken-Coated Terrier of Blue and Tan' and was renamed the Australian Terrier in 1897. It was the first breed developed in Australia to be officially recognized there and in other countries. The AKC recognized the Australian Terrier in 1960.",
+  "personalityDeepDive": "Australian Terriers are affectionate, courageous, and spirited. They are devoted to their families and usually good with children. Many are friendly with visitors and make alert watchdogs.\n\nThey have true terrier traits: energetic, curious, and tenacious, with a strong prey drive. Aussies love to dig and chase, and some are assertive with other dogs.\n\nThey are intelligent and eager to please, making them more trainable than many terriers. Australian Terriers thrive on companionship and attention. Many are surprisingly bold for their size and will stand up to much larger dogs, so supervise introductions.",
+  "livingWith": "Australian Terriers adapt well to apartments or houses as long as they get daily exercise and mental stimulation. A securely fenced yard is helpful, but they dig. Keep them leashed in unfenced areas.\n\nTheir rough, weather-resistant coat sheds little and needs only moderate grooming. Aussies may chase cats or small pets unless raised with them. They can be vocal, so teach a 'quiet' cue early. They dislike being left alone for long periods. They are hardy in heat and cold, and they enjoy walks, short hikes, and games of fetch. Puzzle toys and short training sessions keep their busy minds occupied.",
+  "healthCareGuide": "Ask breeders for patella evaluations and OFA hip results. Patellar luxation and Legg-Calvé-Perthes disease are the most common orthopedic concerns.\n\nDiabetes is seen more often in Australian Terriers than in many breeds, so watch for increased thirst and urination. Other conditions include allergies, hypothyroidism, and dental disease. Australian Terriers typically live 11 to 15 years.",
   "funFact": "Australian Terriers were the first breed developed and recognized in Australia.",
-  "famousQuote": "\"Every Australian Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "One of the smallest working terriers: an affectionate, courageous, spirited Aussie with a ruff and a topknot.",
   "popularity": 150,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:16:47.926",
   "funFacts": [
-   "Australian Terriers were the first breed developed and recognized in Australia.",
-   "The Australian Terrier originated in Australia, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Australian Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Australian Terrier lifespan is 11-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Australian Terrier was the first native Australian breed to be officially recognized.",
+   "Aussies were bred to kill rats and snakes in the Outback.",
+   "The breed was originally called the 'Broken-Coated Terrier of Blue and Tan'.",
+   "Australian Terriers have a soft topknot on their heads."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Australian Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Australian Terrier: their Australia origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to patellar luxation risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Australian Terrier owner understands the breed's terrier-group heritage from Australia and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Australian Terrier (notably patellar luxation and  legg-calve-perthes) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing and occasional trimming. Coat care is centered on weekly brushing and occasional trimming. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Australian Terriers are Yorkies or Silky Terriers. They're a separate, sturdier working breed with a harsher coat. Another misconception is that small terriers are fragile; Aussies are tough and hardy.",
+  "idealOwnerProfile": "Families and individuals who want a sturdy, affectionate, trainable small terrier and an alert watchdog.",
+  "notGoodFor": "Homes with small pets like hamsters or rabbits, owners who want a quiet dog, and people away for long hours.",
+  "groomingGuide": "The harsh, straight outer coat and soft undercoat need weekly brushing and hand-stripping a few times a year to remove dead hair. The coat forms a ruff around the neck and a soft topknot. Trim around the eyes, ears, and feet. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Australian Terrier is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Australian Terrier a good family dog?"
+    "question": "Are Australian Terriers good family dogs?",
+    "answer": "Yes. They're affectionate, sturdy, and usually good with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Australian Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Australian Terrier need?"
+    "question": "Do Australian Terriers shed?",
+    "answer": "Very little. Hand-stripping removes dead hair."
    },
    {
-    "answer": "Australian Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Australian Terriers easy to train?"
+    "question": "Are Australian Terriers easy to train?",
+    "answer": "They're more trainable than many terriers but can be stubborn."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Australian Terriers shed?"
+    "question": "Do Australian Terriers bark a lot?",
+    "answer": "They're alert watchdogs and can be vocal."
    },
    {
-    "answer": "The typical Australian Terrier lifespan is 11-15 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: patellar luxation, legg-calve-perthes, diabetes.",
-    "question": "What is the lifespan of a Australian Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Australian Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Australian Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Australian Terrier good with other dogs?"
+    "question": "How long do Australian Terriers live?",
+    "answer": "Typically 11 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Plott Hound",
