@@ -7128,7 +7128,7 @@
   "slug": "treeing-walker-coonhound",
   "breedGroup": "Hound",
   "originCountry": "United States",
-  "yearRecognized": null,
+  "yearRecognized": 2012,
   "sizeCategory": "Large",
   "weightRange": "50-70 lbs",
   "heightRange": "20-27 in",
@@ -7146,60 +7146,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, ear infections, polyradiculoneuritis",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Treeing Walker Coonhound's life stage and large size. Active Treeing Walker Coonhounds burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Treeing Walker Coonhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Treeing Walker Coonhound learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Treeing Walker Coonhound's lineage traces back to United States, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Treeing Walker Coonhound carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Treeing Walker Coonhound sits in the middle of the popularity charts, well-known to dog enthusiasts but not so common that they've been over-bred by careless breeders.\n\nAn often-cited piece of breed history: Treeing Walker Coonhounds are called 'the people's choice' among coonhound enthusiasts.",
-  "personalityDeepDive": "Owners who live with the Treeing Walker Coonhound consistently describe them as smart, brave and courteous, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are excellent with children, excellent with other dogs, and generally great with new people; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Treeing Walker Coonhound thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Treeing Walker Coonhound is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and cautious around cats and benefits from careful introductions. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Treeing Walker Coonhound has an average lifespan of 12-13 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, ear infections, polyradiculoneuritis. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus scent work",
+  "groomingFrequency": "Brush weekly; clean ears weekly",
+  "commonHealthIssues": "Hip dysplasia, ear infections, polyradiculoneuritis (coonhound paralysis), eye problems, obesity",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Treeing Walkers are food-motivated and gain weight easily, so count treats and secure food and trash.",
+  "trainingNotes": "Treeing Walker Coonhounds are intelligent but independent and easily distracted by scents. Use patient, positive, reward-based training with high-value food rewards. Socialize your puppy with people, dogs, and new places. Scent work, tracking, coonhound events, and hunting are excellent outlets.",
+  "history": "The Treeing Walker Coonhound descends from English Foxhounds brought to Virginia in the 1700s. In the 1800s, Kentucky hunters John W. Walker and George Washington Maupin developed Walker hounds, adding a dog of unknown origin named Tennessee Lead, known for his speed and hunting drive. Walker hounds were originally considered a type of English Coonhound.\n\nIn 1945, breeders separated the Treeing Walker, emphasizing its speed, hot nose, and treeing ability. The United Kennel Club recognized it as a separate breed that year. The AKC recognized the Treeing Walker Coonhound in the Hound Group in 2012. Hunters call it 'the people's choice' because of its popularity in coonhound competitions.",
+  "personalityDeepDive": "Treeing Walker Coonhounds are smart, brave, and courteous. They are affectionate and gentle with their families and usually excellent with children and other dogs. Most are friendly with strangers.\n\nOn the trail, they are fast, determined, and focused. They have a strong prey drive and may not be safe with cats or small pets unless raised with them.\n\nTreeing Walkers are vocal, with a distinctive bawling bark and chop. They are generally laid-back at home when exercised but can be stubborn and independent in training.",
+  "livingWith": "A Treeing Walker Coonhound needs an active owner, plenty of exercise, and a securely fenced yard. Fences should be tall and sturdy, since they may climb or dig when following a scent. Keep them leashed in unfenced areas.\n\nTheir short coat is easy to care for, but they shed moderately and have a typical hound odor. Their long ears need regular cleaning. Their loud voice may not suit apartments or close neighbors. They are food-motivated and prone to counter-surfing.",
+  "healthCareGuide": "Ask breeders for OFA hip results and an eye exam. Hip dysplasia is the most common orthopedic concern. Ear infections are common, so clean and dry ears weekly.\n\nCoonhound paralysis (polyradiculoneuritis), which can follow contact with raccoon saliva, is seen in hunting coonhounds and usually improves with supportive care. Treeing Walkers are prone to obesity. They are generally healthy and typically live 12 to 13 years.",
   "funFact": "Treeing Walker Coonhounds are called 'the people's choice' among coonhound enthusiasts.",
-  "famousQuote": "\"Every Treeing Walker Coonhound owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The 'people's choice' coonhound: a smart, brave, courteous tricolor hound that is fast on the trail and sweet at home.",
   "popularity": 143,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:13:48.896",
   "funFacts": [
-   "Treeing Walker Coonhounds are called 'the people's choice' among coonhound enthusiasts.",
-   "The Treeing Walker Coonhound originated in United States, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Treeing Walker Coonhound shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Treeing Walker Coonhound lifespan is 12-13 years, meaning families should plan for that full commitment when bringing one home."
+   "Treeing Walker Coonhounds are nicknamed 'the people's choice'.",
+   "A dog named Tennessee Lead is a key ancestor of the breed.",
+   "Treeing Walkers are known for their speed on the trail.",
+   "The breed was recognized by the AKC in 2012."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Treeing Walker Coonhound. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Treeing Walker Coonhound: their United States origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Treeing Walker Coonhound owner understands the breed's hound-group heritage from United States and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Treeing Walker Coonhound (notably hip dysplasia and  ear infections) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Treeing Walkers are Beagles or Foxhounds. They're a separate coonhound breed, larger than Beagles and bred to tree game. Another misconception is that hounds are lazy; they need lots of exercise.",
+  "idealOwnerProfile": "Active owners, hunters, and families with fenced yards who want a friendly, energetic hound and don't mind baying.",
+  "notGoodFor": "Apartment dwellers, close neighbors who dislike noise, homes with cats or small pets, and owners who want an off-leash dog.",
+  "groomingGuide": "The short, smooth, glossy coat needs weekly brushing with a rubber curry or hound glove. Bathe as needed to control hound odor. Clean and dry ears weekly. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Treeing Walker Coonhound is generally an excellent family dog. With children they are excellent with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Treeing Walker Coonhound a good family dog?"
+    "question": "Are Treeing Walker Coonhounds good family dogs?",
+    "answer": "Yes. They're friendly, gentle, and excellent with children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Treeing Walker Coonhounds commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Treeing Walker Coonhound need?"
+    "question": "Do Treeing Walker Coonhounds bark a lot?",
+    "answer": "Yes. They're vocal, with a loud bark and bay."
    },
    {
-    "answer": "Treeing Walker Coonhounds are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Treeing Walker Coonhounds easy to train?"
+    "question": "Do Treeing Walkers shed?",
+    "answer": "Yes, moderately. Weekly brushing helps."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Treeing Walker Coonhounds shed?"
+    "question": "Can Treeing Walkers be off-leash?",
+    "answer": "Only in securely fenced areas, because they follow scents."
    },
    {
-    "answer": "The typical Treeing Walker Coonhound lifespan is 12-13 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, ear infections, polyradiculoneuritis.",
-    "question": "What is the lifespan of a Treeing Walker Coonhound?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Treeing Walker Coonhounds live in an apartment?"
-   },
-   {
-    "answer": "The Treeing Walker Coonhound is excellent with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Treeing Walker Coonhound good with other dogs?"
+    "question": "How long do Treeing Walker Coonhounds live?",
+    "answer": "Typically 12 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Rat Terrier",
@@ -9352,7 +9345,7 @@
   "slug": "tibetan-mastiff",
   "breedGroup": "Working",
   "originCountry": "Tibet",
-  "yearRecognized": null,
+  "yearRecognized": 2006,
   "sizeCategory": "Giant",
   "weightRange": "70-150 lbs",
   "heightRange": "24-26+ in",
@@ -9370,60 +9363,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 1,
   "apartmentSuitable": false,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Weekly brushing, daily during shedding",
-  "commonHealthIssues": "Hip dysplasia, hypothyroidism, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Tibetan Mastiff's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Tibetan Mastiffs are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Tibetan Mastiff's lineage traces back to Tibet, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Tibetan Mastiff carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Tibetan Mastiff is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: A Tibetan Mastiff sold for nearly $2 million in China, making it the most expensive dog ever sold.",
-  "personalityDeepDive": "Owners who live with the Tibetan Mastiff consistently describe them as independent, reserved and intelligent, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, cautious around other dogs and benefits from careful introductions, and not naturally suited to new people and requires expert handling around them; they're vocal and quick to alert you to anything new. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Tibetan Mastiff thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Tibetan Mastiff is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Tibetan Mastiff has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, hypothyroidism, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks and a large, securely fenced area to patrol",
+  "groomingFrequency": "Brush weekly; daily during the once-a-year heavy shed",
+  "commonHealthIssues": "Hip and elbow dysplasia, hypothyroidism, entropion, autoimmune conditions, inherited hypertrophic neuropathy",
+  "dietNotes": "Feed a large- or giant-breed puppy food to support slow, steady growth, then a quality adult diet in measured portions. Tibetan Mastiffs often eat less than expected for their size. Keep them lean to protect joints.",
+  "trainingNotes": "Tibetan Mastiffs are intelligent but independent and stubborn. Use calm, consistent, reward-based training and start early, while your puppy is small. Socialize your puppy extensively with people, dogs, and new places. Don't expect eager obedience; focus on practical manners and reliable handling.",
+  "history": "The Tibetan Mastiff is an ancient guardian breed from the Himalayan plateau of Tibet, Nepal, and northern India. For thousands of years, nomadic herders used these massive dogs to protect flocks from wolves, snow leopards, and bears, while monasteries and villages kept them to guard against intruders. Tibetan Mastiffs were often tied by day and released at night to patrol.\n\nMarco Polo is said to have described huge Tibetan dogs in the 13th century, and a Tibetan Mastiff was sent to Queen Victoria in 1847. The breed remained rare in the West until the 1970s, when dogs from Nepal and India were imported to the United States. The AKC recognized the Tibetan Mastiff in the Working Group in 2006. In the 2010s, Tibetan Mastiffs became a luxury status symbol in China, with some selling for very high prices.",
+  "personalityDeepDive": "Tibetan Mastiffs are independent, reserved, and intelligent. They are loyal and protective of their families but not usually demonstrative. Many are aloof, even cat-like, choosing when to accept attention.\n\nAs natural guardians, they are highly suspicious of strangers and very territorial. They bark at night, especially to warn off perceived intruders. Early, extensive socialization is essential.\n\nTibetan Mastiffs are strong-willed and not eager to please, and many are dog-aggressive, particularly with dogs of the same sex. They are best suited to experienced owners who understand guardian breeds.",
+  "livingWith": "A Tibetan Mastiff needs space, a securely fenced property with tall, strong fencing, and experienced owners. They can climb, dig, and jump, and some are escape artists. They are fairly calm indoors and need moderate exercise.\n\nTheir thick double coat sheds heavily once a year, usually in late spring or summer, and lightly the rest of the year. They handle cold well but need shade and cooling in hot weather. Tibetan Mastiffs are often nocturnal and may bark at night, which can disturb neighbors. Their size and protectiveness mean visitors must be managed carefully.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and thyroid testing. Hip and elbow dysplasia are common, and hypothyroidism is a significant concern.\n\nOther conditions seen in the breed include entropion, autoimmune disorders, and canine inherited demyelinative neuropathy (also called inherited hypertrophic neuropathy). Tibetan Mastiffs are generally hardy and typically live 10 to 12 years.",
   "funFact": "A Tibetan Mastiff sold for nearly $2 million in China, making it the most expensive dog ever sold.",
-  "famousQuote": "\"Every Tibetan Mastiff owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "An ancient Himalayan guardian with a lion's mane: independent, reserved, intelligent, and fiercely protective of its home.",
   "popularity": 142,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:13:48.896",
   "funFacts": [
-   "A Tibetan Mastiff sold for nearly $2 million in China, making it the most expensive dog ever sold.",
-   "The Tibetan Mastiff originated in Tibet, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Tibetan Mastiff shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Tibetan Mastiff lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "A Tibetan Mastiff was sent to Queen Victoria in 1847.",
+   "Tibetan Mastiffs typically blow their coat once a year.",
+   "Female Tibetan Mastiffs usually come into heat only once a year.",
+   "Tibetan Mastiffs are often most active at night, when they patrol."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Don't assume a \"moderate energy\" label like the Tibetan Mastiff's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Tibetan Mastiff: their Tibet origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Above all, the ideal Tibetan Mastiff owner understands the breed's working-group heritage from Tibet and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Tibetan Mastiff (notably hip dysplasia and  hypothyroidism) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing, daily during shedding. Coat care is centered on weekly brushing, daily during shedding. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Tibetan Mastiffs are gentle giants like Newfoundlands. They're serious guardians, wary of strangers. Another misconception is that they shed constantly; they have one heavy shed a year.",
+  "idealOwnerProfile": "Experienced owners with land and secure fencing who want an independent, loyal guardian and understand guardian-breed behavior.",
+  "notGoodFor": "First-time owners, apartment or suburban dwellers with close neighbors, homes with frequent visitors or other dogs, and people who want an obedient or cuddly dog.",
+  "groomingGuide": "The thick, coarse double coat with a heavy mane needs weekly brushing with a slicker brush and undercoat rake, and daily brushing during the annual heavy shed. Never shave the coat. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Tibetan Mastiff can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Tibetan Mastiff a good family dog?"
+    "question": "Are Tibetan Mastiffs good family dogs?",
+    "answer": "They can be for experienced families. They're loyal and protective but independent and wary of strangers."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Tibetan Mastiffs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Tibetan Mastiff need?"
+    "question": "Do Tibetan Mastiffs shed?",
+    "answer": "Lightly most of the year, with one heavy shed annually."
    },
    {
-    "answer": "Tibetan Mastiffs are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Tibetan Mastiffs easy to train?"
+    "question": "Are Tibetan Mastiffs good guard dogs?",
+    "answer": "Yes. They're serious, natural guardians."
    },
    {
-    "answer": "Their long coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Tibetan Mastiffs shed?"
+    "question": "Do Tibetan Mastiffs bark a lot?",
+    "answer": "Yes, especially at night."
    },
    {
-    "answer": "The typical Tibetan Mastiff lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, hypothyroidism, eye problems.",
-    "question": "What is the lifespan of a Tibetan Mastiff?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Tibetan Mastiffs live in an apartment?"
-   },
-   {
-    "answer": "The Tibetan Mastiff is cautious around other dogs and benefits from careful introductions. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Tibetan Mastiff good with other dogs?"
+    "question": "How long do Tibetan Mastiffs live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Beauceron",
@@ -15500,7 +15486,7 @@
   "name": "Bearded Collie",
   "breedGroup": "Herding",
   "originCountry": "Scotland",
-  "yearRecognized": 1983,
+  "yearRecognized": 1977,
   "sizeCategory": "Medium",
   "weightRange": "45-55 lbs",
   "heightRange": "20-22 in",
