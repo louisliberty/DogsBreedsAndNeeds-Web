@@ -10,6 +10,9 @@ import { raw } from "../lib/html.mjs";
 
 /* ---------------- Rescue ---------------- */
 
+// When the rescue listings were last verified by hand (see data/rescues.json).
+const RESCUES_CHECKED = "November 2026";
+
 export function rescueHub() {
   const items = [...rescuesBySlug.entries()]
     .map(([slug, list]) => ({ b: breedBySlug.get(slug), count: list.length }))
@@ -24,7 +27,7 @@ export function rescueHub() {
   const body = h`
 <div class="wrap-md page">
   ${pageHero("heart", "Dog Breed Rescue Directory", "Browse breed-specific rescue organizations across the United States. Adopting from a breed-specific rescue means your new dog comes from foster care with people who know the breed inside and out.")}
-  <div class="badges center mb-8"><span class="badge badge-secondary">${rescues.length} rescue organizations</span><span class="badge badge-secondary">${items.length} breeds</span></div>
+  <div class="badges center mb-8"><span class="badge badge-secondary">${rescues.length} rescue organizations</span><span class="badge badge-secondary">${items.length} breeds</span><span class="badge badge-secondary">Links checked ${RESCUES_CHECKED}</span></div>
   ${sortedGroups.map(([g, list]) => h`
   <section class="mb-8">
     <h2 class="h3 mb-4">${g} Group</h2>
@@ -34,7 +37,7 @@ export function rescueHub() {
   </section>`)}
   <section class="card card-pad card-primary center mt-8">
     <h2 class="h4 mb-2">Why Adopt from a Breed-Specific Rescue?</h2>
-    <p class="muted small mb-4 mx-auto max-xl">Breed-specific rescues understand the temperament, exercise needs, health concerns, and grooming requirements of their breed. They evaluate dogs in foster homes, match adopters carefully, and remain a lifelong resource. Don't see a rescue for your breed? Try the AKC Rescue Network or our ethical sourcing guide.</p>
+    <p class="muted small mb-4 mx-auto max-xl">Breed-specific rescues understand the temperament, exercise needs, health concerns, and grooming requirements of their breed. They evaluate dogs in foster homes, match adopters carefully, and remain a lifelong resource. Don't see a rescue for your breed? Each AKC breed club lists rescue contacts in the <a href="https://www.akc.org/akc-rescue-network/" target="_blank" rel="noopener">AKC Rescue Network</a>, or read our ethical sourcing guide.</p>
     <div class="btn-row center"><a href="/find-a-breeder" class="btn btn-outline">Find an Ethical Breeder</a><a href="/ethical-sourcing" class="btn btn-outline">Ethical Sourcing Guide</a></div>
   </section>
 </div>`;
@@ -77,9 +80,10 @@ function rescueBreed(slug, list) {
       </div>
     </section>`)}
   </div>
+  <p class="muted small center mb-8">Every link on this page was checked in ${RESCUES_CHECKED}. Rescues change, so confirm details with the group before applying. Looking for more options? Try the <a href="https://www.akc.org/akc-rescue-network/" target="_blank" rel="noopener">AKC Rescue Network</a>.</p>
   <section class="card card-pad card-primary center">
     <h2 class="h4 mb-2">Why Adopt a ${b.name}?</h2>
-    <p class="muted small mb-4 mx-auto max-xl">${b.temperamentSummary} Read the full breed profile to learn about exercise needs, grooming, training, and health before adopting.</p>
+    <p class="muted small mb-4 mx-auto max-xl">${b.name}s are known for being ${b.temperamentSummary.toLowerCase().replace(/, ([^,]*)$/, ", and $1")}. Read the full breed profile to learn about exercise needs, grooming, training, and health before adopting.</p>
     <div class="btn-row center"><a href="/breeds/${slug}" class="btn btn-outline">${icon("paw")} ${b.name} Breed Profile</a><a href="/find-a-breeder" class="btn btn-outline">Find an Ethical Breeder</a></div>
   </section>
 </div>`;

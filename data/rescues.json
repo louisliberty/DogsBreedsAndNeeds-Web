@@ -1,37 +1,37 @@
 [
  {
   "breedSlug": "golden-retriever",
-  "name": "GRCA National Rescue Committee",
-  "url": "https://www.grca-nrc.org",
+  "name": "GRCA CARE (Committee to Assist Rescue Efforts)",
+  "url": "https://grca.org/find-a-golden/care-grca-committee-to-assist-rescue-efforts/",
   "region": "Nationwide",
-  "description": "The Golden Retriever Club of America's official rescue committee, coordinating regional Golden rescues across the United States and Canada.",
+  "description": "The Golden Retriever Club of America's rescue committee. Its page points adopters to Golden Retriever rescue groups across the country.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "golden-retriever",
-  "name": "Homeward Bound Golden Retriever Rescue",
+  "name": "Homeward Bound Golden Retriever Rescue & Sanctuary",
   "url": "https://homewardboundgoldens.org",
   "region": "Northern California",
-  "description": "One of the largest Golden Retriever rescues in the country, placing hundreds of Goldens each year from a sanctuary near Sacramento.",
+  "description": "Golden Retriever rescue and sanctuary in the Sacramento area (Elverta, CA) with adoptable Goldens listed on its website.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "golden-retriever",
   "name": "Yankee Golden Retriever Rescue",
-  "url": "https://www.ygrr.org",
+  "url": "https://ygrr.org",
   "region": "New England",
-  "description": "Serving MA, RI, NH, ME, VT, and CT with a foster-based adoption program and active volunteer network.",
+  "description": "Golden Retriever rescue based in Hudson, Massachusetts, placing Goldens and Golden mixes with families in New England.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "golden-retriever",
-  "name": "Sunshine State Golden Retriever Rescue",
+  "name": "Golden Retriever Rescue of the Rockies",
   "url": "https://www.goldenrescue.com",
-  "region": "Florida",
-  "description": "Florida-wide foster-based rescue serving Goldens of all ages, including seniors and special-needs dogs.",
+  "region": "Colorado",
+  "description": "Colorado Golden Retriever rescue with adoption applications, relinquishment help, and volunteer opportunities on its website.",
   "phone": null,
   "email": null
  },
@@ -39,53 +39,35 @@
   "breedSlug": "labrador-retriever",
   "name": "Lab Rescue LRCP",
   "url": "https://www.lab-rescue.org",
-  "region": "Mid-Atlantic (DC/MD/VA/PA/WV)",
-  "description": "An all-volunteer rescue placing 700+ Labradors per year across the Mid-Atlantic region.",
+  "region": "Mid-Atlantic (DC, MD, VA and nearby)",
+  "description": "Labrador Retriever rescue of the Labrador Retriever Club of the Potomac, placing Labs through foster homes in the Mid-Atlantic.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "labrador-retriever",
   "name": "Brookline Labrador Retriever Rescue",
-  "url": "https://www.brooklinelabrescue.org",
-  "region": "Missouri",
-  "description": "Foster-based rescue serving Missouri and surrounding states; one of the longest-running Lab rescues in the Midwest.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "labrador-retriever",
-  "name": "Southern States Labrador Retriever Rescue",
-  "url": "https://www.sslrr.org",
-  "region": "Southeast US",
-  "description": "All-volunteer rescue covering AL, GA, NC, SC, and TN with a network of foster homes.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "labrador-retriever",
-  "name": "Wisconsin Labrador Retriever Rescue",
-  "url": "https://wisconsinlabrescue.com",
-  "region": "Wisconsin",
-  "description": "Statewide foster-based program for Labradors and Lab mixes in need of new families.",
+  "url": "https://brooklinelabrescue.org",
+  "region": "Pennsylvania, New Jersey, Delaware",
+  "description": "Labrador rescue based in Warrington, Pennsylvania, serving adopters in PA, NJ, and DE.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "german-shepherd-dog",
   "name": "German Shepherd Rescue of New England",
-  "url": "https://www.gsrne.org",
+  "url": "https://gsrne.org",
   "region": "New England",
-  "description": "All-volunteer 501(c)(3) rescue serving German Shepherds throughout New England since 1991.",
+  "description": "Volunteer-run German Shepherd rescue placing dogs with adopters across New England.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "german-shepherd-dog",
-  "name": "Westside German Shepherd Rescue",
-  "url": "https://www.sheprescue.org",
-  "region": "Southern California",
-  "description": "Los Angeles-based rescue dedicated to saving German Shepherds from high-kill shelters across LA County.",
+  "name": "Westside German Shepherd Rescue of Los Angeles",
+  "url": "https://www.adoptapet.com/shelter/76691-westside-german-shepherd-rescue-of-los-angeles-los-angeles-california",
+  "region": "Los Angeles, CA",
+  "description": "German Shepherd rescue in Los Angeles. This link goes to its Adopt-a-Pet profile, which lists its adoptable dogs and contact details.",
   "phone": null,
   "email": null
  },
@@ -94,16 +76,16 @@
   "name": "Mid-Atlantic German Shepherd Rescue",
   "url": "https://magsr.org",
   "region": "Mid-Atlantic",
-  "description": "Foster-based GSD rescue serving DC, MD, VA, and surrounding states.",
+  "description": "Foster-based German Shepherd rescue serving the Mid-Atlantic region.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "german-shepherd-dog",
   "name": "Coastal German Shepherd Rescue",
-  "url": "https://www.coastalgsr.org",
-  "region": "San Diego, CA",
-  "description": "All-volunteer rescue placing German Shepherds and Shepherd mixes in San Diego County and Southern California.",
+  "url": "https://coastalgsr.org",
+  "region": "Southern California",
+  "description": "German Shepherd rescue placing Shepherds and Shepherd mixes in Southern California.",
   "phone": null,
   "email": null
  },
@@ -112,25 +94,25 @@
   "name": "French Bulldog Rescue Network",
   "url": "https://frenchbulldogrescue.org",
   "region": "Nationwide",
-  "description": "The largest French Bulldog rescue in the United States; volunteer foster network in nearly every state.",
+  "description": "Volunteer French Bulldog rescue network that takes in and rehomes Frenchies across the United States.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "french-bulldog",
-  "name": "French Bulldog Village Rescue",
-  "url": "https://www.frenchbulldogvillage.org",
-  "region": "Nationwide",
-  "description": "501(c)(3) rescue specializing in Frenchies needing medical care, with a network of vetted fosters.",
+  "name": "French Bulldog Village",
+  "url": "https://www.adoptapet.com/shelter/82314-french-bulldog-village-conshohocken-pennsylvania",
+  "region": "Pennsylvania",
+  "description": "French Bulldog rescue based in Conshohocken, Pennsylvania. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "french-bulldog",
   "name": "SNORT Rescue (Short Noses Only Rescue Team)",
-  "url": "https://snortrescue.org",
+  "url": "https://www.snortrescue.org",
   "region": "Northeast US",
-  "description": "Brachycephalic-breed rescue serving NY, NJ, PA, CT, and the broader Northeast, Frenchies, Bulldogs, Bostons, Pugs.",
+  "description": "All-volunteer rescue for short-nosed breeds: French Bulldogs, Boston Terriers, Pugs, and English Bulldogs.",
   "phone": null,
   "email": null
  },
@@ -139,34 +121,25 @@
   "name": "Bulldog Club of America Rescue Network",
   "url": "https://www.rescuebulldogs.org",
   "region": "Nationwide",
-  "description": "The official rescue program of the Bulldog Club of America with regional coordinators in every state.",
+  "description": "The Bulldog Club of America's rescue network, which facilitates Bulldog adoptions within the United States.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "bulldog",
   "name": "Long Island Bulldog Rescue",
-  "url": "https://libr.org",
-  "region": "New York / Northeast",
-  "description": "All-volunteer Bulldog rescue serving the greater New York metro area and Northeast since 1999.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "bulldog",
-  "name": "Lone Star Bulldog Club Rescue",
-  "url": "https://www.lonestarbulldogclubrescue.org",
-  "region": "Texas",
-  "description": "Texas-wide foster-based rescue for English Bulldogs of all ages and medical needs.",
+  "url": "https://www.adoptapet.com/shelter/75665-long-island-bulldog-rescue-stonybrook-new-york",
+  "region": "New York",
+  "description": "Bulldog rescue based in Stony Brook, New York. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "bulldog",
   "name": "No Borders Bulldog Rescue",
-  "url": "https://www.nobordersbulldogrescue.com",
-  "region": "Western US",
-  "description": "Rescue serving CA, NV, AZ, and surrounding states with a strong medical-rehab focus.",
+  "url": "https://www.nobordersbulldogrescue.org",
+  "region": "Texas",
+  "description": "Texas-based Bulldog rescue with adoptable dogs and applications on its website.",
   "phone": null,
   "email": null
  },
@@ -175,25 +148,25 @@
   "name": "Beagle Freedom Project",
   "url": "https://bfp.org",
   "region": "Nationwide",
-  "description": "Best known for rescuing Beagles released from laboratory testing and placing them in adoptive homes nationwide.",
+  "description": "Rescues Beagles and other animals released from laboratories and places them in adoptive and foster homes.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "beagle",
   "name": "BREW (Beagle Rescue, Education and Welfare)",
-  "url": "https://www.brewbeagles.org",
-  "region": "Mid-Atlantic",
-  "description": "All-volunteer foster-based rescue covering DC, MD, VA, and surrounding states.",
+  "url": "https://brewbeagles.org",
+  "region": "VA, DC, MD, DE, eastern PA",
+  "description": "Foster-based Beagle rescue supporting Beagles and families in Virginia, DC, Maryland, Delaware, and eastern Pennsylvania.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "beagle",
-  "name": "Triangle Beagle Rescue of NC",
+  "name": "Triangle Beagle Rescue",
   "url": "https://www.tribeagles.org",
   "region": "North Carolina",
-  "description": "Statewide North Carolina rescue with foster homes in the Raleigh-Durham-Chapel Hill triangle and beyond.",
+  "description": "Beagle rescue centered on the Raleigh-Durham-Chapel Hill area of North Carolina.",
   "phone": null,
   "email": null
  },
@@ -201,44 +174,35 @@
   "breedSlug": "beagle",
   "name": "SOS Beagle Rescue",
   "url": "https://www.sosbeagles.org",
-  "region": "Northeast US",
-  "description": "Save Our Shelters Beagle Rescue covering NJ, PA, NY, and the broader Northeast.",
+  "region": "New Jersey",
+  "description": "SOS (Save Our Snoopies) Beagle Rescue, a nonprofit based in Atco, New Jersey.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "dachshund",
   "name": "Dachshund Rescue of North America",
-  "url": "https://www.drna.org",
+  "url": "https://www.adoptapet.com/shelter/64247-dachshund-rescue-of-north-america-inc-manassas-virginia",
   "region": "Nationwide",
-  "description": "The largest Dachshund-specific rescue in North America with regional coordinators in every U.S. region and Canada.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "dachshund",
-  "name": "Almost Home Dachshund Rescue",
-  "url": "https://www.almosthomerescue.org",
-  "region": "Illinois / Midwest",
-  "description": "Foster-based Dachshund rescue based in the Chicago area, serving the broader Midwest.",
+  "description": "National Dachshund rescue headquartered in Manassas, Virginia. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "dachshund",
   "name": "Dachshund Rescue South Florida",
-  "url": "https://dachshundrescuesouthflorida.com",
-  "region": "Florida",
-  "description": "South Florida-based rescue placing surrendered and stray Dachshunds throughout the state.",
+  "url": "https://www.dachshundrescuesouthflorida.com",
+  "region": "South Florida",
+  "description": "South Florida Dachshund rescue with adoptable doxies, fostering, and events listed on its website.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "dachshund",
   "name": "Coast to Coast Dachshund Rescue",
-  "url": "https://www.coasttocoastdachshundrescue.org",
-  "region": "Nationwide",
-  "description": "Volunteer-run nationwide rescue specializing in IVDD-affected Dachshunds and special-needs dogs.",
+  "url": "https://www.c2cdr.org",
+  "region": "Multiple states",
+  "description": "Volunteer Dachshund rescue with foster homes in several regions of the United States.",
   "phone": null,
   "email": null
  },
@@ -246,8 +210,8 @@
   "breedSlug": "yorkshire-terrier",
   "name": "Save A Yorkie Rescue",
   "url": "https://www.saveayorkierescue.org",
-  "region": "Northeast US",
-  "description": "All-volunteer Yorkshire Terrier rescue covering PA, NJ, NY, MD, DE, and surrounding states.",
+  "region": "Pennsylvania and nearby states",
+  "description": "Yorkshire Terrier rescue based in Pennsylvania, with available Yorkies and applications online.",
   "phone": null,
   "email": null
  },
@@ -255,17 +219,17 @@
   "breedSlug": "yorkshire-terrier",
   "name": "United Yorkie Rescue",
   "url": "https://www.unitedyorkierescue.org",
-  "region": "Nationwide",
-  "description": "Foster network spanning multiple states; specializes in seniors, medical-needs, and puppy-mill survivors.",
+  "region": "Multiple states",
+  "description": "Nonprofit Yorkshire Terrier rescue with foster homes in several states.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "yorkshire-terrier",
   "name": "Yorkie Rescue of America",
-  "url": "https://www.yorkierescueofamerica.org",
+  "url": "https://yorkierescueofamerica.org",
   "region": "Nationwide",
-  "description": "Volunteer-run rescue placing Yorkshire Terriers and Yorkie mixes across the United States.",
+  "description": "Yorkshire Terrier rescue with available dogs, adoption and foster applications, and owner surrender on its website.",
   "phone": null,
   "email": null
  },
@@ -273,71 +237,53 @@
   "breedSlug": "yorkshire-terrier",
   "name": "Yorkie Haven Rescue",
   "url": "https://yorkiehavenrescue.org",
-  "region": "Texas / South-Central US",
-  "description": "Texas-based rescue with a strong focus on senior Yorkies and dogs from puppy-mill auctions.",
+  "region": "Multiple states",
+  "description": "Yorkshire Terrier rescue with state chapters across the country.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "boxer",
-  "name": "Adopt a Boxer Rescue",
-  "url": "https://adoptaboxerrescue.org",
-  "region": "Northeast US",
-  "description": "All-volunteer Boxer rescue serving NY, NJ, CT, PA, and surrounding states.",
+  "name": "Adopt A Boxer Rescue",
+  "url": "https://adoptaboxerrescue.com",
+  "region": "Pennsylvania / Northeast",
+  "description": "Boxer rescue based in Olyphant, Pennsylvania.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "boxer",
   "name": "Florida Boxer Rescue",
-  "url": "https://www.floridaboxerrescue.com",
-  "region": "Florida",
-  "description": "Statewide foster-based rescue for Boxers and Boxer mixes in Florida.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "boxer",
-  "name": "Legacy Boxer Rescue",
-  "url": "https://www.legacyboxerrescue.org",
-  "region": "Texas",
-  "description": "North Texas Boxer rescue with foster homes throughout the Dallas-Fort Worth metroplex.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "boxer",
-  "name": "Northeast Boxer Rescue",
-  "url": "https://www.northeastboxerrescue.com",
-  "region": "New England / NY",
-  "description": "All-volunteer rescue covering MA, CT, RI, NH, VT, ME, and parts of NY.",
+  "url": "https://flbr.org",
+  "region": "Central & West Florida",
+  "description": "Boxer rescue in Central and West Florida, saving Boxers since 2000.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "siberian-husky",
   "name": "Tails of the Tundra Siberian Husky Rescue",
-  "url": "https://www.tailsofthetundra.com",
-  "region": "Mid-Atlantic / Northeast",
-  "description": "Foster-based rescue covering PA, NJ, NY, MD, DE, and surrounding states.",
+  "url": "https://www.adoptapet.com/shelter/8045-tails-of-the-tundra-siberian-husky-rescue-inc-colmar-pennsylvania",
+  "region": "Pennsylvania",
+  "description": "Siberian Husky rescue based in Colmar, Pennsylvania. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "siberian-husky",
-  "name": "MaPaw Siberian Husky Rescue",
-  "url": "https://www.mapaw.org",
-  "region": "Mid-Atlantic",
-  "description": "Pennsylvania-based Husky rescue serving PA, NY, NJ, and the broader Mid-Atlantic region.",
+  "name": "MaPaw Siberian Husky Rescue & Referral Service",
+  "url": "https://www.sibes.com",
+  "region": "Pennsylvania / Mid-Atlantic",
+  "description": "Siberian Husky rescue based in Boyertown, Pennsylvania, now a division of Husky House.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "siberian-husky",
   "name": "Free Spirit Siberian Rescue",
-  "url": "https://www.freespiritsiberianrescue.org",
+  "url": "https://www.huskyrescue.org",
   "region": "Illinois / Midwest",
-  "description": "Northern Illinois rescue with foster homes throughout the Midwest, focused on Siberian Huskies.",
+  "description": "Siberian Husky rescue based in Harvard, Illinois.",
   "phone": null,
   "email": null
  },
@@ -346,25 +292,7 @@
   "name": "Husky House",
   "url": "https://www.huskyhouse.org",
   "region": "New Jersey",
-  "description": "All-volunteer Siberian Husky rescue based in central New Jersey.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "border-collie",
-  "name": "Glen Highland Farm",
-  "url": "https://www.glenhighlandfarm.com",
-  "region": "New York / Nationwide",
-  "description": "Border Collie sanctuary and rescue in upstate NY; one of the most established BC rescues in the country.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "border-collie",
-  "name": "Atlantic Border Collie Rescue",
-  "url": "https://atlanticbordercollierescue.org",
-  "region": "Mid-Atlantic / Southeast",
-  "description": "Foster-based rescue placing Border Collies and BC mixes throughout the eastern United States.",
+  "description": "Siberian Husky rescue in New Jersey with adoption, fostering, volunteering, and a spay and neuter clinic.",
   "phone": null,
   "email": null
  },
@@ -373,52 +301,25 @@
   "name": "Mid-Atlantic Border Collie Rescue",
   "url": "https://mabcr.org",
   "region": "Mid-Atlantic",
-  "description": "All-volunteer rescue serving DC, MD, VA, PA, NJ, DE, and WV.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "border-collie",
-  "name": "Border Collie Save & Rescue",
-  "url": "https://bordercollierescue.org",
-  "region": "Southeast US",
-  "description": "Atlanta-based rescue serving GA, AL, TN, FL, NC, and SC.",
+  "description": "Border Collie rescue serving the Mid-Atlantic, with adoptable dogs and applications on its website.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "shih-tzu",
-  "name": "Shih Tzu Rescue of New England",
+  "name": "Shih Tzu Rescue, Inc.",
   "url": "https://www.shihtzurescue.org",
-  "region": "New England",
-  "description": "All-volunteer rescue for Shih Tzus in MA, RI, CT, NH, ME, and VT.",
+  "region": "South Florida",
+  "description": "Shih Tzu rescue based in Davie, Florida.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "shih-tzu",
   "name": "Tzu Zoo Rescue",
-  "url": "https://www.tzuzoorescue.org",
-  "region": "Texas",
-  "description": "North Texas-based rescue for Shih Tzus and other small Asian breeds, with a strong puppy-mill rescue focus.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "shih-tzu",
-  "name": "Shih Tzu and Furbaby Rescue",
-  "url": "https://shihtzufurbabyrescue.org",
-  "region": "Midwest",
-  "description": "Foster-based rescue serving the greater Midwest with a focus on Shih Tzus and small breed dogs.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "shih-tzu",
-  "name": "North Central Shih Tzu Rescue",
-  "url": "https://www.ncstr.com",
-  "region": "Upper Midwest",
-  "description": "Volunteer rescue covering MN, WI, IA, ND, SD, NE, and surrounding states.",
+  "url": "https://tzuzoorescue.com",
+  "region": "North Texas",
+  "description": "Shih Tzu and Lhasa Apso rescue based in Plano, Texas.",
   "phone": null,
   "email": null
  },
@@ -427,34 +328,25 @@
   "name": "Aussie Rescue & Placement Helpline (ARPH)",
   "url": "https://www.aussierescue.org",
   "region": "Nationwide",
-  "description": "Long-standing national network with regional coordinators across the United States and Canada.",
+  "description": "National Australian Shepherd rescue and placement network.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "australian-shepherd",
   "name": "New Spirit 4 Aussie Rescue",
-  "url": "https://www.newspirit4aussierescue.org",
-  "region": "Nationwide",
-  "description": "All-volunteer foster-based Australian Shepherd rescue with a presence in over a dozen states.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "australian-shepherd",
-  "name": "Texas Australian Shepherd Rescue",
-  "url": "https://www.texasaustralianshepherdrescue.com",
-  "region": "Texas",
-  "description": "Statewide foster-based rescue for Aussies and Aussie mixes in Texas.",
+  "url": "https://www.ns4ar.org",
+  "region": "Multiple states",
+  "description": "Australian Shepherd rescue with adoptable Aussies and applications on its website.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "australian-shepherd",
   "name": "Western Australian Shepherd Rescue",
-  "url": "https://www.wasrescue.com",
+  "url": "https://www.westernaustralianshepherdrescue.com",
   "region": "Western US",
-  "description": "Rescue serving CA, NV, OR, WA, and surrounding western states.",
+  "description": "Australian Shepherd rescue serving the western United States, based in Colorado.",
   "phone": null,
   "email": null
  },
@@ -463,16 +355,7 @@
   "name": "Cavalier Rescue USA",
   "url": "https://www.cavalierrescueusa.org",
   "region": "Nationwide",
-  "description": "Volunteer foster-based rescue with regional coordinators across the U.S., specializing in Cavaliers needing medical care.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "cavalier-king-charles-spaniel",
-  "name": "Cavaliers of the South",
-  "url": "https://www.cavaliersofthesouth.org",
-  "region": "Southeast US",
-  "description": "501(c)(3) rescue covering the southeastern United States.",
+  "description": "Volunteer Cavalier King Charles Spaniel rescue with regional coordinators across the U.S.",
   "phone": null,
   "email": null
  },
@@ -480,62 +363,53 @@
   "breedSlug": "cavalier-king-charles-spaniel",
   "name": "Lucky Star Cavalier Rescue",
   "url": "https://www.luckystarcavalierrescue.org",
-  "region": "Midwest",
-  "description": "Foster-based rescue covering Illinois and the broader Midwest, with a strong puppy-mill rescue focus.",
+  "region": "Minnesota / Midwest",
+  "description": "Cavalier King Charles Spaniel rescue based in the Minneapolis area.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "cavalier-king-charles-spaniel",
-  "name": "ACKCSC Charitable Trust Rescue",
-  "url": "https://ackcsc.org/rescue",
+  "name": "ACKCS Rescue Trust",
+  "url": "https://ackcsc.org/about/rescue-trust/",
   "region": "Nationwide",
-  "description": "Rescue program of the American Cavalier King Charles Spaniel Club; coordinates with regional Cavalier rescues nationwide.",
+  "description": "The American Cavalier King Charles Spaniel Club's rescue program for Cavaliers that need new homes.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "doberman-pinscher",
   "name": "Illinois Doberman Rescue Plus",
-  "url": "https://www.ilDobermanrescue.org",
-  "region": "Illinois / Midwest",
-  "description": "Long-running Midwest Doberman rescue with a strong veterinary partnership and large foster network.",
+  "url": "https://www.ildoberescue.com",
+  "region": "Illinois",
+  "description": "Doberman rescue based in Barrington, Illinois.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "doberman-pinscher",
   "name": "Doberman Rescue Unlimited",
-  "url": "https://www.dobermanrescueunlimited.org",
+  "url": "https://www.dru.org",
   "region": "New England",
-  "description": "Sanctuary-based rescue in New Hampshire serving Dobermans throughout New England.",
+  "description": "Doberman rescue serving New England, based in Sandown, New Hampshire.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "doberman-pinscher",
-  "name": "Atlanta Area Doberman Rescue",
-  "url": "https://www.aadr.org",
-  "region": "Georgia / Southeast",
-  "description": "All-volunteer Doberman rescue serving Georgia and surrounding southeastern states.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "doberman-pinscher",
-  "name": "Doberman Pinscher Rescue of North Texas",
-  "url": "https://www.dprnt.com",
-  "region": "Texas",
-  "description": "Foster-based Doberman rescue serving the Dallas-Fort Worth metroplex and broader North Texas.",
+  "name": "Doberman Rescue of North Texas",
+  "url": "https://dobermanrescue.squarespace.com",
+  "region": "North Texas",
+  "description": "Doberman rescue in the Dallas-Fort Worth area with adoption, fostering, and volunteering information.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "great-dane",
   "name": "Rocky Mountain Great Dane Rescue",
-  "url": "https://www.rmgreatdane.com",
-  "region": "Colorado / Rocky Mountain",
-  "description": "Foster-based Great Dane rescue serving CO, WY, NM, and surrounding states.",
+  "url": "https://rmgreatdane.org",
+  "region": "Colorado / Rocky Mountains",
+  "description": "Great Dane rescue based in Lakewood, Colorado.",
   "phone": null,
   "email": null
  },
@@ -544,386 +418,278 @@
   "name": "Mid-Atlantic Great Dane Rescue League",
   "url": "https://www.magdrl.org",
   "region": "Mid-Atlantic",
-  "description": "All-volunteer Great Dane rescue covering DC, MD, VA, PA, DE, NJ, and WV.",
+  "description": "Volunteer Great Dane rescue serving the Mid-Atlantic region.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "great-dane",
-  "name": "Heart of Texas Great Dane Rescue",
-  "url": "https://www.heartoftxgreatdanerescue.com",
-  "region": "Texas",
-  "description": "Statewide foster-based Great Dane rescue serving Texas and neighboring states.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "great-dane",
-  "name": "Great Dane Rescue Inc",
+  "name": "Great Dane Rescue, Inc.",
   "url": "https://www.greatdanerescueinc.com",
-  "region": "New Jersey / Northeast",
-  "description": "All-volunteer Great Dane rescue serving NJ, NY, PA, and the broader Northeast.",
+  "region": "Michigan",
+  "description": "Great Dane rescue based in Plymouth, Michigan.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "rottweiler",
   "name": "Rottweiler Rescue Foundation",
-  "url": "https://www.rottweilerrescuefoundation.org",
+  "url": "https://rottweilerrescuefoundation.org",
   "region": "Nationwide",
-  "description": "National Rottweiler rescue network with regional coordinators across the United States.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "rottweiler",
-  "name": "Carolina Rottweiler Rescue",
-  "url": "https://www.carolinarottrescue.org",
-  "region": "North & South Carolina",
-  "description": "Foster-based Rottweiler rescue serving the Carolinas.",
+  "description": "Foundation that gives grants to U.S. Rottweiler rescue groups and lists rescue groups you can adopt from.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "rottweiler",
   "name": "For the Love of Dog Rottweiler Rescue",
-  "url": "https://www.fortheloveofdogrr.com",
-  "region": "New Hampshire / New England",
-  "description": "All-volunteer Rottweiler rescue covering New England, based in New Hampshire.",
+  "url": "https://www.4theloveofdog.org",
+  "region": "New England",
+  "description": "Rottweiler and Pit Bull rescue in New England, based in New Hampshire, placing dogs since 2004.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "rottweiler",
   "name": "Big Dogs Huge Paws",
-  "url": "https://www.bigdogshugepaws.com",
-  "region": "Colorado / Nationwide",
-  "description": "Giant-breed rescue placing Rottweilers, Mastiffs, and other large breeds throughout Colorado and the Rocky Mountain region.",
+  "url": "https://bigdogshugepaws.com",
+  "region": "Colorado",
+  "description": "Giant-breed dog rescue based in Colorado.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "miniature-schnauzer",
   "name": "Schnauzer Rescue of the Carolinas",
-  "url": "https://www.schnauzerrescueofthecarolinas.org",
+  "url": "https://schnauzerrescueofthecarolinas.org",
   "region": "North & South Carolina",
-  "description": "Foster-based rescue placing Miniature Schnauzers throughout the Carolinas.",
+  "description": "Miniature Schnauzer rescue serving North and South Carolina.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "miniature-schnauzer",
   "name": "Miniature Schnauzer Rescue of Houston",
-  "url": "https://www.msrhouston.com",
-  "region": "Texas",
-  "description": "Houston-area rescue for Miniature Schnauzers, with foster homes throughout south Texas.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "miniature-schnauzer",
-  "name": "Schnauzer Friends for Rescue and Adoption",
-  "url": "https://www.schnauzerfriends.com",
-  "region": "California",
-  "description": "Southern California-based Schnauzer rescue with a strong focus on senior dogs.",
+  "url": "https://www.msrh.org",
+  "region": "Houston, TX",
+  "description": "Miniature Schnauzer rescue serving the Houston area.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "miniature-schnauzer",
   "name": "Schnauzer Rescue of the Mid-Atlantic",
-  "url": "https://www.schnauzerrescuemidatlantic.org",
+  "url": "https://www.adoptapet.com/shelter/71271-schnauzer-rescue-of-the-mid-atlantic-laurel-maryland",
   "region": "Mid-Atlantic",
-  "description": "All-volunteer rescue serving Miniature Schnauzers in the DC/MD/VA/PA region.",
+  "description": "Miniature Schnauzer rescue based in Laurel, Maryland. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "pomeranian",
-  "name": "PomRescue.org (Northern California Pomeranian Rescue)",
-  "url": "https://www.pomrescue.org",
-  "region": "Northern California",
-  "description": "All-volunteer Pomeranian rescue serving Northern California and surrounding states.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "pomeranian",
-  "name": "Recycled Poms Rescue",
-  "url": "https://www.recycledpoms.org",
+  "name": "Recycled Pomeranians and Schipperkes",
+  "url": "https://recycledpoms.org",
   "region": "Texas",
-  "description": "Texas-based Pomeranian rescue with foster homes throughout the state and a strong puppy-mill rescue focus.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "pomeranian",
-  "name": "Tiny Paws Pomeranian Rescue",
-  "url": "https://www.tinypawspomrescue.org",
-  "region": "Texas / South-Central US",
-  "description": "Foster-based Pomeranian rescue serving Texas and surrounding states.",
+  "description": "Texas rescue for Pomeranians and Schipperkes.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "pomeranian",
   "name": "Southern California Pomeranian Rescue",
-  "url": "https://www.socalpomrescue.com",
+  "url": "https://southerncaliforniapomeranianrescue.org",
   "region": "Southern California",
-  "description": "All-volunteer Pomeranian rescue serving the Los Angeles, Orange County, and San Diego areas.",
+  "description": "Pomeranian rescue in Southern California.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "boston-terrier",
-  "name": "MABTR (Mid-Atlantic Boston Terrier Rescue)",
-  "url": "https://www.mabtr.org",
-  "region": "Mid-Atlantic",
-  "description": "Foster-based Boston Terrier rescue serving DC, MD, VA, PA, DE, and NJ.",
+  "name": "MidAmerica Boston Terrier Rescue",
+  "url": "https://www.adoptaboston.com",
+  "region": "Midwest",
+  "description": "Boston Terrier rescue based in the Omaha, Nebraska area.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "boston-terrier",
   "name": "Northeast Boston Terrier Rescue",
-  "url": "https://nebtr.org",
-  "region": "New England / NY",
-  "description": "All-volunteer Boston Terrier rescue covering New England and parts of New York.",
+  "url": "https://www.adoptapet.com/shelter/76733-northeast-boston-terrier-rescue-uitca-new-york",
+  "region": "New York / Northeast",
+  "description": "Boston Terrier rescue based in upstate New York. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "boston-terrier",
   "name": "Boston Terrier Rescue of Florida",
-  "url": "https://www.bostonterrierrescueflorida.org",
+  "url": "https://www.bostonrescueflorida.org",
   "region": "Florida",
-  "description": "Statewide Florida foster-based rescue for Boston Terriers of all ages.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "boston-terrier",
-  "name": "Adopt-A-Boston-Terrier",
-  "url": "https://www.adoptaboston.com",
-  "region": "California / West Coast",
-  "description": "Boston Terrier rescue serving California and the broader West Coast.",
+  "description": "Boston Terrier rescue based in Lake Mary, Florida.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "poodle",
-  "name": "The Poodle Patch Rescue",
-  "url": "https://www.poodlepatchrescue.com",
-  "region": "Arkansas",
-  "description": "Arkansas-based Poodle rescue placing Standard, Miniature, and Toy Poodles in adoptive homes.",
+  "name": "Poodle Patch Rescue",
+  "url": "https://poodlepatchrescue.com",
+  "region": "Texarkana (TX / AR)",
+  "description": "Poodle rescue in Texarkana, Texas, established in 2005.",
   "phone": null,
-  "email": "info@poodlepatchrescue.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Arizona Poodle Rescue",
-  "url": "http://arizonapoodlerescue.org",
+  "url": "https://arizonapoodlerescue.org",
   "region": "Arizona",
-  "description": "Long-running Arizona Poodle rescue covering the Phoenix, Tucson, and broader Arizona region.",
+  "description": "Arizona Poodle rescue with adoptable dogs, fostering, and surrender information on its website.",
   "phone": null,
-  "email": "arizonapoodlerescue@aol.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "NorCal Poodle Rescue",
-  "url": "http://www.norcalpoodlerescueadoption.com",
+  "url": "https://www.norcalpoodlerescueadoption.com",
   "region": "Northern California",
-  "description": "All-volunteer Poodle rescue serving Northern California.",
+  "description": "Volunteer Poodle rescue serving Northern California.",
   "phone": null,
-  "email": "norcalpoodlerescueinc@gmail.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Poodles and Pals of Southern California",
-  "url": "https://www.poodlesandpals.com",
+  "url": "https://www.adoptapet.com/shelter/73110-poodles-and-pals-of-southern-california-nuevo-california",
   "region": "Southern California",
-  "description": "Southern California Poodle rescue placing Poodles and Poodle mixes throughout the LA, OC, and San Diego areas.",
+  "description": "Poodle rescue based in Nuevo, California. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
-  "email": "info@poodlesandpals.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
-  "name": "Poodle Rescue of Connecticut",
+  "name": "Poodle Rescue Connecticut",
   "url": "https://www.poodlerescuect.org",
   "region": "Connecticut",
-  "description": "Statewide Connecticut Poodle rescue.",
+  "description": "Connecticut Poodle rescue.",
   "phone": null,
-  "email": "poodlerescuect@yahoo.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Coastal Poodle Rescue",
   "url": "https://www.coastalpoodlerescue.org",
-  "region": "Florida (Coastal)",
-  "description": "Florida-based Poodle rescue covering coastal regions of the state.",
+  "region": "Florida",
+  "description": "Florida Poodle and Poodle-mix rescue.",
   "phone": null,
-  "email": "cprinfo@coastalpoodlerescue.org"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Florida Poodle Rescue",
   "url": "https://www.floridapoodlerescue.org",
   "region": "Florida",
-  "description": "Statewide Florida Poodle rescue.",
+  "description": "Florida Poodle rescue with adoptable Poodles, fostering, and volunteer information.",
   "phone": null,
-  "email": "info@floridapoodlerescue.org"
+  "email": null
  },
  {
   "breedSlug": "poodle",
-  "name": "Standard Poodle Rescue of Pensacola",
-  "url": "https://www.standardpoodlerescue.net",
-  "region": "Florida (Pensacola)",
-  "description": "Pensacola-based rescue specializing in Standard Poodles.",
+  "name": "Standard Poodle Rescue",
+  "url": "https://www.standardpoodlerescue.info",
+  "region": "Florida (Pensacola area)",
+  "description": "Rescue specializing in Standard Poodles.",
   "phone": null,
-  "email": "brenda@standardpoodlerescue.net"
- },
- {
-  "breedSlug": "poodle",
-  "name": "Creole Poodle Rescue",
-  "url": "http://www.petfinder.com/shelters/LA135.html",
-  "region": "Louisiana",
-  "description": "Louisiana Poodle rescue.",
-  "phone": null,
-  "email": "creolepoodlerescue@yahoo.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Poodle Rescue of New England",
   "url": "https://www.poodlerescuene.org",
   "region": "New England",
-  "description": "Poodle rescue covering Massachusetts and the broader New England region.",
+  "description": "New England Poodle rescue, matching Poodles with adopters since 1999.",
   "phone": null,
-  "email": "poodlerescue@poodlerescuene.org"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Mid-Atlantic Poodle Rescue",
   "url": "https://www.midatlanticpoodlerescue.org",
   "region": "Mid-Atlantic",
-  "description": "Foster-based Poodle rescue serving the Mid-Atlantic states.",
+  "description": "Poodle rescue serving the Mid-Atlantic states.",
   "phone": null,
-  "email": "cindy@maprescue.org"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Picket Fence Poodle Rescue",
-  "url": "https://www.picketspoodles.com",
+  "url": "https://picketspoodles.com",
   "region": "Minnesota",
-  "description": "Minnesota-based Poodle rescue.",
+  "description": "Minnesota Poodle rescue and rehoming service.",
   "phone": null,
-  "email": "gail@picketspoodles.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
-  "name": "Heart of America Poodle Rescue",
-  "url": "http://www.petfinder.com/shelters/heartofamerica/html",
+  "name": "Heart of America Poodle & Friends K-9 Rescue",
+  "url": "https://www.adoptapet.com/shelter/85671-heart-of-america-poodle-friends-k9-rsq-inc-moscow-mills-missouri",
   "region": "Missouri",
-  "description": "Missouri Poodle rescue serving the broader Heart of America region.",
+  "description": "Poodle rescue based in Moscow Mills, Missouri. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
-  "email": "heartofamerica99@aol.com"
- },
- {
-  "breedSlug": "poodle",
-  "name": "Watchung Mountain Poodle Rescue",
-  "url": "https://www.midatlanticpoodlerescue.org",
-  "region": "New Jersey",
-  "description": "New Jersey Poodle rescue, partner of Mid-Atlantic Poodle Rescue.",
-  "phone": null,
-  "email": "cindy@maprescue.org"
- },
- {
-  "breedSlug": "poodle",
-  "name": "Enchanted Poodle Club Rescue",
-  "url": "https://www.enchantedpoodleclub.com",
-  "region": "New Mexico",
-  "description": "New Mexico Poodle club rescue program.",
-  "phone": null,
-  "email": "epcpoodlerescue@gmail.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Standard Poodle Rescue of the Southwest",
-  "url": null,
+  "url": "https://www.adoptapet.com/shelter/91818-standard-poodle-rescue-of-the-southwest-chaparral-new-mexico",
   "region": "New Mexico / Southwest",
-  "description": "Standard Poodle rescue serving New Mexico and the broader Southwest.",
+  "description": "Standard Poodle rescue based in Chaparral, New Mexico. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
-  "email": "standardpood05@gmail.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Oklahoma Orphaned Poodle Services",
-  "url": null,
+  "url": "https://www.adoptapet.com/shelter/81486-oklahoma-orphaned-poodle-services-inc-tulsa-oklahoma",
   "region": "Oklahoma",
-  "description": "Oklahoma-based Poodle rescue and rehoming program.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "poodle",
-  "name": "Central Carolina Poodle Rescue",
-  "url": null,
-  "region": "South Carolina",
-  "description": "Central Carolina-based Poodle rescue serving the Carolinas.",
-  "phone": null,
-  "email": null
- },
- {
-  "breedSlug": "poodle",
-  "name": "North Texas Poodle Rescue",
-  "url": null,
-  "region": "Texas (North)",
-  "description": "North Texas-based Poodle rescue serving the Dallas-Fort Worth area.",
+  "description": "Poodle rescue based in Tulsa, Oklahoma. This link goes to its Adopt-a-Pet profile.",
   "phone": null,
   "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Carolina Poodle Rescue",
-  "url": "https://www.carolinapoodlerescue.org",
+  "url": "https://carolinapoodlerescue.org",
   "region": "South Carolina",
-  "description": "South Carolina Poodle rescue with a sanctuary and adoption program.",
+  "description": "Rescue and sanctuary at Dreamweaver Farms in South Carolina, home to dogs and cats awaiting adoption.",
   "phone": null,
-  "email": "donna@carolinapoodlerescue.org"
+  "email": null
  },
  {
   "breedSlug": "poodle",
-  "name": "Houston Poodle Rescue",
-  "url": null,
-  "region": "Texas (Houston)",
-  "description": "Houston-area Poodle rescue.",
-  "phone": null,
-  "email": "PRHInfo1@gmail.com"
- },
- {
-  "breedSlug": "poodle",
-  "name": "Tidelands Poodle Rescue",
+  "name": "Tidelands Poodle Club Rescue",
   "url": "https://www.tidelandspoodleclub.org/rescue",
   "region": "Virginia",
-  "description": "Virginia-based Poodle rescue affiliated with the Tidelands Poodle Club.",
+  "description": "Volunteer rescue run by the Tidelands Poodle Club of Virginia.",
   "phone": null,
-  "email": "TPCrescue@yahoo.com"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Poodle Rescue of Vermont",
   "url": "https://www.poodlerescuevt.org",
   "region": "Vermont",
-  "description": "Vermont Poodle rescue serving Vermont and surrounding New England states.",
+  "description": "Vermont Poodle rescue.",
   "phone": null,
-  "email": "info@poodlerescuevt.org"
+  "email": null
  },
  {
   "breedSlug": "poodle",
   "name": "Puget Sound Poodle Club Rescue",
-  "url": "https://www.pugetsoundpoodleclub.org",
+  "url": "https://pugetsoundpoodleclub.org/pspc-rescue",
   "region": "Washington",
-  "description": "Washington State Poodle Club rescue program. Contact: Nancy Lillie.",
-  "phone": "253.876.4011 (Pacific time)",
+  "description": "Rescue program of the Puget Sound Poodle Club in Washington State.",
+  "phone": null,
   "email": null
  }
 ]
