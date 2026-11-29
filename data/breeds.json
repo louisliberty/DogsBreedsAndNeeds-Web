@@ -10769,7 +10769,7 @@
   "slug": "kuvasz",
   "breedGroup": "Working",
   "originCountry": "Hungary",
-  "yearRecognized": null,
+  "yearRecognized": 1931,
   "sizeCategory": "Giant",
   "weightRange": "70-115 lbs",
   "heightRange": "26-30 in",
@@ -10787,60 +10787,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 1,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, OCD, bloat",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Kuvasz's life stage and giant size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Kuvaszs are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Kuvasz's lineage traces back to Hungary, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the Kuvasz carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Kuvasz is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: King Matthias of Hungary trusted his Kuvasz dogs more than his own guards.",
-  "personalityDeepDive": "Owners who live with the Kuvasz consistently describe them as loyal, fearless and gentle, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, cautious around other dogs and benefits from careful introductions, and not naturally suited to new people and requires expert handling around them; they're vocal and quick to alert you to anything new. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir giant stature reshapes daily life, from the size of their bed and crate to the cost of vet care and food. Above all, the Kuvasz thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Kuvasz is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Kuvasz has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, ocd, bloat. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus a large, securely fenced area to patrol",
+  "groomingFrequency": "Brush weekly; daily during heavy seasonal sheds",
+  "commonHealthIssues": "Hip and elbow dysplasia, osteochondritis dissecans (OCD), bloat, hypothyroidism, degenerative myelopathy",
+  "dietNotes": "Feed a large-breed puppy food to support slow, steady growth, then a quality adult diet in measured portions. Split food into two meals and avoid exercise around mealtimes to reduce bloat risk.",
+  "trainingNotes": "Kuvaszok are intelligent but independent and can be stubborn. Use calm, consistent, reward-based training and start early, while your puppy is small. Socialize your puppy extensively with people, dogs, and new places. Focus on practical manners and reliable handling.",
+  "history": "The Kuvasz (pronounced 'KOO-vahz'; plural Kuvaszok) is an ancient Hungarian livestock guardian whose ancestors probably arrived with the Magyars more than 1,000 years ago. Kuvaszok guarded flocks and herds against wolves, bears, and thieves. In the 15th century, King Matthias I of Hungary kept Kuvaszok as royal guards and hunting dogs, and the breed was associated with nobility.\n\nThe Kuvasz was nearly wiped out during World War II and the Soviet occupation, when many dogs were killed for protecting their owners. Fewer than 30 are said to have remained in Hungary. The breed was rebuilt from these survivors and from dogs exported earlier. The AKC recognized the Kuvasz in 1931.",
+  "personalityDeepDive": "Kuvaszok are loyal, fearless, and gentle with their families. They are devoted and protective but not usually demonstrative. Most are calm and watchful at home.\n\nAs livestock guardians, they are naturally suspicious of strangers and very protective of their home, family, and animals. Early, extensive socialization is essential. Kuvaszok are intelligent and independent, bred to make their own decisions, so they are not inclined to obey blindly.\n\nThey can be gentle with children and animals in their family but may be wary of visiting children. Some are dog-aggressive, especially with dogs of the same sex.",
+  "livingWith": "A Kuvasz needs space, a securely fenced property, and experienced owners who understand guardian breeds. They tend to roam and patrol, so fences should be tall and sturdy. They are not suited to apartments or small yards.\n\nTheir thick white double coat sheds heavily, especially seasonally, and needs regular brushing. Kuvaszok handle cold well but need shade and cooling in hot weather. They may bark at night to warn off perceived threats.\n\nKuvaszok do best when they have something to guard, whether a family, a farm, or livestock. They need careful management around visitors and should be supervised with unfamiliar dogs and children.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, thyroid testing, and a DNA test for degenerative myelopathy. Hip and elbow dysplasia and osteochondritis dissecans (OCD) are common orthopedic concerns.\n\nBloat is a risk in this large breed; learn the warning signs and discuss preventive gastropexy with your vet. Hypothyroidism is also seen. Kuvaszok typically live 10 to 12 years.",
   "funFact": "King Matthias of Hungary trusted his Kuvasz dogs more than his own guards.",
-  "famousQuote": "\"Every Kuvasz owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Hungary's royal white guardian: a loyal, fearless, gentle livestock protector with an independent mind.",
   "popularity": 179,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:26:37.954",
   "funFacts": [
-   "King Matthias of Hungary trusted his Kuvasz dogs more than his own guards.",
-   "The Kuvasz originated in Hungary, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the Kuvasz shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Kuvasz lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "King Matthias I of Hungary kept Kuvaszok as royal guards.",
+   "The plural of Kuvasz is Kuvaszok.",
+   "Kuvaszok are always white, which helped shepherds tell them apart from wolves.",
+   "Fewer than 30 Kuvaszok are said to have survived in Hungary after World War II."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. Don't assume a \"moderate energy\" label like the Kuvasz's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Kuvasz: their Hungary origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Experienced owners with significant space, strong physical handling ability, and the budget for outsized food and vet costs. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Above all, the ideal Kuvasz owner understands the breed's working-group heritage from Hungary and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "First-time owners, small living spaces, or anyone underestimating the cost of feeding, vet care, and joint support. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Kuvasz (notably hip dysplasia and  ocd) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. A medium coat needs steady attention to feathering on the legs, chest, and tail to keep mats from forming. Expect heavy year-round shedding from their medium coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Kuvaszok are gentle like Great Pyrenees with everyone. They're protective and wary of strangers. Another misconception is that their white coat is hard to keep clean; it naturally sheds dirt.",
+  "idealOwnerProfile": "Experienced owners with land, livestock, or a large fenced property who want a loyal, independent guardian.",
+  "notGoodFor": "First-time owners, apartment or suburban dwellers, homes with frequent visitors, and people who want an obedient or cuddly dog.",
+  "groomingGuide": "The thick, wavy to straight white double coat needs weekly brushing with a slicker brush and undercoat rake, and daily brushing during heavy sheds. Never shave the coat. The coat sheds dirt well, so baths are needed only occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Kuvasz can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Kuvasz a good family dog?"
+    "question": "Are Kuvaszok good family dogs?",
+    "answer": "They can be for experienced families. They're loyal and protective but independent."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Kuvaszs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Kuvasz need?"
+    "question": "Do Kuvaszok shed?",
+    "answer": "Yes, heavily, especially seasonally."
    },
    {
-    "answer": "Kuvaszs are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Kuvaszs easy to train?"
+    "question": "Are Kuvaszok good guard dogs?",
+    "answer": "Yes. They're natural livestock and family guardians."
    },
    {
-    "answer": "Expect heavy year-round shedding from their medium coat with two intense \"blowout\" seasons each year, invest in a good vacuum and a deshedding tool.",
-    "question": "How much do Kuvaszs shed?"
+    "question": "How do you pronounce Kuvasz?",
+    "answer": "KOO-vahz."
    },
    {
-    "answer": "The typical Kuvasz lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, ocd, bloat.",
-    "question": "What is the lifespan of a Kuvasz?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Kuvaszs live in an apartment?"
-   },
-   {
-    "answer": "The Kuvasz is cautious around other dogs and benefits from careful introductions. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Kuvasz good with other dogs?"
+    "question": "How long do Kuvaszok live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Komondor",
@@ -11445,7 +11438,7 @@
   "slug": "entlebucher-mountain-dog",
   "breedGroup": "Herding",
   "originCountry": "Switzerland",
-  "yearRecognized": null,
+  "yearRecognized": 2011,
   "sizeCategory": "Medium",
   "weightRange": "40-65 lbs",
   "heightRange": "16-21 in",
@@ -11463,60 +11456,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60+ minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, eye problems, urinary issues",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Entlebucher Mountain Dog's life stage and medium size. Active Entlebucher Mountain Dogs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Entlebucher Mountain Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Entlebucher Mountain Dog learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Entlebucher Mountain Dog's lineage traces back to Switzerland, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Entlebucher Mountain Dog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Entlebucher Mountain Dog is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Entlebucher Mountain Dogs are the smallest and rarest of the four Swiss mountain dog breeds.",
-  "personalityDeepDive": "Owners who live with the Entlebucher Mountain Dog consistently describe them as loyal, smart and enthusiastic, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they're vocal and quick to alert you to anything new. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Entlebucher Mountain Dog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Entlebucher Mountain Dog is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Entlebucher Mountain Dog has an average lifespan of 11-13 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye problems, urinary issues. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Brush weekly; more during seasonal sheds",
+  "commonHealthIssues": "Hip and elbow dysplasia, progressive retinal atrophy, ectopic ureters, cataracts",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Entlebuchers are food-motivated and can gain weight, so count treats.",
+  "trainingNotes": "Entlebuchers are intelligent and eager to work but can be strong-willed. Use consistent, positive, reward-based training with varied sessions. Socialize your puppy extensively with people, dogs, and new places. Herding, agility, obedience, rally, and tracking are excellent outlets.",
+  "history": "The Entlebucher Mountain Dog (Entlebucher Sennenhund) is the smallest of the four Swiss mountain dog breeds, along with the Bernese, Greater Swiss, and Appenzeller. It comes from the Entlebuch valley in the canton of Lucerne, where farmers used it for centuries to drive cattle to and from alpine pastures, guard the farm, and keep company with the family.\n\nThe breed was first described in 1889 and was shown in 1913, when four dogs appeared at a show in Langenthal. Professor Albert Heim, who championed the Swiss breeds, encouraged its preservation. The Swiss Entlebucher Club was founded in 1926. Entlebuchers came to the United States in the 1980s and 1990s, and the AKC recognized the breed in the Herding Group in 2011.",
+  "personalityDeepDive": "Entlebuchers are loyal, smart, and enthusiastic. They are devoted to their families and often bond closely with one person. Many are reserved or suspicious with strangers and make alert, vocal watchdogs.\n\nThey are high-energy, agile, and tireless, with strong herding instincts. Entlebuchers learn quickly and love to work, but they can be strong-willed and need consistent leadership.\n\nThey are usually good with children in their family, though they may herd or nip. Some are assertive with unfamiliar dogs. Entlebuchers thrive on activity and companionship.",
+  "livingWith": "An Entlebucher needs an active family, daily vigorous exercise, and a securely fenced yard. They love herding, agility, hiking, and other dog sports. A bored Entlebucher may become destructive or noisy.\n\nTheir short, dense double coat sheds moderately year-round and more seasonally. Entlebuchers handle cold well. They can be vocal, so teach a 'quiet' cue early. They are not suited to apartments or homes where they would be alone for long hours.\n\nEntlebuchers are compact and sturdy, so they travel well and make good hiking companions. Many enjoy learning tricks and playing interactive games. Their protective nature means visitors should be introduced calmly.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and a DNA test for progressive retinal atrophy (prcd). Hip and elbow dysplasia are common. Ectopic ureters, a urinary tract defect that can cause incontinence in young dogs, are seen in the breed.\n\nOther conditions include cataracts. Entlebuchers typically live 11 to 13 years.",
   "funFact": "Entlebucher Mountain Dogs are the smallest and rarest of the four Swiss mountain dog breeds.",
-  "famousQuote": "\"Every Entlebucher Mountain Dog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The smallest of the Swiss mountain dogs: a loyal, smart, enthusiastic tricolor cattle herder packed with energy.",
   "popularity": 178,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:26:37.954",
   "funFacts": [
-   "Entlebucher Mountain Dogs are the smallest and rarest of the four Swiss mountain dog breeds.",
-   "The Entlebucher Mountain Dog originated in Switzerland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Entlebucher Mountain Dog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Entlebucher Mountain Dog lifespan is 11-13 years, meaning families should plan for that full commitment when bringing one home."
+   "The Entlebucher is the smallest of the four Swiss mountain dog breeds.",
+   "The breed comes from the Entlebuch valley in Switzerland.",
+   "Entlebuchers were first shown in 1913, when four dogs appeared at a Swiss show.",
+   "Entlebuchers can be born with a naturally bobbed tail."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Entlebucher Mountain Dog. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Entlebucher Mountain Dog: their Switzerland origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Entlebucher Mountain Dog owner understands the breed's herding-group heritage from Switzerland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Entlebucher Mountain Dog (notably hip dysplasia and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Entlebuchers are small, calm Bernese Mountain Dogs. They're much more energetic herders. Another misconception is that they're easy for first-time owners; they need experienced handling.",
+  "idealOwnerProfile": "Active, experienced owners who want a loyal, smart, energetic herding dog and enjoy training or dog sports.",
+  "notGoodFor": "Sedentary households, apartment dwellers, first-time owners, and people away for long hours.",
+  "groomingGuide": "The short, dense, harsh double coat needs weekly brushing with a rubber curry or slicker brush, more during seasonal sheds. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Entlebucher Mountain Dog is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Entlebucher Mountain Dog a good family dog?"
+    "question": "Are Entlebuchers good family dogs?",
+    "answer": "Yes, for active families. They're loyal and devoted but may herd children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Entlebucher Mountain Dogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Entlebucher Mountain Dog need?"
+    "question": "Do Entlebuchers shed?",
+    "answer": "Yes, moderately, more seasonally."
    },
    {
-    "answer": "Entlebucher Mountain Dogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Entlebucher Mountain Dogs easy to train?"
+    "question": "How much exercise does an Entlebucher need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "Their short coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Entlebucher Mountain Dogs shed?"
+    "question": "Do Entlebuchers bark a lot?",
+    "answer": "They can be vocal watchdogs."
    },
    {
-    "answer": "The typical Entlebucher Mountain Dog lifespan is 11-13 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye problems, urinary issues.",
-    "question": "What is the lifespan of a Entlebucher Mountain Dog?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Entlebucher Mountain Dogs live in an apartment?"
-   },
-   {
-    "answer": "The Entlebucher Mountain Dog is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Entlebucher Mountain Dog good with other dogs?"
+    "question": "How long do Entlebuchers live?",
+    "answer": "Typically 11 to 13 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Harrier",
