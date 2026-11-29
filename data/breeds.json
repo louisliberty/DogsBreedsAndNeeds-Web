@@ -8456,10 +8456,10 @@
   "slug": "manchester-terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1887,
   "sizeCategory": "Small",
-  "weightRange": "12-22 lbs",
-  "heightRange": "15-16 in",
+  "weightRange": "12-22 lbs (Standard); under 12 lbs (Toy)",
+  "heightRange": "15-16 in (Standard); 10-12 in (Toy)",
   "lifespan": "15-17 years",
   "coatType": "Short",
   "coatColors": "Black and Tan",
@@ -8474,60 +8474,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Von Willebrand's disease, Legg-Calve-Perthes, hypothyroidism",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Manchester Terrier's life stage and small size. Active Manchester Terriers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Manchester Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Manchester Terrier learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Manchester Terrier's lineage traces back to England, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Manchester Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Manchester Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Manchester Terriers were known as the 'rat terrier' in Victorian England for their exterminating skills.",
-  "personalityDeepDive": "Owners who live with the Manchester Terrier consistently describe them as spirited, bright and keen, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Manchester Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Manchester Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Manchester Terrier has an average lifespan of 15-17 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: von willebrand's disease, legg-calve-perthes, hypothyroidism. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Von Willebrand's disease, Legg-Calvé-Perthes disease, hypothyroidism, juvenile dilated cardiomyopathy, glaucoma",
+  "dietNotes": "Feed a quality diet in measured portions. Manchesters are usually lean and active, but count treats to prevent weight gain. Toy Manchesters need small, frequent meals as puppies to prevent low blood sugar.",
+  "trainingNotes": "Manchester Terriers are intelligent and eager to please but can be stubborn. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Agility, earthdog, barn hunt, rally, and obedience are excellent outlets.",
+  "history": "The Manchester Terrier was developed in Manchester, England, in the 19th century by John Hulme and others, who crossed the old Black and Tan Terrier with the Whippet. The goal was a dog for the popular sports of rat-killing and rabbit coursing; Manchester Terriers were fast, agile, and fearless ratters.\n\nWhen ear cropping was banned in Britain in 1898, the breed declined, since its natural ears were not yet refined. Breeders restored it, and smaller dogs became popular as companions. The AKC recognized the Manchester Terrier in 1887. Today the breed has two varieties: the Standard, in the Terrier Group, and the Toy, in the Toy Group.",
+  "personalityDeepDive": "Manchester Terriers are spirited, bright, and keen. They are devoted to their families and often bond closely with one person. Many are reserved with strangers at first and make alert watchdogs.\n\nThey are energetic, curious, and quick, with a strong prey drive. Manchesters are intelligent and more biddable than many terriers, but they can still be stubborn.\n\nManchesters are generally clean and easy to house-train. They enjoy being close to their people and are known for burrowing under blankets. They are good with older children who respect them.",
+  "livingWith": "Manchester Terriers adapt well to apartments or houses as long as they get daily exercise and mental stimulation. A securely fenced yard is helpful, but they may dig or jump. Keep them leashed in unfenced areas, because they will chase small animals.\n\nTheir short, glossy coat is easy to care for, but they are sensitive to cold and may need a sweater in winter. Manchesters may not be safe with cats or small pets unless raised together. They dislike being left alone for long periods. Their sleek build makes them agile jumpers and climbers, so check fences and gates. Manchesters can be vocal when bored, so plenty of exercise and puzzle toys help keep them content.",
+  "healthCareGuide": "Ask breeders for a DNA test for von Willebrand's disease, a bleeding disorder, and for cardiac screening, an eye exam, and thyroid testing. Juvenile dilated cardiomyopathy, a heart condition that can cause sudden death in young dogs, is seen in the breed, and a DNA test exists.\n\nOther conditions include Legg-Calvé-Perthes disease, hypothyroidism, glaucoma, and patellar luxation. Manchester Terriers are generally healthy and long-lived, typically 15 to 17 years.",
   "funFact": "Manchester Terriers were known as the 'rat terrier' in Victorian England for their exterminating skills.",
-  "famousQuote": "\"Every Manchester Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A sleek, black-and-tan English ratter: spirited, bright, and keen, in two sizes, Standard and Toy.",
   "popularity": 131,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:09:48.312",
   "funFacts": [
-   "Manchester Terriers were known as the 'rat terrier' in Victorian England for their exterminating skills.",
-   "The Manchester Terrier originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Manchester Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Manchester Terrier lifespan is 15-17 years, meaning families should plan for that full commitment when bringing one home."
+   "Manchester Terriers were bred for rat-killing and rabbit coursing.",
+   "The breed comes in two sizes: Standard and Toy.",
+   "Manchester Terriers are known for burrowing under blankets.",
+   "Manchester Terriers are always black and tan."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. A daily walk around the block is not \"exercise\" for a high-energy breed like the Manchester Terrier. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Manchester Terrier: their England origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to von willebrand's disease risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Manchester Terrier owner understands the breed's terrier-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Manchester Terrier (notably von willebrand's disease and  legg-calve-perthes) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Manchester Terriers are Miniature Pinschers or small Dobermans. They're a distinct English terrier breed. Another misconception is that they need a lot of grooming; their coat is very low-maintenance.",
+  "idealOwnerProfile": "Active families and individuals who want a sleek, smart, clean, low-maintenance terrier and an alert watchdog.",
+  "notGoodFor": "Homes with cats or small pets, families with toddlers, and people away for long hours.",
+  "groomingGuide": "The short, smooth, glossy coat needs weekly brushing with a soft brush or hound glove. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Manchester Terrier can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Manchester Terrier a good family dog?"
+    "question": "Are Manchester Terriers good family dogs?",
+    "answer": "Yes, for families with older children. They're devoted and playful."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Manchester Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Manchester Terrier need?"
+    "question": "Do Manchester Terriers shed?",
+    "answer": "Lightly. Weekly brushing helps."
    },
    {
-    "answer": "Manchester Terriers are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Manchester Terriers easy to train?"
+    "question": "What's the difference between a Standard and Toy Manchester?",
+    "answer": "Size: Toys weigh under 12 pounds; Standards are 12 to 22 pounds."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Manchester Terriers shed?"
+    "question": "Are Manchester Terriers easy to train?",
+    "answer": "They're intelligent and fairly biddable, but can be stubborn."
    },
    {
-    "answer": "The typical Manchester Terrier lifespan is 15-17 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: von willebrand's disease, legg-calve-perthes, hypothyroidism.",
-    "question": "What is the lifespan of a Manchester Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Manchester Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Manchester Terrier is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Manchester Terrier good with other dogs?"
+    "question": "How long do Manchester Terriers live?",
+    "answer": "Typically 15 to 17 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Bedlington Terrier",
@@ -11308,7 +11301,7 @@
   "slug": "wirehaired-vizsla",
   "breedGroup": "Sporting",
   "originCountry": "Hungary",
-  "yearRecognized": null,
+  "yearRecognized": 2014,
   "sizeCategory": "Medium",
   "weightRange": "45-65 lbs",
   "heightRange": "21.5-25 in",
@@ -11326,60 +11319,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Hand-stripping periodically",
-  "commonHealthIssues": "Hip dysplasia, eye conditions, hyperuricosuria",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Wirehaired Vizsla's life stage and medium size. Active Wirehaired Vizslas burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Wirehaired Vizslas are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Wirehaired Vizsla learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Wirehaired Vizsla's lineage traces back to Hungary, where the breed was developed for tracking, flushing, and retrieving game alongside hunters in the field. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Sporting Group, originally bred to assist hunters with locating, flushing, or retrieving game, the Wirehaired Vizsla carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Wirehaired Vizsla is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Wirehaired Vizslas were developed in the 1930s to create a Vizsla with a more weather-resistant coat.",
-  "personalityDeepDive": "Owners who live with the Wirehaired Vizsla consistently describe them as gentle, loyal and trainable, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they bark occasionally, usually with reason. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Wirehaired Vizsla thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Wirehaired Vizsla is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Wirehaired Vizsla has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, hyperuricosuria. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, ideally running, swimming, or field work",
+  "groomingFrequency": "Brush weekly; occasional hand-stripping",
+  "commonHealthIssues": "Hip and elbow dysplasia, eye problems (entropion, PRA), hyperuricosuria, ear infections",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Working dogs may need more calories during hunting season. Keep your Wirehaired Vizsla lean and fit.",
+  "trainingNotes": "Wirehaired Vizslas are intelligent, eager to please, and quick to learn, but sensitive. Use gentle, positive, reward-based training and keep sessions fun. Socialize your puppy with people, dogs, and new places. Hunting, hunt tests, tracking, agility, and dock diving are excellent outlets.",
+  "history": "The Wirehaired Vizsla was developed in Hungary in the 1930s by hunters and falconers who wanted a dog with the smooth Vizsla's ability but a denser, wiry coat for working in cold weather, icy water, and thick cover. Breeders, led by Vasas József of the Csabai kennel, crossed smooth Vizslas with German Wirehaired Pointers, and possibly other breeds, then selected for the Vizsla's golden-rust color and gentle temperament.\n\nThe breed was recognized by the FCI in 1986. Wirehaired Vizslas came to North America in the 1970s, mainly through Canada. The AKC recognized the Wirehaired Vizsla in the Sporting Group in 2014. It is a versatile hunting breed that points, tracks, and retrieves on land and in water.",
+  "personalityDeepDive": "Wirehaired Vizslas are gentle, loyal, and trainable. They are affectionate and attached to their families, often called 'Velcro dogs' because they want to be close to their people. Most are good with children, other dogs, and visitors.\n\nThey are high-energy and athletic, with strong hunting instincts, and they need plenty of exercise and mental stimulation. Wirehaired Vizslas are intelligent and eager to please but sensitive, and they respond poorly to harsh handling.\n\nCompared with the smooth Vizsla, many find them slightly calmer and more reserved with strangers, but they are still energetic and need an active lifestyle.",
+  "livingWith": "A Wirehaired Vizsla needs an active family and daily vigorous exercise, such as running, hiking, swimming, or field work. A securely fenced yard is helpful. Keep them leashed in unfenced areas, because their hunting instinct may override recall.\n\nTheir wiry coat sheds little and is fairly easy to care for, and it handles cold and wet weather better than the smooth Vizsla's coat. They dislike being left alone for long periods and may develop separation anxiety or destructive behavior. They are not suited to apartments unless the owner is very active.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and a DNA test for hyperuricosuria, a condition that can cause bladder stones. Hip and elbow dysplasia are the most common orthopedic concerns.\n\nOther conditions seen in the breed include entropion and other eye problems, ear infections, and allergies. Wirehaired Vizslas are generally healthy and typically live 12 to 14 years.",
   "funFact": "Wirehaired Vizslas were developed in the 1930s to create a Vizsla with a more weather-resistant coat.",
-  "famousQuote": "\"Every Wirehaired Vizsla owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Hungary's rugged, bearded version of the Vizsla: a gentle, loyal, highly trainable all-weather hunting partner.",
   "popularity": 130,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:09:48.312",
   "funFacts": [
-   "Wirehaired Vizslas were developed in the 1930s to create a Vizsla with a more weather-resistant coat.",
-   "The Wirehaired Vizsla originated in Hungary, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Sporting Group breed, the Wirehaired Vizsla shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Wirehaired Vizsla lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The Wirehaired Vizsla was developed in Hungary in the 1930s.",
+   "Its wiry coat was bred for cold weather and icy water.",
+   "Wirehaired Vizslas are always golden rust in color.",
+   "The breed was recognized by the AKC in 2014."
   ],
-  "commonMisconceptions": "Sporting breeds aren't automatically calm \"family dogs.\" Field-bred lines especially carry serious drive and require real exercise, picking the wrong line for your lifestyle is a common mismatch. A daily walk around the block is not \"exercise\" for a high-energy breed like the Wirehaired Vizsla. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Wirehaired Vizsla: their Hungary origin and sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Wirehaired Vizsla owner understands the breed's sporting-group heritage from Hungary and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Wirehaired Vizsla (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping periodically. Coat care is centered on hand-stripping periodically. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That the Wirehaired Vizsla is just a Vizsla with a different coat. It's a separate breed with its own history and slightly different temperament. Another misconception is that it's a German Wirehaired Pointer; it's a Hungarian breed with the Vizsla's color.",
+  "idealOwnerProfile": "Active families and outdoorsy owners who want a gentle, loyal, trainable hunting or running companion.",
+  "notGoodFor": "Sedentary households, apartment dwellers, and people away for long hours.",
+  "groomingGuide": "The dense, wiry coat with a beard and eyebrows needs weekly brushing and occasional hand-stripping to remove dead hair. Wipe the beard after meals. Bathe occasionally. Check ears weekly for infection, especially after swimming, trim nails regularly, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Wirehaired Vizsla is generally an excellent family dog. With children they are excellent with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Wirehaired Vizsla a good family dog?"
+    "question": "Are Wirehaired Vizslas good family dogs?",
+    "answer": "Yes, for active families. They're gentle, loyal, and good with children."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Wirehaired Vizslas commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Wirehaired Vizsla need?"
+    "question": "Do Wirehaired Vizslas shed?",
+    "answer": "Lightly. Weekly brushing helps."
    },
    {
-    "answer": "Wirehaired Vizslas are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Wirehaired Vizslas easy to train?"
+    "question": "What's the difference between a Vizsla and a Wirehaired Vizsla?",
+    "answer": "The Wirehaired has a dense, wiry coat with a beard and is a separate breed."
    },
    {
-    "answer": "Their wiry coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Wirehaired Vizslas shed?"
+    "question": "How much exercise does a Wirehaired Vizsla need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Wirehaired Vizsla lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, hyperuricosuria.",
-    "question": "What is the lifespan of a Wirehaired Vizsla?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Wirehaired Vizslas live in an apartment?"
-   },
-   {
-    "answer": "The Wirehaired Vizsla is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Wirehaired Vizsla good with other dogs?"
+    "question": "How long do Wirehaired Vizslas live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Skye Terrier",
