@@ -7576,7 +7576,7 @@
   "slug": "saluki",
   "breedGroup": "Hound",
   "originCountry": "Middle East",
-  "yearRecognized": null,
+  "yearRecognized": 1927,
   "sizeCategory": "Large",
   "weightRange": "40-65 lbs",
   "heightRange": "23-28 in",
@@ -7594,60 +7594,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 2,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily with sprinting opportunities",
-  "groomingFrequency": "Weekly brushing, feathering maintenance",
-  "commonHealthIssues": "Heart conditions, hemangiosarcoma, hypothyroidism",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Saluki's life stage and large size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Salukis are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Saluki's lineage traces back to Middle East, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Saluki carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Saluki is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Salukis are one of the oldest known breeds, depicted in tombs of ancient Egypt.",
-  "personalityDeepDive": "Owners who live with the Saluki consistently describe them as gentle, dignified and independent, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they rarely bark, a quiet companion in most households. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Saluki thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Saluki is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Saluki has an average lifespan of 10-17 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: heart conditions, hemangiosarcoma, hypothyroidism. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus regular chances to run in a safe, fenced area",
+  "groomingFrequency": "Brush weekly; comb the feathering on ears and tail",
+  "commonHealthIssues": "Heart disease (cardiomyopathy), hemangiosarcoma, hypothyroidism, anesthesia sensitivity",
+  "dietNotes": "Feed a quality diet in measured portions. Salukis are naturally lean; ribs and hip bones may be visible in a fit dog. Some can be picky eaters.",
+  "trainingNotes": "Salukis are intelligent but independent and sensitive. Use gentle, positive, reward-based training with short sessions. Don't expect off-leash reliability. Socialize your puppy with people, dogs, and new places. Lure coursing and racing are excellent outlets.",
+  "history": "The Saluki is one of the oldest known dog breeds, developed in the Fertile Crescent and across the Middle East thousands of years ago. Dogs resembling Salukis appear in Egyptian tomb paintings, and some pharaohs' dogs were mummified. Bedouin tribes prized Salukis as hunting companions, using them, sometimes with falcons, to chase gazelle, hare, and fox across the desert. Islamic tradition held most dogs unclean, but the Saluki was considered special and was allowed in tents.\n\nSalukis came to England in the late 1800s and early 1900s, partly with British officers returning from the Middle East. The AKC recognized the Saluki in 1927. The breed comes in two coat types: feathered, with silky hair on the ears and tail, and smooth.",
+  "personalityDeepDive": "Salukis are gentle, dignified, and independent. They are devoted to their families but not overly demonstrative, and they are often reserved with strangers. Many are quiet and calm indoors, liking soft beds and comfortable furniture.\n\nAs sighthounds, they have a powerful chase instinct and may pursue anything that runs. Salukis are sensitive and respond poorly to harsh handling or loud, chaotic homes.\n\nThey are generally good with respectful children and other dogs, especially other sighthounds, but may not be safe with cats or small pets.",
+  "livingWith": "A Saluki needs space and a securely fenced yard where it can run. Fences should be tall, since Salukis can jump. They should never be trusted off-leash in unfenced areas; they can reach speeds over 40 miles per hour and will not come back once chasing. Invisible fencing is not suitable.\n\nSalukis are calm indoors and need soft bedding to protect their bony frames. They are sensitive to cold and may need a coat in winter. They shed little and have little doggy odor.",
+  "healthCareGuide": "Ask breeders for cardiac screening, an eye exam, and thyroid testing. Heart disease, especially cardiomyopathy, and hemangiosarcoma, a cancer, are significant concerns.\n\nSalukis, like other sighthounds, are sensitive to some anesthetics, so make sure your vet is aware. Normal blood values for Salukis can differ from other breeds, especially thyroid levels. Salukis typically live 10 to 17 years.",
   "funFact": "Salukis are one of the oldest known breeds, depicted in tombs of ancient Egypt.",
-  "famousQuote": "\"Every Saluki owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The royal dog of Egypt: an ancient, graceful sighthound built for speed and endurance, gentle and dignified at home.",
   "popularity": 135,
-  "lastUpdated": "2026-05-03 01:07:05.491",
+  "lastUpdated": "2026-11-29 00:11:02.425",
   "funFacts": [
-   "Salukis are one of the oldest known breeds, depicted in tombs of ancient Egypt.",
-   "The Saluki originated in Middle East, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Saluki shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Saluki lifespan is 10-17 years, meaning families should plan for that full commitment when bringing one home."
+   "Salukis appear in ancient Egyptian tomb paintings, and some were mummified.",
+   "Salukis can run faster than 40 miles per hour.",
+   "Bedouin tribes allowed Salukis inside their tents.",
+   "Salukis come in feathered and smooth coat varieties."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. Don't assume a \"moderate energy\" label like the Saluki's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Saluki: their Middle East origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to heart conditions risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. Owners who want a steady companion without committing to high-octane daily workouts. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Above all, the ideal Saluki owner understands the breed's hound-group heritage from Middle East and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Anyone unwilling to research the specific health risks common in the Saluki (notably heart conditions and  hemangiosarcoma) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing, feathering maintenance. Coat care is centered on weekly brushing, feathering maintenance. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Salukis are hyperactive because they're so fast. They're calm and quiet indoors. Another misconception is that they're unintelligent; they're independent thinkers.",
+  "idealOwnerProfile": "Experienced owners with secure fencing who want a graceful, gentle, quiet companion and enjoy lure coursing or running.",
+  "notGoodFor": "Homes with cats or small pets, owners who want an off-leash or obedient dog, and loud, chaotic households.",
+  "groomingGuide": "The smooth, silky coat needs weekly brushing with a soft brush or hound glove. Comb the feathering on the ears, legs, and tail to prevent tangles. Snoods can keep long ears clean at mealtimes. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "The Saluki can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Saluki a good family dog?"
+    "question": "Are Salukis good family dogs?",
+    "answer": "Yes, for calm families with older children. They're gentle but reserved."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Salukis commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Saluki need?"
+    "question": "Do Salukis shed?",
+    "answer": "Lightly. Weekly brushing helps."
    },
    {
-    "answer": "Salukis are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Salukis easy to train?"
+    "question": "Can Salukis be off-leash?",
+    "answer": "Only in securely fenced areas, because of their chase instinct."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Salukis shed?"
+    "question": "How fast can a Saluki run?",
+    "answer": "Over 40 miles per hour."
    },
    {
-    "answer": "The typical Saluki lifespan is 10-17 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: heart conditions, hemangiosarcoma, hypothyroidism.",
-    "question": "What is the lifespan of a Saluki?"
-   },
-   {
-    "answer": "They generally prefer a home with some outdoor space, though they can manage in larger apartments with committed daily exercise.",
-    "question": "Can Salukis live in an apartment?"
-   },
-   {
-    "answer": "The Saluki is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Saluki good with other dogs?"
+    "question": "How long do Salukis live?",
+    "answer": "Typically 10 to 17 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Clumber Spaniel",
@@ -11593,7 +11586,7 @@
   "slug": "english-toy-spaniel",
   "breedGroup": "Toy",
   "originCountry": "England",
-  "yearRecognized": null,
+  "yearRecognized": 1886,
   "sizeCategory": "Small",
   "weightRange": "8-14 lbs",
   "heightRange": "10-11 in",
@@ -11611,60 +11604,53 @@
   "goodWithCats": 4,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "Short daily walks",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Heart murmurs, patellar luxation, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the English Toy Spaniel's life stage and small size. Because their energy level is low, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "English Toy Spaniels are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their low energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The English Toy Spaniel's lineage traces back to England, where the breed was developed for serving as devoted companion animals to royalty, merchants, and city dwellers alike. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Toy Group, bred specifically as devoted human companions and lap dogs, the English Toy Spaniel carries hallmark traits of the group, visible in everything from how they move to how they read situations. The English Toy Spaniel is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: English Toy Spaniels are closely related to Cavaliers but have a more pushed-in face.",
-  "personalityDeepDive": "Owners who live with the English Toy Spaniel consistently describe them as gentle, playful and intelligent, a personality shaped by generations of purposeful breeding. In daily life this shows up as laid-back energy and a love of comfortable downtime, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are friendly with children when properly socialized, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the English Toy Spaniel thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged English Toy Spaniel is genuinely one of the best companions you can ask for.",
-  "livingWith": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and generally great with cats. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The English Toy Spaniel has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: heart murmurs, patellar luxation, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "Short daily walks and indoor play, about 20 to 30 minutes",
+  "groomingFrequency": "Brush 2 to 3 times a week",
+  "commonHealthIssues": "Heart disease (mitral valve disease), patellar luxation, brachycephalic airway problems, eye problems, dental disease",
+  "dietNotes": "Feed a quality toy-breed diet in small, measured portions. English Toys gain weight easily, which strains breathing and heart, so count treats. Smaller kibble may suit their short jaws.",
+  "trainingNotes": "English Toy Spaniels are intelligent but sensitive and can be stubborn. Use gentle, positive, reward-based training with short sessions. House-training needs patience and a consistent routine. Socialize your puppy with people, dogs, and new places to reduce shyness. Many enjoy therapy work and trick training.",
+  "history": "The English Toy Spaniel descends from the small toy spaniels kept by European nobility from at least the 16th century. In England, they were favorites of Mary, Queen of Scots, and especially King Charles I and King Charles II, who was so devoted to his spaniels that diarist Samuel Pepys complained he played with them instead of attending to business. The dogs became known as King Charles Spaniels, as they still are in Britain.\n\nIn the 19th century, breeders crossed the spaniels with flat-faced Asian breeds such as the Pug and Japanese Chin, producing the domed head and short muzzle of today's breed. The AKC recognized the English Toy Spaniel in 1886. In the 1920s, breeders recreated the older, longer-nosed type, which became the separate Cavalier King Charles Spaniel.",
+  "personalityDeepDive": "English Toy Spaniels are gentle, playful, and intelligent. They are affectionate and devoted to their families, often bonding closely with one person. Many are reserved or shy with strangers.\n\nThey are calm and quiet at home, content to snuggle in a lap, but they enjoy short bursts of play. English Toys are sensitive and do best in calm households with gentle handling.\n\nThey are usually good with other dogs and cats, and with older, respectful children. English Toys thrive on companionship and dislike being left alone for long periods.",
+  "livingWith": "English Toy Spaniels are excellent apartment dogs and need only light exercise. Their short muzzle makes them very sensitive to heat; exercise them in cool hours and keep them indoors on hot days. Use a harness rather than a collar.\n\nTheir long, silky coat sheds moderately and needs regular brushing. English Toys often snore and may be slow to house-train. Their prominent eyes can be injured in rough play. They are best for adults, seniors, or families with older children.",
+  "healthCareGuide": "Ask breeders for cardiac screening, patella evaluations, and an eye exam. Mitral valve disease, a heart condition, is common and often begins in middle age, so have your dog's heart checked regularly.\n\nOther concerns include brachycephalic airway problems, patellar luxation, cataracts, dental crowding and disease, and fused toes. English Toy Spaniels typically live 10 to 12 years.",
   "funFact": "English Toy Spaniels are closely related to Cavaliers but have a more pushed-in face.",
-  "famousQuote": "\"Every English Toy Spaniel owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The original 'King Charles' spaniel of English royalty: a gentle, playful, flat-faced lap dog in four classic colors.",
   "popularity": 134,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:11:02.425",
   "funFacts": [
-   "English Toy Spaniels are closely related to Cavaliers but have a more pushed-in face.",
-   "The English Toy Spaniel originated in England, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Toy Group breed, the English Toy Spaniel shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical English Toy Spaniel lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "In Britain, the English Toy Spaniel is called the King Charles Spaniel.",
+   "King Charles II was famously devoted to his toy spaniels.",
+   "The breed's four colors are named Blenheim, Prince Charles, King Charles, and Ruby.",
+   "English Toy Spaniels sometimes have fused toes, a breed quirk."
   ],
-  "commonMisconceptions": "Toy breeds are not fragile decorations. Treating them like accessories produces neurotic, anxious, snappy adults. They are real dogs and need socialization, training, and exercise like any other breed. Low energy doesn't mean zero exercise. Even calm breeds need consistent walks and mental stimulation to stay healthy and balanced. One specific point worth correcting about the English Toy Spaniel: their England origin and toy-group heritage shape behavior in ways the casual observer often misses, including their reaction to heart murmurs risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal English Toy Spaniel owner understands the breed's toy-group heritage from England and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Marathon trainers or anyone looking for a long-distance running partner. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the English Toy Spaniel (notably heart murmurs and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That the English Toy Spaniel is the same as the Cavalier King Charles Spaniel. They're separate breeds; English Toys have a domed head and flat face, while Cavaliers have a longer muzzle. Another misconception is that they need much exercise; short walks are enough.",
+  "idealOwnerProfile": "Adults, seniors, and calm families who want an affectionate, quiet, low-exercise lap dog.",
+  "notGoodFor": "Families with young children, hot climates without air conditioning, and owners who want an active or outgoing dog.",
+  "groomingGuide": "The long, silky coat needs brushing two or three times a week, especially on the ears, chest, legs, and feet. Bathe every few weeks. Clean facial folds and around the eyes gently. Trim nails and the hair between the paw pads, check ears, and brush teeth often.",
   "faqs": [
    {
-    "answer": "The English Toy Spaniel can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the English Toy Spaniel a good family dog?"
+    "question": "Are English Toy Spaniels good family dogs?",
+    "answer": "Yes, for calm families with older children."
    },
    {
-    "answer": "Short daily walks plus light play are usually enough; over-exertion can do more harm than good. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised English Toy Spaniels commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a English Toy Spaniel need?"
+    "question": "What's the difference between an English Toy Spaniel and a Cavalier?",
+    "answer": "English Toys have a domed head and flat face; Cavaliers are larger with a longer muzzle."
    },
    {
-    "answer": "English Toy Spaniels are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are English Toy Spaniels easy to train?"
+    "question": "Do English Toy Spaniels shed?",
+    "answer": "Yes, moderately. Regular brushing helps."
    },
    {
-    "answer": "Their long coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do English Toy Spaniels shed?"
+    "question": "How much exercise does an English Toy Spaniel need?",
+    "answer": "Short daily walks and indoor play."
    },
    {
-    "answer": "The typical English Toy Spaniel lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: heart murmurs, patellar luxation, eye problems.",
-    "question": "What is the lifespan of a English Toy Spaniel?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can English Toy Spaniels live in an apartment?"
-   },
-   {
-    "answer": "The English Toy Spaniel is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the English Toy Spaniel good with other dogs?"
+    "question": "How long do English Toy Spaniels live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Entlebucher Mountain Dog",
