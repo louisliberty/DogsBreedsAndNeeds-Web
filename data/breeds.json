@@ -12452,7 +12452,7 @@
   "slug": "cesky-terrier",
   "breedGroup": "Terrier",
   "originCountry": "Czech Republic",
-  "yearRecognized": null,
+  "yearRecognized": 2011,
   "sizeCategory": "Small",
   "weightRange": "14-24 lbs",
   "heightRange": "10-13 in",
@@ -12470,61 +12470,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "30-45 minutes daily",
-  "groomingFrequency": "Regular clipping every 6-8 weeks",
-  "commonHealthIssues": "Scottie cramp syndrome, cardiac issues, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Cesky Terrier's life stage and small size. Because their energy level is moderate, it's easy for this breed to become overweight; measure portions and skip the constant treat-feeding. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Cesky Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Their moderate energy means short, focused 10–15 minute training sessions yield the best results. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Cesky Terrier's lineage traces back to Czech Republic, where the breed was developed for going to ground after rats, foxes, and other vermin that threatened farms and homes. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Terrier Group, developed to dig out and dispatch vermin with bold, tenacious courage, the Cesky Terrier carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Cesky Terrier is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Cesky Terriers were created by a Czech geneticist who crossed Scotties with Sealyhams.",
-  "personalityDeepDive": "Owners who live with the Cesky Terrier consistently describe them as clever, adventurous and family-oriented, a personality shaped by generations of purposeful breeding. In daily life this shows up as balanced energy, playful when invited, calm when at rest, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, generally great with other dogs, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir compact size makes them easy to transport and accommodate, though it also means they can be fragile around very young children or large, rough-playing dogs. Above all, the Cesky Terrier thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Cesky Terrier is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Cesky Terrier has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: scottie cramp syndrome, cardiac issues, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Small breeds are particularly prone to dental disease; daily brushing or a vet-approved dental routine is one of the highest-impact things you can do for their long-term health.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush 2 to 3 times a week; clip every 6 to 8 weeks",
+  "commonHealthIssues": "Scottie cramp, heart problems, eye problems (lens luxation), patellar luxation",
+  "dietNotes": "Feed a quality diet in measured portions. Keep your Cesky lean to protect its back, and count treats.",
+  "trainingNotes": "Cesky Terriers are intelligent and fairly eager to please but can be stubborn. Use positive, reward-based training with short, varied sessions. Socialize your puppy with people, dogs, and new places. Earthdog, barn hunt, agility, and rally are good outlets. Keep sessions upbeat and reward-based; harsh corrections backfire.",
+  "history": "The Cesky Terrier (pronounced 'CHESS-kee') was developed in Czechoslovakia in the 1940s by geneticist František Horák, who crossed the Sealyham Terrier with the Scottish Terrier. Horák wanted a lighter, narrower terrier that could hunt foxes, badgers, and rabbits in dense forests and go to ground, while being easier to handle in packs than more aggressive terriers.\n\nThe breed was recognized by the FCI in 1963. Cesky Terriers came to the United States in the 1980s, and the AKC recognized the breed in 2011. It is the national dog of the Czech Republic and remains rare.",
+  "personalityDeepDive": "Cesky Terriers are clever, adventurous, and family-oriented. They are affectionate with their families and usually good with children and other dogs, generally calmer and less aggressive than many terriers. Many are reserved with strangers at first.\n\nThey still have terrier traits: curiosity, tenacity, and a prey drive. Cesky Terriers are intelligent and fairly eager to please, making them more trainable than many terriers.\n\nThey make alert watchdogs and are protective of their families. Cesky Terriers thrive on companionship.",
+  "livingWith": "Cesky Terriers adapt well to apartments or houses and need moderate daily exercise. A securely fenced yard is helpful, but they dig. Keep them leashed in unfenced areas.\n\nTheir soft, silky coat sheds very little but needs regular grooming and clipping. Cesky Terriers have a long back and short legs, so discourage repeated jumping on and off furniture. They may chase cats or small pets unless raised with them.\n\nThey are sturdy and enjoy walks, hikes, and games. Many are content to relax at home after a good outing.",
+  "healthCareGuide": "Ask breeders for an eye exam, including a DNA test for primary lens luxation, as well as cardiac screening and patella evaluations. Scottie cramp, a neurological condition that causes muscle cramping during exercise or excitement, is seen in the breed but is usually not painful.\n\nOther conditions include heart problems and patellar luxation. Cesky Terriers typically live 12 to 15 years.",
   "funFact": "Cesky Terriers were created by a Czech geneticist who crossed Scotties with Sealyhams.",
-  "famousQuote": "\"Every Cesky Terrier owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A gentle Czech hunting terrier with a silky coat and long beard: clever, adventurous, family-oriented, and calmer than most terriers.",
   "popularity": 197,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:32:33.898",
   "funFacts": [
-   "Cesky Terriers were created by a Czech geneticist who crossed Scotties with Sealyhams.",
-   "The Cesky Terrier originated in Czech Republic, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Terrier Group breed, the Cesky Terrier shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "The Cesky Terrier is considered one of the lower-shedding breeds, which makes them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-   "A typical Cesky Terrier lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Cesky Terrier is the national dog of the Czech Republic.",
+   "The breed was developed by geneticist František Horák in the 1940s.",
+   "Cesky puppies are born black and lighten to gray-blue as they mature.",
+   "The Cesky Terrier was bred to hunt in packs."
   ],
-  "commonMisconceptions": "Terriers are often misread as small lap dogs because of their size. In personality they're tenacious, prey-driven, and quick to react, closer to a working dog in a small package than a true companion-bred toy. Don't assume a \"moderate energy\" label like the Cesky Terrier's means a couch-potato dog, moderate-energy breeds still need consistent daily activity to stay balanced and prevent boredom-driven habits. One specific point worth correcting about the Cesky Terrier: their Czech Republic origin and terrier-group heritage shape behavior in ways the casual observer often misses, including their reaction to scottie cramp syndrome risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Apartment dwellers, seniors, and families with older (gentle) children. Owners who want a steady companion without committing to high-octane daily workouts. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Cesky Terrier owner understands the breed's terrier-group heritage from Czech Republic and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Households where rough-and-tumble large dogs or very active toddlers might injure them. Owners at the extremes, people who want a true couch potato or a tireless endurance athlete should look at breeds outside the moderate-energy range. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the Cesky Terrier (notably scottie cramp syndrome and  cardiac issues) and budget for the preventive care that follows.",
-  "groomingGuide": "Regular clipping every 6-8 weeks. Coat care is centered on regular clipping every 6-8 weeks. Long coats mat quickly without consistent attention; line-brushing weekly prevents painful tangles. Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Cesky Terriers are as scrappy as other terriers. They're generally calmer and more sociable. Another misconception is that they're Scottish Terriers; they're a Czech breed developed from Scotties and Sealyhams.",
+  "idealOwnerProfile": "Families and individuals who want a gentle, clever, low-shedding terrier with a calmer temperament.",
+  "notGoodFor": "Homes with cats or small pets, owners unwilling to groom, and people who want an off-leash dog.",
+  "groomingGuide": "The soft, silky, slightly wavy coat is clipped short on the body and left long on the beard, eyebrows, legs, and underside. Brush two or three times a week and clip every six to eight weeks. Comb the beard and wipe it after meals. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Cesky Terrier is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Cesky Terrier a good family dog?"
+    "question": "Are Cesky Terriers good family dogs?",
+    "answer": "Yes. They're gentle, affectionate, and usually good with children."
    },
    {
-    "answer": "Plan on 30–60 minutes of daily activity, enough to take the edge off and keep them content. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Cesky Terriers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Cesky Terrier need?"
+    "question": "Do Cesky Terriers shed?",
+    "answer": "Very little, but their coat needs regular grooming."
    },
    {
-    "answer": "Cesky Terriers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Cesky Terriers easy to train?"
+    "question": "How do you pronounce Cesky?",
+    "answer": "CHESS-kee."
    },
    {
-    "answer": "Their long coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" The Cesky Terrier is considered a lower-shedding breed, which can make them a more workable choice for some allergy sufferers, though no dog is truly hypoallergenic.",
-    "question": "How much do Cesky Terriers shed?"
+    "question": "Are Cesky Terriers calmer than other terriers?",
+    "answer": "Generally yes, though they still have terrier traits."
    },
    {
-    "answer": "The typical Cesky Terrier lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: scottie cramp syndrome, cardiac issues, eye problems.",
-    "question": "What is the lifespan of a Cesky Terrier?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Cesky Terriers live in an apartment?"
-   },
-   {
-    "answer": "The Cesky Terrier is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Cesky Terrier good with other dogs?"
+    "question": "How long do Cesky Terriers live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "American Hairless Terrier",
@@ -13561,7 +13553,7 @@
   "slug": "belgian-laekenois",
   "breedGroup": "Herding",
   "originCountry": "Belgium",
-  "yearRecognized": null,
+  "yearRecognized": 2020,
   "sizeCategory": "Large",
   "weightRange": "55-65 lbs",
   "heightRange": "22-26 in",
@@ -13579,60 +13571,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 2,
   "apartmentSuitable": false,
-  "exerciseNeeds": "60-90 minutes daily",
-  "groomingFrequency": "Hand-stripping periodically",
-  "commonHealthIssues": "Hip dysplasia, eye problems, epilepsy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Belgian Laekenois's life stage and large size. Active Belgian Laekenoiss burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Belgian Laekenoiss are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired Belgian Laekenois learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Belgian Laekenois's lineage traces back to Belgium, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Belgian Laekenois carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Belgian Laekenois is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Belgian Laekenois is the rarest of the four Belgian shepherd varieties.",
-  "personalityDeepDive": "Owners who live with the Belgian Laekenois consistently describe them as alert, intelligent and protective, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and cautious around new people and benefits from careful introductions; they're vocal and quick to alert you to anything new. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Belgian Laekenois thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Belgian Laekenois is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.",
-  "healthCareGuide": "The Belgian Laekenois has an average lifespan of 10-12 years, which is their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye problems, epilepsy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "At least an hour of vigorous exercise daily, plus training or a job",
+  "groomingFrequency": "Brush every week or two; hand-strip occasionally",
+  "commonHealthIssues": "Hip and elbow dysplasia, eye problems (PRA), epilepsy, hypothyroidism",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Laekenois lean and fit. Very active dogs may need more calories. Count training treats, which add up quickly for such a food-motivated worker.",
+  "trainingNotes": "Belgian Laekenois are intelligent, eager to work, and quick to learn, but sensitive. Use positive, reward-based training and keep sessions varied. Socialize your puppy extensively with people, dogs, and new places. Herding, obedience, agility, tracking, and protection sports are excellent outlets.",
+  "history": "The Belgian Laekenois (pronounced 'LAK-en-wah') is one of four Belgian herding breeds, along with the Malinois, Tervuren, and Belgian Sheepdog. It is considered the oldest and rarest of the four. The breed is named after the Château de Laeken, a royal residence near Brussels, where shepherds grazed flocks for the Belgian royal family and Queen Marie Henriette reportedly favored the dogs.\n\nLaekenois guarded linen drying in the fields around Boom, near Antwerp, as well as herding sheep. They served as messenger dogs in both World Wars, and their numbers declined sharply. The AKC recognized the Belgian Laekenois in the Herding Group in 2020.",
+  "personalityDeepDive": "Belgian Laekenois are alert, intelligent, and protective. They are devoted to their families and often bond closely with one person. Many are reserved or suspicious with strangers and make excellent watchdogs.\n\nThey are high-energy, quick, and eager to work, with strong herding and guarding instincts. Laekenois are often described as calmer than the Malinois but still need plenty of activity.\n\nThey are usually good with children in their family, though they may herd them. Early, thorough socialization is essential. Laekenois thrive on activity and companionship. With their own people, many Laekenois are affectionate, playful, and sensitive to their owner's mood.",
+  "livingWith": "A Belgian Laekenois needs an active, experienced owner, daily vigorous exercise, and a securely fenced yard. They excel at herding, obedience, agility, tracking, and protection sports. A bored Laekenois may become destructive or anxious.\n\nTheir rough, tousled coat is weather-resistant and needs only occasional grooming. It sheds moderately. Laekenois handle cold well. They are not suited to apartments or homes where they would be alone for long hours.\n\nVisitors should be introduced carefully, since Laekenois are naturally protective. They do best when included in family life and given regular training.",
+  "healthCareGuide": "Ask breeders for OFA hip and elbow results, an eye exam, and thyroid testing. Hip and elbow dysplasia are common. Progressive retinal atrophy and epilepsy are also seen.\n\nBelgian Laekenois typically live 10 to 12 years. Regular checkups, dental care, and keeping your dog lean and fit support a long, active life.",
   "funFact": "Belgian Laekenois is the rarest of the four Belgian shepherd varieties.",
-  "famousQuote": "\"Every Belgian Laekenois owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The rarest and oldest of the four Belgian shepherds: a rough-coated, alert, intelligent, protective farm and linen guardian.",
   "popularity": 196,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:32:33.898",
   "funFacts": [
-   "Belgian Laekenois is the rarest of the four Belgian shepherd varieties.",
-   "The Belgian Laekenois originated in Belgium, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Belgian Laekenois shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Belgian Laekenois lifespan is 10-12 years, meaning families should plan for that full commitment when bringing one home."
+   "The Belgian Laekenois is the rarest of the four Belgian shepherd breeds.",
+   "The breed is named after the Château de Laeken, a Belgian royal residence.",
+   "Laekenois guarded linen drying in the fields near Antwerp.",
+   "The Laekenois became an AKC-recognized breed in 2020."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Belgian Laekenois. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Belgian Laekenois: their Belgium origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Belgian Laekenois owner understands the breed's herding-group heritage from Belgium and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Anyone unwilling to research the specific health risks common in the Belgian Laekenois (notably hip dysplasia and  eye problems) and budget for the preventive care that follows.",
-  "groomingGuide": "Hand-stripping periodically. Coat care is centered on hand-stripping periodically. A proper wiry coat is hand-stripped every few months; clipping changes the texture and color over time. Their wiry coat sheds at a manageable level with consistent brushing. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Laekenois are mixed-breed Belgian shepherds because of their scruffy coat. They're a distinct breed and the oldest of the Belgian shepherds. Another misconception is that they're calm couch dogs; they need lots of exercise.",
+  "idealOwnerProfile": "Experienced, active owners who want a loyal, protective, versatile working dog and enjoy training and dog sports.",
+  "notGoodFor": "First-time owners, sedentary households, apartment dwellers, and homes with frequent visitors.",
+  "groomingGuide": "The rough, wiry, tousled coat needs brushing every week or two and occasional hand-stripping to remove dead hair. Don't clip or trim the coat except to tidy the feet. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Belgian Laekenois is generally an excellent family dog. With children they are generally great with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Belgian Laekenois a good family dog?"
+    "question": "Are Belgian Laekenois good family dogs?",
+    "answer": "Yes, for experienced, active families. They're devoted and protective."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Belgian Laekenoiss commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Belgian Laekenois need?"
+    "question": "Do Belgian Laekenois shed?",
+    "answer": "Yes, moderately."
    },
    {
-    "answer": "Belgian Laekenoiss are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Belgian Laekenoiss easy to train?"
+    "question": "How do you pronounce Laekenois?",
+    "answer": "LAK-en-wah."
    },
    {
-    "answer": "Their wiry coat sheds at a manageable level with consistent brushing.",
-    "question": "How much do Belgian Laekenoiss shed?"
+    "question": "How much exercise does a Laekenois need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical Belgian Laekenois lifespan is 10-12 years. Their lifespan is typical for a dog this size, expect a full decade or so of companionship with attentive care. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye problems, epilepsy.",
-    "question": "What is the lifespan of a Belgian Laekenois?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Belgian Laekenoiss live in an apartment?"
-   },
-   {
-    "answer": "The Belgian Laekenois is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Belgian Laekenois good with other dogs?"
+    "question": "How long do Belgian Laekenois live?",
+    "answer": "Typically 10 to 12 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Biewer Terrier",
