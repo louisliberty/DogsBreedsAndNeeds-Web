@@ -9963,7 +9963,7 @@
   "slug": "german-pinscher",
   "breedGroup": "Working",
   "originCountry": "Germany",
-  "yearRecognized": null,
+  "yearRecognized": 2003,
   "sizeCategory": "Medium",
   "weightRange": "25-45 lbs",
   "heightRange": "17-20 in",
@@ -9981,60 +9981,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": true,
-  "exerciseNeeds": "60 minutes daily",
-  "groomingFrequency": "Weekly brushing",
-  "commonHealthIssues": "Hip dysplasia, eye conditions, Von Willebrand's disease",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the German Pinscher's life stage and medium size. Active German Pinschers burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "German Pinschers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their very high energy, training sessions are most productive after exercise, not before, a tired German Pinscher learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The German Pinscher's lineage traces back to Germany, where the breed was developed for pulling, guarding, hauling, and protecting human livelihood. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Working Group, bred for guarding, pulling carts, and other demanding jobs that require physical and mental strength, the German Pinscher carries hallmark traits of the group, visible in everything from how they move to how they read situations. The German Pinscher is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: German Pinschers nearly went extinct after WWII and were revived from a single female.",
-  "personalityDeepDive": "Owners who live with the German Pinscher consistently describe them as courageous, intelligent and vivacious, a personality shaped by generations of purposeful breeding. In daily life this shows up as near-tireless drive that demands serious daily outlets, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they bark occasionally, usually with reason. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the German Pinscher thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged German Pinscher is genuinely one of the best companions you can ask for.",
-  "livingWith": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they bark occasionally, usually with reason, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The German Pinscher has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, eye conditions, von willebrand's disease. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "At least an hour of vigorous exercise and play daily",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Hip dysplasia, von Willebrand's disease, eye problems (cataracts), heart disease, thyroid disease",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your German Pinscher lean and muscular.",
+  "trainingNotes": "German Pinschers are intelligent and learn quickly but can be strong-willed. Use consistent, positive, reward-based training and start early. Socialize your puppy extensively with people, dogs, and new places. Agility, obedience, rally, tracking, and barn hunt are excellent outlets.",
+  "history": "The German Pinscher is an old German breed developed as a farm dog and ratter. It shares ancestry with the Standard Schnauzer; in the 1800s, smooth-coated and wire-coated puppies appeared in the same litters, and the smooth ones became known as German Pinschers. The breed helped create the Doberman Pinscher and Miniature Pinscher.\n\nThe German Pinscher nearly disappeared after the World Wars. In the 1950s, German breeder Werner Jung gathered the few remaining dogs, including some smuggled from East Germany, and crossed in oversized Miniature Pinschers to rebuild the breed. German Pinschers came to the United States in the 1980s, and the AKC recognized the breed in the Working Group in 2003.",
+  "personalityDeepDive": "German Pinschers are courageous, intelligent, and vivacious. They are devoted to their families and often affectionate and playful. Many are wary of strangers and make alert, protective watchdogs.\n\nThey are energetic, quick, and clever, with a strong prey drive. German Pinschers are independent and can be strong-willed and dominant, so they need confident, consistent owners.\n\nSome are dog-selective, especially with dogs of the same sex, and they may not be safe with cats or small pets. With enough exercise and training, they are spirited, loyal companions.",
+  "livingWith": "German Pinschers adapt to apartments or houses as long as they get daily vigorous exercise and mental stimulation. A securely fenced yard is helpful, but they may jump or dig. Keep them leashed in unfenced areas.\n\nTheir short, smooth coat is easy to care for, but they are sensitive to cold. German Pinschers can be destructive or vocal if bored. They do best with older children and experienced owners.\n\nThey are agile and athletic, so many enjoy running, hiking, and dog sports with their owners. Puzzle toys, scent games, and short training sessions help burn mental energy on rainy days. German Pinschers like to be with their people and don't do well left alone for long hours.",
+  "healthCareGuide": "Ask breeders for OFA hip results, an eye exam, cardiac screening, thyroid testing, and a DNA test for von Willebrand's disease, a bleeding disorder. Hip dysplasia and cataracts are the most common concerns.\n\nOther conditions seen in the breed include heart disease and thyroid disease. German Pinschers are generally healthy and typically live 12 to 14 years. Regular vet checkups, dental care, and keeping your dog at a healthy weight go a long way toward a long life.",
   "funFact": "German Pinschers nearly went extinct after WWII and were revived from a single female.",
-  "famousQuote": "\"Every German Pinscher owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "The ancestor of the Doberman and Miniature Pinscher: a courageous, intelligent, vivacious German farm dog.",
   "popularity": 139,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:12:23.014",
   "funFacts": [
-   "German Pinschers nearly went extinct after WWII and were revived from a single female.",
-   "The German Pinscher originated in Germany, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Working Group breed, the German Pinscher shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical German Pinscher lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The German Pinscher is an ancestor of the Doberman Pinscher and Miniature Pinscher.",
+   "German Pinschers and Standard Schnauzers once appeared in the same litters.",
+   "The breed was rebuilt in the 1950s from just a few remaining dogs.",
+   "German Pinschers were recognized by the AKC in 2003."
   ],
-  "commonMisconceptions": "Working breeds are often mistaken for guard-only dogs or \"tough\" breeds suited to anyone strong. In reality they're sensitive, deeply bonded animals that suffer in homes that treat them as security equipment instead of family. A daily walk around the block is not \"exercise\" for a high-energy breed like the German Pinscher. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the German Pinscher: their Germany origin and working-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal German Pinscher owner understands the breed's working-group heritage from Germany and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Anyone unwilling to research the specific health risks common in the German Pinscher (notably hip dysplasia and  eye conditions) and budget for the preventive care that follows.",
-  "groomingGuide": "Weekly brushing. Coat care is centered on weekly brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That German Pinschers are Doberman mixes or small Dobermans. They're an older breed that helped create the Doberman. Another misconception is that they're easy dogs because of their size; they're energetic and strong-willed.",
+  "idealOwnerProfile": "Experienced, active owners who want a smart, spirited, protective medium-sized dog and enjoy training and dog sports.",
+  "notGoodFor": "First-time owners, homes with cats or small pets, sedentary households, and people away for long hours.",
+  "groomingGuide": "The short, dense, glossy coat needs weekly brushing with a rubber curry or hound glove. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the German Pinscher is generally an excellent family dog. With children they are generally great with children, and they bark occasionally, usually with reason. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the German Pinscher a good family dog?"
+    "question": "Are German Pinschers good family dogs?",
+    "answer": "Yes, for experienced families with older children. They're devoted and playful."
    },
    {
-    "answer": "At least 90 minutes of vigorous daily activity is the bare minimum, and ideally a job or sport to channel their drive. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised German Pinschers commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a German Pinscher need?"
+    "question": "Do German Pinschers shed?",
+    "answer": "Lightly. Weekly brushing helps."
    },
    {
-    "answer": "German Pinschers are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are German Pinschers easy to train?"
+    "question": "Are German Pinschers good guard dogs?",
+    "answer": "Yes. They're alert and protective."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do German Pinschers shed?"
+    "question": "How much exercise does a German Pinscher need?",
+    "answer": "At least an hour of vigorous exercise daily."
    },
    {
-    "answer": "The typical German Pinscher lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, eye conditions, von willebrand's disease.",
-    "question": "What is the lifespan of a German Pinscher?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can German Pinschers live in an apartment?"
-   },
-   {
-    "answer": "The German Pinscher is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the German Pinscher good with other dogs?"
+    "question": "How long do German Pinschers live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Sealyham Terrier",
@@ -10269,7 +10262,7 @@
   "slug": "icelandic-sheepdog",
   "breedGroup": "Herding",
   "originCountry": "Iceland",
-  "yearRecognized": null,
+  "yearRecognized": 2010,
   "sizeCategory": "Medium",
   "weightRange": "25-30 lbs",
   "heightRange": "16.5-18 in",
@@ -10287,60 +10280,53 @@
   "goodWithCats": 3,
   "strangerFriendliness": 4,
   "apartmentSuitable": true,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, patellar luxation, eye problems",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Icelandic Sheepdog's life stage and medium size. Active Icelandic Sheepdogs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Icelandic Sheepdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Icelandic Sheepdog learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their naturally social disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Icelandic Sheepdog's lineage traces back to Iceland, where the breed was developed for moving and managing livestock through brains, instinct, and stamina. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Herding Group, developed to control the movement of livestock through stamina, intelligence, and instinctive 'eye', the Icelandic Sheepdog carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Icelandic Sheepdog is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Icelandic Sheepdogs are Iceland's only native dog breed, brought by Vikings.",
-  "personalityDeepDive": "Owners who live with the Icelandic Sheepdog consistently describe them as cheerful, friendly and inquisitive, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is eager to learn and quick to pick up new commands.\n\nWith family they are excellent with children, generally great with other dogs, and generally great with new people; they're vocal and quick to alert you to anything new. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Icelandic Sheepdog thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Icelandic Sheepdog is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.\n\nWithin the household, expect a dog who is excellent with kids when both are taught to respect each other and friendly with cats when properly socialized. On the noise front, they're vocal and quick to alert you to anything new, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Icelandic Sheepdog has an average lifespan of 12-14 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, patellar luxation, eye problems. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush 2 to 3 times a week; daily during seasonal sheds",
+  "commonHealthIssues": "Hip dysplasia, patellar luxation, cataracts, distichiasis, cryptorchidism",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Keep your Icelandic lean and fit, and count treats.",
+  "trainingNotes": "Icelandic Sheepdogs are intelligent and eager to please, and they respond well to positive, reward-based training. Keep sessions fun and varied. Socialize your puppy with people, dogs, and new places. Teach a 'quiet' cue early. Herding, agility, obedience, rally, and trick training are excellent outlets.",
+  "history": "The Icelandic Sheepdog is Iceland's only native dog breed. Its ancestors arrived with Viking settlers around 874 to 930 AD, and for more than a thousand years these spitz-type dogs herded sheep, cattle, and horses on Iceland's farms. They worked by barking to move livestock and to warn of eagles and other threats, and they also helped find lost sheep in snow.\n\nThe breed nearly disappeared in the late 1800s after an outbreak of canine distemper and an earlier plague, along with a heavy dog tax. In the 1950s and 1960s, Englishman Mark Watson and Icelandic breeders worked to save it, and the Icelandic Kennel Club was founded in 1969 partly to protect the breed. The AKC recognized the Icelandic Sheepdog in the Herding Group in 2010.",
+  "personalityDeepDive": "Icelandic Sheepdogs are cheerful, friendly, and inquisitive. They love people, including strangers, and are usually excellent with children and other pets. They make poor guard dogs but alert, vocal watchdogs.\n\nThey are energetic, playful, and intelligent, and they want to be involved in everything their family does. Many follow their owners from room to room. Icelandics are sensitive and respond best to positive handling.\n\nAs herders, they bark to communicate and may try to herd children or pets. They thrive on companionship and dislike being left alone for long periods.",
+  "livingWith": "Icelandic Sheepdogs adapt to houses or apartments if they get daily exercise and mental stimulation. A fenced yard is helpful. They love cold weather and snow, and they need shade and cooling in hot climates.\n\nTheir thick double coat comes in short and long varieties and sheds year-round and heavily twice a year. Icelandics are very vocal, so teach a 'quiet' cue early; they may not suit close neighbors. They do best with families who are home much of the day.",
+  "healthCareGuide": "Ask breeders for OFA hip results, patella evaluations, and an eye exam. Hip dysplasia is the most common orthopedic concern. Eye problems include cataracts and distichiasis (extra eyelashes).\n\nOther conditions seen in the breed include cryptorchidism (retained testicles) and allergies. Icelandic Sheepdogs are generally healthy and typically live 12 to 14 years.",
   "funFact": "Icelandic Sheepdogs are Iceland's only native dog breed, brought by Vikings.",
-  "famousQuote": "\"Every Icelandic Sheepdog owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Iceland's only native breed: a cheerful, friendly, inquisitive spitz that came over with the Vikings.",
   "popularity": 138,
-  "lastUpdated": "2026-05-03 01:07:05.494",
+  "lastUpdated": "2026-11-29 00:12:23.014",
   "funFacts": [
-   "Icelandic Sheepdogs are Iceland's only native dog breed, brought by Vikings.",
-   "The Icelandic Sheepdog originated in Iceland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Herding Group breed, the Icelandic Sheepdog shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Icelandic Sheepdog lifespan is 12-14 years, meaning families should plan for that full commitment when bringing one home."
+   "The Icelandic Sheepdog is Iceland's only native dog breed.",
+   "Its ancestors arrived in Iceland with Viking settlers more than 1,000 years ago.",
+   "Icelandic Sheepdogs often have double dewclaws on their hind legs.",
+   "Icelandics herd by barking, rather than by nipping or staring."
   ],
-  "commonMisconceptions": "People assume any herding dog will \"just adapt\" to a sedentary household. They won't, under-stimulated herding breeds frequently develop nipping, spinning, and obsessive behaviors. They need a job, even a structured one like nose work or trick training. A daily walk around the block is not \"exercise\" for a high-energy breed like the Icelandic Sheepdog. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Icelandic Sheepdog: their Iceland origin and herding-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Adaptable enough for apartment living when daily exercise is non-negotiable. Above all, the ideal Icelandic Sheepdog owner understands the breed's herding-group heritage from Iceland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Icelandic Sheepdog (notably hip dysplasia and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Their double coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Icelandic Sheepdogs are guard dogs. They're friendly with everyone. Another misconception is that they're small Huskies; they're herding dogs with a different history and temperament.",
+  "idealOwnerProfile": "Active families and individuals in cooler climates who want a friendly, cheerful, trainable companion and don't mind shedding or barking.",
+  "notGoodFor": "People who dislike dog hair, close neighbors who dislike barking, hot climates without air conditioning, and owners away for long hours.",
+  "groomingGuide": "The thick, waterproof double coat needs brushing two or three times a week with a slicker brush and undercoat rake, and daily brushing during heavy sheds. Never shave an Icelandic's coat. Bathe occasionally and dry thoroughly. Icelandics have double dewclaws on the hind legs, so trim all nails regularly. Check ears and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Icelandic Sheepdog is generally an excellent family dog. With children they are excellent with children, and they're vocal and quick to alert you to anything new. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Icelandic Sheepdog a good family dog?"
+    "question": "Are Icelandic Sheepdogs good family dogs?",
+    "answer": "Yes. They're cheerful, friendly, and excellent with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Icelandic Sheepdogs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Icelandic Sheepdog need?"
+    "question": "Do Icelandic Sheepdogs shed?",
+    "answer": "Yes, a lot, especially twice a year."
    },
    {
-    "answer": "Icelandic Sheepdogs are eager to learn and quick to pick up new commands. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Icelandic Sheepdogs easy to train?"
+    "question": "Do Icelandic Sheepdogs bark a lot?",
+    "answer": "Yes. They herd by barking and are very vocal."
    },
    {
-    "answer": "Their double coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Icelandic Sheepdogs shed?"
+    "question": "How much exercise does an Icelandic Sheepdog need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Icelandic Sheepdog lifespan is 12-14 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, patellar luxation, eye problems.",
-    "question": "What is the lifespan of a Icelandic Sheepdog?"
-   },
-   {
-    "answer": "They can adapt to apartment living when their daily activity needs are met, but a tired dog is the real prerequisite, not square footage.",
-    "question": "Can Icelandic Sheepdogs live in an apartment?"
-   },
-   {
-    "answer": "The Icelandic Sheepdog is generally great with other dogs. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Icelandic Sheepdog good with other dogs?"
+    "question": "How long do Icelandic Sheepdogs live?",
+    "answer": "Typically 12 to 14 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Kerry Blue Terrier",
