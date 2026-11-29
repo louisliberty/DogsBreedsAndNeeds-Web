@@ -11948,7 +11948,7 @@
   "slug": "finnish-spitz",
   "breedGroup": "Non-Sporting",
   "originCountry": "Finland",
-  "yearRecognized": null,
+  "yearRecognized": 1988,
   "sizeCategory": "Medium",
   "weightRange": "20-33 lbs",
   "heightRange": "15.5-20 in",
@@ -11966,60 +11966,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 3,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Brushing 2-3 times per week",
-  "commonHealthIssues": "Hip dysplasia, patellar luxation, epilepsy",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Finnish Spitz's life stage and medium size. Active Finnish Spitzs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Small breeds can be prone to hypoglycemia as puppies, multiple smaller meals per day during the first six months helps prevent it.",
-  "trainingNotes": "Finnish Spitzs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Finnish Spitz learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Specifically work on a \"quiet\" cue from puppyhood, left untrained, this breed's vocal nature can become a real lifestyle issue.",
-  "history": "The Finnish Spitz's lineage traces back to Finland, where the breed was developed for filling a variety of specialized roles before joining the modern companion-dog landscape. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Non-Sporting Group, a diverse category of breeds that don't fit neatly into the other working classifications, the Finnish Spitz carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Finnish Spitz is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Finland holds barking competitions for Finnish Spitz, the winner can bark 160+ times per minute.",
-  "personalityDeepDive": "Owners who live with the Finnish Spitz consistently describe them as friendly, good-natured and vocal, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is trainable with patience, consistency, and motivating rewards.\n\nWith family they are generally great with children, friendly with other dogs when properly socialized, and friendly with new people when properly socialized; they are highly vocal, expect baying, howling, or talkative chatter. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir medium build strikes a practical balance, sturdy enough for active families, manageable enough for most living situations. Above all, the Finnish Spitz thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Finnish Spitz is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is generally great with kids and cautious around cats and benefits from careful introductions. On the noise front, they are highly vocal, expect baying, howling, or talkative chatter, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Finnish Spitz has an average lifespan of 13-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: hip dysplasia, patellar luxation, epilepsy. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Watch their weight closely, even a few extra pounds shortens lifespan and worsens any joint or cardiac issues.",
+  "exerciseNeeds": "About an hour of walks, play, and games daily",
+  "groomingFrequency": "Brush weekly; daily during seasonal sheds",
+  "commonHealthIssues": "Hip dysplasia, patellar luxation, epilepsy, diabetes",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Finnish Spitz are often light eaters. Keep them lean, and count treats.",
+  "trainingNotes": "Finnish Spitz are intelligent but independent and sensitive. Use positive, reward-based training with short, varied sessions, and avoid repetition. Socialize your puppy with people, dogs, and new places. Teach a 'quiet' cue early. Agility, rally, barn hunt, and nose work are good outlets.",
+  "history": "The Finnish Spitz is an ancient spitz breed whose ancestors traveled with the Finno-Ugric peoples who settled Finland thousands of years ago. Finnish hunters used it to hunt game birds such as capercaillie and black grouse: the dog finds a bird in a tree, then barks loudly and rhythmically, sometimes over 100 times a minute, to hold the bird's attention until the hunter arrives. Smaller dogs, like the Finnish Spitz, also hunted squirrels, elk, and bears.\n\nBy the late 1800s, crossbreeding had nearly eliminated the pure type. Two Helsinki sportsmen, Hugo Sandberg and Hugo Roos, saw the dogs while hunting and worked to preserve them. The Finnish Kennel Club recognized the breed in 1892, and it is now the national dog of Finland. The AKC recognized the Finnish Spitz in the Non-Sporting Group in 1988.",
+  "personalityDeepDive": "Finnish Spitz are friendly, good-natured, and vocal. They are affectionate with their families and usually excellent with children. Many are reserved with strangers at first and make alert watchdogs.\n\nThey are lively, independent, and curious, with a strong hunting instinct. Finnish Spitz are intelligent but can be stubborn and sensitive, and they respond poorly to harsh handling.\n\nThey are famous for barking; in Finland, there are competitions to crown the 'King Barker'. Finnish Spitz thrive on companionship and may become noisy or destructive if bored.",
+  "livingWith": "A Finnish Spitz needs an active family, daily exercise, and a securely fenced yard. Keep them leashed in unfenced areas, because they may chase birds or small animals.\n\nTheir thick double coat sheds year-round and heavily once or twice a year. Finnish Spitz handle cold well but need shade and cooling in hot weather. They are very vocal, so teach a 'quiet' cue early; they may not suit apartments or close neighbors.\n\nThey are clean dogs with little odor, and many enjoy hikes, games, and outdoor adventures with their families.",
+  "healthCareGuide": "Ask breeders for OFA hip results, patella evaluations, and an eye exam. Hip dysplasia and patellar luxation are the most common orthopedic concerns. Epilepsy and diabetes are also seen in the breed.\n\nFinnish Spitz are generally healthy and typically live 13 to 15 years.",
   "funFact": "Finland holds barking competitions for Finnish Spitz, the winner can bark 160+ times per minute.",
-  "famousQuote": "\"Every Finnish Spitz owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "Finland's national dog and the 'barking bird dog': a fox-like, golden-red spitz that is friendly, good-natured, and very vocal.",
   "popularity": 194,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:31:52.072",
   "funFacts": [
-   "Finland holds barking competitions for Finnish Spitz, the winner can bark 160+ times per minute.",
-   "The Finnish Spitz originated in Finland, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Non-Sporting Group breed, the Finnish Spitz shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Finnish Spitz lifespan is 13-15 years, meaning families should plan for that full commitment when bringing one home."
+   "The Finnish Spitz is the national dog of Finland.",
+   "Finnish Spitz can bark over 100 times a minute when hunting.",
+   "Finland holds competitions to crown a 'King Barker'.",
+   "Finnish Spitz puppies look like little foxes."
   ],
-  "commonMisconceptions": "Because the Non-Sporting Group is so diverse, generalizations about them rarely hold. Each breed in this group has its own purpose and needs, assuming one Non-Sporting breed is like another is a setup for surprise. A daily walk around the block is not \"exercise\" for a high-energy breed like the Finnish Spitz. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Finnish Spitz: their Finland origin and non-sporting-group heritage shape behavior in ways the casual observer often misses, including their reaction to hip dysplasia risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Active individuals or families with moderate space. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. First-time and seasoned owners alike, provided they commit to consistent positive-reinforcement training. Families with respectful children are usually a great fit. Above all, the ideal Finnish Spitz owner understands the breed's non-sporting-group heritage from Finland and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Owners looking for a tiny lap dog or a giant guardian. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Anyone who plans to skip foundational obedience entirely, even an \"easy\" breed needs structure to thrive. Apartment dwellers in noise-restrictive buildings, or owners who need long stretches of quiet for work-from-home calls. Owners who can't tolerate hair on furniture, clothing, and floors year-round. Anyone unwilling to research the specific health risks common in the Finnish Spitz (notably hip dysplasia and  patellar luxation) and budget for the preventive care that follows.",
-  "groomingGuide": "Brushing 2-3 times per week. Coat care is centered on brushing 2-3 times per week. Never shave a double coat, it disrupts the breed's natural temperature regulation and rarely grows back correctly. Their double coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed. Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Finnish Spitz bark for no reason. Barking is their hunting job, though training helps manage it. Another misconception is that they're Shiba Inus; they're a separate Finnish breed.",
+  "idealOwnerProfile": "Active families and individuals who want a friendly, fox-like, independent dog and don't mind barking.",
+  "notGoodFor": "Apartment dwellers, close neighbors who dislike barking, owners who want a highly obedient dog, and hot climates without air conditioning.",
+  "groomingGuide": "The thick double coat, with a harsh outer coat and soft undercoat, needs weekly brushing with a slicker brush and undercoat rake, and daily brushing during heavy sheds. Never shave or trim the coat. Bathe occasionally. Trim nails regularly, check ears, and brush teeth.",
   "faqs": [
    {
-    "answer": "Yes, the Finnish Spitz is generally an excellent family dog. With children they are generally great with children, and they are highly vocal, expect baying, howling, or talkative chatter. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Finnish Spitz a good family dog?"
+    "question": "Are Finnish Spitz good family dogs?",
+    "answer": "Yes. They're friendly, good-natured, and excellent with children."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Finnish Spitzs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Finnish Spitz need?"
+    "question": "Do Finnish Spitz bark a lot?",
+    "answer": "Yes. Barking is their hunting job, so training is important."
    },
    {
-    "answer": "Finnish Spitzs are trainable with patience, consistency, and motivating rewards. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Finnish Spitzs easy to train?"
+    "question": "Do Finnish Spitz shed?",
+    "answer": "Yes, especially once or twice a year."
    },
    {
-    "answer": "Their double coat sheds heavily; regular brushing and a quality vacuum are non-negotiable parts of life with this breed.",
-    "question": "How much do Finnish Spitzs shed?"
+    "question": "How much exercise does a Finnish Spitz need?",
+    "answer": "About an hour of walks, play, and games daily."
    },
    {
-    "answer": "The typical Finnish Spitz lifespan is 13-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: hip dysplasia, patellar luxation, epilepsy.",
-    "question": "What is the lifespan of a Finnish Spitz?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Finnish Spitzs live in an apartment?"
-   },
-   {
-    "answer": "The Finnish Spitz is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Finnish Spitz good with other dogs?"
+    "question": "How long do Finnish Spitz live?",
+    "answer": "Typically 13 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Finnish Lapphund",
@@ -12829,7 +12822,7 @@
   "slug": "azawakh",
   "breedGroup": "Hound",
   "originCountry": "West Africa",
-  "yearRecognized": null,
+  "yearRecognized": 2019,
   "sizeCategory": "Large",
   "weightRange": "33-55 lbs",
   "heightRange": "23.5-29 in",
@@ -12847,60 +12840,53 @@
   "goodWithCats": 2,
   "strangerFriendliness": 1,
   "apartmentSuitable": false,
-  "exerciseNeeds": "45-60 minutes daily",
-  "groomingFrequency": "Occasional brushing",
-  "commonHealthIssues": "Seizures, autoimmune issues, spondylosis",
-  "dietNotes": "Feed a high-quality, AAFCO-certified diet appropriate for the Azawakh's life stage and large size. Active Azawakhs burn meaningful calories, match portions to their actual workload, not generic feeding-chart numbers. Large and giant breeds need a \"large breed\" puppy formula until growth completes (12–24 months) to support proper joint development.",
-  "trainingNotes": "Azawakhs are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections; this breed in particular shuts down or grows resistant under harsh handling. Because of their high energy, training sessions are most productive after exercise, not before, a tired Azawakh learns faster than a fresh one. Early, frequent, and varied socialization between 8 and 16 weeks is critical, especially given their more reserved disposition toward strangers. Their generally measured vocalizations make impulse-control training easier than with more vocal breeds.",
-  "history": "The Azawakh's lineage traces back to West Africa, where the breed was developed for pursuing quarry across distance using their nose, eyes, or both. Centuries of selective work shaped the temperament, structure, and instincts you see in the breed today, and many of those original drives remain, even in dogs that will spend their lives as family companions.\n\nAs a member of the Hound Group, developed to hunt by scent or sight with stamina and independent drive, the Azawakh carries hallmark traits of the group, visible in everything from how they move to how they read situations. The Azawakh is one of the rarer breeds on the AKC roster, which means finding a responsible breeder takes more patience and travel, but also that the breed has avoided much of the damage done by mass-market puppy production.\n\nAn often-cited piece of breed history: Azawakhs are named after the Azawakh Valley in the Sahara and can withstand extreme heat.",
-  "personalityDeepDive": "Owners who live with the Azawakh consistently describe them as loyal, independent and deeply affectionate, a personality shaped by generations of purposeful breeding. In daily life this shows up as strong daily energy that needs consistent, vigorous activity, paired with a temperament that is highly independent thinkers that train best when work feels purposeful.\n\nWith family they are friendly with children when properly socialized, friendly with other dogs when properly socialized, and not naturally suited to new people and requires expert handling around them; they rarely bark, a quiet companion in most households. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nTheir large size means everything from food bills to leash control matters; they're a real physical presence in the home. Above all, the Azawakh thrives when their physical and mental needs are taken seriously, under-stimulated, even the gentlest individuals can develop frustrating habits, while a well-exercised, mentally engaged Azawakh is genuinely one of the best companions you can ask for.",
-  "livingWith": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.\n\nWithin the household, expect a dog who is friendly with kids when properly socialized and cautious around cats and benefits from careful introductions. On the noise front, they rarely bark, a quiet companion in most households, important to factor in if you have close neighbors or work-from-home calls.\n\nTheir long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.",
-  "healthCareGuide": "The Azawakh has an average lifespan of 12-15 years, which is their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life.\n\nBreed-specific concerns to discuss with your vet include: seizures, autoimmune issues, spondylosis. Reputable breeders screen breeding stock for these conditions, so always ask to see health clearances before committing to a puppy.\n\nBeyond breed-specific issues, follow the standards of good preventative care: a core vaccine schedule, year-round parasite prevention, regular dental cleaning, and an annual senior workup once your dog passes the midpoint of their expected lifespan. Large and giant breeds are particularly susceptible to bloat (gastric torsion); learn the symptoms, feed two smaller meals per day instead of one large meal, and consider a prophylactic gastropexy if your vet recommends it.",
+  "exerciseNeeds": "Daily walks plus regular chances to run in a safe, fenced area",
+  "groomingFrequency": "Brush weekly",
+  "commonHealthIssues": "Seizures, autoimmune disorders, spondylosis, heart conditions, anesthesia sensitivity",
+  "dietNotes": "Feed a quality diet appropriate to activity, in measured portions. Azawakhs are naturally very lean; their hip bones and ribs are typically visible.",
+  "trainingNotes": "Azawakhs are intelligent but independent and sensitive. Use gentle, positive, reward-based training with short sessions. Don't expect off-leash reliability. Socialize your puppy extensively with people, dogs, and new places. Lure coursing and racing are excellent outlets. Keep sessions short and upbeat; repetitive drills bore them quickly.",
+  "history": "The Azawakh (pronounced 'AH-zah-wahk') is a sighthound from the Sahel region of West Africa, including Mali, Niger, and Burkina Faso. It is named after the Azawagh Valley. For centuries, nomadic Tuareg and Fulani peoples used Azawakhs to hunt gazelle and hare and to guard camps and livestock, often sleeping on the roofs of homes to watch for intruders.\n\nThe breed came to Europe in the 1970s, when French and Yugoslav diplomats and military personnel brought dogs home. Azawakhs came to the United States in the 1980s. The AKC recognized the Azawakh in the Hound Group in 2019. It remains rare outside Africa.",
+  "personalityDeepDive": "Azawakhs are loyal, independent, and deeply affectionate with their own families, often bonding closely with one person. They are aloof and wary with strangers and make alert, protective watchdogs.\n\nAs sighthounds, they have a powerful chase instinct. Azawakhs are sensitive, intelligent, and independent, and they respond poorly to harsh handling. Many dislike being touched by strangers.\n\nThey often live well with other dogs, especially other Azawakhs, forming a pack. Early, thorough socialization helps prevent excessive wariness. At home with their own people, many Azawakhs are gentle, playful, and surprisingly cuddly.",
+  "livingWith": "An Azawakh needs an active family, daily exercise, and a securely fenced yard where it can run. They should never be off-leash in unfenced areas, because their chase instinct will override recall.\n\nTheir short, fine coat sheds lightly and is easy to care for, but they have very little body fat and are sensitive to cold; they need a coat in winter and soft bedding. Azawakhs may not be safe with cats or small pets. They are best with experienced owners who understand sighthounds.\n\nAzawakhs are calm indoors and enjoy warm, soft places to rest. Visitors should be introduced gradually, letting the dog approach on its own terms.",
+  "healthCareGuide": "Ask breeders for cardiac screening, thyroid testing, and information about family history of seizures and autoimmune disorders. Seizures and autoimmune conditions are significant concerns in the breed.\n\nOther conditions include spondylosis and heart problems. Azawakhs, like other sighthounds, are sensitive to some anesthetics. They typically live 12 to 15 years. Their normal blood values can differ from other breeds, so choose a vet familiar with sighthounds.",
   "funFact": "Azawakhs are named after the Azawakh Valley in the Sahara and can withstand extreme heat.",
-  "famousQuote": "\"Every Azawakh owner knows the joy of this breed's unique personality.\"",
+  "famousQuote": "A lean, elegant sighthound of the Sahara: loyal, independent, and deeply affectionate with its own people, aloof with everyone else.",
   "popularity": 195,
-  "lastUpdated": "2026-05-03 01:07:05.495",
+  "lastUpdated": "2026-11-29 00:31:52.072",
   "funFacts": [
-   "Azawakhs are named after the Azawakh Valley in the Sahara and can withstand extreme heat.",
-   "The Azawakh originated in West Africa, where the breed was developed for purposes that still influence their behavior today.",
-   "As a Hound Group breed, the Azawakh shares structural and temperamental traits with other breeds developed for the same kind of work.",
-   "A typical Azawakh lifespan is 12-15 years, meaning families should plan for that full commitment when bringing one home."
+   "Azawakhs are named after the Azawagh Valley in West Africa.",
+   "Azawakhs sometimes slept on the roofs of homes to guard against intruders.",
+   "An Azawakh's hip bones and ribs are typically visible, which is normal for the breed.",
+   "The breed was recognized by the AKC in 2019."
   ],
-  "commonMisconceptions": "Hounds are not stubborn or unintelligent, they're independent. Their nose or sight drives them, and traditional obedience methods built for biddable breeds simply work less well; they need motivation that competes with their hardwired instincts. A daily walk around the block is not \"exercise\" for a high-energy breed like the Azawakh. They need real, sustained activity that engages both body and brain. One specific point worth correcting about the Azawakh: their West Africa origin and hound-group heritage shape behavior in ways the casual observer often misses, including their reaction to seizures risks and the level of socialization they actually need from puppyhood onward.",
-  "idealOwnerProfile": "Households with space, strong handling skills, and a tolerance for a big physical presence. People with active lifestyles, runners, hikers, dog-sport enthusiasts, who can deliver daily, vigorous exercise. Experienced dog owners comfortable with independent thinkers and patient enough to make training feel like partnership rather than command-and-obey. Above all, the ideal Azawakh owner understands the breed's hound-group heritage from West Africa and is prepared to honor those instincts with appropriate outlets, structure, and the kind of patient, daily commitment this breed deserves.",
-  "notGoodFor": "Tiny apartments without easy outdoor access or owners who can't physically manage a strong dog on leash. Sedentary households or owners who travel frequently without a plan for daily, vigorous exercise. Owners expecting instant obedience or unwilling to make training mutually motivating; this breed reads coercion as a reason to disengage. Anyone unwilling to research the specific health risks common in the Azawakh (notably seizures and  autoimmune issues) and budget for the preventive care that follows.",
-  "groomingGuide": "Occasional brushing. Coat care is centered on occasional brushing. Short coats are forgiving but still benefit from a weekly rubber-curry session for skin health. Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\" Trim nails every 3–4 weeks, check ears weekly for redness or odor, and brush teeth daily or use vet-approved dental chews.",
+  "commonMisconceptions": "That Azawakhs are underfed because they're so thin. Visible bones are normal for the breed. Another misconception is that they're Greyhounds; they're a separate West African sighthound with a different temperament.",
+  "idealOwnerProfile": "Experienced owners with secure fencing who want a loyal, elegant, protective sighthound and understand its independent nature.",
+  "notGoodFor": "First-time owners, homes with cats or small pets, families with frequent visitors, and cold climates without coats.",
+  "groomingGuide": "The short, fine coat needs weekly brushing with a soft brush or hound glove. Bathe occasionally. Trim nails regularly and brush teeth.",
   "faqs": [
    {
-    "answer": "The Azawakh can work in the right family, but they are friendly with children when properly socialized. Households with very young or unsupervised children should look at a more universally child-tolerant breed. As with any breed, success depends on early socialization, supervised interactions, and teaching children how to respect the dog's space.",
-    "question": "Is the Azawakh a good family dog?"
+    "question": "Are Azawakhs good family dogs?",
+    "answer": "They can be for experienced families. They're devoted but aloof with strangers."
    },
    {
-    "answer": "Plan on 60+ minutes of meaningful daily activity, broken into multiple sessions if possible. Plan for daily, structured activity rather than relying on backyard time alone, under-exercised Azawakhs commonly develop boredom-driven habits like chewing, digging, or excessive vocalization.",
-    "question": "How much exercise does a Azawakh need?"
+    "question": "Do Azawakhs shed?",
+    "answer": "Lightly. Weekly brushing helps."
    },
    {
-    "answer": "Azawakhs are highly independent thinkers that train best when work feels purposeful. Positive-reinforcement methods, food, play, and genuine praise, work far better than corrections. Start training in puppyhood and keep sessions short and frequent.",
-    "question": "Are Azawakhs easy to train?"
+    "question": "How do you pronounce Azawakh?",
+    "answer": "AH-zah-wahk."
    },
    {
-    "answer": "Their short coat sheds very little, which suits owners who prefer a tidier home, though \"low-shedding\" never means \"no maintenance.\"",
-    "question": "How much do Azawakhs shed?"
+    "question": "Can Azawakhs be off-leash?",
+    "answer": "Only in securely fenced areas, because of their chase instinct."
    },
    {
-    "answer": "The typical Azawakh lifespan is 12-15 years. Their long lifespan means a 12-to-16-year commitment is realistic, a meaningful chapter of any owner's life. Common breed-specific health concerns to discuss with your vet include: seizures, autoimmune issues, spondylosis.",
-    "question": "What is the lifespan of a Azawakh?"
-   },
-   {
-    "answer": "They are not well-suited to apartment life. They thrive with a securely fenced yard and ready access to outdoor space.",
-    "question": "Can Azawakhs live in an apartment?"
-   },
-   {
-    "answer": "The Azawakh is friendly with other dogs when properly socialized. Early, ongoing socialization between 8 and 16 weeks is critical, and adult introductions should always be on neutral ground with both dogs on loose leashes.",
-    "question": "Is the Azawakh good with other dogs?"
+    "question": "How long do Azawakhs live?",
+    "answer": "Typically 12 to 15 years."
    }
   ],
-  "akcRecognized": true
+  "akcRecognized": true,
+  "edited": true
  },
  {
   "name": "Peruvian Inca Orchid",
