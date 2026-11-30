@@ -14636,7 +14636,6 @@
  },
  {
   "slug": "greater-swiss-mountain-dog",
-  "photo": false,
   "name": "Greater Swiss Mountain Dog",
   "breedGroup": "Working",
   "originCountry": "Switzerland",
@@ -14707,7 +14706,6 @@
  },
  {
   "slug": "pekingese",
-  "photo": false,
   "name": "Pekingese",
   "breedGroup": "Toy",
   "originCountry": "China",
@@ -14778,7 +14776,6 @@
  },
  {
   "slug": "dogue-de-bordeaux",
-  "photo": false,
   "name": "Dogue de Bordeaux",
   "breedGroup": "Working",
   "originCountry": "France",
@@ -14849,7 +14846,6 @@
  },
  {
   "slug": "neapolitan-mastiff",
-  "photo": false,
   "name": "Neapolitan Mastiff",
   "breedGroup": "Working",
   "originCountry": "Italy",
@@ -14920,7 +14916,6 @@
  },
  {
   "slug": "parson-russell-terrier",
-  "photo": false,
   "name": "Parson Russell Terrier",
   "breedGroup": "Terrier",
   "originCountry": "England",
@@ -14991,7 +14986,6 @@
  },
  {
   "slug": "bearded-collie",
-  "photo": false,
   "name": "Bearded Collie",
   "breedGroup": "Herding",
   "originCountry": "Scotland",
@@ -15062,7 +15056,6 @@
  },
  {
   "slug": "russian-toy",
-  "photo": false,
   "name": "Russian Toy",
   "breedGroup": "Toy",
   "originCountry": "Russia",
@@ -15133,7 +15126,6 @@
  },
  {
   "slug": "swedish-vallhund",
-  "photo": false,
   "name": "Swedish Vallhund",
   "breedGroup": "Herding",
   "originCountry": "Sweden",
@@ -15204,7 +15196,6 @@
  },
  {
   "slug": "pumi",
-  "photo": false,
   "name": "Pumi",
   "breedGroup": "Herding",
   "originCountry": "Hungary",
@@ -15275,7 +15266,6 @@
  },
  {
   "slug": "irish-red-and-white-setter",
-  "photo": false,
   "name": "Irish Red and White Setter",
   "breedGroup": "Sporting",
   "originCountry": "Ireland",
@@ -15346,7 +15336,6 @@
  },
  {
   "slug": "polish-lowland-sheepdog",
-  "photo": false,
   "name": "Polish Lowland Sheepdog",
   "breedGroup": "Herding",
   "originCountry": "Poland",
@@ -15417,7 +15406,6 @@
  },
  {
   "slug": "russian-tsvetnaya-bolonka",
-  "photo": false,
   "name": "Russian Tsvetnaya Bolonka",
   "breedGroup": "Toy",
   "originCountry": "Russia",
@@ -15488,7 +15476,6 @@
  },
  {
   "slug": "basset-fauve-de-bretagne",
-  "photo": false,
   "name": "Basset Fauve de Bretagne",
   "breedGroup": "Hound",
   "originCountry": "France",
