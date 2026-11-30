@@ -59,6 +59,7 @@ export function ethicalSourcing() {
       "Are you affiliated with any breed clubs or kennel clubs?",
       "At what age do you release puppies to their new homes?",
     ].map((q) => h`<li>${q}</li>`)}</ol>`)}
+    <section class="card card-pad card-primary row-start">${icon("book", "ic text-primary")}<p class="small"><strong>Ready to check a breeder?</strong> Our step-by-step guide shows how to look up health test results, read a puppy contract, pay safely and spot red flags: <a href="/blog/how-to-find-a-responsible-dog-breeder">How to Find a Responsible Dog Breeder</a>.</p></section>
     ${section(null, "Before You Bring a Dog Home", h`<p class="small mb-3">Getting a dog is a 10-15+ year commitment. Before making this decision, consider:</p><ul class="bullets small muted">
       <li>Can you afford veterinary care, food, grooming, and supplies for the lifetime of the dog?</li>
       <li>Do you have enough time for exercise, training, and socialization?</li>
@@ -111,7 +112,7 @@ export const HEALTH_TESTS = {
 
 export function findABreeder() {
   const questions = [
-    ["What health tests have the parents had?", "Responsible breeders test for breed-specific genetic conditions. Ask for OFA, CERF, or PennHIP documentation, not just a vet checkup."],
+    ["What health tests have the parents had?", "Responsible breeders test for breed-specific genetic conditions. Ask for OFA results (such as hips, elbows, eyes and heart), PennHIP scores or DNA test reports, not just a vet checkup. You can look up OFA results yourself."],
     ["Can I visit and meet the mother (and ideally the father)?", "Seeing the parents tells you about temperament and living conditions. A refusal is a major red flag."],
     ["How many litters does each female have per year?", "Ethical breeders typically breed a female no more than once per year, with lifetime limits. Over-breeding is harmful."],
     ["What is your puppy socialization program?", "Puppies need early exposure to different people, sounds, and environments. Good breeders start this from birth."],
@@ -152,10 +153,11 @@ export function findABreeder() {
       </div>
       <p class="muted small"><strong>Bottom line:</strong> AKC registration is a starting point, not an endpoint. Always verify health testing, visit the breeder in person, and ask the tough questions outlined below.</p>`)}
     ${section("message", "Questions to Ask a Breeder Before Buying", h`<ol class="qa-list">${questions.map(([q, why]) => h`<li class="tile"><p class="strong small mb-1">${q}</p><p class="muted xsmall row-start">${icon("help", "ic ic-xs")}<span><strong>Why it matters:</strong> ${why}</span></p></li>`)}</ol>`)}
+    <section class="card card-pad card-primary row-start">${icon("book", "ic text-primary")}<p class="small"><strong>Ready to check a breeder?</strong> Our step-by-step guide shows how to look up health test results, read a puppy contract, pay safely and spot red flags: <a href="/blog/how-to-find-a-responsible-dog-breeder">How to Find a Responsible Dog Breeder</a>.</p></section>
     ${section("health", "Health Certifications to Look For by Breed", h`
       <p class="muted small mb-4">Every breed has specific genetic health concerns. Responsible breeders test their dogs before breeding. Here are the recommended health screenings for popular breeds:</p>
       <div class="stack-sm">${Object.entries(HEALTH_TESTS).map(([breed, tests]) => h`<div class="tile"><h3 class="strong small mb-2">${breed}</h3><div class="badges">${tests.map((t) => h`<span class="badge">${t}</span>`)}</div></div>`)}</div>
-      <p class="muted small mt-4">For breeds not listed above, visit the <a href="https://www.ofa.org/recommended-tests" target="_blank" rel="noopener">Orthopedic Foundation for Animals (OFA)</a> for a complete list of recommended tests by breed.</p>`)}
+      <p class="muted small mt-4">For breeds not listed above, visit the <a href="https://ofa.org/chic-programs/" target="_blank" rel="noopener">Orthopedic Foundation for Animals (OFA)</a>, which lists each breed's recommended screenings.</p>`)}
     ${section("shield", "Signs of a Responsible Breeder", checkList([
       "Health tests all breeding dogs for breed-specific genetic conditions and provides documentation",
       "Welcomes visits to their facility and introduces you to the puppy's parents and living environment",
