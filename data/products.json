@@ -1302,5 +1302,30 @@
   "pick": false,
   "query": "Ruffwear Roamer bungee leash",
   "slug": "ruffwear-roamer-bungee-leash"
+ },
+ {
+  "name": "360° Dog Camera",
+  "brand": "Furbo",
+  "category": "training",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "alone"
+  ],
+  "bestFor": [
+   "Checking on your dog while you're out",
+   "Spotting separation problems early"
+  ],
+  "description": "Wi-Fi pet camera with a rotating 360-degree view, two-way audio and a treat tosser you control from your phone. Some alerts require a paid subscription.",
+  "why": "Watching your dog while you're out is the easiest way to find out whether it settles calmly or barks and paces, before neighbors tell you.",
+  "pick": false,
+  "query": "Furbo 360 dog camera",
+  "slug": "furbo-360-dog-camera"
  }
 ]

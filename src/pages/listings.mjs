@@ -168,6 +168,8 @@ export function blogIndex() {
  *   sources     [{ title, publisher, url }] numbered Sources list + Article.citation
  *   method      override for the "How we wrote this" note
  */
+// The top of a breed's weight range in pounds ("16-28 lbs" -> 28).
+const maxWeight = (b) => { const n = (b.weightRange.match(/\d+(?:\.\d+)?/g) || []).map(Number); return n.length ? n[n.length - 1] : Infinity; };
 // Grooming that is more than a weekly brush: clipping, stripping, daily care, cords, hairless skin care.
 const DEMANDING_GROOMING = /clip|strip|professional|trim|cord|daily|every day|shear|groom every|two to three|2 to 3|3-4|3 to 4|several times|few times a week|every 4|every 6|mat|hairless|moistur/i;
 const BREED_FILTERS = {
@@ -183,6 +185,9 @@ const BREED_FILTERS = {
   // 5/5 with children, easy to train, and not Very High energy.
   family: (b) => b.goodWithKids === 5 && b.trainability === "Easy" && b.energyLevel !== "Very High",
   veryHighEnergy: (b) => b.energyLevel === "Very High",
+  // 50 lb or less at the top of its range, low or moderate energy, easy or moderate to train, rarely or occasionally barks.
+  solo: (b) => maxWeight(b) <= 50 && ["Low", "Moderate"].includes(b.energyLevel)
+    && ["Easy", "Moderate"].includes(b.trainability) && ["Rare", "Occasional"].includes(b.barkingTendency),
 };
 const TABLE_COLUMNS = {
   energy: ["Energy", (b) => b.energyLevel],
