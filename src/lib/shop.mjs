@@ -1,3 +1,4 @@
+import { aAn } from "./html.mjs";
 // The affiliate shop: categories, retailer links and breed-to-gear matching.
 // Affiliate IDs live in data/affiliates.json; nothing here needs editing when you join a program.
 import { readFileSync } from "node:fs";
@@ -73,7 +74,7 @@ export function breedNeeds(b) {
   if (hi && (big || ["Sporting", "Hound", "Working", "Herding"].includes(b.breedGroup))) n.set("puller", `strong, driven dogs like ${b.name}s often pull`);
   if (b.energyLevel === "Very High" || ["Terrier", "Sporting", "Working"].includes(b.breedGroup)) n.set("chewer", `${b.name}s tend to be enthusiastic chewers`);
   if (b.sizeCategory === "Toy" || b.sizeCategory === "Small") n.set("small", `picked for small dogs`);
-  if (BRACHY.test(b.name)) n.set("brachy", `easy on a ${b.name}'s airway and neck`);
+  if (BRACHY.test(b.name)) n.set("brachy", `easy on ${aAn(b.name)} ${b.name}'s airway and neck`);
   if (WATER.test(b.name) || b.breedGroup === "Sporting") n.set("water", `many ${b.name}s love the water`);
   if (b.breedGroup === "Hound") n.set("nose", `hounds love to work their nose`);
   if (big) n.set("senior", `big dogs like ${b.name}s benefit from joint support as they age`);

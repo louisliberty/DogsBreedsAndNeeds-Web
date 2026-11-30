@@ -30,3 +30,6 @@ export function h(strings, ...vals) {
 }
 
 export const toStr = (v) => render(v);
+
+// "a" or "an" before a word, by its first letter. Every breed name starting with a vowel takes "an".
+export const aAn = (word) => (/^[aeiou]/i.test(String(word).trim()) ? "an" : "a");

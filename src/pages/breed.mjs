@@ -1,4 +1,4 @@
-import { h } from "../lib/html.mjs";
+import { h, aAn } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { gearForBreed, relFor } from "../lib/shop.mjs";
 import { breedImgTag, breadcrumb, breadcrumbLd } from "../lib/components.mjs";
@@ -75,7 +75,7 @@ function breedPage(b) {
       ${shareButtons(b)}
       <div class="btn-row mt-3">
         <a href="/compare?breeds=${b.slug}" class="btn btn-outline btn-sm">${icon("scale")} Compare with another breed</a>
-        ${hasRescues ? h`<a href="/rescue/${b.slug}" class="btn btn-outline btn-sm">${icon("heart")} Adopt a ${b.name}</a>` : ""}
+        ${hasRescues ? h`<a href="/rescue/${b.slug}" class="btn btn-outline btn-sm">${icon("heart")} Adopt ${aAn(b.name)} ${b.name}</a>` : ""}
       </div>
     </div>
   </header>
@@ -145,7 +145,7 @@ function breedPage(b) {
     <h2 class="card-title">${icon("book", "ic text-primary")} About the ${b.name}</h2>
     ${para("History", b.history)}
     ${para("Personality", b.personalityDeepDive)}
-    ${para(`Living With a ${b.name}`, b.livingWith)}
+    ${para(`Living With ${aAn(b.name)} ${b.name}`, b.livingWith)}
     ${para("Training", b.trainingNotes)}
   </section>
 

@@ -1,4 +1,4 @@
-import { h } from "../lib/html.mjs";
+import { h, aAn } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { breadcrumb, breadcrumbLd, pageHero } from "../lib/components.mjs";
 import { markdown, markdownInline } from "../lib/markdown.mjs";
@@ -83,15 +83,15 @@ function rescueBreed(slug, list) {
   </div>
   <p class="muted small center mb-8">Every link on this page was checked in ${RESCUES_CHECKED}. Rescues change, so confirm details with the group before applying. Looking for more options? Try the <a href="https://www.akc.org/akc-rescue-network/" target="_blank" rel="noopener">AKC Rescue Network</a>.</p>
   <section class="card card-pad card-primary center">
-    <h2 class="h4 mb-2">Why Adopt a ${b.name}?</h2>
+    <h2 class="h4 mb-2">Why Adopt ${aAn(b.name)} ${b.name}?</h2>
     <p class="muted small mb-4 mx-auto max-xl">${b.name}s are known for being ${b.temperamentSummary.toLowerCase().replace(/, ([^,]*)$/, ", and $1")}. Read the full breed profile to learn about exercise needs, grooming, training, and health before adopting.</p>
     <div class="btn-row center"><a href="/breeds/${slug}" class="btn btn-outline">${icon("paw")} ${b.name} Breed Profile</a><a href="/find-a-breeder" class="btn btn-outline">Find an Ethical Breeder</a></div>
   </section>
 </div>`;
   return {
     path: `/rescue/${slug}`,
-    title: `${b.name} Rescue Organizations: Adopt a ${b.name} Near You | Dog Breeds & Needs`,
-    description: `Directory of ${list.length} ${b.name} rescue organizations across the United States. Find a ${b.name} to adopt, contact info, regions served, and websites for each rescue.`,
+    title: `${b.name} Rescue Organizations: Adopt ${aAn(b.name)} ${b.name} Near You | Dog Breeds & Needs`,
+    description: `Directory of ${list.length} ${b.name} rescue organizations across the United States. Find ${aAn(b.name)} ${b.name} to adopt, contact info, regions served, and websites for each rescue.`,
     ogType: "article",
     jsonLd: [
       breadcrumbLd(crumbs),
