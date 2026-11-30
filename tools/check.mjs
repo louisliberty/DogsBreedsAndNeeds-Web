@@ -58,6 +58,30 @@ for (const file of htmlFiles) {
 
 const sitemap = readFileSync(path.join(DIST, "sitemap.xml"), "utf8");
 const inSitemap = new Set([...sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1].replace(DOMAIN, "") || "/"));
+// Blog posts quote counts that come from the breed data ("15 Easy Dogs", "15 of 218 breeds").
+// If the data changes, these checks fail until the wording is updated to match.
+const breedTotal = readdirSync(path.join(DIST, "breeds")).filter((f) => f.endsWith(".html")).length;
+const text = (s) => s.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ");
+for (const file of htmlFiles) {
+  const url = urlFor(file);
+  if (!url.startsWith("/blog/")) continue;
+  const html = readFileSync(file, "utf8");
+  const page = text(html);
+  for (const m of page.matchAll(/\bfiltered (\d+) breeds\b|\ball (\d+) breeds in our database\b|\bof the (\d+) breeds in our database\b/gi)) {
+    const n = Number(m[1] || m[2] || m[3]);
+    if (n !== breedTotal) problems.push(`${url}: says "${m[0]}" but there are ${breedTotal} breeds`);
+  }
+  const table = html.match(/<table class="data-table">([\s\S]*?)<\/table>/);
+  if (!table) continue;
+  const rows = (table[1].match(/<th scope="row">/g) || []).length;
+  const h1 = text((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || "");
+  const titleNum = h1.match(/\b(\d+)\b/);
+  if (titleNum && Number(titleNum[1]) !== rows) problems.push(`${url}: title says ${titleNum[1]} but the breed table has ${rows} rows`);
+  for (const m of page.matchAll(/\b(\d+) of (\d+) breeds\b/gi)) {
+    if (Number(m[2]) === breedTotal && Number(m[1]) !== rows) problems.push(`${url}: says "${m[0]}" but the breed table has ${rows} rows`);
+  }
+}
+
 for (const u of indexable) if (!inSitemap.has(u) && u !== "/404") problems.push(`sitemap missing ${u}`);
 for (const u of inSitemap) if (!resolves(u.replace(/^\/breeds\/(.*)\.webp$/, "/breeds/$1.webp"))) problems.push(`sitemap has dead URL ${u}`);
 for (const m of sitemap.matchAll(/<image:loc>([^<]*)<\/image:loc>/g)) if (!resolves(m[1].replace(DOMAIN, ""))) problems.push(`sitemap image missing ${m[1]}`);

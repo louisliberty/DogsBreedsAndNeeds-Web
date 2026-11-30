@@ -19,10 +19,10 @@
     var rescue = rescueSet[slug]
       ? '<a class="btn btn-outline btn-sm" href="/rescue/' + slug + '">' + esc(name) + " Rescues</a>"
       : '<a class="btn btn-outline btn-sm" href="https://www.akc.org/dog-breeds/rescue-network/" target="_blank" rel="noopener">AKC Rescue Network</a>';
-    var health = tests
-      ? '<h3 class="strong small mb-2">Recommended Health Tests for ' + esc(name) + ' Breeders</h3><p class="muted xsmall mb-3">A responsible ' + esc(name) + ' breeder should have documentation for these tests on all breeding dogs:</p><ul class="checklist good">' +
+    var health = tests && tests.length
+      ? '<h3 class="strong small mb-2">Recommended Health Tests for ' + esc(name) + ' Breeders</h3><p class="muted xsmall mb-3">The ' + esc(name) + ' national breed club recommends these tests for breeding dogs (source: AKC, checked November 2026). Ask for results on both parents:</p><ul class="checklist good">' +
         tests.map(function (t) { return '<li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>' + esc(t) + "</span></li>"; }).join("") + "</ul>"
-      : '<h3 class="strong small mb-2">Health Testing for ' + esc(name) + '</h3><p class="muted small">Ask the breeder what health certifications they have for their breeding dogs. At minimum, look for OFA or PennHIP evaluations and breed-specific genetic tests. See the <a href="https://www.ofa.org/recommended-tests" target="_blank" rel="noopener">OFA recommended tests page</a> for breed-specific requirements.</p>';
+      : '<h3 class="strong small mb-2">Health Testing for ' + esc(name) + '</h3><p class="muted small">Ask the breeder what health certifications they have for their breeding dogs. At minimum, look for OFA or PennHIP evaluations and breed-specific genetic tests. See the <a href="https://www.akc.org/breeder-programs/breed-health-testing-requirements/" target="_blank" rel="noopener">AKC list of tests recommended by each breed club</a> and the <a href="https://ofa.org/chic-programs/browse-by-breed/" target="_blank" rel="noopener">OFA screenings by breed</a>.</p>';
     detail.innerHTML =
       '<div class="finder-detail mb-4"><img src="/breeds/thumbs/' + slug + '.webp" alt="' + esc(name) + '" width="96" height="96"><div class="grow">' +
       '<h3 class="h4 mb-2">' + esc(name) + '</h3><div class="badges mb-3"><span class="badge">' + b[2] + '</span><span class="badge">' + b[3] + "</span></div>" +
