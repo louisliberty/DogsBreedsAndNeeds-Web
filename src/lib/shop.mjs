@@ -7,6 +7,8 @@ import { ROOT, products } from "./data.mjs";
 
 const aff = JSON.parse(readFileSync(path.join(ROOT, "data/affiliates.json"), "utf8"));
 export const AMAZON_TAG = (aff.amazon?.tag || "").trim();
+// Amazon Associates requires this statement wherever we link to Amazon (shown only once a tag is set).
+export const AMAZON_DISCLOSURE = AMAZON_TAG ? "As an Amazon Associate we earn from qualifying purchases." : "";
 const CHEWY_BASE = (aff.chewy?.linkBase || "").trim();
 export const HAS_AFFILIATE = Boolean(AMAZON_TAG || CHEWY_BASE);
 

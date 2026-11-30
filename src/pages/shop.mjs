@@ -3,14 +3,14 @@ import { h } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { breadcrumb, breadcrumbLd } from "../lib/components.mjs";
 import { DOMAIN } from "../lib/data.mjs";
-import { SHOP_CATEGORIES, productsIn, shopProducts, relFor, AMAZON_TAG, SHOP_REVIEWED } from "../lib/shop.mjs";
+import { SHOP_CATEGORIES, productsIn, shopProducts, relFor, AMAZON_TAG, AMAZON_DISCLOSURE, SHOP_REVIEWED } from "../lib/shop.mjs";
 
 const TIER = { $: "Budget-friendly", $$: "Mid-range", $$$: "Premium" };
 
 export function disclosure() {
   return h`<section class="card card-pad card-primary mb-8 row-start">
     ${icon("shieldCheck", "ic text-primary")}
-    <p class="small"><strong>How we make money: </strong>Some links on this page may be affiliate links. If you buy through one, we may earn a commission at no extra cost to you. It never decides what we list.${AMAZON_TAG ? " As an Amazon Associate we earn from qualifying purchases." : ""} <a href="/products/how-we-choose">How we choose products →</a></p>
+    <p class="small"><strong>How we make money: </strong>Some links on this page may be affiliate links. If you buy through one, we may earn a commission at no extra cost to you. It never decides what we list.${AMAZON_DISCLOSURE ? " " + AMAZON_DISCLOSURE : ""} <a href="/products/how-we-choose">How we choose products →</a></p>
   </section>`;
 }
 

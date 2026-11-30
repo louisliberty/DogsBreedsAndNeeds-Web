@@ -2,6 +2,7 @@ import { h, raw } from "./html.mjs";
 import { icon, spriteFor } from "./icons.mjs";
 import { toStr } from "./html.mjs";
 import { DOMAIN, SITE_NAME, breeds, breedCountPhrase } from "./data.mjs";
+import { AMAZON_DISCLOSURE } from "./shop.mjs";
 
 const PRIMARY = [
   { href: "/", label: "Home" },
@@ -89,7 +90,7 @@ function footer() {
       <nav aria-label="Get a Dog"><p class="footer-title">Get a Dog</p>${list(GET_A_DOG)}</nav>
       <nav aria-label="Legal"><p class="footer-title">Legal</p>${list(LEGAL)}</nav>
     </div>
-    <div class="footer-bottom">© ${new Date().getFullYear()} Dog Breeds &amp; Needs · ${breeds.length} Dog Breed Profiles</div>
+    <div class="footer-bottom">© ${new Date().getFullYear()} Dog Breeds &amp; Needs · ${breeds.length} Dog Breed Profiles${AMAZON_DISCLOSURE ? h`<br>${AMAZON_DISCLOSURE}` : ""}</div>
   </div>
 </footer>`;
 }

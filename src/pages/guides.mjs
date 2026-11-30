@@ -2,6 +2,7 @@ import { h, raw } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { pageHero, checkList } from "../lib/components.mjs";
 import { rescuesBySlug, breeds } from "../lib/data.mjs";
+import { AMAZON_DISCLOSURE } from "../lib/shop.mjs";
 
 const section = (iconName, title, content, cls = "") =>
   h`<section class="card card-pad ${cls}"><h2 class="card-title">${iconName ? icon(iconName, "ic text-primary") : ""}${title}</h2>${content}</section>`;
@@ -293,7 +294,7 @@ export function howWeChoose() {
   <h1 class="page-title mb-3">How We Choose Products</h1>
   <p class="lead mb-8">Every product in the shop has to clear the same bar. Here's what that bar is, and how we make money.</p>
   <div class="stack">
-    <section class="card card-pad prose-cards"><h2 class="h3">Affiliate disclosure</h2><p class="muted small">Some links on our product pages are affiliate links, which means we may earn a commission if you buy something, at no extra cost to you. Affiliate revenue helps us keep this site running and keeps our breed content free.</p><p class="muted small"><strong class="fg">Affiliate status never determines what gets listed.</strong> We choose products first and add affiliate links afterward, where a program exists. Most products link to both Amazon and Chewy, so you can buy wherever you prefer.</p></section>
+    <section class="card card-pad prose-cards"><h2 class="h3">Affiliate disclosure</h2><p class="muted small">Some links on our product pages are affiliate links, which means we may earn a commission if you buy something, at no extra cost to you. Affiliate revenue helps us keep this site running and keeps our breed content free.${AMAZON_DISCLOSURE ? " " + AMAZON_DISCLOSURE : ""}</p><p class="muted small"><strong class="fg">Affiliate status never determines what gets listed.</strong> We choose products first and add affiliate links afterward, where a program exists. Most products link to both Amazon and Chewy, so you can buy wherever you prefer.</p></section>
     <div class="grid cols-2">
       <section class="card card-pad"><h2 class="card-title">${icon("checkCircle", "ic text-primary")} What gets in</h2>${checkList(inC)}</section>
       <section class="card card-pad"><h2 class="card-title">${icon("xCircle", "ic text-bad")} What gets cut</h2>${checkList(outC, "bad")}</section>

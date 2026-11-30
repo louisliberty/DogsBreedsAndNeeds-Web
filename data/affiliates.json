@@ -1,7 +1,7 @@
 {
   "_readme": "Paste your affiliate IDs here once each program approves you, then push. Every shop link updates automatically. Leave a value empty until you have it; links still work, they just aren't tracked.",
   "amazon": {
-    "tag": "",
+    "tag": "dogbreedsandn-20",
     "_help": "Amazon Associates tracking ID, e.g. dogbreedsand-20 (Associates Central > Account Settings > Manage Tracking IDs)."
   },
   "chewy": {

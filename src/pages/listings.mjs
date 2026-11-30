@@ -7,7 +7,7 @@ import {
   ARTICLE_CATEGORIES, breedThumb, breedImg, breedAlt, fmtDate, DOMAIN, SITE_NAME,
 } from "../lib/data.mjs";
 import { raw } from "../lib/html.mjs";
-import { SHOP_CATEGORIES, shopProducts, relFor } from "../lib/shop.mjs";
+import { SHOP_CATEGORIES, shopProducts, relFor, AMAZON_DISCLOSURE } from "../lib/shop.mjs";
 
 /* ---------------- Rescue ---------------- */
 
@@ -241,7 +241,7 @@ function gearBlock(slugs) {
   });
   return h`<aside class="card card-pad gear-aside"><p class="eyebrow">${icon("bag", "ic ic-xs")} Gear that helps</p>
   <ul class="gear-list">${items.map((p) => h`<li><div><a href="/products/${p.cat.slug}" class="strong">${p.brand} ${p.name}</a><p class="muted xsmall">${p.why}</p></div><a class="btn btn-outline btn-sm" href="${p.links[0].url}" target="_blank" rel="${relFor(p.links[0])}">${p.links[0].retailer} ${icon("external")}</a></li>`)}</ul>
-  <p class="muted xsmall">Some links may be affiliate links. <a href="/products/how-we-choose">How we choose products</a>.</p></aside>`;
+  <p class="muted xsmall">Some links may be affiliate links.${AMAZON_DISCLOSURE ? " " + AMAZON_DISCLOSURE : ""} <a href="/products/how-we-choose">How we choose products</a>.</p></aside>`;
 }
 const DEFAULT_METHOD = "Written by the Dog Breeds & Needs editorial team from the research and organizations cited below, plus the ratings in our own breed profiles. We are not veterinarians or allergists, and nothing here is medical advice. If health is a concern, talk to your doctor or vet.";
 
