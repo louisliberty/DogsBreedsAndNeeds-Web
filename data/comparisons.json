@@ -1,0 +1,27 @@
+[
+  {
+    "a": "french-bulldog",
+    "b": "boston-terrier",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "French Bulldog vs Boston Terrier compared: size, energy, training, health, lifespan and cost, plus which is better for first-time owners and apartments.",
+    "answer": "Both are small, friendly, apartment-ready companions that suit families and city life. The **Boston Terrier** is the easier all-rounder: lighter, more athletic, easier to train and usually healthier, with a slightly longer lifespan. The **French Bulldog** is stockier and more laid-back, but has more serious breathing, spine and skin problems and typically costs more to buy, insure and treat.",
+    "chooseA": "You want a calm, cuddly, low-exercise companion, you're home a lot, you live somewhere cool or air-conditioned, and you have the budget for a breed with known health needs.",
+    "chooseB": "You're a first-time owner, you want a small dog that can manage longer walks and play in cool weather, and you'd like easier training and fewer health worries on average.",
+    "differences": [
+      { "title": "Build and size", "text": "Bostons are taller (15–17 in) and lighter-boned, with a square, athletic outline. Frenchies are shorter (11–13 in) but heavier for their height, with a muscular, barrel-shaped body. Both stay under about 28 lb." },
+      { "title": "Breathing and heat", "text": "Both are flat-faced (brachycephalic) and can overheat quickly, so neither suits hot weather, hard exercise or unsupervised swimming. Frenchies are generally more severely affected; many benefit from surgery to open their airways. Watch for loud breathing, snoring and fast recovery after exercise when meeting puppies' parents." },
+      { "title": "Energy and exercise", "text": "Bostons are livelier and need 30–45 minutes of walks and play a day. Frenchies are content with short walks and indoor play and tire sooner." },
+      { "title": "Training", "text": "Bostons are eager to please and among the easier small breeds to train. Frenchies are smart and food-motivated but more stubborn, and house training often takes longer." },
+      { "title": "Health and cost", "text": "Frenchies are prone to spinal disease (including IVDD and malformed vertebrae), skin allergies and airway problems, and are among the most expensive breeds to insure. Bostons' main issues are eye injuries and disease (their prominent eyes scratch easily), kneecap problems and breathing. Bostons typically live 11–13 years versus 10–12 for Frenchies." },
+      { "title": "Looks", "text": "Frenchies have large, rounded \"bat ears\" and come in fawn, brindle, cream and white. Bostons have upright pointed ears and a tuxedo pattern: black, brindle or seal, always with white markings. Trendy \"rare\" colors such as blue, lilac and merle fall outside both breed standards." }
+    ],
+    "similarities": "Both are affectionate, people-focused, good with children and other pets, quiet compared with most small dogs, and happy in apartments. Both have short, easy coats that shed lightly, need their faces and eyes wiped, and do best with a harness instead of a collar.",
+    "faq": [
+      { "q": "Which is better for first-time owners, a French Bulldog or a Boston Terrier?", "a": "The Boston Terrier, for most people. Bostons are easier to train and usually have fewer serious health problems, while Frenchies need more management of breathing, heat, weight and allergies." },
+      { "q": "Which is healthier?", "a": "Bostons are generally healthier and live a year or so longer on average, but both are brachycephalic breeds. For either, choose a breeder who health-tests the parents and breeds for open nostrils and moderate faces." },
+      { "q": "Are French Bulldogs and Boston Terriers related?", "a": "Distantly. Both descend from 19th-century bulldog-type dogs. The Frenchie came from small English bulldogs taken to France, while the Boston was developed in Boston, Massachusetts, from bulldog and terrier crosses." },
+      { "q": "Which one sheds more?", "a": "They shed about the same: lightly, with a short single coat. Weekly brushing keeps loose hair under control. Neither is hypoallergenic." },
+      { "q": "Which is better in an apartment?", "a": "Both do very well. Frenchies are a little calmer indoors; Bostons need a bit more daily exercise. Both bark only occasionally." }
+    ]
+  }
+]
