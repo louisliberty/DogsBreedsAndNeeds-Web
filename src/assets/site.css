@@ -463,3 +463,9 @@ ul.plain li { list-style: none; }
 /* Post hero photo: a short banner crop so the article starts sooner */
 .post-hero { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 30%; }
 @media (max-width: 640px) { .post-hero { aspect-ratio: 16 / 10; } }
+
+/* Blog index cards: breed thumbnail across the top, cropped like the post banner. */
+.post-thumb { aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface); }
+.post-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transition: transform .25s; }
+.post-card:hover .post-thumb img { transform: scale(1.03); }
+@media (prefers-reduced-motion: reduce) { .post-thumb img { transition: none; } .post-card:hover .post-thumb img { transform: none; } }

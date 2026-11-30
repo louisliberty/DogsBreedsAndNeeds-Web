@@ -130,10 +130,13 @@ export function blogIndex() {
   <div class="input-icon mb-4">${icon("search", "ic search-ic")}<input type="search" class="input" placeholder="Search articles..." aria-label="Search articles" data-blog-search></div>
   <div class="chips mb-6">${["All", ...ARTICLE_CATEGORIES].map((c, i) => h`<button type="button" class="chip${i === 0 ? " is-active" : ""}" data-blog-cat="${c}" aria-pressed="${i === 0}">${c}</button>`)}</div>
   <div class="grid cols-2">
-    ${articles.map((a) => h`<a href="/blog/${a.slug}" class="card card-link card-pad" data-article data-category="${a.category}" data-text="${(a.title + " " + a.metaDescription + " " + a.tags.join(" ")).toLowerCase()}">
+    ${articles.map((a) => h`<a href="/blog/${a.slug}" class="card card-link post-card" data-article data-category="${a.category}" data-text="${(a.title + " " + a.metaDescription + " " + a.tags.join(" ")).toLowerCase()}">
+      ${a.featuredBreed ? h`<div class="post-thumb"><img src="${breedThumb(a.featuredBreed)}" alt="" width="480" height="336" loading="lazy" decoding="async"></div>` : ""}
+      <div class="card-body">
       <div class="row-start mb-2 wrap-row"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} ${postDate(a)}</span></div>
       <h2 class="h4 mb-2">${a.title}</h2>
       <p class="muted small clamp-3">${a.metaDescription}</p>
+      </div>
     </a>`)}
   </div>
   <p class="muted center empty" data-blog-empty hidden>No articles match your filters.</p>
@@ -150,7 +153,7 @@ export function blogIndex() {
         "@type": "Blog",
         name: "Dog Breeds & Needs Blog",
         url: `${DOMAIN}/blog`,
-        blogPost: articles.map((a) => ({ "@type": "BlogPosting", headline: a.title, url: `${DOMAIN}/blog/${a.slug}`, description: a.metaDescription, datePublished: a.publishedAt, dateModified: a.updatedAt })),
+        blogPost: articles.map((a) => ({ "@type": "BlogPosting", headline: a.title, url: `${DOMAIN}/blog/${a.slug}`, ...(a.featuredBreed ? { image: `${DOMAIN}${breedImg(a.featuredBreed)}` } : {}), description: a.metaDescription, datePublished: a.publishedAt, dateModified: a.updatedAt })),
       },
     ],
     body,
