@@ -1278,5 +1278,29 @@
   "pick": false,
   "query": "Carlson Extra Wide Walk-Through Pet Gate",
   "slug": "carlson-extra-wide-walk-through-pet-gate"
+ },
+ {
+  "name": "Roamer Bungee Leash",
+  "brand": "Ruffwear",
+  "category": "leashes",
+  "sizes": [
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$$",
+  "tags": [
+   "runner"
+  ],
+  "bestFor": [
+   "Running and canicross",
+   "Hands-free hiking"
+  ],
+  "description": "Stretchy bungee leash that can be held or worn around your waist for hands-free running and hiking, with an extra traffic handle near the dog.",
+  "why": "Wearing the leash at your waist lets you run naturally while the bungee softens sudden pulls, which makes it a good start for running with a high-energy dog.",
+  "pick": false,
+  "query": "Ruffwear Roamer bungee leash",
+  "slug": "ruffwear-roamer-bungee-leash"
  }
 ]

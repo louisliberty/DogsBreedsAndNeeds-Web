@@ -182,6 +182,7 @@ const BREED_FILTERS = {
   apartment: (b) => b.apartmentSuitable && ["Low", "Moderate"].includes(b.energyLevel) && ["Rare", "Occasional"].includes(b.barkingTendency),
   // 5/5 with children, easy to train, and not Very High energy.
   family: (b) => b.goodWithKids === 5 && b.trainability === "Easy" && b.energyLevel !== "Very High",
+  veryHighEnergy: (b) => b.energyLevel === "Very High",
 };
 const TABLE_COLUMNS = {
   energy: ["Energy", (b) => b.energyLevel],
@@ -190,22 +191,35 @@ const TABLE_COLUMNS = {
   lifespan: ["Lifespan", (b) => b.lifespan.replace(/ years?$/, " yrs")],
   weight: ["Weight", (b) => b.weightRange],
   barking: ["Barking", (b) => b.barkingTendency],
+  trainability: ["Training", (b) => b.trainability],
+  size: ["Size", (b) => b.sizeCategory],
 };
 const SIZE_ORDER = ["Toy", "Small", "Medium", "Large", "Giant"];
+const GROUP_ORDER = ["Herding", "Sporting", "Working", "Hound", "Terrier", "Toy", "Non-Sporting"];
+// The wide last column: the breed's grooming needs (default) or exercise needs, from its profile.
+const DETAIL_COLUMNS = { grooming: ["Grooming", (b) => b.groomingFrequency], exercise: ["Exercise", (b) => b.exerciseNeeds] };
+const groupOf = (spec) => (spec.groupBy === "group"
+  ? { order: GROUP_ORDER, key: (b) => b.breedGroup, label: (g) => `${g} Group` }
+  : { order: SIZE_ORDER, key: (b) => b.sizeCategory, label: (g) => g });
 function tableBreeds(spec) {
   const f = BREED_FILTERS[spec.filter];
   if (!f) throw new Error(`Unknown breedTable filter ${spec.filter}`);
-  return breeds.filter(f).sort((x, y) => SIZE_ORDER.indexOf(x.sizeCategory) - SIZE_ORDER.indexOf(y.sizeCategory) || (x.popularity ?? 999) - (y.popularity ?? 999) || x.name.localeCompare(y.name));
+  const { order, key } = groupOf(spec);
+  const rank = (b) => (order.includes(key(b)) ? order.indexOf(key(b)) : order.length);
+  return breeds.filter(f).sort((x, y) => rank(x) - rank(y) || (x.popularity ?? 999) - (y.popularity ?? 999) || x.name.localeCompare(y.name));
 }
 function breedTable(spec) {
   const list = tableBreeds(spec);
   const cols = (spec.columns || ["energy", "kids", "apartment"]).map((k) => TABLE_COLUMNS[k]);
+  const [detailLabel, detail] = DETAIL_COLUMNS[spec.detail || "grooming"];
   const span = cols.length + 2;
-  const groups = SIZE_ORDER.map((z) => [z, list.filter((b) => b.sizeCategory === z)]).filter(([, l]) => l.length);
+  const { order, key, label } = groupOf(spec);
+  const names = [...order, ...new Set(list.map(key).filter((g) => !order.includes(g)))];
+  const groups = names.map((g) => [g, list.filter((b) => key(b) === g)]).filter(([, l]) => l.length);
   return h`<div class="data-table-wrap"><table class="data-table">
   <caption>${spec.caption || ""} Ratings come from our breed profiles; select a breed for the full profile.</caption>
-  <thead><tr><th scope="col">Breed</th>${cols.map(([label]) => h`<th scope="col">${label}</th>`)}<th scope="col" class="groom">Grooming</th></tr></thead>
-  ${groups.map(([z, l]) => h`<tbody><tr class="group-row"><th colspan="${span}" scope="colgroup" class="group-cell">${z} (${l.length})</th></tr>${l.map((b) => h`<tr><th scope="row"><a href="/breeds/${b.slug}">${b.name}</a><span class="groom-m">${b.groomingFrequency}</span></th>${cols.map(([, f]) => h`<td>${f(b)}</td>`)}<td class="small groom">${b.groomingFrequency}</td></tr>`)}</tbody>`)}
+  <thead><tr><th scope="col">Breed</th>${cols.map(([l]) => h`<th scope="col">${l}</th>`)}<th scope="col" class="groom">${detailLabel}</th></tr></thead>
+  ${groups.map(([g, l]) => h`<tbody><tr class="group-row"><th colspan="${span}" scope="colgroup" class="group-cell">${label(g)} (${l.length})</th></tr>${l.map((b) => h`<tr><th scope="row"><a href="/breeds/${b.slug}">${b.name}</a><span class="groom-m">${detail(b)}</span></th>${cols.map(([, f]) => h`<td>${f(b)}</td>`)}<td class="small groom">${detail(b)}</td></tr>`)}</tbody>`)}
 </table></div>`;
 }
 function gearBlock(slugs) {
