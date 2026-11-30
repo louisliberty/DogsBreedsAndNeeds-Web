@@ -2,6 +2,7 @@ import { h, aAn } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { gearForBreed, relFor, AMAZON_DISCLOSURE } from "../lib/shop.mjs";
 import { breedImgTag, breadcrumb, breadcrumbLd } from "../lib/components.mjs";
+import { comparisonsFor, comparePath } from "./comparisons.mjs";
 import {
   breeds, relatedBreeds, rescuesBySlug, breedImg, breedThumb, breedAlt, fmtDate,
   energyScore, trainScore, barkScore, groomScore, DOMAIN, SITE_NAME, RANK_YEAR,
@@ -33,6 +34,7 @@ function breedPage(b) {
   ];
   const hasRescues = rescuesBySlug.has(b.slug);
   const related = relatedBreeds(b);
+  const vs = comparisonsFor(b.slug);
   const prods = gearForBreed(b);
   const updated = fmtDate(b.lastUpdated);
 
@@ -153,6 +155,12 @@ function breedPage(b) {
   <section class="card card-pad mt-6">
     <h2 class="card-title">Frequently Asked Questions about the ${b.name}</h2>
     <div class="faq">${b.faqs.map((f) => h`<details><summary>${f.question}${icon("chevronDown", "ic ic-sm")}</summary><p>${f.answer}</p></details>`)}</div>
+  </section>` : ""}
+
+  ${vs.length ? h`
+  <section class="mt-8">
+    <h2 class="h3 mb-4">${b.name} Compared</h2>
+    <div class="grid cards-3">${vs.map((c) => { const o = c.a === b.slug ? c.B : c.A; return h`<a href="${comparePath(c)}" class="card card-link card-body vs-link"><img src="${breedThumb(o.slug)}" alt="" width="64" height="45" class="vs-mini" loading="lazy" decoding="async"><span><span class="strong small">${b.name} vs ${o.name}</span><span class="muted xsmall block">Size, temperament, health and care</span></span></a>`; })}</div>
   </section>` : ""}
 
   ${related.length ? h`

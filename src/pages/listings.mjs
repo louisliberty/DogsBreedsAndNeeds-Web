@@ -8,6 +8,7 @@ import {
 } from "../lib/data.mjs";
 import { raw } from "../lib/html.mjs";
 import { SHOP_CATEGORIES, shopProducts, relFor, AMAZON_DISCLOSURE } from "../lib/shop.mjs";
+import { comparisons, comparePath } from "./comparisons.mjs";
 
 /* ---------------- Rescue ---------------- */
 
@@ -333,6 +334,7 @@ export function sitemapPage() {
     })}
   </section>
   <section class="mb-8"><h2 class="h3 rule">Rescue Directories (${rescuesBySlug.size})</h2><ul class="link-grid">${[...rescuesBySlug.keys()].filter((s) => breedBySlug.has(s)).map((s) => h`<li><a href="/rescue/${s}">${breedBySlug.get(s).name} Rescues</a></li>`)}</ul></section>
+  <section class="mb-8"><h2 class="h3 rule">Breed Comparisons (${comparisons.length})</h2><ul class="link-grid two">${comparisons.map((c) => h`<li><a href="${comparePath(c)}">${c.A.name} vs ${c.B.name}</a></li>`)}</ul></section>
   <section><h2 class="h3 rule">Blog Articles (${articles.length})</h2><ul class="link-grid two">${articles.map((a) => h`<li><a href="/blog/${a.slug}">${a.title}</a></li>`)}</ul></section>
 </div>`;
   return {

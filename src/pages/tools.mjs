@@ -1,17 +1,10 @@
-import { h } from "../lib/html.mjs";
+import { h, raw } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { breedThumb, breedBySlug, breeds } from "../lib/data.mjs";
+import { comparisons, comparePath } from "./comparisons.mjs";
 
-const POPULAR = [
-  { slugs: ["labrador-retriever", "golden-retriever"], title: "Labrador vs Golden Retriever", blurb: "America's two favorite family dogs, head to head." },
-  { slugs: ["french-bulldog", "boston-terrier"], title: "French Bulldog vs Boston Terrier", blurb: "Apartment-friendly companions with big personalities." },
-  { slugs: ["siberian-husky", "alaskan-malamute"], title: "Siberian Husky vs Alaskan Malamute", blurb: "Two stunning sled dogs, which fits your lifestyle?" },
-  { slugs: ["german-shepherd-dog", "belgian-malinois"], title: "German Shepherd vs Belgian Malinois", blurb: "The world's top working dogs compared." },
-  { slugs: ["border-collie", "australian-shepherd"], title: "Border Collie vs Australian Shepherd", blurb: "Brilliant herders for active owners." },
-  { slugs: ["rottweiler", "doberman-pinscher"], title: "Rottweiler vs Doberman", blurb: "Loyal protectors with very different temperaments." },
-  { slugs: ["beagle", "basset-hound"], title: "Beagle vs Basset Hound", blurb: "Family-friendly hounds with a great nose." },
-  { slugs: ["yorkshire-terrier", "maltese"], title: "Yorkshire Terrier vs Maltese", blurb: "Tiny lap dogs with luxurious coats." },
-];
+// Popular comparisons are the static /compare/<a>-vs-<b> pages (data/comparisons.json).
+const POPULAR = comparisons.map((c) => ({ slugs: [c.a, c.b], href: comparePath(c), title: `${c.A.name} vs ${c.B.name}` }));
 
 const TRAIT_GROUPS = [
   { icon: "ruler", label: "Size & build", traits: ["Size", "Weight", "Height", "Lifespan"] },
@@ -36,9 +29,11 @@ export function compare() {
   </div>
   <noscript><p class="card card-pad mb-6">The comparison tool needs JavaScript. You can still browse every <a href="/breeds">breed profile</a>.</p></noscript>
 
+  <script type="application/json" data-compare-guides>${raw(JSON.stringify(Object.fromEntries(comparisons.map((c) => [[c.a, c.b].sort().join("|"), comparePath(c)]))))}</script>
   <div data-compare-result hidden>
-    <div class="row-between mb-4">
+    <div class="row-between mb-4 wrap-row">
       <span class="muted small" data-compare-count></span>
+      <a class="btn btn-outline btn-sm" data-compare-guide hidden></a>
       <button type="button" class="btn btn-outline btn-sm" data-copy-link>${icon("share")} Share This Comparison</button>
     </div>
     <div class="card table-card"><div class="table-scroll"><table class="compare-table" data-compare-table></table></div>
@@ -53,11 +48,11 @@ export function compare() {
   <div data-compare-intro>
     <section class="mb-10">
       <h2 class="h2">Popular Comparisons</h2>
-      <p class="muted small mb-4">Start with one of these head-to-heads people search most.</p>
+      <p class="muted small mb-4">In-depth guides to the matchups people ask about most, with a written verdict for each.</p>
       <div class="grid cards-4">
-        ${POPULAR.map((c) => h`<a href="/compare?breeds=${c.slugs.join(",")}" class="card card-link">
-          <div class="pair">${c.slugs.map((s) => h`<img src="${breedThumb(s)}" alt="${breedBySlug.get(s).name}" width="240" height="180" loading="lazy" decoding="async">`)}</div>
-          <div class="card-body"><h3 class="strong">${c.title}</h3><p class="muted xsmall clamp-2 mb-2">${c.blurb}</p><span class="xsmall strong text-primary">Compare now ${icon("arrowRight", "ic ic-xs")}</span></div>
+        ${POPULAR.map((c) => h`<a href="${c.href}" class="card card-link">
+          <div class="pair">${c.slugs.map((s) => h`<img src="${breedThumb(s)}" alt="" width="240" height="180" loading="lazy" decoding="async">`)}</div>
+          <div class="card-body"><h3 class="strong small">${c.title}</h3><span class="xsmall strong text-primary">Read the comparison ${icon("arrowRight", "ic ic-xs")}</span></div>
         </a>`)}
       </div>
     </section>

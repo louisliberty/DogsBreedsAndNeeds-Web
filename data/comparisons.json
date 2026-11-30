@@ -1,5 +1,59 @@
 [
   {
+    "a": "labrador-retriever",
+    "b": "golden-retriever",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Labrador vs Golden Retriever compared: temperament, shedding, grooming, health, lifespan and training, plus which suits your family best.",
+    "answer": "Both are friendly, eager-to-please family dogs that need about an hour of exercise a day and shed heavily. The **Labrador** has a short, easy coat, is a bit more boisterous and food-driven, and typically lives slightly longer. The **Golden Retriever** is often softer and more sensitive, has a longer coat that needs more brushing, and carries a notably higher cancer risk.",
+    "chooseA": "You want a sturdy, upbeat dog for an active family, prefer a wash-and-go coat, and are ready to manage a big appetite and a long, bouncy puppyhood.",
+    "chooseB": "You'd like a slightly gentler, more sensitive companion, you don't mind brushing a few times a week, and you're prepared to choose a breeder carefully for health.",
+    "differences": [
+      {
+        "title": "Coat and grooming",
+        "text": "Labs have a short, dense coat that needs weekly brushing. Goldens have a longer, feathered coat that needs brushing two to three times a week plus occasional trims, and it collects more mud and burrs. Both shed heavily, with big seasonal sheds."
+      },
+      {
+        "title": "Temperament",
+        "text": "Both are among the friendliest breeds there are. Labs tend to be bouncier and more physical, and many stay puppyish until two or three. Goldens are often a little softer and more sensitive to harsh correction. Field-bred and show-bred lines differ more than the two breeds do, so ask the breeder what the parents are like."
+      },
+      {
+        "title": "Appetite and weight",
+        "text": "Labs are famously food-driven, and a gene variant common in the breed makes many of them hungrier than average. That helps with training but makes obesity a real risk, so measure meals."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Both are prone to hip and elbow dysplasia and inherited eye disease. Goldens have one of the highest cancer rates of any breed, which is the main reason they live a little less: 10–12 years versus 11–13 for Labs. Labs should be DNA-tested for exercise-induced collapse (EIC)."
+      },
+      {
+        "title": "Size",
+        "text": "They're close in size. Labs (55–80 lb) are usually a little broader and heavier than Goldens (55–75 lb)."
+      }
+    ],
+    "similarities": "Both are Sporting-group retrievers that love water and fetch, are excellent with children and other dogs, and are among the easiest breeds to train. Both need daily exercise and company, are too big and active for most apartments, and are too friendly to make good guard dogs.",
+    "faq": [
+      {
+        "q": "Which is better with kids, a Labrador or a Golden Retriever?",
+        "a": "Both are excellent family dogs. Goldens are often a little gentler, while young Labs can knock small children over with enthusiasm. Supervise either breed with toddlers."
+      },
+      {
+        "q": "Which sheds more?",
+        "a": "Both shed heavily. A Golden's longer hair is more visible on floors and clothes; Labs shed short hairs year-round with heavier seasonal sheds. Neither is hypoallergenic."
+      },
+      {
+        "q": "Which is easier to train?",
+        "a": "Both rank among the easiest breeds to train. Labs are strongly food-motivated; Goldens respond especially well to praise and gentle handling."
+      },
+      {
+        "q": "Which lives longer?",
+        "a": "Labradors, slightly: about 11–13 years versus 10–12 for Goldens, largely because of the Golden's high cancer rate."
+      },
+      {
+        "q": "Which is calmer?",
+        "a": "Goldens often settle a little sooner, but both need an hour or more of exercise a day. An under-exercised dog of either breed is likely to be restless and destructive."
+      }
+    ]
+  },
+  {
     "a": "french-bulldog",
     "b": "boston-terrier",
     "updatedAt": "2026-11-30 12:00:00.000",
@@ -8,20 +62,1017 @@
     "chooseA": "You want a calm, cuddly, low-exercise companion, you're home a lot, you live somewhere cool or air-conditioned, and you have the budget for a breed with known health needs.",
     "chooseB": "You're a first-time owner, you want a small dog that can manage longer walks and play in cool weather, and you'd like easier training and fewer health worries on average.",
     "differences": [
-      { "title": "Build and size", "text": "Bostons are taller (15–17 in) and lighter-boned, with a square, athletic outline. Frenchies are shorter (11–13 in) but heavier for their height, with a muscular, barrel-shaped body. Both stay under about 28 lb." },
-      { "title": "Breathing and heat", "text": "Both are flat-faced (brachycephalic) and can overheat quickly, so neither suits hot weather, hard exercise or unsupervised swimming. Frenchies are generally more severely affected; many benefit from surgery to open their airways. Watch for loud breathing, snoring and fast recovery after exercise when meeting puppies' parents." },
-      { "title": "Energy and exercise", "text": "Bostons are livelier and need 30–45 minutes of walks and play a day. Frenchies are content with short walks and indoor play and tire sooner." },
-      { "title": "Training", "text": "Bostons are eager to please and among the easier small breeds to train. Frenchies are smart and food-motivated but more stubborn, and house training often takes longer." },
-      { "title": "Health and cost", "text": "Frenchies are prone to spinal disease (including IVDD and malformed vertebrae), skin allergies and airway problems, and are among the most expensive breeds to insure. Bostons' main issues are eye injuries and disease (their prominent eyes scratch easily), kneecap problems and breathing. Bostons typically live 11–13 years versus 10–12 for Frenchies." },
-      { "title": "Looks", "text": "Frenchies have large, rounded \"bat ears\" and come in fawn, brindle, cream and white. Bostons have upright pointed ears and a tuxedo pattern: black, brindle or seal, always with white markings. Trendy \"rare\" colors such as blue, lilac and merle fall outside both breed standards." }
+      {
+        "title": "Build and size",
+        "text": "Bostons are taller (15–17 in) and lighter-boned, with a square, athletic outline. Frenchies are shorter (11–13 in) but heavier for their height, with a muscular, barrel-shaped body. Both stay under about 28 lb."
+      },
+      {
+        "title": "Breathing and heat",
+        "text": "Both are flat-faced (brachycephalic) and can overheat quickly, so neither suits hot weather, hard exercise or unsupervised swimming. Frenchies are generally more severely affected; many benefit from surgery to open their airways. Watch for loud breathing, snoring and fast recovery after exercise when meeting puppies' parents."
+      },
+      {
+        "title": "Energy and exercise",
+        "text": "Bostons are livelier and need 30–45 minutes of walks and play a day. Frenchies are content with short walks and indoor play and tire sooner."
+      },
+      {
+        "title": "Training",
+        "text": "Bostons are eager to please and among the easier small breeds to train. Frenchies are smart and food-motivated but more stubborn, and house training often takes longer."
+      },
+      {
+        "title": "Health and cost",
+        "text": "Frenchies are prone to spinal disease (including IVDD and malformed vertebrae), skin allergies and airway problems, and are among the most expensive breeds to insure. Bostons' main issues are eye injuries and disease (their prominent eyes scratch easily), kneecap problems and breathing. Bostons typically live 11–13 years versus 10–12 for Frenchies."
+      },
+      {
+        "title": "Looks",
+        "text": "Frenchies have large, rounded \"bat ears\" and come in fawn, brindle, cream and white. Bostons have upright pointed ears and a tuxedo pattern: black, brindle or seal, always with white markings. Trendy \"rare\" colors such as blue, lilac and merle fall outside both breed standards."
+      }
     ],
     "similarities": "Both are affectionate, people-focused, good with children and other pets, quiet compared with most small dogs, and happy in apartments. Both have short, easy coats that shed lightly, need their faces and eyes wiped, and do best with a harness instead of a collar.",
     "faq": [
-      { "q": "Which is better for first-time owners, a French Bulldog or a Boston Terrier?", "a": "The Boston Terrier, for most people. Bostons are easier to train and usually have fewer serious health problems, while Frenchies need more management of breathing, heat, weight and allergies." },
-      { "q": "Which is healthier?", "a": "Bostons are generally healthier and live a year or so longer on average, but both are brachycephalic breeds. For either, choose a breeder who health-tests the parents and breeds for open nostrils and moderate faces." },
-      { "q": "Are French Bulldogs and Boston Terriers related?", "a": "Distantly. Both descend from 19th-century bulldog-type dogs. The Frenchie came from small English bulldogs taken to France, while the Boston was developed in Boston, Massachusetts, from bulldog and terrier crosses." },
-      { "q": "Which one sheds more?", "a": "They shed about the same: lightly, with a short single coat. Weekly brushing keeps loose hair under control. Neither is hypoallergenic." },
-      { "q": "Which is better in an apartment?", "a": "Both do very well. Frenchies are a little calmer indoors; Bostons need a bit more daily exercise. Both bark only occasionally." }
+      {
+        "q": "Which is better for first-time owners, a French Bulldog or a Boston Terrier?",
+        "a": "The Boston Terrier, for most people. Bostons are easier to train and usually have fewer serious health problems, while Frenchies need more management of breathing, heat, weight and allergies."
+      },
+      {
+        "q": "Which is healthier?",
+        "a": "Bostons are generally healthier and live a year or so longer on average, but both are brachycephalic breeds. For either, choose a breeder who health-tests the parents and breeds for open nostrils and moderate faces."
+      },
+      {
+        "q": "Are French Bulldogs and Boston Terriers related?",
+        "a": "Distantly. Both descend from 19th-century bulldog-type dogs. The Frenchie came from small English bulldogs taken to France, while the Boston was developed in Boston, Massachusetts, from bulldog and terrier crosses."
+      },
+      {
+        "q": "Which one sheds more?",
+        "a": "They shed about the same: lightly, with a short single coat. Weekly brushing keeps loose hair under control. Neither is hypoallergenic."
+      },
+      {
+        "q": "Which is better in an apartment?",
+        "a": "Both do very well. Frenchies are a little calmer indoors; Bostons need a bit more daily exercise. Both bark only occasionally."
+      }
+    ]
+  },
+  {
+    "a": "siberian-husky",
+    "b": "alaskan-malamute",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Siberian Husky vs Alaskan Malamute compared: size, purpose, temperament with other pets, shedding, health and which suits your lifestyle.",
+    "answer": "Both are northern sled dogs with thick double coats, high exercise needs, strong prey drive and an independent streak. The **Siberian Husky** is the smaller, faster racer (35–60 lb) and tends to live a little longer. The **Alaskan Malamute** is a much bigger freight hauler (75–85 lb, often more), more powerful, and more likely to be selective with other dogs. Neither suits first-time owners, hot climates or homes with cats.",
+    "chooseA": "You want a medium-sized, athletic running or hiking partner, you have a secure, dig-proof fence, and you enjoy a talkative, mischievous dog.",
+    "chooseB": "You want a large, strong, steadier-paced dog for hiking, pulling or skijoring, you live somewhere cool, and you have experience handling big, strong-willed dogs.",
+    "differences": [
+      {
+        "title": "Size and build",
+        "text": "Huskies stand 20–23.5 in and weigh 35–60 lb, with a light, quick build. Malamutes stand 23–25 in and weigh 75–85 lb by the standard, and many are heavier, with heavy bone and a broad head."
+      },
+      {
+        "title": "What they were bred for",
+        "text": "Huskies were bred to pull light loads quickly over long distances, so they're endurance runners. Malamutes were bred to haul heavy freight, so they're built for strength at a steadier pace."
+      },
+      {
+        "title": "With other dogs and pets",
+        "text": "Huskies are usually sociable with other dogs. Malamutes are more likely to be bossy or aggressive toward dogs of the same sex. Both have a strong prey drive, and Malamutes in particular are rarely safe with cats."
+      },
+      {
+        "title": "Looks",
+        "text": "Huskies can have blue, brown or one of each color eyes. Malamutes always have brown eyes, plus a heavier coat and a plumed tail carried over the back."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Huskies are prone to inherited eye disease and hip dysplasia and typically live 12–14 years. Malamutes are prone to hip dysplasia, chondrodysplasia (a form of dwarfism), day blindness, polyneuropathy and hypothyroidism, and live about 10–14 years."
+      }
+    ],
+    "similarities": "Both shed heavily with a twice-yearly \"coat blow,\" howl and talk more than they bark, and are independent thinkers that are rarely reliable off-leash. Both love people, so neither makes a good guard dog, and both dig, escape and get destructive when bored.",
+    "faq": [
+      {
+        "q": "Which is bigger, a Husky or a Malamute?",
+        "a": "The Malamute, by a lot: roughly 75–85 lb or more, versus 35–60 lb for a Siberian Husky."
+      },
+      {
+        "q": "Which is better for a first-time owner?",
+        "a": "Neither is ideal. If you're set on one, a Husky's smaller size is easier to handle, but be ready for high energy, escape attempts and stubbornness."
+      },
+      {
+        "q": "Can Huskies or Malamutes live in warm climates?",
+        "a": "Only with care: air conditioning, shade and exercise in the cool early morning or evening. Never shave their coats; the double coat helps insulate them."
+      },
+      {
+        "q": "Do Huskies and Malamutes bark a lot?",
+        "a": "They're more likely to howl, whine and \"talk\" than bark. Huskies are especially vocal."
+      },
+      {
+        "q": "Are they good with cats?",
+        "a": "Often not. Both have a strong prey drive. Some raised with cats can live with them, but Malamutes are generally the riskier of the two."
+      }
+    ]
+  },
+  {
+    "a": "german-shepherd-dog",
+    "b": "belgian-malinois",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "German Shepherd vs Belgian Malinois compared: drive, exercise needs, shedding, health, lifespan and which is better for families.",
+    "answer": "Both are intelligent, loyal herding dogs used by police and the military. The **German Shepherd** is heavier, usually calmer at home, and the more realistic family dog for an active owner. The **Belgian Malinois** is lighter, faster and far more intense, with a drive that needs hours of training and work every day, so it's best left to experienced handlers.",
+    "chooseA": "You want a protective, trainable family companion and can give 90 minutes of exercise a day plus regular training.",
+    "chooseB": "You're an experienced owner who trains seriously (bite sports, agility, detection, search and rescue) and can give two or more hours of hard exercise and structured work every day.",
+    "differences": [
+      {
+        "title": "Drive and intensity",
+        "text": "Malinois are quicker, more reactive and more relentless than German Shepherds. Without enough work they tend to invent their own jobs, such as chewing, spinning or herding people. Most German Shepherds have a better \"off switch\" at home."
+      },
+      {
+        "title": "Build and coat",
+        "text": "German Shepherds weigh 50–90 lb with a longer body and a thick double coat that sheds very heavily. Malinois weigh 40–80 lb with a square, lighter frame and a short coat that sheds moderately."
+      },
+      {
+        "title": "Family life",
+        "text": "German Shepherds are one of the most popular family breeds in the US. Malinois can be overwhelming around young children, and their herding and mouthing instincts need constant management."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "German Shepherds are prone to hip and elbow dysplasia, degenerative myelopathy and bloat, and typically live 7–10 years. Malinois are generally sturdier, though hip, elbow and eye problems occur, and often live 14–16 years."
+      }
+    ],
+    "similarities": "Both are highly trainable, protective and wary of strangers, bark readily, and need early socialization and firm, fair training. Neither suits apartment life or owners who are away all day.",
+    "faq": [
+      {
+        "q": "Which is better for families, a German Shepherd or a Malinois?",
+        "a": "The German Shepherd, for most families. Malinois can be wonderful with the right experienced owner, but their intensity is a lot to manage alongside children."
+      },
+      {
+        "q": "Which is smarter?",
+        "a": "Both are exceptionally intelligent. The real difference is drive: Malinois are more intense and need more work to stay settled."
+      },
+      {
+        "q": "Why do so many police forces use Belgian Malinois?",
+        "a": "They're lighter and more agile, have huge drive and work stamina, and tend to have fewer joint problems. Many departments use both breeds."
+      },
+      {
+        "q": "Which sheds more?",
+        "a": "The German Shepherd, by far. Its thick double coat sheds year-round and heavily in spring and fall."
+      },
+      {
+        "q": "Which lives longer?",
+        "a": "Malinois usually do, at about 14–16 years compared with 7–10 for German Shepherds."
+      }
+    ]
+  },
+  {
+    "a": "border-collie",
+    "b": "australian-shepherd",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Border Collie vs Australian Shepherd compared: energy, intensity, size, coat, health and which herding breed fits your lifestyle.",
+    "answer": "Both are brilliant, very high-energy herding dogs that need hours of exercise and a job to do. The **Border Collie** is lighter, more intense and more of a workaholic, and often sensitive to noise and motion. The **Australian Shepherd** is a little sturdier, more playful and clownish, and more watchful with strangers. Both are best for active owners who enjoy training.",
+    "chooseA": "You want the ultimate dog-sports or herding partner, love daily training, and can manage an intense, sensitive dog.",
+    "chooseB": "You want an athletic, fun-loving partner for hiking and sports, and you're happy with a dog that's devoted to its family but reserved with strangers.",
+    "differences": [
+      {
+        "title": "Intensity",
+        "text": "Border Collies are known for \"the eye\": an intense, crouching stare used to move sheep. That focus can turn into obsessive habits, like chasing cars, shadows or lights, if they're under-stimulated. Aussies herd too, but they were developed as all-round ranch dogs and tend to be bouncier and more playful."
+      },
+      {
+        "title": "Size and coat",
+        "text": "Border Collies weigh 30–55 lb and Aussies 40–65 lb, at similar heights. Both have medium-length double coats; Aussies often come in merle patterns and may have naturally short tails."
+      },
+      {
+        "title": "With strangers",
+        "text": "Aussies are often more watchful and protective with people they don't know. Border Collies are more likely to be reserved or simply uninterested."
+      },
+      {
+        "title": "Health",
+        "text": "Both are prone to hip dysplasia, epilepsy and inherited eye disease. Border Collies can carry collie eye anomaly. Aussies commonly carry the MDR1 gene, which makes some medications dangerous, and breeding two merles together risks deaf or blind puppies."
+      },
+      {
+        "title": "Origins",
+        "text": "Border Collies come from the border of England and Scotland. Despite the name, Australian Shepherds were developed on ranches in the western United States."
+      }
+    ],
+    "similarities": "Both need 90 minutes to two hours or more of vigorous exercise and mental work a day, learn extremely fast, bark readily, and may nip at heels or try to herd children. Both shed moderately to heavily and need brushing a couple of times a week. Neither suits apartment life.",
+    "faq": [
+      {
+        "q": "Which is smarter, a Border Collie or an Australian Shepherd?",
+        "a": "Border Collies are usually ranked the most trainable breed of all, but Aussies are also exceptionally bright. Either will outthink a bored owner."
+      },
+      {
+        "q": "Which is better for families?",
+        "a": "Aussies are often a slightly better fit: a little sturdier and more playful. Both may try to herd children, so teach kids and dogs the rules early."
+      },
+      {
+        "q": "Which needs more exercise?",
+        "a": "Both need a lot. Border Collies are the more relentless of the two and especially need mental work, not just running."
+      },
+      {
+        "q": "Which sheds more?",
+        "a": "They're similar: moderate shedding year-round with heavier seasonal sheds. Brushing two or three times a week helps."
+      },
+      {
+        "q": "Can a Border Collie or Aussie live in an apartment?",
+        "a": "It's not recommended. Both do best with space, a fenced yard and an owner who exercises and trains them every day."
+      }
+    ]
+  },
+  {
+    "a": "rottweiler",
+    "b": "doberman-pinscher",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Rottweiler vs Doberman compared: size, energy, temperament, guarding ability, health and which protective breed suits you.",
+    "answer": "Both are powerful, loyal guardians that bond closely with their families. The **Rottweiler** is heavier and more muscular, calmer and more deliberate, and often reserved with strangers. The **Doberman** is leaner, faster and more energetic, very people-focused and sensitive. Both need experienced, consistent training and early socialization.",
+    "chooseA": "You want a sturdy, steady, confident guardian with somewhat lower energy, and you're comfortable handling a very strong dog.",
+    "chooseB": "You want an athletic, elegant companion for running and training that wants to be with you constantly, and you can give 90 minutes of exercise a day.",
+    "differences": [
+      {
+        "title": "Build",
+        "text": "Rottweilers weigh 80–135 lb with a broad, heavily muscled frame. Dobermans weigh 60–100 lb and are taller and sleeker, built for speed."
+      },
+      {
+        "title": "Energy",
+        "text": "Dobermans need more: about 90 minutes of vigorous exercise a day. Rottweilers need an hour or more, with mental work, and are usually calmer indoors."
+      },
+      {
+        "title": "Coat and climate",
+        "text": "Rottweilers have a short double coat that sheds moderately. Dobermans have a thin single coat that sheds little but leaves them sensitive to cold."
+      },
+      {
+        "title": "Personality",
+        "text": "Rottweilers tend to be aloof with strangers and quietly territorial. Dobermans are alert, sensitive and famously attached to their people, and many follow their owner from room to room."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Rottweilers are prone to hip and elbow dysplasia, bone cancer and heart disease, and typically live 9–10 years. Dobermans have very high rates of dilated cardiomyopathy, plus von Willebrand's disease and wobbler syndrome, and live about 10–12 years. Yearly heart screening is worthwhile for both."
+      }
+    ],
+    "similarities": "Both are Working-group guardians that learn quickly with fair, consistent training, need early socialization, and are too big and active for most apartments. Both breeds face restrictions from some landlords and home insurers, so check before you commit.",
+    "faq": [
+      {
+        "q": "Which is better for a family, a Rottweiler or a Doberman?",
+        "a": "Both can be loving family dogs with the right training. Rottweilers are often calmer indoors but very heavy around small children; Dobermans are more energetic and sensitive."
+      },
+      {
+        "q": "Which is the better guard dog?",
+        "a": "Both are excellent. Rottweilers are more physically imposing; Dobermans are more alert and agile."
+      },
+      {
+        "q": "Which is healthier?",
+        "a": "Both have serious breed health issues: heart disease in Dobermans and cancer and joint problems in Rottweilers. Choose a breeder who health-tests the parents, including heart screening."
+      },
+      {
+        "q": "Which sheds more?",
+        "a": "The Rottweiler. Dobermans have a short single coat and shed relatively little."
+      },
+      {
+        "q": "Are Rottweilers and Dobermans aggressive?",
+        "a": "Not by nature. Well-bred, well-socialized dogs of both breeds are stable and confident. Poor breeding, isolation and harsh training are what create problems."
+      }
+    ]
+  },
+  {
+    "a": "french-bulldog",
+    "b": "bulldog",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "French Bulldog vs English Bulldog compared: size, energy, health, lifespan, grooming and which flat-faced breed suits your home.",
+    "answer": "Both are flat-faced, affectionate, low-exercise companions with significant health needs. The **French Bulldog** is smaller (under 28 lb), more playful and easier to carry, and usually lives a bit longer. The **Bulldog** (English Bulldog) is much heavier at 40–50 lb, very laid-back, and has more skin-fold, joint and breathing problems, with a shorter typical lifespan of 8–10 years.",
+    "chooseA": "You want a small, portable, playful companion for an apartment, and you're ready for a breed with known breathing and spine issues.",
+    "chooseB": "You want a calm, sturdy couch companion that's happy with short walks, and you have the time and budget for daily skin care and potentially high vet bills.",
+    "differences": [
+      {
+        "title": "Size and build",
+        "text": "Frenchies weigh 16–28 lb and stand 11–13 in. Bulldogs are about the same height but far heavier, 40–50 lb, with a wide chest, heavy head and low-slung body."
+      },
+      {
+        "title": "Energy",
+        "text": "Frenchies are playful and enjoy short games and walks. Bulldogs are one of the lowest-energy breeds and are often happiest napping, though they still need short daily walks to stay fit."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Both are brachycephalic and prone to breathing problems and overheating. Bulldogs also commonly have hip dysplasia, skin-fold infections and eye problems such as cherry eye, and typically live 8–10 years. Frenchies are prone to spinal disease and allergies and live about 10–12 years."
+      },
+      {
+        "title": "Grooming",
+        "text": "Both have short coats that need weekly brushing. Bulldogs need their deep facial wrinkles and tail pocket cleaned and dried daily to prevent infection; Frenchies have fewer folds."
+      },
+      {
+        "title": "Looks",
+        "text": "Frenchies have upright \"bat ears.\" Bulldogs have small, folded \"rose\" ears and a heavier, pushed-in face with a pronounced underbite."
+      }
+    ],
+    "similarities": "Both are friendly, gentle with children, happy in apartments, and quiet compared with many breeds. Both overheat easily, can't swim safely, should walk on a harness rather than a collar, and often need C-section births, which makes puppies expensive. Pet insurance is worth considering for either.",
+    "faq": [
+      {
+        "q": "Is a French Bulldog just a small English Bulldog?",
+        "a": "Not quite. Frenchies descend from small English bulldogs taken to France in the 1800s, where they were developed into a separate breed with bat ears, a lighter build and a livelier personality."
+      },
+      {
+        "q": "Which is healthier, a French Bulldog or a Bulldog?",
+        "a": "Both have serious inherited health risks. Frenchies typically live a little longer (10–12 years versus 8–10). For either breed, look for a breeder who health-tests and breeds for open nostrils and moderate faces."
+      },
+      {
+        "q": "Which is better for an apartment?",
+        "a": "Both are well suited to apartments. Frenchies are easier to carry up stairs; a 50 lb Bulldog can be hard to lift if it struggles on steps or in the heat."
+      },
+      {
+        "q": "Which is more active?",
+        "a": "The French Bulldog. Bulldogs are among the most laid-back of all breeds."
+      },
+      {
+        "q": "Do Bulldogs and Frenchies shed?",
+        "a": "Both shed moderately to lightly with short coats. Weekly brushing is usually enough."
+      }
+    ]
+  },
+  {
+    "a": "pembroke-welsh-corgi",
+    "b": "cardigan-welsh-corgi",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Pembroke vs Cardigan Welsh Corgi compared: tail, ears, size, colors, temperament, shedding and health, plus how to tell them apart.",
+    "answer": "They're two separate breeds of short-legged Welsh herding dog with a lot in common. The quickest way to tell them apart is the tail: **Cardigans** have a long, bushy, fox-like tail, while **Pembrokes** usually have a short or docked one. Pembrokes are a little lighter, more outgoing and far more common; Cardigans are sturdier, come in more colors and tend to be more reserved with strangers.",
+    "chooseA": "You want a cheerful, outgoing, people-loving herding dog that's easy to find from breeders, and you're fine with very heavy shedding.",
+    "chooseB": "You'd like a slightly calmer, steadier and more watchful Corgi, love the long tail and merle or brindle colors, and don't mind a longer search for a breeder.",
+    "differences": [
+      {
+        "title": "Tail",
+        "text": "Cardigans always have a long tail. Pembrokes are often born with naturally short tails or have them docked in the US, though undocked Pembrokes with full tails are becoming more common, so the tail alone isn't always a giveaway."
+      },
+      {
+        "title": "Build and ears",
+        "text": "Cardigans weigh 25–38 lb with heavier bone and a slightly longer body; Pembrokes weigh 25–30 lb and look more compact. Cardigans have larger, rounder-tipped ears; Pembrokes have smaller, more pointed ears."
+      },
+      {
+        "title": "Colors",
+        "text": "Pembrokes come in red, sable, fawn and black and tan, usually with white. Cardigans come in those colors plus brindle and blue merle."
+      },
+      {
+        "title": "Temperament",
+        "text": "Pembrokes are typically bolder and more outgoing. Cardigans are often more reserved with strangers and a little more laid-back at home."
+      },
+      {
+        "title": "Popularity",
+        "text": "Pembrokes rank among the top 20 AKC breeds; Cardigans are much rarer (around #65), so expect longer waits for puppies."
+      }
+    ],
+    "similarities": "Both are smart, trainable, alert herders that bark a lot, may nip at heels, and need about an hour of exercise a day. Both shed heavily. Both are prone to hip dysplasia, degenerative myelopathy, eye problems and back injuries, so keep them lean and limit jumping. With enough exercise, either can live in an apartment.",
+    "faq": [
+      {
+        "q": "How can you tell a Pembroke from a Cardigan Corgi?",
+        "a": "Look at the tail, ears and build. Cardigans have long tails, bigger rounded ears and heavier bodies. Pembrokes usually have short tails, pointed ears and a more compact frame."
+      },
+      {
+        "q": "Which Corgi sheds more?",
+        "a": "Both shed heavily. Pembrokes are often described as shedding constantly, with big seasonal sheds; Cardigans are close behind."
+      },
+      {
+        "q": "Which is better for families?",
+        "a": "Both can be great family dogs. Pembrokes are often more outgoing; Cardigans can be steadier. Either may try to herd small children."
+      },
+      {
+        "q": "Which lives longer?",
+        "a": "They're similar. Pembrokes typically live 12–13 years and Cardigans 12–15."
+      },
+      {
+        "q": "Are Corgis good apartment dogs?",
+        "a": "They can be, with daily exercise and training to manage barking."
+      }
+    ]
+  },
+  {
+    "a": "cane-corso",
+    "b": "rottweiler",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Cane Corso vs Rottweiler compared: size, temperament, guarding instinct, trainability, health and which large guardian breed suits you.",
+    "answer": "Both are large, muscular guardians that need experienced owners. The **Rottweiler** is generally more people-friendly with its family, easier to train, and better established as a family dog. The **Cane Corso** is an Italian mastiff: a more serious, territorial guardian that's more likely to be dominant with other dogs. It needs a very experienced, consistent owner.",
+    "chooseA": "You want a powerful, deeply loyal guardian that's highly protective of its territory, and you have real experience training and socializing large, strong-willed dogs.",
+    "chooseB": "You want a protective but more family-oriented large breed that's easier to train, and you can give an hour or more of exercise and training a day.",
+    "differences": [
+      {
+        "title": "Background",
+        "text": "The Cane Corso is an Italian mastiff-type guardian and farm dog, recognized by the AKC only in 2010. The Rottweiler comes from Germany, where it drove cattle and guarded, and has been AKC-recognized since 1931."
+      },
+      {
+        "title": "Temperament",
+        "text": "Corsos are typically more aloof and suspicious of strangers, with a strong territorial instinct. Rottweilers are also protective, but tend to be more affectionate and playful with their own people."
+      },
+      {
+        "title": "Training and other dogs",
+        "text": "Rottweilers are usually quicker and more eager to train. Corsos can be more independent and are more likely to be aggressive toward other dogs, especially of the same sex, so early, ongoing socialization is essential."
+      },
+      {
+        "title": "Looks",
+        "text": "Corsos come in black, gray, fawn, red and brindle and are often seen with cropped ears. Rottweilers are always black with rust or mahogany markings."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Corsos are prone to hip dysplasia, bloat and eyelid problems and live about 9–12 years. Rottweilers are prone to hip and elbow dysplasia, bone cancer and heart disease and typically live 9–10 years."
+      }
+    ],
+    "similarities": "Both are very strong, short-coated dogs that shed moderately, need early socialization and firm, fair training, and aren't suited to apartments or first-time owners. Both may face restrictions from landlords and home insurers.",
+    "faq": [
+      {
+        "q": "Which is better for a family, a Cane Corso or a Rottweiler?",
+        "a": "For most families, the Rottweiler. Both can be devoted family dogs, but the Corso's stronger guarding instinct and wariness of strangers and other dogs demand more experience."
+      },
+      {
+        "q": "Which is bigger?",
+        "a": "They overlap. Corsos typically weigh 88–120 lb and stand a little taller; Rottweilers range from 80 to 135 lb with a stockier build."
+      },
+      {
+        "q": "Which is the better guard dog?",
+        "a": "Both are formidable. The Corso is the more naturally territorial and suspicious; the Rottweiler is protective but usually more sociable."
+      },
+      {
+        "q": "Do Cane Corsos drool?",
+        "a": "Some do, especially those with looser lips. Most Rottweilers drool less."
+      },
+      {
+        "q": "Are they good with other dogs?",
+        "a": "It depends heavily on socialization. Corsos are more likely to be dog-selective or dominant, particularly with dogs of the same sex."
+      }
+    ]
+  },
+  {
+    "a": "shih-tzu",
+    "b": "lhasa-apso",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Shih Tzu vs Lhasa Apso compared: temperament, face shape, barking, coat care, health and which small Tibetan-origin breed suits you.",
+    "answer": "Both are small, long-coated, low-shedding companions from the same corner of Asia, and they're often confused. The **Shih Tzu** was bred purely as a lap dog: friendly with everyone, quieter and easier to live with. The **Lhasa Apso** was bred as a monastery watchdog: more independent, wary of strangers and quicker to bark, with a longer muzzle and fewer breathing problems.",
+    "chooseA": "You want an affectionate, outgoing lap dog that loves everyone, including visitors and children, and you're happy to manage a flat-faced breed.",
+    "chooseB": "You'd like a confident, independent little watchdog that's devoted to its family, and you don't mind barking or a dog that's reserved with strangers.",
+    "differences": [
+      {
+        "title": "Temperament",
+        "text": "Shih Tzus are sociable and easygoing with nearly everyone. Lhasas were bred to alert monks to visitors, so they're more aloof with strangers, more independent and more likely to bark."
+      },
+      {
+        "title": "Face and breathing",
+        "text": "Shih Tzus have a short, flat muzzle and can have breathing and heat problems. Lhasas have a longer muzzle and breathe more easily."
+      },
+      {
+        "title": "Size",
+        "text": "They're close: Shih Tzus weigh 9–16 lb and Lhasas 12–18 lb. Lhasas are slightly longer-bodied and sturdier."
+      },
+      {
+        "title": "Health",
+        "text": "Shih Tzus are prone to breathing problems, eye injuries and kneecap issues. Lhasas are prone to a kidney disease called renal dysplasia, eye conditions (including PRA, cherry eye and dry eye), kneecap issues and allergies. Both often live into their teens."
+      },
+      {
+        "title": "Training",
+        "text": "Both can be stubborn, but Lhasas are the more independent. Short, upbeat sessions with treats work best for both."
+      }
+    ],
+    "similarities": "Both have long, flowing coats that shed little, need daily brushing (or a short \"puppy cut\" every six to eight weeks), and are often suggested for allergy sufferers, though no dog is truly hypoallergenic. Both are happy in apartments, need only short daily walks, and can be slow to house-train.",
+    "faq": [
+      {
+        "q": "What's the difference between a Shih Tzu and a Lhasa Apso?",
+        "a": "Shih Tzus have flatter faces and are friendlier with strangers; Lhasas have longer muzzles and were bred as watchdogs, so they're more reserved and bark more. Lhasas are also slightly larger."
+      },
+      {
+        "q": "Which is better with kids?",
+        "a": "Generally the Shih Tzu. Lhasas can be less tolerant of rough handling and are better with older, respectful children."
+      },
+      {
+        "q": "Which barks more?",
+        "a": "The Lhasa Apso, which was bred to sound the alarm."
+      },
+      {
+        "q": "Are Shih Tzus and Lhasa Apsos related?",
+        "a": "Yes. The Shih Tzu is thought to descend partly from Lhasa Apsos sent from Tibet as gifts to the Chinese imperial court."
+      },
+      {
+        "q": "Do they shed?",
+        "a": "Very little. Their hair grows long and needs regular brushing or trimming instead."
+      }
+    ]
+  },
+  {
+    "a": "yorkshire-terrier",
+    "b": "maltese",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Yorkshire Terrier vs Maltese compared: temperament, barking, coat care, health and which tiny long-haired breed suits your home.",
+    "answer": "Both are 4–7 lb toy breeds with long, silky, low-shedding coats and similar health risks. The **Yorkshire Terrier** is a true terrier in a tiny body: bold, feisty, curious and quicker to bark. The **Maltese** is gentler and more mellow, very affectionate, usually easier to train and friendlier with other pets.",
+    "chooseA": "You want a spirited, confident little dog with a big personality that's always up for adventure, and barking doesn't bother you.",
+    "chooseB": "You want a sweet, gentle, cuddly companion that's easier to train and gets along with other pets, and you're ready to keep a white coat clean.",
+    "differences": [
+      {
+        "title": "Temperament",
+        "text": "Yorkies were bred to catch rats in English mills, and they're still bold, inquisitive and sometimes bossy with other dogs. Maltese were bred purely as companions and tend to be gentle, playful and people-focused."
+      },
+      {
+        "title": "Barking",
+        "text": "Yorkies bark frequently and make keen little watchdogs. Maltese bark less, though both can become yappy without training."
+      },
+      {
+        "title": "Coat and color",
+        "text": "Yorkies have a steel-blue and tan coat that feels like fine human hair. Maltese have a pure white coat that shows dirt and tear stains, so daily face cleaning helps."
+      },
+      {
+        "title": "Training",
+        "text": "Maltese are usually more eager to please. Yorkies are clever but have a terrier's independent streak."
+      }
+    ],
+    "similarities": "Both are fragile and better with older children than toddlers, need daily brushing or a short trim every four to six weeks, and are well suited to apartments with short walks and indoor play. Both are prone to kneecap problems, liver shunts and dental disease, so daily tooth brushing matters, and both can be slow to house-train. Yorkies typically live 11–15 years and Maltese 12–15.",
+    "faq": [
+      {
+        "q": "Which is better for first-time owners, a Yorkie or a Maltese?",
+        "a": "Usually the Maltese: it's gentler, easier to train and barks less. Yorkies suit owners who enjoy a feisty terrier personality."
+      },
+      {
+        "q": "Which barks more?",
+        "a": "The Yorkshire Terrier. Training from puppyhood helps either breed."
+      },
+      {
+        "q": "Are Yorkies and Maltese hypoallergenic?",
+        "a": "No dog is fully hypoallergenic, but both shed very little and are often better tolerated by people with allergies."
+      },
+      {
+        "q": "Which is better with kids?",
+        "a": "Both are tiny and easily injured, so they're best with older, gentle children. The Maltese is usually more tolerant."
+      },
+      {
+        "q": "Which is easier to groom?",
+        "a": "They're similar. Both need daily brushing in a long coat, and many owners keep either breed in a short trim. The Maltese's white coat needs more cleaning around the eyes."
+      }
+    ]
+  },
+  {
+    "a": "pug",
+    "b": "french-bulldog",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Pug vs French Bulldog compared: size, shedding, health, lifespan, temperament and which flat-faced companion suits your home.",
+    "answer": "Both are small, flat-faced, people-loving companions that suit apartments and need only modest exercise. The **Pug** is smaller and sheds a lot more, has more eye and weight problems, but often lives a little longer. The **French Bulldog** is heavier and more muscular, sheds less, and is more prone to spinal disease and allergies. Both overheat easily and need careful breeder selection.",
+    "chooseA": "You want a clownish, cuddly lap dog that loves everyone, and you can live with lots of shedding and keep a close eye on weight and eyes.",
+    "chooseB": "You want a sturdy, playful little dog with a low-shedding coat, and you're prepared for a breed with known spine and breathing issues.",
+    "differences": [
+      {
+        "title": "Size and build",
+        "text": "Pugs weigh 14–18 lb with a square, compact body and curled tail. Frenchies weigh 16–28 lb with a heavier, more muscular build and upright bat ears."
+      },
+      {
+        "title": "Shedding",
+        "text": "This is the biggest everyday difference. Pugs shed heavily year-round, especially fawn Pugs with their thick double coat. Frenchies shed lightly."
+      },
+      {
+        "title": "Health",
+        "text": "Both are brachycephalic and prone to breathing problems. Pugs' prominent eyes are easily injured, they gain weight readily, and the breed can suffer Pug dog encephalitis, a rare brain inflammation. Frenchies are more prone to spinal disease and skin allergies."
+      },
+      {
+        "title": "Lifespan",
+        "text": "Pugs typically live 13–15 years; Frenchies about 10–12."
+      },
+      {
+        "title": "Personality",
+        "text": "Pugs are famously comical, affectionate and eager to be wherever you are. Frenchies are playful and loving too, with a bit more stubbornness."
+      }
+    ],
+    "similarities": "Both are friendly with children, other dogs and strangers, bark only occasionally, and are well suited to apartment life. Both overheat quickly, can't swim safely, should wear a harness rather than a collar, and need their facial folds kept clean.",
+    "faq": [
+      {
+        "q": "Which sheds more, a Pug or a French Bulldog?",
+        "a": "The Pug, by a wide margin. Frenchies shed lightly; Pugs shed heavily all year."
+      },
+      {
+        "q": "Which is healthier?",
+        "a": "Both have significant flat-faced health risks. Pugs often live longer, but are prone to eye injuries and obesity; Frenchies are more prone to back problems and allergies. Choose a breeder who health-tests and breeds for open airways."
+      },
+      {
+        "q": "Which is bigger?",
+        "a": "The French Bulldog is usually heavier: 16–28 lb versus 14–18 lb for a Pug."
+      },
+      {
+        "q": "Which is easier to train?",
+        "a": "They're similar. Both are food-motivated but can be stubborn, and both can take a while to house-train."
+      },
+      {
+        "q": "Which is better for an apartment?",
+        "a": "Both are excellent apartment dogs. If shedding matters to you, the Frenchie is the better pick."
+      }
+    ]
+  },
+  {
+    "a": "labrador-retriever",
+    "b": "german-shepherd-dog",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Labrador Retriever vs German Shepherd compared: temperament, guarding, exercise, shedding, health, lifespan and which suits your family.",
+    "answer": "Both rank among America's top five breeds, and both are smart, trainable and need lots of exercise. The **Labrador** is friendly with everyone, a relaxed social family dog but a poor guard dog. The **German Shepherd** is loyal, protective and wary of strangers. It needs more socialization and exercise, sheds even more, and has a shorter typical lifespan.",
+    "chooseA": "You want an easygoing, sociable family dog that's friendly with visitors, kids and other dogs, and you can give an hour or more of exercise a day.",
+    "chooseB": "You want a devoted, protective companion and watchdog, and you're committed to early socialization, daily training and about 90 minutes of exercise.",
+    "differences": [
+      {
+        "title": "Temperament with strangers",
+        "text": "Labs greet almost everyone as a friend. German Shepherds bond intensely with their family and are naturally watchful and reserved with strangers, which makes early socialization essential."
+      },
+      {
+        "title": "Guarding",
+        "text": "German Shepherds are excellent watchdogs and bark readily. Labs may bark at the door but are far more likely to welcome an intruder."
+      },
+      {
+        "title": "Exercise",
+        "text": "Labs need 60 minutes or more of vigorous exercise a day. German Shepherds need 90 minutes or more, plus mental work."
+      },
+      {
+        "title": "Shedding",
+        "text": "Both shed heavily. German Shepherds shed even more, with a thick double coat that needs brushing three to four times a week."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Both are prone to hip and elbow dysplasia. German Shepherds are also prone to degenerative myelopathy and bloat, and typically live 7–10 years. Labs are prone to eye disease, exercise-induced collapse and obesity, and live about 11–13 years."
+      }
+    ],
+    "similarities": "Both are among the easiest breeds to train and are widely used as service, detection and search dogs. Both need daily exercise and companionship, are too big and active for most apartments, and are good with children when well trained.",
+    "faq": [
+      {
+        "q": "Which is better for a family, a Lab or a German Shepherd?",
+        "a": "For most families, the Labrador: it's more relaxed with visitors, kids and other dogs. A well-socialized German Shepherd can also be a wonderful family dog for active, experienced owners."
+      },
+      {
+        "q": "Which is the better guard dog?",
+        "a": "The German Shepherd. Labs are generally too friendly to guard."
+      },
+      {
+        "q": "Which sheds more?",
+        "a": "German Shepherds. Both shed heavily, but Shepherds shed more and need more brushing."
+      },
+      {
+        "q": "Which is easier to train?",
+        "a": "Both are very trainable. Labs are often easier for beginners; German Shepherds excel with experienced trainers and structured work."
+      },
+      {
+        "q": "Which lives longer?",
+        "a": "Labradors typically live 11–13 years, versus 7–10 for German Shepherds."
+      }
+    ]
+  },
+  {
+    "a": "siberian-husky",
+    "b": "german-shepherd-dog",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Siberian Husky vs German Shepherd compared: trainability, guarding, exercise, shedding, size, health and which suits your lifestyle.",
+    "answer": "Both are wolfish-looking, double-coated, high-energy breeds that shed heavily. The **German Shepherd** is highly trainable, loyal and protective, and wants a job alongside you. The **Siberian Husky** is independent and friendly with everyone, so it's a poor guard dog. Huskies are notorious escape artists bred to run, and harder to trust off-leash.",
+    "chooseA": "You want a friendly, outgoing, adventurous dog for running and cold-weather fun, and you have a secure fence and patience for an independent streak.",
+    "chooseB": "You want a loyal, trainable, protective partner that thrives on obedience work and structure, and you can commit to socialization and daily training.",
+    "differences": [
+      {
+        "title": "Trainability",
+        "text": "German Shepherds are eager to work with you and excel at obedience. Huskies are intelligent but independent: they learn fast and then decide whether it's worth listening."
+      },
+      {
+        "title": "Guarding",
+        "text": "German Shepherds are natural watchdogs and wary of strangers. Huskies like almost everyone and rarely guard."
+      },
+      {
+        "title": "Off-leash and escaping",
+        "text": "Huskies were bred to run long distances and have a strong urge to roam, so most should never be off-leash in unfenced areas. They dig and climb, and need a secure fence. German Shepherds are usually far more reliable off-leash with training."
+      },
+      {
+        "title": "Prey drive",
+        "text": "Huskies have a strong prey drive and are often unsafe with cats and small pets. German Shepherds vary, but are more often trainable around them."
+      },
+      {
+        "title": "Size and lifespan",
+        "text": "German Shepherds are larger (50–90 lb) and typically live 7–10 years. Huskies weigh 35–60 lb and usually live 12–14 years."
+      }
+    ],
+    "similarities": "Both need 90 minutes or more of vigorous exercise a day, shed heavily with big seasonal sheds, and are vocal: Shepherds bark, Huskies howl and talk. Both are prone to hip dysplasia and eye problems, and neither suits apartment life.",
+    "faq": [
+      {
+        "q": "Which is easier to train, a Husky or a German Shepherd?",
+        "a": "The German Shepherd, by a clear margin. Huskies are smart but independent and are known for selective hearing."
+      },
+      {
+        "q": "Which is better for families?",
+        "a": "Both can be good family dogs with enough exercise. Shepherds are more protective; Huskies are friendlier with visitors but harder to contain."
+      },
+      {
+        "q": "Which sheds more?",
+        "a": "Both shed heavily. Huskies blow their coat in huge amounts twice a year; Shepherds shed heavily year-round."
+      },
+      {
+        "q": "Can Huskies be off-leash?",
+        "a": "Most shouldn't be, outside a securely fenced area. Their instinct to run is very strong."
+      },
+      {
+        "q": "Which is the better guard dog?",
+        "a": "The German Shepherd. Huskies are too friendly to make reliable guard dogs."
+      }
+    ]
+  },
+  {
+    "a": "great-dane",
+    "b": "mastiff",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Great Dane vs Mastiff compared: height, weight, energy, temperament, drool, health and lifespan of these two giant breeds.",
+    "answer": "Both are gentle giants with short lifespans and big costs. The **Great Dane** is the tallest: elegant, athletic, more energetic and playful, and usually easier to train. The **Mastiff** is the heaviest: massive, calmer and lower-energy, more naturally protective, and a much bigger drooler.",
+    "chooseA": "You want a tall, graceful, friendly giant that enjoys walks and play, and you have room for a dog that can reach the kitchen counter.",
+    "chooseB": "You want a calm, dignified, low-energy guardian that's content with moderate walks, and you don't mind drool and a very heavy dog.",
+    "differences": [
+      {
+        "title": "Build",
+        "text": "Great Danes stand 28–32 in and weigh 110–175 lb, with a lean, athletic frame. Mastiffs stand 27.5–30 in or more and weigh 120–230 lb, with a broad, heavy-boned body."
+      },
+      {
+        "title": "Energy",
+        "text": "Danes need 45–60 minutes of moderate exercise a day and can be playful well into adulthood. Mastiffs are among the lowest-energy breeds and are happy with 30–60 minutes of steady walking."
+      },
+      {
+        "title": "Temperament",
+        "text": "Danes are usually outgoing and friendly with strangers. Mastiffs are devoted and gentle with family but more watchful, and they guard by size and presence."
+      },
+      {
+        "title": "Drool",
+        "text": "Mastiffs drool heavily, especially after drinking. Danes drool less, though some do."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Both are at high risk of bloat, a life-threatening stomach twist, so ask your vet about preventive gastropexy. Danes are also prone to heart disease and wobbler syndrome and typically live 7–10 years. Mastiffs are prone to hip dysplasia and heart disease and live about 6–10 years."
+      }
+    ],
+    "similarities": "Both are gentle with children but big enough to knock them over, so training must start young, before they're too large to handle. Both shed moderately, eat a lot, and need big crates, beds and vehicles. Puppies should eat a large-breed diet and avoid forced running until their growth plates close.",
+    "faq": [
+      {
+        "q": "Which is bigger, a Great Dane or a Mastiff?",
+        "a": "Great Danes are taller; Mastiffs are heavier. A large Mastiff can outweigh a Dane by 50 lb or more."
+      },
+      {
+        "q": "Which is better for families?",
+        "a": "Both are affectionate family dogs. Danes are more playful; Mastiffs are calmer. With either, supervise around small children because of their size."
+      },
+      {
+        "q": "Which drools more?",
+        "a": "The Mastiff, by far."
+      },
+      {
+        "q": "Which lives longer?",
+        "a": "They're similar and short-lived: about 7–10 years for Great Danes and 6–10 for Mastiffs."
+      },
+      {
+        "q": "Can a Great Dane or Mastiff live in an apartment?",
+        "a": "Some owners manage it because both are calm indoors, but their size, stairs and costs make a house with space far easier."
+      }
+    ]
+  },
+  {
+    "a": "bernese-mountain-dog",
+    "b": "golden-retriever",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Bernese Mountain Dog vs Golden Retriever compared: size, energy, shedding, climate, health, lifespan and which gentle family dog suits you.",
+    "answer": "Both are gentle, affectionate dogs that are wonderful with children. The **Golden Retriever** is smaller, more energetic and athletic, and lives longer. The **Bernese Mountain Dog** is bigger and calmer, loves cold weather but struggles in heat, and sheds even more. Its typical lifespan is shorter, 7–10 years, mainly because of a high cancer rate.",
+    "chooseA": "You want a big, calm, cuddly family dog, you live somewhere cool, and you're prepared for heavy shedding and a shorter lifespan.",
+    "chooseB": "You want an energetic, athletic family dog for walks, swimming and fetch that's easy to train and typically lives 10–12 years.",
+    "differences": [
+      {
+        "title": "Size",
+        "text": "Bernese weigh 70–115 lb and stand 23–27.5 in. Goldens weigh 55–75 lb and stand 21.5–24 in."
+      },
+      {
+        "title": "Energy",
+        "text": "Goldens are high-energy and need an hour or more of vigorous activity a day. Bernese are more moderate and enjoy about an hour of walks, hiking or carting, but tire sooner and need to avoid heat."
+      },
+      {
+        "title": "Climate",
+        "text": "Bernese were bred for the Swiss Alps and do best in cool climates. Goldens handle a wider range of weather, though neither should exercise hard in the heat."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Both breeds have high cancer rates. Bernese are especially affected, particularly by histiocytic sarcoma, and typically live 7–10 years. Goldens live about 10–12. Both are prone to hip and elbow dysplasia, and Bernese are also at risk of bloat."
+      },
+      {
+        "title": "Grooming",
+        "text": "Both have long double coats that shed heavily. Bernese have a thicker coat that sheds even more and needs brushing two to three times a week, daily during sheds."
+      }
+    ],
+    "similarities": "Both are sweet-natured, easy to train, great with children and other pets, and want to be with their people. Both shed heavily, are too large for most apartments, and should come from breeders who health-test the parents.",
+    "faq": [
+      {
+        "q": "Which is better with kids, a Bernese or a Golden Retriever?",
+        "a": "Both are excellent. Bernese are calmer but much larger; Goldens are more energetic. Supervise either around toddlers."
+      },
+      {
+        "q": "Which sheds more?",
+        "a": "The Bernese Mountain Dog, though both shed a lot."
+      },
+      {
+        "q": "Why do Bernese Mountain Dogs have short lifespans?",
+        "a": "Mostly cancer, which is very common in the breed. Their large size also brings joint problems and bloat risk."
+      },
+      {
+        "q": "Which is easier to train?",
+        "a": "Both are eager to please. Goldens are often quicker to learn; Bernese are sensitive and respond best to gentle, positive training."
+      },
+      {
+        "q": "Which is better in hot weather?",
+        "a": "The Golden Retriever. Bernese overheat easily and are best suited to cool climates."
+      }
+    ]
+  },
+  {
+    "a": "cavalier-king-charles-spaniel",
+    "b": "cocker-spaniel",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Cavalier King Charles Spaniel vs Cocker Spaniel compared: size, temperament, grooming, health, lifespan and which spaniel suits your home.",
+    "answer": "Both are sweet, gentle spaniels that are great with children and can live in apartments. The **Cavalier King Charles Spaniel** is smaller and more of a lap dog, with an easier coat. However, the breed has very high rates of heart disease (mitral valve disease) and a painful neurological condition called syringomyelia. The **Cocker Spaniel** is sturdier and a bit sportier, needs much more grooming, and is prone to ear infections and eye disease.",
+    "chooseA": "You want an affectionate, adaptable lap dog that gets along with everyone, including cats, and you'll choose a breeder who heart-screens and you'll keep up with checkups.",
+    "chooseB": "You want a merry, slightly more active spaniel for walks and play, and you're ready for professional grooming every six to eight weeks and regular ear care.",
+    "differences": [
+      {
+        "title": "Size and purpose",
+        "text": "Cavaliers weigh 13–18 lb and were bred purely as companions. Cocker Spaniels (the American breed) weigh 20–30 lb and come from bird-flushing gundogs, so they're sturdier and a little more athletic."
+      },
+      {
+        "title": "Grooming",
+        "text": "Cavaliers have a silky, medium-length coat that needs brushing a few times a week and is usually left natural. Cockers have a thick, long coat that needs brushing several times a week and a professional groom every six to eight weeks."
+      },
+      {
+        "title": "Health",
+        "text": "Most Cavaliers develop mitral valve disease during their lives, often by middle age, and many are affected by syringomyelia. Cockers are prone to chronic ear infections, eye diseases such as cataracts and glaucoma, and hip dysplasia."
+      },
+      {
+        "title": "Lifespan",
+        "text": "Cavaliers typically live 12–15 years and Cocker Spaniels 10–14, though heart disease shortens many Cavaliers' lives."
+      },
+      {
+        "title": "With other pets",
+        "text": "Both are friendly, but Cavaliers are especially easygoing and rate highly with cats and other dogs."
+      }
+    ],
+    "similarities": "Both are gentle, affectionate and easy to train, rarely bark much, and need about 30–60 minutes of exercise a day. Both have long, floppy ears that need weekly checks and cleaning. Both are well suited to families, seniors and apartment living.",
+    "faq": [
+      {
+        "q": "Which is better for families, a Cavalier or a Cocker Spaniel?",
+        "a": "Both are excellent. Cavaliers are especially gentle and tolerant; Cockers are sturdier for play. Health and grooming commitments are usually the deciding factor."
+      },
+      {
+        "q": "Which is healthier?",
+        "a": "Neither is problem-free. Cavaliers have very high rates of heart disease and syringomyelia; Cockers commonly have ear and eye problems. For a Cavalier, ask for the parents' cardiologist heart results."
+      },
+      {
+        "q": "Which needs more grooming?",
+        "a": "The Cocker Spaniel, which needs regular professional grooming. A Cavalier's coat can be kept up at home with brushing."
+      },
+      {
+        "q": "Is the Cocker Spaniel the same as the English Cocker Spaniel?",
+        "a": "No. In the US, \"Cocker Spaniel\" means the American Cocker, which is smaller with a rounder head. The English Cocker is a separate breed."
+      },
+      {
+        "q": "Which barks less?",
+        "a": "Both bark only occasionally and are fine for apartments."
+      }
+    ]
+  },
+  {
+    "a": "akita",
+    "b": "shiba-inu",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Akita vs Shiba Inu compared: size, temperament, guarding, other dogs, apartment life, shedding and health of these two Japanese breeds.",
+    "answer": "Both are Japanese spitz breeds: independent, clean, catlike, reserved with strangers, often selective with other dogs, and heavy seasonal shedders. The **Akita** is a large, powerful, serious guardian (70–130 lb) that needs a very experienced owner. The **Shiba Inu** is small (17–23 lb), bold and apartment-capable, but just as strong-willed and a famous escape artist.",
+    "chooseA": "You want a dignified, loyal, protective large dog, you have real experience with strong-willed breeds, and the Akita will be your only pet.",
+    "chooseB": "You want a small, spirited, independent dog that's fine in an apartment, and you're patient with stubbornness and committed to keeping it on a leash.",
+    "differences": [
+      {
+        "title": "Size",
+        "text": "Akitas stand 24–28 in and weigh 70–130 lb. Shibas stand 13.5–16.5 in and weigh 17–23 lb."
+      },
+      {
+        "title": "Guarding",
+        "text": "Akitas are serious, territorial guardians and very wary of strangers. Shibas are alert and reserved but far less imposing."
+      },
+      {
+        "title": "With other animals",
+        "text": "Both are often aggressive toward other dogs, especially of the same sex, and both have a strong prey drive. With an Akita's size and strength, that makes it one of the riskiest breeds to keep with other pets; many do best as only pets."
+      },
+      {
+        "title": "Living space",
+        "text": "Shibas can thrive in apartments with daily walks. Akitas need more room and a securely fenced yard."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Akitas are prone to hip dysplasia, bloat, thyroid disease and autoimmune conditions, and typically live 10–13 years. Shibas are prone to allergies, kneecap problems and hip dysplasia, and often live 13–16 years."
+      }
+    ],
+    "similarities": "Both are independent, intelligent and hard to train with repetition or force; short, reward-based sessions work best. Both are rarely reliable off-leash, are fastidiously clean, bark little, and blow their thick double coats twice a year. Neither suits first-time owners or homes with small pets.",
+    "faq": [
+      {
+        "q": "Is a Shiba Inu a small Akita?",
+        "a": "No. They're separate Japanese breeds with a similar spitz look. The Akita was bred to guard and hunt large game; the Shiba to flush small game in mountain brush."
+      },
+      {
+        "q": "Which is better for first-time owners?",
+        "a": "Neither is ideal. If you're set on one, the Shiba's small size makes mistakes easier to manage, but it's still very strong-willed."
+      },
+      {
+        "q": "Are Akitas and Shibas good with other dogs?",
+        "a": "Often not, especially with dogs of the same sex. Early socialization helps, but many are happiest as the only dog."
+      },
+      {
+        "q": "Do they shed a lot?",
+        "a": "Yes. Both blow their coats heavily twice a year and shed moderately in between."
+      },
+      {
+        "q": "What is the \"Shiba scream\"?",
+        "a": "A loud, high-pitched shriek many Shibas make when they're unhappy, such as during nail trims or baths. It's dramatic but usually harmless."
+      }
+    ]
+  },
+  {
+    "a": "australian-cattle-dog",
+    "b": "australian-shepherd",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Australian Cattle Dog vs Australian Shepherd compared: energy, temperament, coat, heat tolerance, health and which herding breed suits you.",
+    "answer": "Both are tireless herding dogs that need around two hours of activity and mental work a day. The **Australian Cattle Dog** (Blue or Red Heeler) is compact, tough and short-coated, intensely loyal to its person, wary of strangers and inclined to nip. The **Australian Shepherd** is more playful and social, with a longer coat that sheds and needs more grooming. Despite its name, the Aussie was developed in the US.",
+    "chooseA": "You want a rugged, low-grooming working partner for an active outdoor life, you can handle a strong-willed, mouthy dog, and you want a one-person companion.",
+    "chooseB": "You want a bright, fun-loving family athlete for hiking and dog sports, and you don't mind brushing a few times a week and lots of barking.",
+    "differences": [
+      {
+        "title": "Build and coat",
+        "text": "Cattle Dogs weigh 35–50 lb with a muscular, compact frame and a short, weather-resistant coat in blue or red speckle. Aussies weigh 40–65 lb with a medium-length coat, often merle, that sheds more and needs brushing two to three times a week."
+      },
+      {
+        "title": "Temperament",
+        "text": "Cattle Dogs tend to bond tightly with one person and be suspicious of strangers. Aussies are usually more outgoing with the whole family, though often reserved with strangers too."
+      },
+      {
+        "title": "Herding style",
+        "text": "Cattle Dogs were bred to move stubborn cattle by nipping their heels, and many try it on children and running feet. Aussies herd more by movement and pressure, though they may nip too."
+      },
+      {
+        "title": "Heat tolerance",
+        "text": "Cattle Dogs were bred for the hot Australian outback and cope with heat better than most herding breeds. Aussies' thicker coats make them more heat-sensitive."
+      },
+      {
+        "title": "Health and lifespan",
+        "text": "Cattle Dogs are prone to deafness, inherited eye disease and hip dysplasia, and often live 12–16 years. Aussies are prone to hip dysplasia, epilepsy and eye defects, commonly carry the MDR1 drug-sensitivity gene, and live 12–15 years."
+      }
+    ],
+    "similarities": "Both are exceptionally smart and easy to train for owners who stay consistent, need a job or sport to stay out of trouble, and are not suited to apartments or long hours alone. Both benefit from early socialization and need training to stop herding people.",
+    "faq": [
+      {
+        "q": "Which is better for families, a Cattle Dog or an Aussie?",
+        "a": "Usually the Australian Shepherd, which tends to be more social with the whole family. Cattle Dogs can be great family dogs with older children and experienced owners."
+      },
+      {
+        "q": "Which sheds more?",
+        "a": "The Australian Shepherd. Cattle Dogs have a short coat with seasonal sheds and need less grooming."
+      },
+      {
+        "q": "Is the Australian Shepherd from Australia?",
+        "a": "No. It was developed on ranches in the western United States, though its ancestors may have come with sheep imported from Australia. The Australian Cattle Dog really is Australian."
+      },
+      {
+        "q": "Are Blue Heelers and Australian Cattle Dogs the same?",
+        "a": "Yes. \"Blue Heeler\" and \"Red Heeler\" are nicknames for Australian Cattle Dogs of each color."
+      },
+      {
+        "q": "Which barks more?",
+        "a": "Australian Shepherds tend to bark more. Cattle Dogs bark less but are vigilant watchdogs."
+      }
+    ]
+  },
+  {
+    "a": "miniature-american-shepherd",
+    "b": "australian-shepherd",
+    "updatedAt": "2026-11-30 12:00:00.000",
+    "description": "Miniature American Shepherd vs Australian Shepherd compared: size, exercise needs, temperament, grooming and health of the mini and standard Aussie.",
+    "answer": "They're essentially the same type of dog in two sizes. The **Miniature American Shepherd** (often called the Mini Aussie) stands 13–18 in and weighs 20–40 lb. The **Australian Shepherd** stands 18–23 in and weighs 40–65 lb. Both are very smart, high-energy herders with the same coat colors and health concerns. The Mini is easier to travel with and fits smaller homes, but needs nearly as much exercise.",
+    "chooseA": "You love the Aussie temperament but want a smaller, more portable dog that's easier to take everywhere, and you can still give at least an hour of exercise plus training every day.",
+    "chooseB": "You want a sturdier, medium-sized athlete for long hikes, running and demanding dog sports, and you have room for a bigger dog.",
+    "differences": [
+      {
+        "title": "Size",
+        "text": "This is the main difference. Minis stand 13–18 in and weigh 20–40 lb; standard Aussies stand 18–23 in and weigh 40–65 lb."
+      },
+      {
+        "title": "Breed history",
+        "text": "Minis were developed in the US from the 1960s by breeding smaller Australian Shepherds. They were long called Mini Aussies and were recognized by the AKC in 2015 as a separate breed, the Miniature American Shepherd."
+      },
+      {
+        "title": "Exercise",
+        "text": "Both are very high-energy. Standard Aussies typically need 90 minutes or more of vigorous activity a day; Minis need at least an hour plus training or herding games. A smaller body doesn't mean a calmer dog."
+      },
+      {
+        "title": "Barking",
+        "text": "Standard Aussies are often the bigger barkers, though both will alert you to everything without training."
+      },
+      {
+        "title": "Buying a puppy",
+        "text": "Be wary of \"toy\" or \"teacup\" Aussies, which aren't a recognized breed and are often bred without health testing. Look for AKC-registered Minis from breeders who test hips, eyes and MDR1."
+      }
+    ],
+    "similarities": "Both are quick learners that excel at agility, herding and obedience, may herd children, and need daily mental work. Both have medium-length double coats in merle, black or red, and need brushing at least weekly. Both share the same main health risks: hip dysplasia, inherited eye disease, the MDR1 drug-sensitivity gene, and deafness or blindness in puppies from merle-to-merle breedings.",
+    "faq": [
+      {
+        "q": "Is a Miniature American Shepherd the same as a Mini Aussie?",
+        "a": "Yes. \"Mini Aussie\" is the older nickname; the AKC recognizes the breed as the Miniature American Shepherd."
+      },
+      {
+        "q": "Are Mini Aussies calmer than standard Aussies?",
+        "a": "Not really. They need slightly less space, but they're still very high-energy herding dogs that need daily exercise and mental work."
+      },
+      {
+        "q": "Can a Mini Aussie live in an apartment?",
+        "a": "It's possible with a very committed owner who provides plenty of exercise and training, but a home with a yard is easier."
+      },
+      {
+        "q": "Which is better for families?",
+        "a": "Both can be great family dogs. Minis are easier to handle for smaller adults and older kids; both may try to herd young children."
+      },
+      {
+        "q": "Do they shed?",
+        "a": "Yes, both shed moderately year-round and more heavily in spring and fall."
+      }
     ]
   }
 ]

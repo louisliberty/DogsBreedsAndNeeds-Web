@@ -484,3 +484,6 @@ ul.plain li { list-style: none; }
   .vs-table th[scope="row"] { width: 30%; }
   .vs-table thead th { font-size: .6875rem; }
 }
+.vs-mini { width: 64px; height: 45px; object-fit: cover; border-radius: .5rem; flex: none; }
+.block { display: block; }
+.card-link.vs-link { display: flex; align-items: center; gap: .875rem; }

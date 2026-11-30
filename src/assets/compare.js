@@ -3,6 +3,9 @@
   var MAX = 3, MIN = 2;
   var slotsEl = document.querySelectorAll("[data-slot]");
   var result = document.querySelector("[data-compare-result]");
+  var guideEl = document.querySelector("[data-compare-guide]");
+  var guides = {};
+  try { guides = JSON.parse(document.querySelector("[data-compare-guides]").textContent); } catch (e) {}
   var intro = document.querySelector("[data-compare-intro]");
   var table = document.querySelector("[data-compare-table]");
   var winnersEl = document.querySelector("[data-compare-winners]");
@@ -147,6 +150,11 @@
       countEl.textContent = "Comparing " + sel.length + " breeds";
       renderTable(sel);
       renderWinners(sel);
+      var gk = sel.length === 2 ? [sel[0].s, sel[1].s].sort().join("|") : "";
+      if (guideEl) {
+        guideEl.hidden = !guides[gk];
+        if (guides[gk]) { guideEl.href = guides[gk]; guideEl.textContent = "Read our full " + sel[0].n + " vs " + sel[1].n + " guide"; }
+      }
       document.title = sel.map(function (b) { return b.n; }).join(" vs ") + " - Side-by-Side Breed Comparison | Dog Breeds & Needs";
     } else {
       document.title = baseTitle;
