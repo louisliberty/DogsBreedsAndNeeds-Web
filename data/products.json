@@ -1327,5 +1327,30 @@
   "pick": false,
   "query": "Furbo 360 dog camera",
   "slug": "furbo-360-dog-camera"
+ },
+ {
+  "name": "Fun Feeder Slo Bowl",
+  "brand": "Outward Hound",
+  "category": "toys",
+  "sizes": [
+   "Toy",
+   "Small",
+   "Medium",
+   "Large",
+   "Giant"
+  ],
+  "priceTier": "$",
+  "tags": [
+   "bloat"
+  ],
+  "bestFor": [
+   "Fast eaters",
+   "Large, deep-chested breeds"
+  ],
+  "description": "Slow-feeder bowl with maze-like ridges that make dogs eat around them, sold in several sizes and patterns.",
+  "why": "Eating fast is one of the bloat risk factors Cornell's vet school lists. A slow feeder stretches a meal out, and it doubles as a simple food puzzle.",
+  "pick": false,
+  "query": "Outward Hound Fun Feeder Slo Bowl",
+  "slug": "outward-hound-fun-feeder-slo-bowl"
  }
 ]

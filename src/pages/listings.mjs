@@ -186,6 +186,9 @@ const BREED_FILTERS = {
   family: (b) => b.goodWithKids === 5 && b.trainability === "Easy" && b.energyLevel !== "Very High",
   veryHighEnergy: (b) => b.energyLevel === "Very High",
   // 50 lb or less at the top of its range, low or moderate energy, easy or moderate to train, rarely or occasionally barks.
+  // Large or giant, 4+/5 with children, strangers and other dogs, and low or moderate energy.
+  gentleLarge: (b) => ["Large", "Giant"].includes(b.sizeCategory) && b.goodWithKids >= 4 && b.strangerFriendliness >= 4
+    && b.goodWithDogs >= 4 && ["Low", "Moderate"].includes(b.energyLevel),
   solo: (b) => maxWeight(b) <= 50 && ["Low", "Moderate"].includes(b.energyLevel)
     && ["Easy", "Moderate"].includes(b.trainability) && ["Rare", "Occasional"].includes(b.barkingTendency),
 };
