@@ -87,31 +87,34 @@ export function ethicalSourcing() {
   };
 }
 
-// Recommended health tests from each national breed club, as listed on the AKC's
-// "Breed Health Testing Requirements" pages (one page per group). Names follow the AKC's wording.
+// OFA / Canine Health Information Center (CHIC) screening requirements, set by OFA with each
+// breed's national club. "required" are needed for a CHIC number; "optional" are recommended extras.
+// Read from https://ofa.org/chic-programs/browse-by-breed/?breed=<code>.
 export const HEALTH_TESTS_CHECKED = "November 2026";
-export const HEALTH_TESTS_SOURCE = "https://www.akc.org/breeder-programs/breed-health-testing-requirements/";
+export const OFA_BREED_URL = (code) => `https://ofa.org/chic-programs/browse-by-breed/?breed=${encodeURIComponent(code)}`;
 export const HEALTH_TESTS = {
-  "German Shepherd Dog": ["Hip Evaluation", "Elbow Evaluation", "Temperament Test"],
-  "Golden Retriever": ["Hip Evaluation", "Elbow Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation", "Neuronal Ceroid Lipofuscinosis 5 (NCL5) DNA Test"],
-  "Labrador Retriever": ["Hip Evaluation", "Elbow Evaluation", "Ophthalmologist Evaluation", "D Locus (Dilute) DNA Test", "Centronuclear Myopathy (CNM) DNA Test", "Progressive Retinal Atrophy (PRA-prcd) DNA Test", "Exercise-Induced Collapse (EIC) DNA Test"],
-  "French Bulldog": ["Patella Evaluation", "Hip Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation"],
-  Bulldog: ["Patella Evaluation", "Cardiac Exam", "Tracheal Hypoplasia Radiographic Evaluation"],
-  Poodle: ["Ophthalmologist Evaluation", "Hip Evaluation (Miniature and Standard)", "Patella Evaluation (Toy and Miniature)", "PRA-prcd DNA Test (Toy and Miniature)", "Neonatal Encephalopathy with Seizures (NEwS) DNA Test (Standard)", "Autoimmune Thyroiditis Evaluation (Standard)", "Von Willebrand Disease I (vWDI) DNA Test (Standard)"],
-  Beagle: ["Hip Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation", "Thyroid Evaluation", "Musladin-Lueke Syndrome (MLS) DNA Test"],
-  Rottweiler: ["Hip Evaluation", "Elbow Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation", "Juvenile Laryngeal Paralysis & Polyneuropathy (JLPP) DNA Test"],
-  Boxer: ["Hip Evaluation", "Elbow Evaluation", "Thyroid Evaluation", "AS/SAS Cardiac Exam", "Aortic Valve Disease", "Arrhythmogenic Right Ventricular Cardiomyopathy (ARVC) DNA Test", "Holter Monitor Testing for Boxer Cardiomyopathy (annually)", "Degenerative Myelopathy (DM) DNA Test"],
-  "Cavalier King Charles Spaniel": ["Patella Evaluation", "Hip Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation"],
-  "Siberian Husky": ["Hip Evaluation", "Ophthalmologist Evaluation", "Shaking Puppy Syndrome Type 1 (SPS1)", "Siberian Husky Polyneuropathy Type 1 (SHPN1)"],
-  "Doberman Pinscher": ["Hip Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation", "Thyroid Evaluation", "Von Willebrand Disease I (vWDI) DNA Test"],
-  "Great Dane": ["Hip Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation", "Thyroid Evaluation"],
-  "Bernese Mountain Dog": ["Hip Evaluation", "Elbow Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation", "Degenerative Myelopathy (DM) DNA Test (Common and Bernese variants)", "AKC DNA Profile"],
-  "Australian Shepherd": ["Hip Evaluation", "Elbow Evaluation", "Ophthalmologist Evaluation"],
-  "Cocker Spaniel": ["Hip Evaluation", "Ophthalmologist Evaluation"],
-  Dachshund: ["Patella Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation"],
-  "Shih Tzu": [],
-  "Yorkshire Terrier": ["Patella Evaluation", "Ophthalmologist Evaluation"],
-  Chihuahua: ["Patella Evaluation", "Cardiac Exam", "Ophthalmologist Evaluation"],
+  "German Shepherd Dog": { code: "GS", required: ["Hip evaluation", "Elbow evaluation", "GSDCA temperament test"], optional: ["Cardiac exam", "Thyroid evaluation", "Eye exam", "Degenerative myelopathy (DM) DNA test"] },
+  "Golden Retriever": { code: "GR", required: ["Hip evaluation (OFA or PennHIP)", "Elbow evaluation", "Eye exam (annual)", "Cardiac exam by a cardiologist"], optional: [] },
+  "Labrador Retriever": { code: "LR", required: ["Hip evaluation", "Elbow evaluation", "Eye exam", "Exercise-induced collapse (EIC) DNA test", "D locus (dilute) DNA test"], optional: ["Centronuclear myopathy (CNM) DNA test", "Cardiac exam", "PRA-prcd DNA test"] },
+  "French Bulldog": { code: "FBU", required: ["Hip evaluation (OFA or PennHIP)", "Eye exam (annual recommended)", "Patella evaluation", "Cardiac exam"], optional: ["Tracheal hypoplasia X-ray", "Elbow evaluation", "Juvenile hereditary cataract (HSF4) DNA test", "Breathing assessment (RFGS)", "Cystinuria type III DNA test"] },
+  Bulldog: { code: "BU", required: ["Patella evaluation", "Cardiac exam", "Tracheal hypoplasia X-ray"], optional: ["Breathing assessment (RFGS)", "Eye exam", "Hip evaluation", "Elbow evaluation", "Thyroid evaluation", "Hearing (BAER) test", "Hyperuricosuria DNA test"] },
+  "Poodle (Standard)": { code: "PO/STD", required: ["Hip evaluation (OFA or PennHIP)", "Eye exam", "One of: thyroid evaluation, sebaceous adenitis evaluation or cardiac exam"], optional: [] },
+  "Poodle (Miniature)": { code: "PO/MIN", required: ["PRA-prcd DNA test", "Eye exam", "Patella evaluation", "Hip evaluation (OFA or PennHIP)"], optional: [] },
+  "Poodle (Toy)": { code: "PO/TOY", required: ["PRA-prcd DNA test", "Eye exam", "Patella evaluation"], optional: [] },
+  Beagle: { code: "BE", required: ["Hip evaluation (OFA or PennHIP)", "Eye exam", "Musladin-Lueke syndrome (MLS) DNA test", "Cardiac exam", "Thyroid evaluation"], optional: ["Advanced cardiac exam", "Patella evaluation", "Lafora epilepsy DNA test", "Factor VII deficiency DNA test", "Neonatal cerebellar cortical degeneration DNA test"] },
+  Rottweiler: { code: "RO", required: ["Hip evaluation", "Elbow evaluation", "Eye exam (from 24 months)", "Cardiac exam (from 24 months)"], optional: ["JLPP DNA test (the breed club requires at least one parent to be clear)"] },
+  Boxer: { code: "BX", required: ["Hip evaluation (OFA or PennHIP)", "Thyroid evaluation", "Advanced cardiac exam including a Holter monitor", "Degenerative myelopathy (DM) DNA test", "ARVC DNA test"], optional: [] },
+  "Cavalier King Charles Spaniel": { code: "KCS", required: ["Hip evaluation (OFA or PennHIP)", "Eye exam", "Patella evaluation", "Cardiac exam by a cardiologist (annual recommended)"], optional: [] },
+  "Siberian Husky": { code: "SH", required: ["Eye exam (from 12 months)", "Hip evaluation (OFA or PennHIP)", "Polyneuropathy (SHPN1) DNA test", "Shaking puppy syndrome (SPS1) DNA test"], optional: [] },
+  "Doberman Pinscher": { code: "DP", required: ["Hip evaluation (OFA or PennHIP)", "Advanced cardiac exam with echo and Holter", "Thyroid evaluation", "von Willebrand's disease DNA test", "Working aptitude evaluation (DPCA)", "Eye exam"], optional: [] },
+  "Great Dane": { code: "GD", required: ["Hip evaluation (OFA or PennHIP)", "Eye exam", "Thyroid evaluation", "Advanced cardiac exam with echo by a cardiologist"], optional: [] },
+  "Bernese Mountain Dog": { code: "BMD", required: ["AKC DNA profile", "Hip evaluation (OFA or PennHIP)", "Elbow evaluation", "Eye exam", "Cardiac exam by a cardiologist", "Degenerative myelopathy DNA tests (SOD1-A and SOD1-B)", "One of: von Willebrand's DNA test, thyroid evaluation or histiocytic sarcoma pre-test"], optional: [] },
+  "Australian Shepherd": { code: "AS", required: ["Hip evaluation", "Elbow evaluation", "Eye exam"], optional: ["Thyroid evaluation", "Collie eye anomaly (CEA) DNA test", "Drug sensitivity (MDR1) DNA test"] },
+  "Cocker Spaniel": { code: "CS", required: ["Eye exam (from 24 months)", "Hip evaluation (OFA or PennHIP)"], optional: [] },
+  Dachshund: { code: "DH", required: ["Eye exam", "Patella evaluation"], optional: ["Cardiac exam"] },
+  "Shih Tzu": { code: "SHT", required: ["Eye exam", "Patella evaluation"], optional: ["Hip evaluation", "Cardiac exam"] },
+  "Yorkshire Terrier": { code: "YT", required: ["Eye exam", "Patella evaluation"], optional: ["Legg-Calvé-Perthes X-ray", "Thyroid evaluation", "Hip evaluation"] },
+  Chihuahua: { code: "CH", required: ["Cardiac exam", "Eye exam", "Patella evaluation"], optional: [] },
 };
 
 export function findABreeder() {
@@ -127,7 +130,10 @@ export function findABreeder() {
     ["At what age do you release puppies?", "Puppies should not leave their mother before 8 weeks. Many good breeders wait until 10-12 weeks."],
     ["Why did you choose this particular breeding pair?", "A thoughtful answer about complementary traits, health, and temperament shows a breeder who plans carefully."],
   ];
-  const finderData = { tests: HEALTH_TESTS, rescues: [...rescuesBySlug.keys()] };
+  // The finder matches breeds by name; Poodle varieties share one entry there.
+  const finderTests = Object.fromEntries(Object.entries(HEALTH_TESTS).filter(([k]) => !k.startsWith("Poodle (")).map(([k, t]) => [k, { url: OFA_BREED_URL(t.code), required: t.required, optional: t.optional }]));
+  finderTests.Poodle = { url: "https://ofa.org/chic-programs/browse-by-breed/", required: ["Eye exam", "Hip evaluation (Standard and Miniature)", "Patella evaluation (Miniature and Toy)", "PRA-prcd DNA test (Miniature and Toy)"], optional: [] };
+  const finderData = { tests: finderTests, rescues: [...rescuesBySlug.keys()] };
 
   const body = h`
 <div class="wrap-md page">
@@ -159,9 +165,9 @@ export function findABreeder() {
     ${section("message", "Questions to Ask a Breeder Before Buying", h`<ol class="qa-list">${questions.map(([q, why]) => h`<li class="tile"><p class="strong small mb-1">${q}</p><p class="muted xsmall row-start">${icon("help", "ic ic-xs")}<span><strong>Why it matters:</strong> ${why}</span></p></li>`)}</ol>`)}
     <section class="card card-pad card-primary row-start">${icon("book", "ic text-primary")}<p class="small"><strong>Ready to check a breeder?</strong> Our step-by-step guide shows how to look up health test results, read a puppy contract, pay safely and spot red flags: <a href="/blog/how-to-find-a-responsible-dog-breeder">How to Find a Responsible Dog Breeder</a>.</p></section>
     ${section("health", "Health Certifications to Look For by Breed", h`
-      <p class="muted small mb-4">Every breed has its own inherited health risks, so each national breed club recommends specific tests for breeding dogs. These are the clubs' recommendations for popular breeds, as published by the American Kennel Club. Ask breeders for the results on both parents, and look them up yourself in the <a href="https://ofa.org" target="_blank" rel="noopener">OFA database</a>.</p>
-      <div class="stack-sm">${Object.entries(HEALTH_TESTS).map(([breed, tests]) => h`<div class="tile"><h3 class="strong small mb-2">${breed}</h3>${tests.length ? h`<div class="badges">${tests.map((t) => h`<span class="badge">${t}</span>`)}</div>` : h`<p class="muted xsmall">The AKC's list shows no recommended tests from this breed's national club. Ask breeders what screening they do, and check the OFA's current recommendations.</p>`}</div>`)}</div>
-      <p class="muted small mt-4">Source: <a href="${HEALTH_TESTS_SOURCE}" target="_blank" rel="noopener">AKC Breed Health Testing Requirements</a>, the tests each national breed club recommends, checked ${HEALTH_TESTS_CHECKED}. Clubs update their recommendations, so also check the <a href="https://ofa.org/chic-programs/browse-by-breed/" target="_blank" rel="noopener">OFA's screenings by breed</a>, which covers nearly every AKC breed.</p>`)}
+      <p class="muted small mb-4">Every breed has its own inherited health risks. The Orthopedic Foundation for Animals (OFA), working with each breed's national club, sets the health screenings breeding dogs need to earn a CHIC number. Ask breeders for the results on both parents, and look them up yourself in the <a href="https://ofa.org" target="_blank" rel="noopener">OFA database</a>.</p>
+      <div class="stack-sm">${Object.entries(HEALTH_TESTS).map(([breed, t]) => h`<div class="tile"><h3 class="strong small mb-2"><a href="${OFA_BREED_URL(t.code)}" target="_blank" rel="noopener">${breed}</a></h3><div class="badges">${t.required.map((x) => h`<span class="badge">${x}</span>`)}</div>${t.optional.length ? h`<p class="muted xsmall mt-2"><span class="strong">Optional:</span> ${t.optional.join(", ")}</p>` : ""}</div>`)}</div>
+      <p class="muted small mt-4">Source: <a href="https://ofa.org/chic-programs/browse-by-breed/" target="_blank" rel="noopener">OFA CHIC screening requirements by breed</a>, checked ${HEALTH_TESTS_CHECKED}. Select a breed name to see its full OFA page. OFA lists nearly every breed, including those not shown here.</p>`)}
     ${section("shield", "Signs of a Responsible Breeder", checkList([
       "Health tests all breeding dogs for breed-specific genetic conditions and provides documentation",
       "Welcomes visits to their facility and introduces you to the puppy's parents and living environment",
@@ -250,7 +256,7 @@ export function about() {
   <p class="lead mb-8">The honest, in-depth resource for choosing, raising, and living with ${breeds.length} dog breeds.</p>
   <div class="stack-lg prose-cards">
     ${section("heart", "Our Mission", h`<p>Dog Breeds &amp; Needs exists to help future and current dog owners make better decisions. Choosing a breed is one of the most consequential decisions in a person's life, the wrong fit creates years of stress for both human and dog, while the right fit shapes a decade or more of partnership.</p><p>We believe every breed deserves an honest, complete profile that covers what's wonderful and what's hard. We do not write puff pieces. We do not hide the difficult traits. We treat readers as adults who can weigh tradeoffs.</p>`)}
-    ${section("book", "How We Research Breed Information", h`<p>Our breed profiles are written by our editorial team from published breed information, and reviewed for clarity, accuracy and practical usefulness for everyday owners. Every breed profile shows when it was last updated.</p><ul class="bullets"><li>Our articles cite the research and organizations they draw on in a Sources section on each page.</li><li>The health tests on our <a href="/find-a-breeder">find a breeder</a> page are each national breed club's recommendations, as published by the American Kennel Club, with the date we last checked them.</li><li>We are not veterinarians, and nothing on this site is medical advice.</li></ul><p>Spotted an error? Tell us at <a href="mailto:editorial@dogbreedsandneeds.com">editorial@dogbreedsandneeds.com</a>.</p>`)}
+    ${section("book", "How We Research Breed Information", h`<p>Our breed profiles are written by our editorial team from published breed information, and reviewed for clarity, accuracy and practical usefulness for everyday owners. Every breed profile shows when it was last updated.</p><ul class="bullets"><li>Our articles cite the research and organizations they draw on in a Sources section on each page.</li><li>The health tests on our <a href="/find-a-breeder">find a breeder</a> page come from the Orthopedic Foundation for Animals (OFA), with the date we last checked them.</li><li>We are not veterinarians, and nothing on this site is medical advice.</li></ul><p>Spotted an error? Tell us at <a href="mailto:editorial@dogbreedsandneeds.com">editorial@dogbreedsandneeds.com</a>.</p>`)}
     ${section("shieldCheck", "Our Commitment to Ethical Sourcing", h`<p>We are committed to promoting responsible dog acquisition. That means giving equal weight to two ethical paths: adopting from a reputable rescue and buying from a responsible breeder.</p><p>We never link to puppy mills, pet store puppies, or commercial breeders. Our breeder finder doesn't list or endorse individual breeders. It shows the health tests to ask about for popular breeds and explains how to check results yourself. Our rescue directory lists breed-specific rescue groups. We check every listing by hand and show the date it was last checked; we don't verify tax status, so confirm details with each group before applying.</p><p>We do not accept payment from breeders or rescues for placement on the site. Affiliate links, when present, are clearly disclosed and never influence which breeders or rescues we recommend.</p>`)}
     ${section("users", "Our Team", h`<div class="team">${team.map(([name, role, cred, bio]) => h`<div class="team-member"><span class="avatar">${icon("users", "ic")}</span><div><h3 class="h4">${name}</h3><div class="row-start mb-2"><span class="badge badge-secondary">${role}</span><span class="muted xsmall">${cred}</span></div><p class="muted small">${bio}</p></div></div>`)}</div>`)}
   </div>
