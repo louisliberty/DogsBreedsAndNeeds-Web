@@ -121,7 +121,7 @@ ${footer()}`);
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${page.title}</title>
 <meta name="description" content="${page.description}">
-<meta name="robots" content="${page.noindex ? "noindex, follow" : "index, follow"}">
+<meta name="robots" content="${page.noindex ? "noindex, follow" : "index, follow"}">${page.path === "/" ? raw('\n<meta name="impact-site-verification" value="f3faa68c-6dce-43ba-adb7-17668017f726">') : ""}
 ${canonical ? h`<link rel="canonical" href="${canonical}">` : ""}
 <meta name="theme-color" content="#c45a11">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
