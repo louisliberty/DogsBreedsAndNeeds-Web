@@ -1,10 +1,12 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
 import { h, aAn } from "../lib/html.mjs";
 import { icon } from "../lib/icons.mjs";
 import { breadcrumb, breadcrumbLd, pageHero } from "../lib/components.mjs";
 import { markdown, markdownInline } from "../lib/markdown.mjs";
 import {
   breeds, breedBySlug, rescues, rescuesBySlug, articles, BREED_GROUPS,
-  ARTICLE_CATEGORIES, breedThumb, breedImg, breedAlt, fmtDate, DOMAIN, SITE_NAME,
+  ARTICLE_CATEGORIES, breedThumb, breedImg, breedAlt, fmtDate, DOMAIN, SITE_NAME, ROOT,
 } from "../lib/data.mjs";
 import { raw } from "../lib/html.mjs";
 import { SHOP_CATEGORIES, shopProducts, relFor, AMAZON_DISCLOSURE } from "../lib/shop.mjs";
@@ -122,6 +124,11 @@ const postDate = (a) => isRevised(a)
   ? h`Updated <time datetime="${a.updatedAt}">${fmtDate(a.updatedAt)}</time>`
   : h`<time datetime="${a.publishedAt}">${fmtDate(a.publishedAt)}</time>`;
 
+// Each post's own lifestyle photo lives at public/blog/<slug>.webp (+ thumbs/); fall back to the featured breed's portrait.
+const hasBlogImg = (slug) => existsSync(path.join(ROOT, "public/blog", `${slug}.webp`));
+const postImg = (a) => (hasBlogImg(a.slug) ? `/blog/${a.slug}.webp` : a.featuredBreed ? breedImg(a.featuredBreed) : a.featuredImage || null);
+const postThumb = (a) => (hasBlogImg(a.slug) ? `/blog/thumbs/${a.slug}.webp` : a.featuredBreed ? breedThumb(a.featuredBreed) : null);
+
 export function blogIndex() {
   const crumbs = [{ href: "/", label: "Home" }, { href: "/blog", label: "Blog" }];
   const body = h`
@@ -132,7 +139,7 @@ export function blogIndex() {
   <div class="chips mb-6">${["All", ...ARTICLE_CATEGORIES].map((c, i) => h`<button type="button" class="chip${i === 0 ? " is-active" : ""}" data-blog-cat="${c}" aria-pressed="${i === 0}">${c}</button>`)}</div>
   <div class="grid cols-2">
     ${articles.map((a) => h`<a href="/blog/${a.slug}" class="card card-link post-card" data-article data-category="${a.category}" data-text="${(a.title + " " + a.metaDescription + " " + a.tags.join(" ")).toLowerCase()}">
-      ${a.featuredBreed ? h`<div class="post-thumb"><img src="${breedThumb(a.featuredBreed)}" alt="" width="480" height="336" loading="lazy" decoding="async"></div>` : ""}
+      ${postThumb(a) ? h`<div class="post-thumb"><img src="${postThumb(a)}" alt="" width="640" height="360" loading="lazy" decoding="async"></div>` : ""}
       <div class="card-body">
       <div class="row-start mb-2 wrap-row"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} ${postDate(a)}</span></div>
       <h2 class="h4 mb-2">${a.title}</h2>
@@ -154,7 +161,7 @@ export function blogIndex() {
         "@type": "Blog",
         name: "Dog Breeds & Needs Blog",
         url: `${DOMAIN}/blog`,
-        blogPost: articles.map((a) => ({ "@type": "BlogPosting", headline: a.title, url: `${DOMAIN}/blog/${a.slug}`, ...(a.featuredBreed ? { image: `${DOMAIN}${breedImg(a.featuredBreed)}` } : {}), description: a.metaDescription, datePublished: a.publishedAt, dateModified: a.updatedAt })),
+        blogPost: articles.map((a) => ({ "@type": "BlogPosting", headline: a.title, url: `${DOMAIN}/blog/${a.slug}`, ...(postImg(a) ? { image: `${DOMAIN}${postImg(a)}` } : {}), description: a.metaDescription, datePublished: a.publishedAt, dateModified: a.updatedAt })),
       },
     ],
     body,
@@ -251,7 +258,9 @@ function blogPost(a) {
   const url = `${DOMAIN}/blog/${a.slug}`;
   const fb = a.featuredBreed ? breedBySlug.get(a.featuredBreed) : null;
   if (a.featuredBreed && !fb) throw new Error(`Unknown featuredBreed ${a.featuredBreed}`);
-  const image = fb ? breedImg(fb.slug) : a.featuredImage;
+  const image = postImg(a);
+  const own = hasBlogImg(a.slug);
+  const heroAlt = a.heroAlt || (fb ? breedAlt(fb) : a.title);
   const parts = (a.content || "").split(/^\[\[(breed-table|gear)\]\]$/m);
   const content = parts.map((p, i) => (i % 2 === 0 ? raw(markdown(p)) : p === "breed-table" ? breedTable(a.breedTable) : gearBlock(a.products || [])));
   const tableList = a.breedTable ? tableBreeds(a.breedTable) : [];
@@ -262,7 +271,7 @@ function blogPost(a) {
   <div class="row-start wrap-row mb-3"><span class="badge badge-secondary">${a.category}</span><span class="muted xsmall row-start">${icon("calendar", "ic ic-xs")} ${postDate(a)}</span><span class="muted xsmall row-start">${icon("user", "ic ic-xs")} ${a.author}</span></div>
   <h1 class="page-title mb-3">${a.title}</h1>
   <p class="lead mb-6">${a.summary || a.metaDescription}</p>
-  ${fb ? h`<img src="${image}" alt="${breedAlt(fb)}" width="1280" height="896" class="rounded post-hero mb-6" fetchpriority="high" decoding="async">` : a.featuredImage ? h`<img src="${a.featuredImage}" alt="${a.title}" class="rounded mb-6">` : ""}
+  ${image ? h`<img src="${image}" alt="${heroAlt}" width="1280" height="${own ? 720 : 896}" class="rounded post-hero mb-6" fetchpriority="high" decoding="async">` : ""}
   ${a.takeaways?.length ? h`<section class="card card-pad card-primary mb-8"><h2 class="h4 mb-2">Key takeaways</h2><ul class="bullets">${a.takeaways.map((t) => h`<li>${raw(markdownInline(t))}</li>`)}</ul></section>` : ""}
   <div class="prose">${content}</div>
   ${a.faq?.length ? h`<section class="prose faq mt-8"><h2>Frequently asked questions</h2>${a.faq.map((f) => h`<h3>${f.q}</h3><p>${raw(markdownInline(f.a))}</p>`)}</section>` : ""}
@@ -279,7 +288,7 @@ function blogPost(a) {
     title: a.seoTitle || `${a.title} | Dog Breeds & Needs`,
     description: a.metaDescription,
     ogType: "article",
-    ...(image ? { ogImage: image, ogImageAlt: fb ? breedAlt(fb) : a.title } : {}),
+    ...(image ? { ogImage: image, ogImageAlt: heroAlt, ...(own ? { ogImageW: 1280, ogImageH: 720 } : {}) } : {}),
     jsonLd: [
       breadcrumbLd(crumbs),
       {
