@@ -275,7 +275,7 @@ function blogPost(a) {
   ${a.takeaways?.length ? h`<section class="card card-pad card-primary mb-8"><h2 class="h4 mb-2">Key takeaways</h2><ul class="bullets">${a.takeaways.map((t) => h`<li>${raw(markdownInline(t))}</li>`)}</ul></section>` : ""}
   <div class="prose">${content}</div>
   ${a.faq?.length ? h`<section class="prose faq mt-8"><h2>Frequently asked questions</h2>${a.faq.map((f) => h`<h3>${f.q}</h3><p>${raw(markdownInline(f.a))}</p>`)}</section>` : ""}
-  ${a.sources?.length ? h`<section class="card card-pad mt-8 prose-cards"><h2 class="h4 mb-2">${icon("book", "ic ic-sm")} How we wrote this</h2><p class="muted small">${a.method || DEFAULT_METHOD}</p><p class="muted small">Last reviewed ${fmtDate(a.updatedAt)}. Spotted an error? Email <a href="mailto:editorial@dogbreedsandneeds.com">editorial@dogbreedsandneeds.com</a>.</p></section>
+  ${a.sources?.length ? h`<section class="card card-pad mt-8 prose-cards"><h2 class="h4 mb-2">${icon("book", "ic ic-sm")} How we wrote this</h2><p class="muted small">${a.method || DEFAULT_METHOD}</p><p class="muted small">Last reviewed ${fmtDate(a.updatedAt)}.</p></section>
   <section class="mt-6 sources"><h2 class="h4 mb-2">Sources</h2><ol class="small muted">${a.sources.map((s) => h`<li><a href="${s.url}" target="_blank" rel="noopener">${s.title}</a>${s.publisher ? h`. ${s.publisher}` : ""}</li>`)}</ol></section>` : ""}
   <div class="btn-row mt-8 pt-6 border-t">
     <a href="/blog" class="btn btn-outline">${icon("arrowLeft")} More Articles</a>
